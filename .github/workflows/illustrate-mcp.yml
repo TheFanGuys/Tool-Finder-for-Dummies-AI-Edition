@@ -1,0 +1,37 @@
+name: Illustrate MCP servers
+on:
+  push:
+    paths:
+      - .github/workflows/illustrate-mcp.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  illustrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Add examples and how-to steps
+        run: |
+          python scripts/illustrate_mcp.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          x=json.loads(Path('deep-library.json').read_text())
+          m=[r for r in x if r['c']=='MCP servers']
+          assert len(m)==5432 and all(r.get('h','').startswith('1. Open ') for r in m)
+          s=Path('index.html').read_text()
+          assert 'ILLUSTRATIVE EXAMPLE' in s and "r.c==='Maps & GeoJSON'?images[r.u]:null" in s
+          PY
+      - name: Publish MCP improvements
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add deep-library.json index.html
+          git diff --cached --quiet || git commit -m 'Add MCP how-to steps and unique example workflows'
+          git push
