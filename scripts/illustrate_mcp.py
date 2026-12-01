@@ -70,5 +70,16 @@ html = html[:start] + '''function entryIllustration(r){
 # Keep the 119 individually curated Maps images and any explicit record image.
 html = html.replace('preview:r.i||images[r.u]||entryIllustration({name:r.n,url:r.u,description:r.d,category:r.c})',
                     "preview:r.i||(r.c==='Maps & GeoJSON'?images[r.u]:null)||entryIllustration({name:r.n,url:r.u,description:r.d,category:r.c,subcat:r.s})")
+if 'function importExample(r)' not in html:
+    html = html.replace('function renderSourceCategories(){', '''function importExample(r){
+  const name=r.n,topic=(r.s||'one small task').toLowerCase();
+  if(r.c==='MCP servers')return 'A test AI assistant uses '+name+' to answer one read-only question about '+topic+'.';
+  if(r.c==='Agent skills'||r.c==='Claude Code (agents, commands, hooks)'||r.c==='Prompts & instructions')return 'Use '+name+' to help an AI assistant work through a small '+topic+' task.';
+  if(r.c==='Maps & GeoJSON')return 'Make a small map using '+name+' and check the underlying data source.';
+  return 'Try a small '+topic+' example with '+name+' and inspect the result.';
+}
+function renderSourceCategories(){''')
+html = html.replace('use:r.h||importStep(r),firstStep:r.h||importStep(r)',
+                    'use:importExample(r),firstStep:r.h||importStep(r)')
 page.write_text(html)
 print(f'Added named MCP steps to {changed:,} entries and illustrative workflow previews.')
