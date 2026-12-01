@@ -1,0 +1,48 @@
+name: Publish reviewed Data category
+on:
+  push:
+    paths:
+      - .github/workflows/publish-data-category.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Curate and illustrate every Data entry
+        run: |
+          python scripts/curate_data.py
+          python scripts/build_data_projects.py
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html');s=p.read_text();a=s.index("'Data':[[",s.index('const paths='));b=s.index("'Present':[[",a)
+          s=s[:a]+"'Data':[['Chart builders','Create readable charts from sourced numbers.',r=>r.subcat==='Chart builders'],['Official data & research','Find tables and definitions from source organizations.',r=>r.subcat==='Official data & research'],['Maps & location','Draw geographic data and place-based stories.',r=>r.subcat==='Maps & location'],['Satellite imagery','Search Earth observation scenes and dates.',r=>r.subcat==='Satellite imagery'],['Data directories','Find APIs and datasets at their original sources.',r=>r.subcat==='Data directories'],['Diagrams','Explain steps and relationships visually.',r=>r.subcat==='Diagrams']],\n"+s[b:];p.write_text(s)
+          plan=Path('CONTINUATION-PLAN.md')
+          if plan.exists():
+              t=plan.read_text()
+              t=t.replace('| Other main categories | Not individually completed. | Take one category at a time, publish and verify before reporting completion. |','| Data | 31 featured entries reviewed, six subcategories, 31 project images, 25 HTTP responses and six inconclusive automated responses. See `audit/data-category.md`. | Confirm live deployment, then continue with Present. |\n| Other main categories | Not individually completed. | Take one category at a time, publish and verify before reporting completion. |')
+              t=t.replace('Work through the next main category after Motion','Work through the next main category after Data')
+              plan.write_text(t)
+          PY
+          python - <<'PY'
+          import json,re,xml.etree.ElementTree as ET
+          from pathlib import Path
+          s=Path('index.html').read_text();rs=json.loads(re.search(r'<script id="resource-data" type="application/json">(.*?)</script>',s,re.S).group(1));d=[r for r in rs if r['category']=='Data']
+          assert len(d)==len({r['url'] for r in d})==len({r['preview'] for r in d})==31
+          assert {r['subcat'] for r in d}=={'Chart builders','Official data & research','Maps & location','Satellite imagery','Data directories','Diagrams'}
+          for r in d:ET.parse(r['preview'])
+          PY
+      - name: Commit published category
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html assets/data-projects CONTINUATION-PLAN.md
+          git diff --cached --quiet || git commit -m 'Publish 31 illustrated Data resources and six paths'
+          git push
