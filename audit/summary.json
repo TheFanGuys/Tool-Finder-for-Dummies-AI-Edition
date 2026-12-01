@@ -9,8 +9,8 @@
     "instruction_review:reused or generic; needs tool-specific instructions": 121349,
     "image_review:unique local image": 563,
     "category_review:mapped to main and subcategory": 121392,
-    "current_http_check:unverified": 8072,
-    "current_http_check:responded": 110519,
+    "current_http_check:unverified": 8073,
+    "current_http_check:responded": 110521,
     "instruction_review:unique wording; accuracy unverified": 43,
     "prior_link_check:unverified": 117986,
     "verified_example_links": 2,
@@ -19,7 +19,6 @@
     "description_review:needs review": 12720,
     "prior_link_check:broken": 33,
     "current_http_check:broken": 2798,
-    "current_http_check:not checked": 3,
     "expanded": 99653,
     "duplicate_rows": 1
   },
