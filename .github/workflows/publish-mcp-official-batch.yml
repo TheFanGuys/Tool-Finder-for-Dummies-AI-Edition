@@ -1,0 +1,49 @@
+name: Publish reviewed official MCP batch
+on:
+  push:
+    paths:
+      - .github/workflows/publish-mcp-official-batch.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Curate official connections and artwork
+        run: |
+          python scripts/review_official_mcp_batch.py
+          python - <<'PY'
+          import json,re,xml.etree.ElementTree as ET
+          from pathlib import Path
+          rows=json.loads(Path('deep-library.json').read_text())
+          assert len(rows)==10220
+          assert len({r['u'].rstrip('/').lower() for r in rows})==len(rows)
+          m=[r for r in rows if r['c']=='MCP servers']
+          assert len(m)==5430
+          assert not any(r['n'] in {'E2B','AWS Nova Canvas'} and r.get('s')=='Official Servers' for r in m)
+          illustrated=[r for r in m if r.get('i','').startswith('assets/mcp-official-examples/')]
+          assert len(illustrated)==8
+          for r in illustrated: ET.parse(r['i'])
+          html=Path('index.html').read_text()
+          assert 'use:r.e||importExample(r)' in html
+          js=re.findall(r'<script(?: [^>]*)?>(.*?)</script>',html,re.S)[-1]
+          Path('/tmp/site.js').write_text(js)
+          plan=Path('CONTINUATION-PLAN.md')
+          s=plan.read_text().replace('MCP servers (5,432) received named setup steps; these are provisional.', 'MCP servers (5,430 imported after two deprecated entries were removed) received named setup steps; eight official-provider entries now have individually reviewed text and project art. See audit/mcp-official-batch.md. The others are provisional.')
+          plan.write_text(s)
+          PY
+          node --check /tmp/site.js
+      - name: Commit reviewed batch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add deep-library.json index.html assets/mcp-official-examples audit/mcp-official-batch.md CONTINUATION-PLAN.md
+          git diff --cached --quiet || git commit -m 'Review eight official MCP connections and sample projects'
+          git push
