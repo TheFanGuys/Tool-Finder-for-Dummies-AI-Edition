@@ -1,87 +1,86 @@
 {
-  "total_records": 121391,
-  "unique_url_keys": 121390,
+  "total_records": 10664,
+  "unique_url_keys": 10664,
   "counts": {
-    "main": 444,
-    "url_syntax:valid": 121391,
-    "prior_link_check:working": 3372,
-    "description_review:provided; accuracy unverified": 108671,
-    "instruction_review:reused or generic; needs tool-specific instructions": 121220,
-    "image_review:unique local image": 563,
-    "category_review:mapped to main and subcategory": 121391,
-    "current_http_check:unverified": 8068,
-    "current_http_check:responded": 110525,
-    "instruction_review:unique wording; accuracy unverified": 171,
-    "prior_link_check:unverified": 117986,
-    "verified_example_links": 2,
-    "imported": 21294,
-    "image_review:generated illustration; visual accuracy unverified": 120828,
-    "description_review:needs review": 12720,
-    "prior_link_check:broken": 33,
-    "current_http_check:broken": 2798,
-    "expanded": 99653,
-    "duplicate_rows": 1
+    "main": 442,
+    "url_syntax:valid": 10664,
+    "prior_link_check:working": 2892,
+    "description_review:provided; accuracy unverified": 10631,
+    "instruction_review:reused or generic; needs tool-specific instructions": 438,
+    "image_review:unique local image": 561,
+    "category_review:mapped to main and subcategory": 10664,
+    "current_http_check:unverified": 216,
+    "instruction_review:unique wording; accuracy unverified": 10226,
+    "current_http_check:responded": 10279,
+    "prior_link_check:unverified": 7745,
+    "verified_example_links": 4,
+    "current_http_check:not checked": 5,
+    "imported": 10222,
+    "image_review:generated illustration; visual accuracy unverified": 10103,
+    "description_review:needs review": 33,
+    "prior_link_check:broken": 27,
+    "current_http_check:broken": 164
   },
   "top_domains": [
     [
       "github.com",
-      66473
-    ],
-    [
-      "www.goodreads.com",
-      785
-    ],
-    [
-      "medium.com",
-      714
-    ],
-    [
-      "arxiv.org",
-      699
+      7780
     ],
     [
       "officialskills.sh",
       587
     ],
     [
-      "en.wikipedia.org",
-      388
+      "huggingface.co",
+      80
     ],
     [
-      "web.archive.org",
-      339
+      "www.promptingguide.ai",
+      66
     ],
     [
-      "www.amazon.com",
-      321
+      "arxiv.org",
+      58
     ],
     [
-      "metacpan.org",
-      302
+      "openai.com",
+      17
     ],
     [
-      "gitlab.com",
-      301
+      "colab.research.google.com",
+      11
     ],
     [
-      "www.meetup.com",
-      275
+      "docs.google.com",
+      9
     ],
     [
-      "wikipedia.org",
-      262
+      "replicate.com",
+      8
     ],
     [
-      "cran.r-project.org",
-      228
+      "www.anthropic.com",
+      7
     ],
     [
-      "www.npmjs.com",
-      227
+      "platform.openai.com",
+      7
     ],
     [
-      "aws.amazon.com",
-      209
+      "e2b.dev",
+      7
+    ],
+    [
+      "txt.cohere.ai",
+      7
+    ],
+    [
+      "prompts.chat",
+      6
+    ],
+    [
+      "stability.ai",
+      6
     ]
   ],
   "live_check_scope": "Current HTTP results come from check_links.py where available. Historical checks cover a limited subset. A response is not proof of accuracy or suitability; blocked or timed-out requests remain unverified.",
