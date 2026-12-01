@@ -1,25 +1,25 @@
 {
-  "total_records": 121407,
-  "unique_url_keys": 121407,
+  "total_records": 121393,
+  "unique_url_keys": 121393,
   "counts": {
     "main": 444,
-    "url_syntax:valid": 121407,
-    "prior_link_check:working": 3374,
-    "description_review:provided; accuracy unverified": 101518,
-    "instruction_review:reused or generic; needs tool-specific instructions": 121364,
+    "url_syntax:valid": 121393,
+    "prior_link_check:working": 3373,
+    "description_review:provided; accuracy unverified": 101504,
+    "instruction_review:reused or generic; needs tool-specific instructions": 121350,
     "image_review:unique local image": 444,
-    "category_review:mapped to main and subcategory": 121407,
-    "current_http_check:unverified": 8075,
-    "current_http_check:responded": 110532,
+    "category_review:mapped to main and subcategory": 121393,
+    "current_http_check:unverified": 8074,
+    "current_http_check:responded": 110519,
     "instruction_review:unique wording; accuracy unverified": 43,
-    "prior_link_check:unverified": 118000,
+    "prior_link_check:unverified": 117987,
     "verified_example_links": 2,
-    "imported": 21302,
-    "image_review:generated illustration; visual accuracy unverified": 120963,
+    "imported": 21296,
+    "image_review:generated illustration; visual accuracy unverified": 120949,
     "description_review:needs review": 19889,
     "prior_link_check:broken": 33,
     "current_http_check:broken": 2800,
-    "expanded": 99661
+    "expanded": 99653
   },
   "top_domains": [
     [

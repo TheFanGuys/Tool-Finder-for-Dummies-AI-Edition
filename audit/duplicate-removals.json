@@ -1,0 +1,58 @@
+[
+  {
+    "url": "https://www.cursor.com/",
+    "source": "deep-library.json"
+  },
+  {
+    "url": "https://coderabbit.ai/?utm_source=oss&utm_medium=sponsorship&utm_campaign=awesome-cursorrules",
+    "source": "deep-library.json"
+  },
+  {
+    "url": "https://langchain.com/",
+    "source": "deep-library.json"
+  },
+  {
+    "url": "https://jan.ai/",
+    "source": "deep-library.json"
+  },
+  {
+    "url": "https://www.apify.com/",
+    "source": "deep-library.json"
+  },
+  {
+    "url": "https://tldraw.com",
+    "source": "deep-library.json"
+  },
+  {
+    "url": "https://webpagetest.org",
+    "source": "expanded-data/front-end-development.json"
+  },
+  {
+    "url": "http://deck.gl/",
+    "source": "expanded-data/front-end-development.json"
+  },
+  {
+    "url": "http://geojson.io/",
+    "source": "expanded-data/maps-geojson.json"
+  },
+  {
+    "url": "http://mapshaper.org/",
+    "source": "expanded-data/maps-geojson.json"
+  },
+  {
+    "url": "http://www.naturalearthdata.com/",
+    "source": "expanded-data/maps-geojson.json"
+  },
+  {
+    "url": "http://unpaywall.org/",
+    "source": "expanded-data/miscellaneous.json"
+  },
+  {
+    "url": "https://www.kdenlive.org/",
+    "source": "expanded-data/platforms.json"
+  },
+  {
+    "url": "https://www.shotcut.org",
+    "source": "expanded-data/platforms.json"
+  }
+]
