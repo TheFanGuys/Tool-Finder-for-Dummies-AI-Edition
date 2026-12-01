@@ -20,3 +20,5 @@ for old,new in replacements.items():
     s=s.replace(old,new)
 p.write_text(s)
 print('Official MCP review status wired into cards.')
+
+# Publish this focused status correction.
