@@ -1,0 +1,46 @@
+name: Publish reviewed Present category
+on:
+  push:
+    paths:
+      - .github/workflows/publish-present-category.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Curate and illustrate Present
+        run: |
+          python scripts/curate_present.py
+          python scripts/build_present_projects.py
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html');s=p.read_text();a=s.index("'Present':[[",s.index('const paths='));b=s.index("'Local AI':[[",a)
+          s=s[:a]+"'Present':[['Slide editors','Make and share presentations in a visual editor.',r=>r.subcat==='Slide editors'],['Code-based decks','Build editable or web slides with code and Markdown.',r=>r.subcat==='Code-based decks'],['Whiteboards & diagrams','Sketch a visual plan and share it.',r=>r.subcat==='Whiteboards & diagrams'],['Portfolios','Show finished work and results.',r=>r.subcat==='Portfolios']],\n"+s[b:];p.write_text(s)
+          plan=Path('CONTINUATION-PLAN.md')
+          if plan.exists():
+              t=plan.read_text().replace('| Other main categories | Not individually completed. | Take one category at a time, publish and verify before reporting completion. |','| Present | 16 featured entries reviewed, four subcategories, 16 individual project images; see `audit/present-category.md`. | Confirm live deployment, then continue with Local AI. |\n| Other main categories | Not individually completed. | Take one category at a time, publish and verify before reporting completion. |').replace('Work through the next main category after Data','Work through the next main category after Present')
+              plan.write_text(t)
+          PY
+          python - <<'PY'
+          import json,re,xml.etree.ElementTree as ET
+          from pathlib import Path
+          s=Path('index.html').read_text();rs=json.loads(re.search(r'<script id="resource-data" type="application/json">(.*?)</script>',s,re.S).group(1));d=[r for r in rs if r['category']=='Present']
+          assert len(d)==len({r['url'] for r in d})==len({r['preview'] for r in d})==16
+          assert {r['subcat'] for r in d}=={'Slide editors','Code-based decks','Whiteboards & diagrams','Portfolios'}
+          for r in d:ET.parse(r['preview'])
+          PY
+      - name: Commit publication
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html assets/present-projects CONTINUATION-PLAN.md
+          git diff --cached --quiet || git commit -m 'Publish 16 illustrated Present resources'
+          git push
