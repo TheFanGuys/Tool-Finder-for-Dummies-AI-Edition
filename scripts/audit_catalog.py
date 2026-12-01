@@ -15,6 +15,7 @@ html = (ROOT/'index.html').read_text()
 core = json.loads(re.search(r'<script id="resource-data" type="application/json">(.*?)</script>',html,re.S).group(1))
 step_frequency=collections.Counter((r.get('firstStep') or r.get('use') or '').strip() for r in core)
 deep = json.loads((ROOT/'deep-library.json').read_text())
+step_frequency.update((r.get('h') or '').strip() for r in deep if r.get('h'))
 old = json.loads((ROOT/'link-audit.json').read_text())
 original = json.loads((ROOT/'original-link-audit.json').read_text())
 live_path=ROOT/'audit/main-live.json'
