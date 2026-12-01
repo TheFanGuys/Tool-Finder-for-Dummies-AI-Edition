@@ -21,6 +21,8 @@ live_path=ROOT/'audit/main-live.json'
 live=json.loads(live_path.read_text()) if live_path.exists() else {}
 for shard in (ROOT/'audit').glob('live-shard-*.json') if (ROOT/'audit').exists() else []:
     live.update(json.loads(shard.read_text()))
+map_live=ROOT/'audit/maps-live.json'
+if map_live.exists():live.update(json.loads(map_live.read_text()))
 rows=[]
 for a in core:
     rows.append(dict(source='main',name=a['name'],url=a['url'],description=a.get('description',''),first_step=a.get('firstStep') or a.get('use',''),main_category=a.get('category',''),subcategory='Computed in main menu',image=a.get('preview',''),example_site=(a.get('exampleSite') or {}).get('url',''),prior_link_check=original.get(a['url'],{}).get('status','unverified')))
