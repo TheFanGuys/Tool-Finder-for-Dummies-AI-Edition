@@ -18,6 +18,12 @@ This is a large, evolving directory. Featured entries have more detailed explana
 
 The finder is a static website. Its catalog and search run in your browser; it does **not** run an AI model or search the live web for new links. Opening external tools, loading optional website previews, or downloading software needs an internet connection. Saved links and personal additions live on your device unless you export a backup.
 
+## Review the catalog
+
+[Open the Catalog Auditor](https://thefanguys.github.io/Tool-Finder-for-Dummies-AI-Edition/catalog-auditor.html) to work through all entries in batches of 500. It shows the recorded HTTP result and gaps in descriptions, first steps, images, and example sites. The review checkboxes are human attestations; automatic HTTP and metadata checks never mark an entry fully reviewed. Drafts and approvals are saved in this browser. Export `tool-finder-reviews.json` regularly; send the file with proposed corrections for publication. The export does not automatically edit the public site, and image files must be supplied separately.
+
+The queue is regenerated from `audit/catalog-audit.csv.gz` by `scripts/build_review_queue.py` whenever the audit changes. Its static batches are under `audit/review-queue/`. This keeps the review page usable on a phone without loading the whole directory at once.
+
 ## Help make it better
 
 Found a broken link, unclear explanation, wrong category, or missing tool? [Open an issue](https://github.com/TheFanGuys/Tool-Finder-for-Dummies-AI-Edition/issues) with the link and what should change. Please include the correct destination when you know it.
