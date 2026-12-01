@@ -1,0 +1,26 @@
+name: Curate Maps and GeoJSON catalog
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/curate-maps.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write category entries and sample project images
+        run: python scripts/curate_maps.py
+      - name: Publish curated category
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deep-library.json assets/map-projects
+          if ! git diff --cached --quiet; then
+            git commit -m "Curate every Maps and GeoJSON resource"
+            git push origin HEAD:main
+          fi
