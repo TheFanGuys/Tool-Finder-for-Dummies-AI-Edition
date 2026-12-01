@@ -9,15 +9,15 @@
     "instruction_review:reused or generic; needs tool-specific instructions": 121372,
     "image_review:unique local image": 444,
     "category_review:mapped to main and subcategory": 121407,
-    "current_http_check:responded": 412,
+    "current_http_check:unverified": 8075,
+    "current_http_check:responded": 110532,
     "instruction_review:unique wording; accuracy unverified": 35,
     "description_review:needs review": 19897,
     "prior_link_check:unverified": 118000,
-    "current_http_check:unverified": 32,
     "imported": 21302,
     "image_review:generated illustration; visual accuracy unverified": 120963,
-    "current_http_check:not checked": 120963,
     "prior_link_check:broken": 33,
+    "current_http_check:broken": 2800,
     "expanded": 99661
   },
   "top_domains": [
