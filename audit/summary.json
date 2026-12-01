@@ -1,0 +1,87 @@
+{
+  "total_records": 121407,
+  "unique_url_keys": 121407,
+  "counts": {
+    "main": 444,
+    "url_syntax:valid": 121407,
+    "prior_link_check:working": 3374,
+    "description_review:provided; accuracy unverified": 101510,
+    "instruction_review:reused or generic; needs tool-specific instructions": 121372,
+    "image_review:unique local image": 444,
+    "category_review:mapped to main and subcategory": 121407,
+    "current_http_check:responded": 412,
+    "instruction_review:unique wording; accuracy unverified": 35,
+    "description_review:needs review": 19897,
+    "prior_link_check:unverified": 118000,
+    "current_http_check:unverified": 32,
+    "imported": 21302,
+    "image_review:generated illustration; visual accuracy unverified": 120963,
+    "current_http_check:not checked": 120963,
+    "prior_link_check:broken": 33,
+    "expanded": 99661
+  },
+  "top_domains": [
+    [
+      "github.com",
+      66469
+    ],
+    [
+      "www.goodreads.com",
+      785
+    ],
+    [
+      "medium.com",
+      714
+    ],
+    [
+      "arxiv.org",
+      699
+    ],
+    [
+      "officialskills.sh",
+      587
+    ],
+    [
+      "en.wikipedia.org",
+      388
+    ],
+    [
+      "web.archive.org",
+      339
+    ],
+    [
+      "www.amazon.com",
+      321
+    ],
+    [
+      "metacpan.org",
+      302
+    ],
+    [
+      "gitlab.com",
+      300
+    ],
+    [
+      "www.meetup.com",
+      275
+    ],
+    [
+      "wikipedia.org",
+      262
+    ],
+    [
+      "www.npmjs.com",
+      232
+    ],
+    [
+      "cran.r-project.org",
+      228
+    ],
+    [
+      "aws.amazon.com",
+      209
+    ]
+  ],
+  "live_check_scope": "Current HTTP results come from check_links.py where available. Historical checks cover a limited subset. A response is not proof of accuracy or suitability; blocked or timed-out requests remain unverified.",
+  "image_scope": "Generated illustrations are distinct per record but are not verified screenshots or proven examples of the product."
+}
