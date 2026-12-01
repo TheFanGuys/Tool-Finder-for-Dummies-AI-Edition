@@ -1,0 +1,46 @@
+name: Publish reviewed Local AI category
+on:
+  push:
+    paths:
+      - .github/workflows/publish-local-ai-category.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Curate and illustrate Local AI
+        run: |
+          python scripts/curate_local_ai.py
+          python scripts/build_local_ai_projects.py
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html');s=p.read_text();a=s.index("'Local AI':[[",s.index('const paths='));b=s.index("'Agent skills':[[",a)
+          s=s[:a]+"'Local AI':[['Phone apps','Run a downloaded model on a compatible phone.',r=>r.subcat==='Phone apps'],['Desktop apps','Chat with a model on your own computer.',r=>r.subcat==='Desktop apps'],['Self-hosted interfaces','Connect a local model runner to your own app or browser.',r=>r.subcat==='Self-hosted interfaces'],['Model engines & libraries','Build with local models using code.',r=>r.subcat==='Model engines & libraries']],\n"+s[b:];p.write_text(s)
+          plan=Path('CONTINUATION-PLAN.md')
+          if plan.exists():
+              t=plan.read_text().replace('| Other main categories | Not individually completed. | Take one category at a time, publish and verify before reporting completion. |','| Local AI | 15 records reviewed and two duplicate tool cards removed; 13 unique entries, four subcategories and simulated project images. See `audit/local-ai-category.md`. | Confirm live deployment, then continue category by category. |\n| Other main categories | Not individually completed. | Take one category at a time, publish and verify before reporting completion. |').replace('Work through the next main category after Present','Work through the next main category after Local AI')
+              plan.write_text(t)
+          PY
+          python - <<'PY'
+          import json,re,xml.etree.ElementTree as ET
+          from pathlib import Path
+          s=Path('index.html').read_text();rs=json.loads(re.search(r'<script id="resource-data" type="application/json">(.*?)</script>',s,re.S).group(1));d=[r for r in rs if r['category']=='Local AI']
+          assert len(d)==len({r['name'] for r in d})==len({r['url'] for r in d})==len({r['preview'] for r in d})==13
+          assert {r['subcat'] for r in d}=={'Phone apps','Desktop apps','Self-hosted interfaces','Model engines & libraries'}
+          for r in d:ET.parse(r['preview'])
+          PY
+      - name: Commit publication
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html assets/local-ai-projects CONTINUATION-PLAN.md
+          git diff --cached --quiet || git commit -m 'Publish 13 illustrated Local AI tools'
+          git push
