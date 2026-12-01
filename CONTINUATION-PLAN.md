@@ -4,7 +4,7 @@ Updated December 1, 2026. Repository: `TheFanGuys/Tool-Finder-for-Dummies-AI-Edi
 
 ## Copy this into a new chat
 
-> Continue my Tool Finder for Dummies AI Edition project at `TheFanGuys/Tool-Finder-for-Dummies-AI-Edition`. Read `CONTINUATION-PLAN.md`, `audit/maps-category.md`, `audit/learning-category.md`, and the latest repository state first. Work through **one main category at a time**: inspect every entry and destination, remove duplicates and irrelevant links, correct categories and subcategories, write accurate plain-English descriptions and specific beginner steps, create a distinct detailed **simulated example image** for every resource, publish the changes to GitHub Pages, verify the live result, and report exact counts and unresolved checks. Use the Discover tool cards as the visual benchmark. Do the work yourself; do not send me a review queue or ask me to find links or images. Confirm the published Maps & GeoJSON image upgrade, then continue with the next category.
+> Continue my Tool Finder for Dummies AI Edition project at `TheFanGuys/Tool-Finder-for-Dummies-AI-Edition`. Read `CONTINUATION-PLAN.md`, `audit/maps-category.md`, `audit/learning-category.md`, and the latest repository state first. Work through **one main category at a time**: inspect every entry and destination, remove duplicates and irrelevant links, correct categories and subcategories, write accurate plain-English descriptions and specific beginner steps, create a distinct detailed **simulated example image** for every resource, publish the changes to GitHub Pages, verify the live result, and report exact counts and unresolved checks. Use the Discover tool cards as the visual benchmark. Do the work yourself; do not send me a review queue or ask me to find links or images. The broad spreadsheet export has been removed from the AI Edition. Resume with the large retained AI categories, starting with MCP servers, AI tools & LLM apps, and Agent skills. The generated card art and starting steps are provisional until each entry is individually reviewed.
 
 ## Nonnegotiable image standard
 
@@ -27,14 +27,14 @@ Discover's detailed miniature project screens are the reference. Avoid generic i
 | --- | --- | --- |
 | Discover | Visual benchmark: detailed sample project screens | Audit its links and text when its turn comes. |
 | Maps & GeoJSON | 119 entries; eight subcategories; individually written steps; 114 URL checks responded, five npm checks inconclusive. See `audit/maps-category.md`. | 119 detailed simulated map-workspace screens are published; five blocked npm listings were replaced with responding project sources. Confirm the latest deployment and continue routine maintenance. |
-| Learning | Three main entries (YouLearn, Awesome LLM Apps, Prompt Engineering Tutorials) have revised text, steps, and detailed PNG example screens. See `audit/learning-category.md`. | Confirm the stray imported Mastodon sharing URL is removed by the cleanup workflow. The separate expanded `Learn`, `Books`, `Theory`, and `Computer Science` datasets are still unreviewed. |
+| Learning | Three main entries have revised text, steps, and detailed PNG example screens. See `audit/learning-category.md`. | Maintain and recheck links when needed. |
 | Motion | 12 official repository URLs and descriptions reviewed; 12 individually written steps and detailed simulated project screens. See `audit/motion-category.md`. | Confirm live deployment and continue with another main category. |
-| Data | 31 featured entries reviewed, six subcategories, 31 project images, 25 HTTP responses and six inconclusive automated responses. See `audit/data-category.md`. | Confirm live deployment, then continue with Present. |
-| Data | 31 featured entries reviewed, six subcategories, 31 project images, 25 HTTP responses and six inconclusive automated responses. See `audit/data-category.md`. | Confirm live deployment, then continue with Present. |
+| Data | 31 featured entries reviewed, six subcategories and 31 project images. See `audit/data-category.md`. | Maintain and recheck links when needed. |
 | Present | 16 featured entries reviewed, four subcategories, 16 individual project images; see `audit/present-category.md`. | Confirm live deployment, then continue with Local AI. |
 | Local AI | 15 records reviewed and two duplicate tool cards removed; 13 unique entries, four subcategories and simulated project images. See `audit/local-ai-category.md`. | Confirm live deployment, then continue category by category. |
-| Other main categories | Not individually completed. | Take one category at a time, publish and verify before reporting completion. |
-| Expanded library | About 99,000 additional links under separate topic pages. | Treat as a distinct, much larger audit. Do not call those links reviewed because a similarly named main category was reviewed. |
+| Imported AI catalog | Narrowed from 21,294 to 10,222 unique described entries; all have a first-use field and dynamic simulated examples on the main site. HTTP checks in `audit/live-shard-*.json` cover most, but 164 broken results are hidden and many tool claims have not been individually verified. See `audit/ai-scope-cleanup.md`. | Review each large category for actual features, precise steps, intended URL, category and distinct project art. MCP servers (5,432) received named setup steps; these are provisional. |
+| Expanded library | Removed the separate 99,661-link general software/hardware export and its public pages. | Restore individual AI-relevant entries from git history only after reviewing them. |
+| Other featured categories | Not individually completed. | Review supporting tools for a direct AI workflow; remove unrelated code and lists. |
 
 The older simple Maps SVGs remain in the repository as unused historical assets; the catalog should point to `assets/map-screens/` after the publication workflow completes. The old site review queue is an internal inventory, not a task for the user.
 
@@ -42,7 +42,7 @@ The older simple Maps SVGs remain in the repository as unused historical assets;
 
 - `index.html`: featured records in `<script id="resource-data">`, main menus, subcategory rules, card rendering.
 - `deep-library.json`: imported catalog, including the 119 Maps rows. Keys include `n` name, `u` URL, `d` description, `c` main category, `s` subcategory, `h` first step, `p` context, `i` image.
-- `expanded-data/` and `expanded-meta.json`: separate large library and topic pages.
+- The broad `expanded-data/` export and topic pages were removed from `main`; old versions remain in git history.
 - `assets/learning-projects/*.png`: three detailed Learning sample screens.
 - `assets/map-screens/*.svg`: detailed simulated Maps project screens; `audit/map-image-manifest.json` maps URL to file.
 - `audit/summary.json`, `audit/catalog-audit.csv.gz`, `audit/maps-live.json`: machine inventory and checks. HTTP response alone never proves usability.
@@ -53,6 +53,6 @@ GitHub Pages can lag behind `main`. Confirm the deployed site uses the new image
 
 ## Next sequence
 
-1. Verify the cleanup of the stray Learning share URL and that the restored imported catalog loads.
-2. Check the latest Maps deployment and the five replacement source links; keep the category audit current.
-3. Work through the next main category after Local AI with all six acceptance checks, publish it, then proceed category by category. Keep this document and each category audit updated so any later chat can resume without guessing.
+1. Verify GitHub Pages serves the AI-scoped catalog and the generated example images load on a phone.
+2. Review the 5,432 MCP servers in batches, correcting broken or redirected URLs, descriptions, exact setup steps, subcategories, and individual project examples. Do not count generated template art as completed bespoke art.
+3. Continue with AI tools & LLM apps (1,524) and Agent skills (1,411), then the smaller retained categories and featured records. Publish each reviewed batch; update category audits and this document with exact remaining counts.
