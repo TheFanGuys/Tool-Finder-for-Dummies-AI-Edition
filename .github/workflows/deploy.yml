@@ -1,0 +1,49 @@
+name: Publish Toolfinder
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare static site
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/site"
+          if [ -f bundle/part-000.b64 ]; then
+            : > "$RUNNER_TEMP/site.zip"
+            for part in bundle/part-*.b64; do
+              base64 --decode "$part" >> "$RUNNER_TEMP/site.zip"
+            done
+            echo "c5d33082806140aae9986479d4779c12635452fc2a841f0ea42fc476b9c81709  $RUNNER_TEMP/site.zip" | sha256sum --check
+            unzip -q "$RUNNER_TEMP/site.zip" -d "$RUNNER_TEMP/site"
+            cp -a "$RUNNER_TEMP/site/." .
+            rm -rf bundle
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Add Toolfinder source files" || true
+            git push origin HEAD:main
+          else
+            rsync -a --exclude=.git --exclude=.github ./ "$RUNNER_TEMP/site/"
+          fi
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
+      - id: deployment
+        uses: actions/deploy-pages@v4
