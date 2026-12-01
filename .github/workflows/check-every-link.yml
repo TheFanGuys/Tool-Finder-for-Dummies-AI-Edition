@@ -1,0 +1,52 @@
+name: Check catalog link destinations
+on:
+  push:
+    paths:
+      - .github/workflows/check-every-link.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check this group of URLs
+        run: python -u scripts/check_links.py --shard-index ${{ matrix.shard }} --shard-count 8 --workers 24
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: link-shard-${{ matrix.shard }}
+          path: audit/live-shard-*.json
+          if-no-files-found: warn
+          retention-days: 7
+  report:
+    needs: check
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: link-shard-*
+          merge-multiple: true
+          path: audit
+      - name: Rebuild row-by-row report and status summary
+        run: |
+          python scripts/audit_catalog.py
+          python scripts/summarize_live.py
+      - name: Commit audit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audit/catalog-audit.csv.gz audit/summary.json audit/live-shard-*.json audit/RESULTS.md audit/broken-links.json audit/redirects.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish live destination checks for all catalog URLs"
+            git push origin HEAD:main
+          fi
