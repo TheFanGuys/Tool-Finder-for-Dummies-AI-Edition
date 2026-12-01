@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - .github/workflows/publish-data-category.yml
+      - scripts/curate_data.py
+      - scripts/build_data_projects.py
   workflow_dispatch:
 permissions:
   contents: write
