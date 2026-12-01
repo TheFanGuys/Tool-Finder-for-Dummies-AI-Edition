@@ -4,6 +4,8 @@
 
 You don't need to know whether your idea calls for a local AI model, an agent skill, a design app, or an API. Start with the goal. For example: *“I want an AI assistant that works offline”* or *“I need to make a short video.”* The finder suggests relevant starting points and lets you keep exploring.
 
+**Continuing this project in a new chat?** Start with [CONTINUATION-PLAN.md](CONTINUATION-PLAN.md) for the current status, image standard, and copyable handoff prompt.
+
 ## What you can do
 
 - **Search by goal or keyword.** See suggestions alongside the full resource catalog.
