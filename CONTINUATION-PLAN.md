@@ -27,7 +27,7 @@ Discover's detailed miniature project screens are the reference. Avoid generic i
 | --- | --- | --- |
 | Discover | Visual benchmark: detailed sample project screens | Audit its links and text when its turn comes. |
 | Maps & GeoJSON | 119 entries; eight subcategories; individually written steps; 114 URL checks responded, five npm checks inconclusive. See `audit/maps-category.md`. | **Redo 119 simple SVG images** as distinct detailed project screens matching Discover. Recheck five npm destinations. |
-| Learning | Three main entries (YouLearn, Awesome LLM Apps, Prompt Engineering Tutorials) have revised text, steps, and detailed PNG example screens. See `audit/learning-category.md`. | Confirm the stray imported Mastodon sharing URL is removed by the cleanup workflow. The separate expanded `Learn`, `Books`, `Theory`, and `Computer Science` datasets are still unreviewed. |
+| Learning | Three main entries (YouLearn, Awesome LLM Apps, Prompt Engineering Tutorials) have revised text, steps, and detailed PNG example screens. See `audit/learning-category.md`. | The stray imported Mastodon sharing URL was removed by the full-file cleanup in commit `35ead4e`; confirm live count is three. The separate expanded `Learn`, `Books`, `Theory`, and `Computer Science` datasets are still unreviewed. |
 | Other main categories | Not individually completed. | Take one category at a time, publish and verify before reporting completion. |
 | Expanded library | About 99,000 additional links under separate topic pages. | Treat as a distinct, much larger audit. Do not call those links reviewed because a similarly named main category was reviewed. |
 
@@ -48,6 +48,6 @@ GitHub Pages can lag behind `main`. Confirm the deployed site uses the new image
 
 ## Next sequence
 
-1. Verify the cleanup of the stray Learning share URL and that the restored imported catalog loads.
+1. Verify that the restored imported catalog loads on the live site and Learning shows three entries.
 2. Upgrade Maps images in manageable batches, with a unique project scenario for each entry. Keep an image checklist by resource URL; do not substitute templated SVG cards. Recheck rendered pages after each batch.
 3. Work through the next main category with all six acceptance checks, publish it, then proceed category by category. Keep this document and each category audit updated so any later chat can resume without guessing.
