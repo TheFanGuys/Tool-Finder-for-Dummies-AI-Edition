@@ -25,3 +25,5 @@ jobs:
             git commit -m "Publish catalog review queue batches"
             git push origin HEAD:main
           fi
+
+# Rebuild after the Maps & GeoJSON category pass.
