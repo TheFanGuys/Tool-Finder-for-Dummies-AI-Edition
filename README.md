@@ -1,23 +1,34 @@
 # Tool Finder for Dummies — AI Edition
 
-A static website with no build step or server code. The root `index.html` is the home page. `expanded-library.html` contains the additional spreadsheet collection.
+**A better way to find your next tool.** Tell the finder what you want to make or solve, then browse plain-English explanations, practical first steps, and visual examples. [Open the tool finder](https://thefanguys.github.io/Tool-Finder-for-Dummies-AI-Edition/).
 
-## Publish with GitHub Pages
+You don't need to know whether your idea calls for a local AI model, an agent skill, a design app, or an API. Start with the goal. For example: *“I want an AI assistant that works offline”* or *“I need to make a short video.”* The finder suggests relevant starting points and lets you keep exploring.
 
-1. Create or open your GitHub repository named **Tool Finder for Dummies AI Edition**. GitHub will usually use a URL-safe repository name such as `Tool-Finder-for-Dummies-AI-Edition`.
-2. Extract this ZIP. Upload **the contents of the ZIP** to the repository root on the `main` branch. `index.html` must be at the root, not inside a `dist` or ZIP folder. Commit the upload.
-3. In the repository, open **Settings → Pages → Build and deployment**. Choose **Deploy from a branch**, then `main` and `/ (root)`. Save.
-4. Open the Pages URL shown in Settings after deployment. It will usually be `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`.
+## What you can do
 
-You can also test it locally with `python -m http.server 8000` from the extracted folder, then visit `http://localhost:8000/`. Opening `index.html` directly as a file may prevent JSON loading in some browsers.
+- **Search by goal or keyword.** See suggestions alongside the full resource catalog.
+- **Browse categories.** Move from broad topics to individual tools, projects, learning resources, and curated lists.
+- **Understand each resource.** Entries explain what it is, what you might use it for, and a first step. Visuals help show the kind of work involved.
+- **Save your finds.** Bookmark links and add your own resources in the browser. Export a backup and import it on another device.
+- **Explore more.** The expanded library and prompt collection offer additional material for people who want to dig deeper.
 
-## Files
+## What to expect
 
-- `index.html`: main finder, categories, guided answers, saved links, and personal additions.
-- `deep-library.json`, `link-audit.json`, `original-link-audit.json`, `imported-preview-map.json`: main catalog data and link/image metadata.
-- `expanded-library.html`, `expanded-data/`, `expanded-meta.json`, `expanded-prompts.json`: searchable resources and prompts from the supplied spreadsheet.
-- `assets/`: illustrations, tool previews, and the local search library.
+This is a large, evolving directory. Featured entries have more detailed explanations; many imported entries come from third-party collections and still need individual review. A working link check shows that a destination responded when checked, not that the software is safe, free, suitable for your needs, or still has the same features. Illustrations are examples, not screenshots of every product.
 
-The site uses browser storage for saved links and personal additions. Those do **not** automatically follow you to a new domain or device. In the current site, use **Export my additions & saved list**; on the new GitHub Pages site, use **Import backup**.
+The finder is a static website. Its catalog and search run in your browser; it does **not** run an AI model or search the live web for new links. Opening external tools, loading optional website previews, or downloading software needs an internet connection. Saved links and personal additions live on your device unless you export a backup.
 
-External websites, optional screenshot previews, and downloads require internet. The catalog and finder themselves are static; the site does not run an AI model. Many imported descriptions came from curated lists and were not individually reviewed. Check a link's destination, license, and current requirements before using it.
+## Help make it better
+
+Found a broken link, unclear explanation, wrong category, or missing tool? [Open an issue](https://github.com/TheFanGuys/Tool-Finder-for-Dummies-AI-Edition/issues) with the link and what should change. Please include the correct destination when you know it.
+
+## For contributors
+
+The site is plain HTML, JavaScript, JSON, and local images hosted on GitHub Pages. There is no build step for local browsing. Run `python -m http.server 8000` in the repository root and open `http://localhost:8000/` so browser requests for JSON work normally.
+
+- `index.html` contains the home page and featured entries.
+- `deep-library.json` and `expanded-data/` contain the larger catalogs.
+- `assets/` contains local visual assets.
+- `curated-additions.json` and `scripts/apply-curation.py` record reviewed additions.
+
+**Built for curious people who know what they want to do, even when they don't know what the tool is called.**
