@@ -31,9 +31,10 @@ start = html.index('function entryIllustration(r){')
 end = html.index('\nfunction preview(r)', start)
 html = html[:start] + '''function entryIllustration(r){
   const esc=x=>String(x||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
-  const name=esc((r.name||'AI tool').slice(0,34));
-  const topic=esc((r.subcat||r.category||'AI workflow').slice(0,38));
-  const desc=esc((r.description||'Try a small task').replace(/\\s+/g,' ').slice(0,68));
+  const cut=(x,n)=>Array.from(String(x||'')).slice(0,n).join('');
+  const name=esc(cut(r.name||'AI tool',34));
+  const topic=esc(cut(r.subcat||r.category||'AI workflow',38));
+  const desc=esc(cut((r.description||'Try a small task').replace(/\\s+/g,' '),68));
   let hash=0;for(const c of r.url||r.name)hash=(hash*33+c.charCodeAt(0))>>>0;
   const colors=['#bff18b','#86d5ef','#eab497','#c5a4f4','#8fe0b6'];
   const accent=colors[hash%colors.length];
@@ -51,7 +52,7 @@ html = html[:start] + '''function entryIllustration(r){
     <circle cx="67" cy="148" r="13" fill="${accent}"/><text x="89" y="154" fill="#e6f0e8" font-family="Arial" font-size="17" font-weight="bold">${left}</text>
     <rect x="58" y="178" width="218" height="102" rx="12" fill="#172c39"/>
     <text x="72" y="204" fill="#a9cbd0" font-family="Arial" font-size="14">Connect to</text>
-    <text x="72" y="229" fill="${accent}" font-family="Arial" font-size="17" font-weight="bold">${name.slice(0,24)}</text>
+    <text x="72" y="229" fill="${accent}" font-family="Arial" font-size="17" font-weight="bold">${esc(cut(r.name||'AI tool',24))}</text>
     <text x="72" y="258" fill="#c9d9d8" font-family="Arial" font-size="13">Try a small task →</text>
     <path d="M307 210h34m-10-10 10 10-10 10" stroke="${accent}" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     <rect x="352" y="116" width="250" height="190" rx="16" fill="#253b49" stroke="${accent}"/>
