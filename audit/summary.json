@@ -5,7 +5,7 @@
     "main": 444,
     "url_syntax:valid": 121393,
     "prior_link_check:working": 3373,
-    "description_review:provided; accuracy unverified": 101504,
+    "description_review:provided; accuracy unverified": 108672,
     "instruction_review:reused or generic; needs tool-specific instructions": 121350,
     "image_review:unique local image": 444,
     "category_review:mapped to main and subcategory": 121393,
@@ -16,7 +16,7 @@
     "verified_example_links": 2,
     "imported": 21296,
     "image_review:generated illustration; visual accuracy unverified": 120949,
-    "description_review:needs review": 19889,
+    "description_review:needs review": 12721,
     "prior_link_check:broken": 33,
     "current_http_check:broken": 2800,
     "expanded": 99653
