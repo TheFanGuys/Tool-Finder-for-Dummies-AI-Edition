@@ -32,6 +32,7 @@ Discover's detailed miniature project screens are the reference. Avoid generic i
 | Data | 31 featured entries reviewed, six subcategories, 31 project images, 25 HTTP responses and six inconclusive automated responses. See `audit/data-category.md`. | Confirm live deployment, then continue with Present. |
 | Data | 31 featured entries reviewed, six subcategories, 31 project images, 25 HTTP responses and six inconclusive automated responses. See `audit/data-category.md`. | Confirm live deployment, then continue with Present. |
 | Present | 16 featured entries reviewed, four subcategories, 16 individual project images; see `audit/present-category.md`. | Confirm live deployment, then continue with Local AI. |
+| Local AI | 15 records reviewed and two duplicate tool cards removed; 13 unique entries, four subcategories and simulated project images. See `audit/local-ai-category.md`. | Confirm live deployment, then continue category by category. |
 | Other main categories | Not individually completed. | Take one category at a time, publish and verify before reporting completion. |
 | Expanded library | About 99,000 additional links under separate topic pages. | Treat as a distinct, much larger audit. Do not call those links reviewed because a similarly named main category was reviewed. |
 
@@ -54,4 +55,4 @@ GitHub Pages can lag behind `main`. Confirm the deployed site uses the new image
 
 1. Verify the cleanup of the stray Learning share URL and that the restored imported catalog loads.
 2. Check the latest Maps deployment and the five replacement source links; keep the category audit current.
-3. Work through the next main category after Present with all six acceptance checks, publish it, then proceed category by category. Keep this document and each category audit updated so any later chat can resume without guessing.
+3. Work through the next main category after Local AI with all six acceptance checks, publish it, then proceed category by category. Keep this document and each category audit updated so any later chat can resume without guessing.
