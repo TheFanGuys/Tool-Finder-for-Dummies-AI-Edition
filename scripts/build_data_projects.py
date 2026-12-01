@@ -101,7 +101,7 @@ for index,(name,(kind,desc,project,steps,note,title,label)) in enumerate(ROWS.it
     if current:lines.append(current)
     right += [t(700,385+j*25,v,16,'#c8dbd7') for j,v in enumerate(lines[:4])]
     right += [rect(699,490,181,27,accent,7,.19),t(710,509,'SIMULATED EXAMPLE',11,accent,700)]
-    svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-label="Simulated example: {html.escape(title)}"><rect width="960" height="600" fill="{bg}"/>{rect(20,19,920,562,'#0b1b27',23)}{rect(20,19,920,43,'#203541',21)}{circle(46,40,6,'#ed9e90')}{circle(67,40,6,'#efcc81')}{circle(88,40,6,'#87d7b5')}{t(117,46,name,16,'#d0e4df',700)}{t(54,108,'DATA LAB  /  {0}'.format(kind.upper()),13,accent,700)}{t(54,157,title,36,'#f5f4e8',700)}{body}{''.join(right)}{t(54,560,'Illustrative project • sample values and geography are fictional',13,'#93aead')}</svg>'''
+    svg=f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Simulated example: {html.escape(title)}"><rect width="960" height="600" fill="{bg}"/>{rect(20,19,920,562,'#0b1b27',23)}{rect(20,19,920,43,'#203541',21)}{circle(46,40,6,'#ed9e90')}{circle(67,40,6,'#efcc81')}{circle(88,40,6,'#87d7b5')}{t(117,46,name,16,'#d0e4df',700)}{t(54,108,'DATA LAB  /  {0}'.format(kind.upper()),13,accent,700)}{t(54,157,title,36,'#f5f4e8',700)}{body}{''.join(right)}{t(54,560,'Illustrative project • sample values and geography are fictional',13,'#93aead')}</svg>'''
     slug=re.sub('[^a-z0-9]+','-',name.lower()).strip('-')
     (OUT/(slug+'.svg')).write_text(svg)
 print(f'Wrote {len(ROWS)} project SVGs to {OUT}')
