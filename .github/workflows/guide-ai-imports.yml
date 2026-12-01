@@ -1,0 +1,36 @@
+name: Add first-use guides to AI imports
+on:
+  push:
+    paths:
+      - .github/workflows/guide-ai-imports.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  guide:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fill beginner directions
+        run: |
+          python scripts/guide_ai_imports.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          x=json.loads(Path('deep-library.json').read_text())
+          assert len(x)==10222
+          assert len({r['u'].rstrip('/').lower() for r in x})==len(x)
+          assert all(r.get('d') and r.get('h') for r in x)
+          PY
+      - name: Publish guides
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add deep-library.json
+          git diff --cached --quiet || git commit -m 'Add first-use instructions for retained AI imports'
+          git push
