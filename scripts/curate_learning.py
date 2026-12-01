@@ -16,7 +16,7 @@ entries = {
         'firstStep': 'Open YouLearn and choose Get Started. Add one short PDF or a YouTube lecture. Read its notes, ask the tutor one question about the material, then try a quiz and check the cited source.',
         'beginnerUse': 'Make a five-question study guide from a short lecture on a subject you want to learn.',
         'subcat': 'Study assistants',
-        'preview': 'assets/learning-projects/youlearn.svg',
+        'preview': 'assets/learning-projects/youlearn.png',
         'linkStatus': 'working',
     },
     'Awesome LLM Apps': {
@@ -25,7 +25,7 @@ entries = {
         'firstStep': 'Open the repository, scroll to the project list, and pick one simple example. Open that project folder and read its README for setup steps. Ask a coding assistant to explain unfamiliar commands before running them.',
         'beginnerUse': 'Study a document-chat example and plan your own question-answer app for a handful of files.',
         'subcat': 'Example projects',
-        'preview': 'assets/learning-projects/awesome-llm-apps.svg',
+        'preview': 'assets/learning-projects/awesome-llm-apps.png',
         'linkStatus': 'working',
     },
     'Prompt Engineering Tutorials': {
@@ -34,7 +34,7 @@ entries = {
         'firstStep': 'Open the GitHub repository and read the lesson list. Pick an introductory notebook, read its explanation, and compare the sample prompt and response. Follow its setup instructions before trying the code with your own example.',
         'beginnerUse': 'Compare two ways of asking an AI to explain an unfamiliar tool to a beginner.',
         'subcat': 'Courses & tutorials',
-        'preview': 'assets/learning-projects/prompt-engineering.svg',
+        'preview': 'assets/learning-projects/prompt-engineering.png',
         'linkStatus': 'working',
     },
 }
