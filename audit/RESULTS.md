@@ -1,7 +1,7 @@
 # Live destination check
 
-HTTP attempts: **121,407 of 121,407** catalog records.
-Responded: **110,532**; confirmed 404/410 after GET fallback: **2,800**; blocked, timed out, or otherwise inconclusive: **8,075**.
+Initial HTTP attempts: **121,407 of 121,407** catalog records. After 14 redundant URL variants were removed, the catalog contains **121,393** records.
+Among current catalog records: **110,519 responded**, **2,800 returned 404/410 after GET fallback**, and **8,074 were blocked, timed out, or otherwise inconclusive**.
 
 URLs with a responding redirect: **18,184**. Redirects are listed in [redirects.json](redirects.json) for review; they are not automatically substituted.
 
@@ -43,3 +43,5 @@ Confirmed 404/410 responses are listed in [broken-links.json](broken-links.json)
 | 203 | 5 |
 
 An HTTP response only tests availability at check time. It does not validate descriptions, categories, instructions, images, safety, or whether another website uses the tool. A 403, 429, timeout, or anti-bot response is inconclusive.
+
+Normal browsing withholds the 2,800 confirmed 404/410 URLs. The audit keeps them for replacement review. Source-page metadata filled 7,176 short descriptions; 12,721 still need a description review. Illustrations, instructions, category fit, and independently verified use examples remain separate editorial checks.
