@@ -81,5 +81,6 @@ if 'function importExample(r)' not in html:
 function renderSourceCategories(){''')
 html = html.replace('use:r.h||importStep(r),firstStep:r.h||importStep(r)',
                     'use:importExample(r),firstStep:r.h||importStep(r)')
+html = html.replace('beginnerUse:r.h||importStep(r)', 'beginnerUse:importExample(r)')
 page.write_text(html)
 print(f'Added named MCP steps to {changed:,} entries and illustrative workflow previews.')
