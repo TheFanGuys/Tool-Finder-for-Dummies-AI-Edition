@@ -1,0 +1,118 @@
+99boundaries|Choose a country or sea boundary from the project’s download instructions, save its GeoJSON file, and open it in a map viewer to see the outline.
+antimeridian|Install the Python package using its README, feed it a polygon crossing the 180° longitude line, and compare the repaired shapes on both sides of the map.
+betterknown|Copy a small WKT point or polygon from the README, convert it with betterknown, and paste the resulting GeoJSON into a viewer.
+check-geojson|Run the checker on a small GeoJSON file, then correct the specific structure errors it reports and check the file again.
+CoGran|Prepare a table of values for one set of geographic areas and a second boundary file; run the project’s example to transfer the estimates between those areas.
+country-levels|Select the country and boundary level you need, download its GeoJSON, and display the regions in a viewer before using them in a map.
+csv2geojson|Make a CSV table with name, latitude, and longitude columns; convert it and check that each row appears as a point on the map.
+de9im|Use two sample polygons from the documentation and ask the library whether they overlap, touch, or sit inside each other.
+dropchop|Open the browser workspace, add a small GeoJSON boundary, try one clip or buffer operation, then export the changed map.
+esri2open|Start with a small Esri-formatted data file from the README, run the converter, and inspect the resulting GeoJSON in a map viewer.
+eudr-geojson-fixtures|Open the included valid and invalid plot examples side by side; use them as test files for a separate validator so you can see which errors it catches.
+featureserver|Follow the server setup guide, load a sample geographic layer, and request one feature through its example API endpoint.
+fiona|Install Fiona using its documentation, open a small shapefile in a Python script, and write its features to a GeoJSON file.
+france-geojson|Choose one French administrative level, download its GeoJSON, and display the regions or departments on a map.
+geo-maps|Pick a country or region from the generated map files, download its GeoJSON, and draw its boundaries in a viewer.
+geoassigner|Load polygons with an area name and points within them; run the tool to copy each area name onto the points it contains.
+geobuf|Encode a small GeoJSON map as GeoBuf using the README example, decode it again, and compare the file sizes and locations.
+GeoJSON editor|Open the editor, draw three points and a boundary, export GeoJSON, and reopen the file to verify the shapes.
+geojson formatter|Paste a short GeoJSON file into the formatter, use its formatting or validation controls, and inspect the indented coordinates.
+geojson minify|Paste a formatted GeoJSON file into the minifier, save the smaller result, and confirm it still opens in a map viewer.
+GeoJSON Viewer & Validator|Load a GeoJSON file, read any bounding-box or coordinate warnings, and compare the highlighted geometry with the source coordinates.
+geojson-coords|Pass a sample GeoJSON line or polygon to the utility and inspect the coordinate list it extracts.
+geojson-extent|Feed the tool a few GeoJSON points and inspect the west, south, east, and north limits it calculates.
+geojson-flatten|Use a MultiPolygon sample from the README, flatten it, and check that each resulting polygon is an ordinary feature.
+geojson-id-streaming|Pass a GeoJSON FeatureCollection through the stream and check that each feature has a unique ID in the output.
+geojson-indoor-tools|Open the indoor-room sample, add a room height or doorway with the documented Python function, and inspect the changed floor map.
+geojson-invalid-geometry|Open one invalid example file, compare it with a valid shape, and use it to test a geometry checker.
+geojson-jackson|Follow the Java example to read a GeoJSON point into a Java object, then write it back and compare coordinates.
+geojson-join|Prepare a GeoJSON area file and a CSV table with matching IDs; join them and check that the table values appear on the right areas.
+geojson-js-utils|Choose one geometry helper from the README, run it on a sample point or polygon, and compare the returned coordinates.
+geojson-mapnikify|Feed the example GeoJSON and style properties to the converter, then inspect the Mapnik XML it creates for rendering.
+geojson-merge|Download two small GeoJSON FeatureCollections, merge them, and open the result to confirm both sets of features appear.
+geojson-mesh|Run the tool on adjacent polygon areas and inspect the shared border lines it extracts.
+geojson-multiply|Combine two ordinary GeoJSON shapes into one multi-part geometry and confirm both original parts remain visible.
+geojson-normalize|Feed the tool a single GeoJSON geometry, then inspect how it wraps that shape in a standard FeatureCollection.
+geojson-pick|Give the tool a FeatureCollection with several properties and keep only name and population; inspect the simplified output.
+geojson-polygon-labels|Run the tool on a boundary map and place the generated label points over the polygons to check their positions.
+geojson-pydantic|Create a Python Point model from the documented example, validate its coordinates, and serialize it as GeoJSON.
+geojson-random|Generate a small set of random points or polygons for a test map, then inspect the file in a GeoJSON viewer.
+geojson-rewind|Use a polygon with reversed ring direction, run the utility, and compare the coordinate order before and after.
+geojson-serializer|Follow the Java annotation example, turn one location object into GeoJSON, then deserialize it back.
+geojson-shave|Run the command-line tool on a copy of a large GeoJSON file, compare the file sizes, and inspect whether the simplified map still looks right.
+geojson-summary|Feed it a GeoJSON file and read its plain-English summary of feature counts and geometry types.
+geojson-svgify|Convert a short GeoJSON route to SVG polylines and open the SVG to inspect the drawn path.
+geojson-to-svg-cli|Run the command-line converter on a small GeoJSON boundary file and open the exported SVG drawing.
+geojson-validation|Pass a known-good and a deliberately malformed GeoJSON object through its JavaScript validator and compare the messages.
+geojson-vt|Load a large GeoJSON sample in the browser example, create vector tiles, and zoom to check the features remain visible.
+GeoJSON.org|Read the examples of Point, LineString, and Polygon, then paste each example into a map viewer to see how it draws.
+geojson.tools|Open the web editor, draw a point and area, inspect their GeoJSON coordinates, and export the finished file.
+geojson.xyz|Choose a Natural Earth dataset and resolution, download the GeoJSON, and inspect its boundaries in a viewer.
+geojson2dsv|Convert a GeoJSON file of point features to CSV or TSV, then compare its properties with the original map data.
+geojson2image|Follow the library example to render a small GeoJSON boundary or route into an image file.
+geojson2ndjson|Convert a small FeatureCollection to one-feature-per-line GeoJSON, then convert it back and check the feature count.
+geojson2osm|Convert a small GeoJSON set to OSM XML, then inspect its tags and coordinates before importing it anywhere.
+geojson2osm-es6|Run the ES6 converter on a small GeoJSON feature and inspect the produced OpenStreetMap XML.
+geojson2rtree|Build an R-tree index from a sample GeoJSON file and use its example query to find features in one map area.
+geojson2svg|Provide a GeoJSON shape, an SVG viewport size, and a map extent; inspect the SVG path it returns.
+geojsonhint|Run the linter on a small GeoJSON file with a typo, read the warning, and repair the file.
+geojsonio-cli|Follow the command-line setup and send a sample GeoJSON file to geojson.io for visual inspection.
+geojsonio-extension|Install the browser extension from its documented source, open a GeoJSON file on GitHub, and use the edit-in-geojson.io action.
+geojsonlint|Submit a small GeoJSON sample to its validation endpoint and read the returned error or success response.
+geojsontools|Pick a documented Python operation, run it on a copy of a small GeoJSON file, and inspect the output in a viewer.
+geojsontoosm|Convert a sample GeoJSON feature to OSM XML and inspect the resulting nodes and tags before any upload.
+geomet|Convert a simple WKT point to GeoJSON with the Python example, then convert it back and compare the coordinates.
+geoxform|Stream a larger GeoJSON file through the converter into CSV, Shapefile, or KML, and verify the first and last features.
+gimme OSM|Look up a known OpenStreetMap object ID, download the returned GeoJSON, and display it in a viewer.
+gjf|Run its fixer on a malformed GeoJSON sample, read what changed, and check the repaired file with a validator.
+gjv|Open a local GeoJSON file in the desktop viewer, inspect its geometry, and try one included Turf operation without uploading the file.
+gtfs2geojson|Download a small transit GTFS feed, convert its stops or routes to GeoJSON, and display them on a map.
+historical-basemaps|Choose a historical date and region, download the matching boundary layer, and compare it with a modern map.
+img2geojson|Load a reference image over a web map, trace one visible boundary, and export the drawn GeoJSON.
+Jest-GeoJSON|Add a sample GeoJSON assertion to a Jest test and run it to verify coordinates or geometry type.
+koop|Set up one documented data provider, request its GeoJSON endpoint, and display the returned features on a test map.
+mapbox-java|Follow the Java model example, parse a GeoJSON point, and write it back to check the coordinates.
+MapDraw|Open the editor, import or draw a short route, try its elevation view, and export GeoJSON or GPX.
+Mapforge|Open the editor, add a few points, share the map with a test link, and export a GeoJSON copy.
+mapstarter|Use the GitHub project’s instructions with a small geographic dataset to create a starter SVG map, then inspect its generated code.
+Interline OSM Extracts|Choose a city in the extract portal, select GeoJSON, download the current OpenStreetMap extract, and inspect a small portion in a viewer.
+minjur|Follow the command-line example to convert an OpenStreetMap extract to GeoJSON and compare the number of resulting features.
+More than you ever wanted to know about GeoJSON|Read the walkthrough, then open one Point and one Polygon example in a viewer to connect the text with a real map.
+ogr2ogr|Use GDAL’s ogr2ogr command on a copy of a small shapefile and export GeoJSON; open the result to verify its coordinate system.
+openflights-geojson|Download the airports or routes GeoJSON and display several flight paths on a map.
+osm-and-geojson|Try one conversion from OSM XML to GeoJSON and a second from GeoJSON back to OSM, checking tags after each step.
+osm2geojson|Follow the repository’s example to convert a small OSM or Overpass file to GeoJSON and inspect the features.
+osmtogeojson|Export a small area from OpenStreetMap or Overpass and run osmtogeojson to display its features as GeoJSON.
+play.placemark.io|Open the editor, draw a boundary, try one supported import, and export GeoJSON to inspect the result.
+pointed|Click three locations on the map and download the resulting GeoJSON point file.
+python-geojson|Create a Python Point object for one location, serialize it as GeoJSON, and read it back.
+query-overpass|Use the CLI to query one type of OpenStreetMap feature in a small area, then inspect the converted GeoJSON.
+RFC 7946 – The GeoJSON Format|Read the official Point and Polygon examples, then validate a small file against the format rules.
+rfc7946-to-d3|Run the converter on a polygon and compare its ring direction in RFC 7946 and D3-compatible output.
+rgeo-geojson|Read a GeoJSON polygon into a Ruby RGeo object, write it back, and check that the geometry remains the same.
+rust-geojson|Parse a sample GeoJSON Point in Rust, edit one property, and serialize it back to a file.
+shp2json|Install the package using its npm instructions, convert a small zipped shapefile, and open the resulting GeoJSON to verify its boundaries.
+simplify-geojson|Simplify a detailed boundary with the documented tolerance, then compare its size and shape with the original.
+Stopwatch Transit|Choose a transit network, find a stop and route, then export or inspect the route shape as GeoJSON.
+strava-geojson|Export your own Strava data through the documented method and inspect the resulting route lines on a map.
+strava-to-geojsonio|Use a sample ride or your authorized Strava export to send a route to geojson.io and inspect the path.
+supercluster|Add many sample point markers to the demo, zoom in and out, and watch how nearby markers group and separate.
+svg-to-geojson|Drag an SVG shape into the demo map and inspect the GeoJSON geometry it produces.
+tgn-geojson|Download a Getty place-name sample in GeoJSON and map a few named locations.
+togeojson|Convert a small KML or GPX file with the README example and check the route in a GeoJSON viewer.
+tokml|Convert a small GeoJSON map to KML and open it in a KML viewer or Google Earth.
+topojson|Use the CLI to convert adjacent GeoJSON boundaries to TopoJSON and compare the file size and shared borders.
+topojson for Python|Follow the Python example to encode two adjacent geographic areas as TopoJSON and inspect the output.
+turf|Try one Turf function, such as measuring a route or buffering a point, with a small GeoJSON sample.
+turfdart|Add the Dart package to a test Flutter project and run one distance or point-in-polygon calculation.
+umap|Create a shareable map, add a few places, choose a base map, and export a backup of the layer.
+us-atlas|Download the US states or counties file and display one layer in a TopoJSON-compatible viewer.
+Vector Tile Lab|Load a sample vector tile, change a style setting, and inspect how the map changes as you zoom.
+vt-geojson|Extract features from one sample vector tile and view the resulting GeoJSON to check the coordinates.
+Web GIS|Load a small GeoJSON map in the debugger, inspect its features, and try a geometry edit on a copy.
+wellknown|Convert a WKT point or polygon from the README into GeoJSON, then display the result.
+whereonearth-airport|Download one airport boundary GeoJSON file and compare its outline with a base map.
+whereonearth-building|Browse the repository for an available building boundary, download a sample, and inspect its coverage in a map viewer.
+winnow|Run a simple SQL query against a GeoJSON sample to select only features matching one property.
+world-atlas|Choose a world boundary resolution, load the TopoJSON, and compare its detail and file size with another resolution.
+zg3d|Download the Zagreb 3D building dataset in one supported format and inspect a sample building’s geometry and attributes.

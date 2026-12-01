@@ -1,0 +1,25 @@
+name: Publish individual map instructions
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/refine-map-steps.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python scripts/apply_map_steps.py
+          python scripts/audit_catalog.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deep-library.json audit/catalog-audit.csv.gz audit/summary.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish tool-specific map instructions"
+            git push origin HEAD:main
+          fi
