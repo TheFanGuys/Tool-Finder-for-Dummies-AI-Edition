@@ -27,9 +27,10 @@ The broken Census migration link found among the 444 main entries was replaced w
 
 ## Changes made during this audit
 
-- The expanded library now opens with **main categories**, followed by its original topic **subcategories**. Every expanded entry shows both category levels.
+- The expanded library now opens with **main categories**, followed by its original topic **subcategories**. The home catalog now provides subcategory menus for **all 25 main categories**.
 - Imported and expanded resource cards now have a distinct local-generated illustration based on their name, purpose, and URL. These are explicitly labeled as illustrations; they are not screenshots or verified examples of the product.
 - A reproducible inventory lists what still needs description, instruction, destination, visual, category, and real-world-example review for each link.
+- Nine featured tools were moved to more fitting categories. D3 and Remotion now link to project galleries that show their use.
 
 ## Remaining review
 
