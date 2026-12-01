@@ -27,6 +27,7 @@ jobs:
           assert len(m)==5432 and all(r.get('h','').startswith('1. Open ') for r in m)
           s=Path('index.html').read_text()
           assert 'ILLUSTRATIVE EXAMPLE' in s and "r.c==='Maps & GeoJSON'?images[r.u]:null" in s
+          assert 'use:importExample(r),firstStep:r.h||importStep(r)' in s
           PY
           node - <<'JS'
           const fs=require('fs');
