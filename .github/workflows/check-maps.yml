@@ -1,0 +1,24 @@
+name: Recheck map resource destinations
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/check-maps.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scripts/check_map_links.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audit/maps-live.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Record fresh checks for curated map links"
+            git push origin HEAD:main
+          fi
