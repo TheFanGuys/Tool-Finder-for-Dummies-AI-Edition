@@ -29,6 +29,7 @@ Discover's detailed miniature project screens are the reference. Avoid generic i
 | Maps & GeoJSON | 119 entries; eight subcategories; individually written steps; 114 URL checks responded, five npm checks inconclusive. See `audit/maps-category.md`. | 119 detailed simulated map-workspace screens are published; five blocked npm listings were replaced with responding project sources. Confirm the latest deployment and continue routine maintenance. |
 | Learning | Three main entries (YouLearn, Awesome LLM Apps, Prompt Engineering Tutorials) have revised text, steps, and detailed PNG example screens. See `audit/learning-category.md`. | Confirm the stray imported Mastodon sharing URL is removed by the cleanup workflow. The separate expanded `Learn`, `Books`, `Theory`, and `Computer Science` datasets are still unreviewed. |
 | Motion | 12 official repository URLs and descriptions reviewed; 12 individually written steps and detailed simulated project screens. See `audit/motion-category.md`. | Confirm live deployment and continue with another main category. |
+| Data | 31 featured entries reviewed, six subcategories, 31 project images, 25 HTTP responses and six inconclusive automated responses. See `audit/data-category.md`. | Confirm live deployment, then continue with Present. |
 | Other main categories | Not individually completed. | Take one category at a time, publish and verify before reporting completion. |
 | Expanded library | About 99,000 additional links under separate topic pages. | Treat as a distinct, much larger audit. Do not call those links reviewed because a similarly named main category was reviewed. |
 
@@ -51,4 +52,4 @@ GitHub Pages can lag behind `main`. Confirm the deployed site uses the new image
 
 1. Verify the cleanup of the stray Learning share URL and that the restored imported catalog loads.
 2. Check the latest Maps deployment and the five replacement source links; keep the category audit current.
-3. Work through the next main category after Motion with all six acceptance checks, publish it, then proceed category by category. Keep this document and each category audit updated so any later chat can resume without guessing.
+3. Work through the next main category after Data with all six acceptance checks, publish it, then proceed category by category. Keep this document and each category audit updated so any later chat can resume without guessing.
