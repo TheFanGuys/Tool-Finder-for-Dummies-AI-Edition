@@ -9,8 +9,8 @@
     "instruction_review:reused or generic; needs tool-specific instructions": 121220,
     "image_review:unique local image": 563,
     "category_review:mapped to main and subcategory": 121391,
-    "current_http_check:unverified": 8073,
-    "current_http_check:responded": 110520,
+    "current_http_check:unverified": 8068,
+    "current_http_check:responded": 110525,
     "instruction_review:unique wording; accuracy unverified": 171,
     "prior_link_check:unverified": 117986,
     "verified_example_links": 2,
@@ -25,7 +25,7 @@
   "top_domains": [
     [
       "github.com",
-      66469
+      66473
     ],
     [
       "www.goodreads.com",
@@ -61,7 +61,7 @@
     ],
     [
       "gitlab.com",
-      300
+      301
     ],
     [
       "www.meetup.com",
@@ -72,12 +72,12 @@
       262
     ],
     [
-      "www.npmjs.com",
-      232
-    ],
-    [
       "cran.r-project.org",
       228
+    ],
+    [
+      "www.npmjs.com",
+      227
     ],
     [
       "aws.amazon.com",

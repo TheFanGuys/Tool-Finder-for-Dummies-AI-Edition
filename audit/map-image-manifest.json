@@ -133,7 +133,7 @@
   },
   {
     "name": "geojson-extent",
-    "url": "https://www.npmjs.com/package/geojson-extent",
+    "url": "https://github.com/mapbox/geojson-extent",
     "image": "assets/map-screens/023-b232acdec6bd.svg",
     "scenario": "Find map coverage"
   },
@@ -211,7 +211,7 @@
   },
   {
     "name": "geojson-pick",
-    "url": "https://www.npmjs.com/package/geojson-pick",
+    "url": "https://github.com/node-geojson/geojson-pick",
     "image": "assets/map-screens/036-82ce8656bc5d.svg",
     "scenario": "Keep selected properties"
   },
@@ -271,7 +271,7 @@
   },
   {
     "name": "geojson-validation",
-    "url": "https://www.npmjs.com/package/geojson-validation",
+    "url": "https://gitlab.com/mjbecze/GeoJSON-Validation",
     "image": "assets/map-screens/046-5aa14a672de7.svg",
     "scenario": "Inspect geometry errors"
   },
@@ -313,7 +313,7 @@
   },
   {
     "name": "geojson2ndjson",
-    "url": "https://www.npmjs.com/package/geojson2ndjson",
+    "url": "https://github.com/stevage/geojson2ndjson",
     "image": "assets/map-screens/053-395021fe2e3a.svg",
     "scenario": "Stream map records"
   },
@@ -565,7 +565,7 @@
   },
   {
     "name": "shp2json",
-    "url": "https://www.npmjs.com/package/shp2json",
+    "url": "https://github.com/mbostock/shapefile",
     "image": "assets/map-screens/095-b03a67bca3b1.svg",
     "scenario": "Unzip a shapefile map"
   },
