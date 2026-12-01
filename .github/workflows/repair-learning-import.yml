@@ -21,3 +21,4 @@ jobs:
           git add deep-library.json audit/catalog-audit.csv.gz audit/summary.json
           git commit -m "Remove unrelated Learning share action from full catalog"
           git push origin HEAD:main
+# Re-run the full-file cleanup after workflow registration.
