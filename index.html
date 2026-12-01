@@ -200,9 +200,10 @@ function drawSubpaths(records){const box=$('#subpaths'),grid=$('#subpathGrid');b
 function personalPreview(r){const name=(r.name||'Your resource').replace(/[<>&"']/g,'').slice(0,34),note=(r.use||'A project you could try').replace(/[<>&"']/g,'').slice(0,54);const svg='<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400"><rect width="640" height="400" fill="#14232e"/><rect x="60" y="48" width="520" height="290" rx="14" fill="#213845" stroke="#7a9f9a"/><rect x="60" y="48" width="520" height="28" rx="12" fill="#364d57"/><circle cx="81" cy="62" r="4" fill="#d8fb76"/><rect x="91" y="104" width="215" height="174" rx="9" fill="#568477"/><circle cx="202" cy="183" r="54" fill="#a7e0bb"/><rect x="340" y="112" width="191" height="14" rx="7" fill="#d8fb76"/><rect x="340" y="147" width="148" height="10" rx="5" fill="#89a5ad"/><rect x="340" y="175" width="181" height="10" rx="5" fill="#89a5ad"/><rect y="323" width="640" height="77" fill="#101a24"/><text x="25" y="354" font-size="19" fill="white" font-family="Arial">'+name+'</text><text x="25" y="376" font-size="12" fill="#cbdad6" font-family="Arial">'+note+'</text></svg>';return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)}
 function entryIllustration(r){
   const esc=x=>String(x||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
-  const name=esc((r.name||'AI tool').slice(0,34));
-  const topic=esc((r.subcat||r.category||'AI workflow').slice(0,38));
-  const desc=esc((r.description||'Try a small task').replace(/\s+/g,' ').slice(0,68));
+  const cut=(x,n)=>Array.from(String(x||'')).slice(0,n).join('');
+  const name=esc(cut(r.name||'AI tool',34));
+  const topic=esc(cut(r.subcat||r.category||'AI workflow',38));
+  const desc=esc(cut((r.description||'Try a small task').replace(/\s+/g,' '),68));
   let hash=0;for(const c of r.url||r.name)hash=(hash*33+c.charCodeAt(0))>>>0;
   const colors=['#bff18b','#86d5ef','#eab497','#c5a4f4','#8fe0b6'];
   const accent=colors[hash%colors.length];
@@ -220,7 +221,7 @@ function entryIllustration(r){
     <circle cx="67" cy="148" r="13" fill="${accent}"/><text x="89" y="154" fill="#e6f0e8" font-family="Arial" font-size="17" font-weight="bold">${left}</text>
     <rect x="58" y="178" width="218" height="102" rx="12" fill="#172c39"/>
     <text x="72" y="204" fill="#a9cbd0" font-family="Arial" font-size="14">Connect to</text>
-    <text x="72" y="229" fill="${accent}" font-family="Arial" font-size="17" font-weight="bold">${name.slice(0,24)}</text>
+    <text x="72" y="229" fill="${accent}" font-family="Arial" font-size="17" font-weight="bold">${esc(cut(r.name||'AI tool',24))}</text>
     <text x="72" y="258" fill="#c9d9d8" font-family="Arial" font-size="13">Try a small task →</text>
     <path d="M307 210h34m-10-10 10 10-10 10" stroke="${accent}" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     <rect x="352" y="116" width="250" height="190" rx="16" fill="#253b49" stroke="${accent}"/>
