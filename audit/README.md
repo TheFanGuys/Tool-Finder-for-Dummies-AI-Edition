@@ -10,7 +10,7 @@ The downloadable [row-by-row audit](catalog-audit.csv.gz) covers **all 121,393 c
 | Exact normalized URL duplicates | 0 |
 | Entries with a short or missing description | 12,721 |
 | Entries with reused or generic first steps | 121,350 |
-| Main entries with uniquely worded first steps (accuracy still unverified) | 35 |
+| Main entries with uniquely worded first steps (accuracy still unverified) | 43 |
 | Home entries with distinct, present local images | 444 / 444 |
 | Imported and expanded entries with generated illustrations instead of independently verified tool examples | 120,949 |
 | Current check: responded | 110,519 |
@@ -19,7 +19,7 @@ The downloadable [row-by-row audit](catalog-audit.csv.gz) covers **all 121,393 c
 | Main entries previously checked with a responding destination | 412 / 444 |
 | Source-page descriptions added to thin entries | 7,176 |
 | Main entries still pointing to a confirmed 404 after correction | 0 |
-| Independently verified real-world sites using each tool | Not collected |
+| Verified example galleries linked on featured cards | 2 |
 
 An HTTP response shows that a destination responded at a point in time. It does not prove the resource is the intended one, is safe, has current features, or has an example site using it. HTTP 403, 429, bot challenges, timeouts, and unavailable networks are **unverified**, not broken. Historical checks are not current checks.
 
