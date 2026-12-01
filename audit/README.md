@@ -10,8 +10,8 @@ The downloadable [row-by-row audit](catalog-audit.csv.gz) covers **all 121,392 c
 | Exact normalized URL duplicates | 0 |
 | Entries with a short or missing description | 12,721 |
 | Entries with reused or generic first steps | 121,232 |
-| Main entries with uniquely worded first steps (accuracy still unverified) | 160 |
-| Home entries with distinct, present local images | 563 total, including 119 map sample projects |
+| Entries with individually worded first steps (accuracy still unverified) | 160 |
+| Entries with distinct, present local images | 563 total, including 119 map sample projects |
 | Imported and expanded entries with generated illustrations instead of independently verified tool examples | 120,829 |
 | Current check: responded | 110,521 |
 | Current check: 404/410 | 2,798 |
@@ -23,7 +23,7 @@ The downloadable [row-by-row audit](catalog-audit.csv.gz) covers **all 121,392 c
 
 An HTTP response shows that a destination responded at a point in time. It does not prove the resource is the intended one, is safe, has current features, or has an example site using it. HTTP 403, 429, bot challenges, timeouts, and unavailable networks are **unverified**, not broken. Historical checks are not current checks.
 
-The broken Census migration link found among the 444 main entries was replaced with the Census Bureau's working [Migration/Geographic Mobility page](https://www.census.gov/topics/population/migration.html). The full sweep found 2,798 URLs returning 404/410 after a GET retry. Normal browsing withholds them; the audit retains each record for replacement review. Another 8,073 checks were inconclusive and remain visible. Fourteen URL variants of featured tools were removed from the imported collections.
+The broken Census migration link found among the 444 main entries was replaced with the Census Bureau's working [Migration/Geographic Mobility page](https://www.census.gov/topics/population/migration.html). The latest combined audit records 2,798 URLs returning 404/410 after a GET retry. Normal browsing withholds them; the audit retains each record for replacement review. Another 8,073 checks were inconclusive and remain visible. Fourteen URL variants of featured tools were removed from the imported collections.
 
 ## Changes made during this audit
 
