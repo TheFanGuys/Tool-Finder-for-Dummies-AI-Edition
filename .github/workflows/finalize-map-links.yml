@@ -1,0 +1,25 @@
+name: Finalize five map destinations
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/finalize-map-links.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python scripts/finalize_map_links.py
+          python scripts/audit_catalog.py > /dev/null
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deep-library.json audit/map-image-manifest.json audit/maps-live.json audit/catalog-audit.csv.gz audit/summary.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Replace five unverified npm map links with project sources"
+            git push origin HEAD:main
+          fi
