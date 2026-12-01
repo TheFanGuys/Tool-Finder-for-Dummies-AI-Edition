@@ -4,7 +4,7 @@ Updated December 1, 2026. Repository: `TheFanGuys/Tool-Finder-for-Dummies-AI-Edi
 
 ## Copy this into a new chat
 
-> Continue my Tool Finder for Dummies AI Edition project at `TheFanGuys/Tool-Finder-for-Dummies-AI-Edition`. Read `CONTINUATION-PLAN.md`, `audit/maps-category.md`, `audit/learning-category.md`, and the latest repository state first. Work through **one main category at a time**: inspect every entry and destination, remove duplicates and irrelevant links, correct categories and subcategories, write accurate plain-English descriptions and specific beginner steps, create a distinct detailed **simulated example image** for every resource, publish the changes to GitHub Pages, verify the live result, and report exact counts and unresolved checks. Use the Discover tool cards as the visual benchmark. Do the work yourself; do not send me a review queue or ask me to find links or images. Start by upgrading the Maps & GeoJSON images, then continue with the next category.
+> Continue my Tool Finder for Dummies AI Edition project at `TheFanGuys/Tool-Finder-for-Dummies-AI-Edition`. Read `CONTINUATION-PLAN.md`, `audit/maps-category.md`, `audit/learning-category.md`, and the latest repository state first. Work through **one main category at a time**: inspect every entry and destination, remove duplicates and irrelevant links, correct categories and subcategories, write accurate plain-English descriptions and specific beginner steps, create a distinct detailed **simulated example image** for every resource, publish the changes to GitHub Pages, verify the live result, and report exact counts and unresolved checks. Use the Discover tool cards as the visual benchmark. Do the work yourself; do not send me a review queue or ask me to find links or images. Confirm the published Maps & GeoJSON image upgrade, then continue with the next category.
 
 ## Nonnegotiable image standard
 
@@ -26,13 +26,13 @@ Discover's detailed miniature project screens are the reference. Avoid generic i
 | Area | State | Next action |
 | --- | --- | --- |
 | Discover | Visual benchmark: detailed sample project screens | Audit its links and text when its turn comes. |
-| Maps & GeoJSON | 119 entries; eight subcategories; individually written steps; 114 URL checks responded, five npm checks inconclusive. See `audit/maps-category.md`. | **Redo 119 simple SVG images** as distinct detailed project screens matching Discover. Recheck five npm destinations. |
+| Maps & GeoJSON | 119 entries; eight subcategories; individually written steps; 114 URL checks responded, five npm checks inconclusive. See `audit/maps-category.md`. | 119 detailed simulated map-workspace screens are generated; confirm they are deployed and load. Five npm checks remain inconclusive. |
 | Learning | Three main entries (YouLearn, Awesome LLM Apps, Prompt Engineering Tutorials) have revised text, steps, and detailed PNG example screens. See `audit/learning-category.md`. | Confirm the stray imported Mastodon sharing URL is removed by the cleanup workflow. The separate expanded `Learn`, `Books`, `Theory`, and `Computer Science` datasets are still unreviewed. |
 | Motion | 12 official repository URLs and descriptions reviewed; 12 individually written steps and detailed simulated project screens. See `audit/motion-category.md`. | Confirm live deployment and continue with another main category. |
 | Other main categories | Not individually completed. | Take one category at a time, publish and verify before reporting completion. |
 | Expanded library | About 99,000 additional links under separate topic pages. | Treat as a distinct, much larger audit. Do not call those links reviewed because a similarly named main category was reviewed. |
 
-Previous generated Maps SVGs meet only the distinct-file requirement; they **do not meet the requested visual standard**. The visual repair is outstanding. The old site review queue is an internal inventory, not a task for the user.
+The older simple Maps SVGs remain in the repository as unused historical assets; the catalog should point to `assets/map-screens/` after the publication workflow completes. The old site review queue is an internal inventory, not a task for the user.
 
 ## Repository map and safe publishing
 
@@ -40,7 +40,7 @@ Previous generated Maps SVGs meet only the distinct-file requirement; they **do 
 - `deep-library.json`: imported catalog, including the 119 Maps rows. Keys include `n` name, `u` URL, `d` description, `c` main category, `s` subcategory, `h` first step, `p` context, `i` image.
 - `expanded-data/` and `expanded-meta.json`: separate large library and topic pages.
 - `assets/learning-projects/*.png`: three detailed Learning sample screens.
-- `assets/map-projects/*.svg`: Maps images awaiting replacement.
+- `assets/map-screens/*.svg`: detailed simulated Maps project screens; `audit/map-image-manifest.json` maps URL to file.
 - `audit/summary.json`, `audit/catalog-audit.csv.gz`, `audit/maps-live.json`: machine inventory and checks. HTTP response alone never proves usability.
 
 **Large-file warning:** On December 1 an upload of `deep-library.json` through a base64 tool response was silently truncated to 786,446 bytes; it was restored from the intact prior Git blob in commit `bb2d92d`. Never transport that 5 MB file through a capped shell/tool output. Edit it in a local worktree and publish via authenticated Git, a small GitHub Actions script that modifies and commits it in the runner, or verified chunk-safe upload. After publishing, compare byte sizes and parse the remote JSON, then confirm imported category counts on the live site. Do not run `scripts/curate_learning.py` again merely for cleanup: it rewrites the three PNG paths and regenerates older SVG artwork.
@@ -50,5 +50,5 @@ GitHub Pages can lag behind `main`. Confirm the deployed site uses the new image
 ## Next sequence
 
 1. Verify the cleanup of the stray Learning share URL and that the restored imported catalog loads.
-2. Upgrade Maps images in manageable batches, with a unique project scenario for each entry. Keep an image checklist by resource URL; do not substitute templated SVG cards. Recheck rendered pages after each batch.
+2. Verify all 119 Maps screens render on the live site and update the Maps audit. Recheck the five inconclusive npm destinations when accessible.
 3. Work through the next main category after Motion with all six acceptance checks, publish it, then proceed category by category. Keep this document and each category audit updated so any later chat can resume without guessing.

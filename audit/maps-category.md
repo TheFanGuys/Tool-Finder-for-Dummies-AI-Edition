@@ -2,7 +2,7 @@
 
 This category now contains **119 resources** under eight subcategories: Map data (17), Editors & viewers (16), Converters (35), Map operations (26), Validators (8), Map services (7), Programming libraries (6), and Guides & standards (4).
 
-Each entry has a beginner-oriented description, an individually written first step, and a distinct local SVG illustration of a sample map project. The art is clearly labeled as a simulated example; it is not a screenshot or a claim that a particular product generated the artwork. The category menu was checked on the published site.
+Each entry has a beginner-oriented description, an individually written first step, and a distinct, detailed local simulated map-workspace image of a sample project. The 119 replacement screens include map canvases, contextual panels, validation results, and before/after views according to the task. Each has a different scenario or geographic setting. They are labeled simulated projects; they are not product screenshots or claims that a tool made the artwork. The category menu and all image files must be checked on the published site after deployment.
 
 ## Destination checks
 
