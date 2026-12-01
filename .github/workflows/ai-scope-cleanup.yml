@@ -1,0 +1,40 @@
+name: Focus Tool Finder on AI
+on:
+  push:
+    paths:
+      - .github/workflows/ai-scope-cleanup.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Filter broad imported collections
+        run: |
+          python scripts/ai_scope_cleanup.py
+          python - <<'PY'
+          import json, re
+          from pathlib import Path
+          data=json.loads(Path('deep-library.json').read_text())
+          assert 9500 < len(data) < 11000, len(data)
+          assert len(data)==len({r['u'].rstrip('/').lower() for r in data})
+          assert all(len(r['d'].strip())>=13 for r in data)
+          page=Path('index.html').read_text()
+          assert 'More topics from your spreadsheet' not in page
+          assert not Path('expanded-library.html').exists()
+          print('Verified',len(data),'unique imported AI-oriented records')
+          PY
+      - name: Publish scope cleanup
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A deep-library.json index.html deep-library.html README.md audit/ai-scope-cleanup.md expanded-data expanded-library.html expanded-meta.json expanded-prompts.json
+          git diff --cached --quiet || git commit -m 'Remove off-topic collections from AI Edition'
+          git push
