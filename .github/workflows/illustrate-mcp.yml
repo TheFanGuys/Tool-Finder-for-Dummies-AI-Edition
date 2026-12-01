@@ -28,6 +28,16 @@ jobs:
           s=Path('index.html').read_text()
           assert 'ILLUSTRATIVE EXAMPLE' in s and "r.c==='Maps & GeoJSON'?images[r.u]:null" in s
           PY
+          node - <<'JS'
+          const fs=require('fs');
+          const html=fs.readFileSync('index.html','utf8');
+          const source=html.slice(html.indexOf('function entryIllustration(r){'),html.indexOf('\nfunction preview(r)'));
+          const illustrate=Function(source+';return entryIllustration')();
+          for(const r of JSON.parse(fs.readFileSync('deep-library.json','utf8'))){
+            if(!r.i) illustrate({name:r.n,url:r.u,description:r.d,category:r.c,subcat:r.s});
+          }
+          console.log('All imported previews render without Unicode errors');
+          JS
       - name: Publish MCP improvements
         run: |
           git config user.name 'github-actions[bot]'
