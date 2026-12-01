@@ -50,7 +50,13 @@ assert set(r['name'] for r in data) == set(ROWS) and len(data) == 31
 for r in data:
     kind, desc, project, steps, note, title, label = ROWS[r['name']]
     subcat={'chart':'Chart builders','portal':'Official data & research','map':'Maps & location','satellite':'Satellite imagery','directory':'Data directories','diagram':'Diagrams'}[kind]
-    r.update(description=desc, plain=desc, use=project, beginnerUse=project, subcat=subcat,
+    context={'chart':'Begin with a small table and label its units and source.',
+             'portal':'Check the date, measure, and source before comparing numbers.',
+             'map':'A geographic file can hold points, routes, and boundaries.',
+             'satellite':'Check image date, cloud cover, and resolution before using a scene.',
+             'directory':'Follow each listing to its original provider to confirm terms and availability.',
+             'diagram':'The result can be exported as an image for a page or presentation.'}[kind]
+    r.update(description=desc, plain=context, use=project, beginnerUse=project, subcat=subcat,
              firstStep=steps, accessNote=note, preview='assets/data-projects/' + re.sub('[^a-z0-9]+','-',r['name'].lower()).strip('-') + '.svg')
     r.pop('linkStatus',None)
     if r['name'] == 'UN DESA International Migrant Stock':r['url'] = 'https://www.un.org/development/desa/pd/content/international-migrant-stock/'
