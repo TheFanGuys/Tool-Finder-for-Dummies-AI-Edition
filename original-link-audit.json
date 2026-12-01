@@ -1,1 +1,2222 @@
-{"https://firefly.adobe.com/":{"status":"working","http":200,"final":"https://firefly.adobe.com/"},"https://www.canva.com/":{"status":"working","http":200,"final":"https://www.canva.com/"},"https://github.com/addyosmani/agent-skills":{"status":"working","http":200,"final":"https://github.com/addyosmani/agent-skills"},"https://github.com/juliangarnier/anime":{"status":"working","http":200,"final":"https://github.com/juliangarnier/anime"},"https://github.com/apache/echarts":{"status":"working","http":200,"final":"https://github.com/apache/echarts"},"https://www.adobe.com/express/":{"status":"working","http":200,"final":"https://www.adobe.com/express/"},"https://www.nomic.ai/gpt4all":{"status":"working","http":200,"final":"https://www.nomic.ai/gpt4all"},"https://www.audacityteam.org/":{"status":"working","http":200,"final":"https://www.audacityteam.org/"},"https://anythingllm.com/":{"status":"working","http":200,"final":"https://anythingllm.com/"},"https://github.com/anthropics/skills/tree/main/skills/pptx":{"status":"working","http":200,"final":"https://github.com/anthropics/skills/tree/main/skills/pptx"},"https://www.beautiful.ai/":{"status":"working","http":200,"final":"https://www.beautiful.ai/"},"https://www.blender.org/":{"status":"unverified","http":403,"final":"https://www.blender.org/"},"https://github.com/openteams-ai/awesome-jupyter-ai":{"status":"working","http":200,"final":"https://github.com/openteams-ai/awesome-jupyter-ai"},"https://artificialanalysis.ai/":{"status":"working","http":200,"final":"https://artificialanalysis.ai/"},"https://github.com/topkyo/agent-fuse":{"status":"working","http":200,"final":"https://github.com/topkyo/agent-fuse"},"https://github.com/emijrp/awesome-awesome":{"status":"working","http":200,"final":"https://github.com/emijrp/awesome-awesome"},"https://github.com/agentskills/agentskills":{"status":"working","http":200,"final":"https://github.com/agentskills/agentskills"},"https://github.com/formkit/auto-animate":{"status":"working","http":200,"final":"https://github.com/formkit/auto-animate"},"https://www.futurepedia.io/":{"status":"working","http":200,"final":"https://www.futurepedia.io/"},"https://github.com/bayandin/awesome-awesomeness":{"status":"working","http":200,"final":"https://github.com/bayandin/awesome-awesomeness"},"https://github.com/awesomedata/awesome-public-datasets":{"status":"working","http":200,"final":"https://github.com/awesomedata/awesome-public-datasets"},"https://github.com/google-ai-edge/gallery":{"status":"working","http":200,"final":"https://github.com/google-ai-edge/gallery"},"https://github.com/greensock/GSAP":{"status":"working","http":200,"final":"https://github.com/greensock/GSAP"},"https://github.com/TsinghuaC3I/Awesome-Memory-for-Agents":{"status":"working","http":200,"final":"https://github.com/TsinghuaC3I/Awesome-Memory-for-Agents"},"https://github.com/agno-agi/agno":{"status":"working","http":200,"final":"https://github.com/agno-agi/agno"},"https://github.com/chartjs/Chart.js":{"status":"working","http":200,"final":"https://github.com/chartjs/Chart.js"},"https://github.com/darkroomengineering/lenis":{"status":"working","http":200,"final":"https://github.com/darkroomengineering/lenis"},"https://github.com/Amrithasuresh/awesome-index":{"status":"working","http":200,"final":"https://github.com/Amrithasuresh/awesome-index"},"https://github.com/AIWorldLab/Awesome-Vision-World-Model":{"status":"working","http":200,"final":"https://github.com/AIWorldLab/Awesome-Vision-World-Model"},"https://github.com/yihui-dev/awesome-opus5-5-videos":{"status":"working","http":200,"final":"https://github.com/yihui-dev/awesome-opus5-5-videos"},"https://github.com/LostRuins/koboldcpp":{"status":"working","http":200,"final":"https://github.com/LostRuins/koboldcpp"},"https://github.com/sindresorhus/awesome":{"status":"working","http":200,"final":"https://github.com/sindresorhus/awesome"},"https://github.com/anthropics/skills":{"status":"working","http":200,"final":"https://github.com/anthropics/skills"},"https://github.com/airbnb/lottie-web":{"status":"working","http":200,"final":"https://github.com/airbnb/lottie-web"},"https://www.canva.com/whiteboards/":{"status":"working","http":200,"final":"https://www.canva.com/online-whiteboard/"},"https://github.com/motiondivision/motion":{"status":"working","http":200,"final":"https://github.com/motiondivision/motion"},"https://github.com/josephmisiti/awesome-machine-learning":{"status":"working","http":200,"final":"https://github.com/josephmisiti/awesome-machine-learning"},"https://github.com/patch-gg/pixelfx":{"status":"working","http":200,"final":"https://github.com/patch-gg/pixelfx"},"https://github.com/awesome-selfhosted/awesome-selfhosted":{"status":"working","http":200,"final":"https://github.com/awesome-selfhosted/awesome-selfhosted"},"https://www.jan.ai/":{"status":"working","http":200,"final":"https://www.jan.ai/"},"https://chatgpt.com/":{"status":"working","http":200,"final":"https://chatgpt.com/"},"https://excalidraw.com/":{"status":"working","http":200,"final":"https://excalidraw.com/"},"https://bfl.ai/":{"status":"working","http":200,"final":"https://bfl.ai/"},"https://auphonic.com/":{"status":"working","http":200,"final":"https://auphonic.com/"},"https://github.com/zai-org/CogVideo":{"status":"working","http":200,"final":"https://github.com/zai-org/CogVideo"},"https://github.com/tt-a1i/archify":{"status":"working","http":200,"final":"https://github.com/tt-a1i/archify"},"https://github.com/Tencent-Hunyuan/Hunyuan3D-2":{"status":"working","http":200,"final":"https://github.com/Tencent-Hunyuan/Hunyuan3D-2"},"https://aider.chat/":{"status":"working","http":200,"final":"https://aider.chat/"},"https://www.framer.com/ai/":{"status":"working","http":200,"final":"https://www.framer.com/ai/"},"https://github.com/glincker/awesome-selfhosted-ai":{"status":"working","http":200,"final":"https://github.com/glincker/awesome-selfhosted-ai"},"https://github.com/pixijs/pixijs":{"status":"working","http":200,"final":"https://github.com/pixijs/pixijs"},"https://phoenix.arize.com/":{"status":"working","http":200,"final":"https://arize.com/phoenix/"},"https://www.bibleodyssey.org/":{"status":"working","http":200,"final":"https://www.bibleodyssey.org/"},"https://github.com/marp-team/marp":{"status":"working","http":200,"final":"https://github.com/marp-team/marp"},"https://github.com/best-of-lists/best-of":{"status":"working","http":200,"final":"https://github.com/best-of-lists/best-of"},"https://d3js.org/":{"status":"working","http":200,"final":"https://d3js.org/"},"https://www.figma.com/community":{"status":"working","http":200,"final":"https://www.figma.com/community"},"https://github.com/pmndrs/react-spring":{"status":"working","http":200,"final":"https://github.com/pmndrs/react-spring"},"https://www.capcut.com/":{"status":"working","http":200,"final":"https://www.capcut.com/"},"https://www.gimp.org/":{"status":"working","http":200,"final":"https://www.gimp.org/"},"https://browser.dataspace.copernicus.eu/":{"status":"working","http":200,"final":"https://browser.dataspace.copernicus.eu/"},"https://core.ac.uk/":{"status":"working","http":200,"final":"https://core.ac.uk/"},"https://github.com/cuihuan/awesome-ai-gateway":{"status":"working","http":200,"final":"https://github.com/cuihuan/awesome-ai-gateway"},"https://ohss.dhs.gov/":{"status":"unverified","http":403,"final":"https://ohss.dhs.gov/"},"https://lmstudio.ai/":{"status":"working","http":200,"final":"https://lmstudio.ai/"},"https://github.com/open-webui/open-webui":{"status":"working","http":200,"final":"https://github.com/open-webui/open-webui"},"https://github.com/theatre-js/theatre":{"status":"working","http":200,"final":"https://github.com/theatre-js/theatre"},"https://fonts.google.com/":{"status":"working","http":200,"final":"https://fonts.google.com/"},"https://github.com/veggiemonk/awesome-docker":{"status":"working","http":200,"final":"https://github.com/veggiemonk/awesome-docker"},"https://captions.ai/":{"status":"working","http":200,"final":"https://captions.ai/"},"https://localai.io/":{"status":"working","http":200,"final":"https://localai.io/"},"https://astro.build/":{"status":"working","http":200,"final":"https://astro.build/"},"https://www.libreoffice.org/discover/impress/":{"status":"working","http":200,"final":"https://www.libreoffice.org/"},"https://github.com/mrdoob/three.js":{"status":"working","http":200,"final":"https://github.com/mrdoob/three.js"},"https://github.com/mlc-ai/web-llm":{"status":"working","http":200,"final":"https://github.com/mlc-ai/web-llm"},"https://claude.ai/":{"status":"working","http":200,"final":"https://claude.ai/login"},"https://msty.ai/":{"status":"working","http":200,"final":"https://msty.ai/"},"https://github.com/gitbrent/PptxGenJS":{"status":"working","http":200,"final":"https://github.com/gitbrent/PptxGenJS"},"https://www.blackmagicdesign.com/products/davinciresolve":{"status":"working","http":200,"final":"https://www.blackmagicdesign.com/products/davinciresolve"},"https://ollama.com/":{"status":"working","http":200,"final":"https://ollama.com/"},"https://github.com/vinta/awesome-python":{"status":"working","http":200,"final":"https://github.com/vinta/awesome-python"},"https://github.com/storytold/effectcraft":{"status":"working","http":200,"final":"https://github.com/storytold/effectcraft"},"https://flourish.studio/":{"status":"working","http":200,"final":"https://flourish.studio/"},"https://github.com/hakimel/reveal.js":{"status":"working","http":200,"final":"https://github.com/hakimel/reveal.js"},"https://github.com/tsparticles/tsparticles":{"status":"working","http":200,"final":"https://github.com/tsparticles/tsparticles"},"https://github.com/ggml-org/llama.cpp":{"status":"working","http":200,"final":"https://github.com/ggml-org/llama.cpp"},"https://www.datawrapper.de/":{"status":"working","http":200,"final":"https://www.datawrapper.de/"},"https://github.com/kubai087/kubai-icons":{"status":"working","http":200,"final":"https://github.com/kubai087/kubai-icons"},"https://github.com/ethibox/awesome-stacks":{"status":"working","http":200,"final":"https://github.com/ethibox/awesome-stacks"},"https://github.com/iconify/iconify":{"status":"working","http":200,"final":"https://github.com/iconify/iconify"},"https://ideogram.ai/":{"status":"working","http":200,"final":"https://ideogram.ai/"},"https://www.geoboundaries.org/":{"status":"working","http":200,"final":"https://www.geoboundaries.org/"},"https://github.com/Comfy-Org/ComfyUI":{"status":"working","http":200,"final":"https://github.com/Comfy-Org/ComfyUI"},"https://github.com/slidevjs/slidev":{"status":"working","http":200,"final":"https://github.com/slidevjs/slidev"},"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices":{"status":"working","http":200,"final":"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"},"https://github.com/zapier/awesome-zaps":{"status":"working","http":200,"final":"https://github.com/zapier/awesome-zaps"},"https://github.com/lucide-icons/lucide":{"status":"working","http":200,"final":"https://github.com/lucide-icons/lucide"},"https://civitai.com/":{"status":"working","http":200,"final":"https://civitai.com/"},"https://pitch.com/":{"status":"working","http":200,"final":"https://pitch.com/"},"https://github.com/FFmpeg/FFmpeg":{"status":"working","http":200,"final":"https://github.com/FFmpeg/FFmpeg"},"https://github.com/Ezeafk/awesome-agent-skills":{"status":"working","http":200,"final":"https://github.com/Ezeafk/awesome-agent-skills"},"https://coda.io/":{"status":"working","http":200,"final":"https://coda.io/"},"https://www.portfoliotab.io/":{"status":"working","http":200,"final":"https://www.portfoliotab.io/"},"https://www.descript.com/underlord":{"status":"working","http":200,"final":"https://www.descript.com/underlord"},"https://www.descript.com/":{"status":"working","http":200,"final":"https://www.descript.com/"},"https://github.com/ahujasid/mcp-for-blender":{"status":"working","http":200,"final":"https://github.com/ahujasid/mcp-for-blender"},"https://apify.com/":{"status":"unverified"},"https://github.com/scanny/python-pptx":{"status":"working","http":200,"final":"https://github.com/scanny/python-pptx"},"https://www.krea.ai/":{"status":"working","http":200,"final":"https://www.krea.ai/"},"https://geojson.io/":{"status":"working","http":200,"final":"https://geojson.io/"},"https://clickup.com/":{"status":"working","http":200,"final":"https://clickup.com/"},"https://www.migrationdataportal.org/":{"status":"unverified","http":403,"final":"https://www.migrationdataportal.org/"},"https://krita.org/":{"status":"working","http":200,"final":"https://krita.org/"},"https://www.connectedpapers.com/":{"status":"working","http":200,"final":"https://www.connectedpapers.com/"},"https://search.crossref.org/":{"status":"working","http":200,"final":"https://search.crossref.org/"},"https://elevenlabs.io/":{"status":"working","http":200,"final":"https://elevenlabs.io/"},"https://github.com/mermaid-js/mermaid":{"status":"working","http":200,"final":"https://github.com/mermaid-js/mermaid"},"https://elevenlabs.io/dubbing":{"status":"working","http":200,"final":"https://elevenlabs.io/dubbing-studio"},"https://consensus.app/":{"status":"working","http":200,"final":"https://consensus.app/"},"https://app.diagrams.net/":{"status":"working","http":200,"final":"https://app.diagrams.net/"},"https://maplibre.org/maplibre-gl-js/docs/":{"status":"working","http":200,"final":"https://maplibre.org/maplibre-gl-js/docs/"},"https://deepeval.com/":{"status":"working","http":200,"final":"https://deepeval.com/"},"https://leonardo.ai/":{"status":"working","http":200,"final":"https://leonardo.ai/"},"https://x.com/falconhere1/status/2125531244314153247":{"status":"unverified","http":403,"final":"https://x.com/falconhere1/status/2125531244314153247"},"https://www.meshy.ai/":{"status":"working","http":200,"final":"https://www.meshy.ai/"},"https://clipchamp.com/en/":{"status":"working","http":200,"final":"https://clipchamp.com/en/"},"https://github.com/usebruno/bruno":{"status":"working","http":200,"final":"https://github.com/usebruno/bruno"},"https://designer.microsoft.com/":{"status":"working","http":200,"final":"https://designer.microsoft.com/"},"https://slides.google.com/":{"status":"working","http":200,"final":"https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/presentation/?usp%3Ddirect_url&followup=https://docs.google.com/presentation/?usp%3Ddirect_url&ltmpl=slides&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S336051311:1796081405235322"},"https://mapshaper.org/":{"status":"working","http":200,"final":"https://mapshaper.org/"},"https://www.tldraw.com/":{"status":"working","http":200,"final":"https://www.tldraw.com/"},"https://www.deepl.com/":{"status":"working","http":200,"final":"https://www.deepl.com/en"},"https://fable.movie/":{"status":"working","http":200,"final":"https://fable.movie/"},"https://bolt.new/":{"status":"working","http":200,"final":"https://bolt.new/"},"https://appstackbuilder.com/launches/findaiforwork":{"status":"working","http":200,"final":"https://appstackbuilder.com/launches/findaiforwork"},"https://github.com/EbookFoundation/free-programming-books":{"status":"working","http":200,"final":"https://github.com/EbookFoundation/free-programming-books"},"https://freesound.org/":{"status":"working","http":200,"final":"https://freesound.org/"},"https://browser-use.com/":{"status":"working","http":200,"final":"https://browser-use.com/"},"https://fireflies.ai/":{"status":"working","http":200,"final":"https://fireflies.ai/"},"https://www.midjourney.com/":{"status":"working","http":200,"final":"https://www.midjourney.com/"},"https://www.dimensions.ai/":{"status":"working","http":200,"final":"https://www.dimensions.ai/"},"https://github.com/ChromeDevTools/chrome-devtools-mcp":{"status":"working","http":200,"final":"https://github.com/ChromeDevTools/chrome-devtools-mcp"},"https://grok.com/":{"status":"working","http":200,"final":"https://grok.com/"},"https://github.com/openbibleinfo/Bible-Geocoding-Data":{"status":"working","http":200,"final":"https://github.com/openbibleinfo/Bible-Geocoding-Data"},"https://freeaitools.deed.page/":{"status":"working","http":200,"final":"https://freeaitools.deed.page/"},"https://github.com/gamedev-skills/awesome-gamedev-agent-skills":{"status":"working","http":200,"final":"https://github.com/gamedev-skills/awesome-gamedev-agent-skills"},"https://www.browserbase.com/":{"status":"working","http":200,"final":"https://www.browserbase.com/"},"https://github.com/Tencent-Hunyuan/HunyuanVideo":{"status":"working","http":200,"final":"https://github.com/Tencent-Hunyuan/HunyuanVideo"},"https://github.com/heygen-com/hyperframes":{"status":"working","http":200,"final":"https://github.com/heygen-com/hyperframes"},"https://openmoji.org/":{"status":"working","http":200,"final":"https://openmoji.org/"},"https://www.earthdata.nasa.gov/":{"status":"working","http":200,"final":"https://www.earthdata.nasa.gov/"},"https://elicit.com/":{"status":"working","http":200,"final":"https://elicit.com/"},"https://openverse.org/":{"status":"unverified","http":403,"final":"https://openverse.org/"},"https://github.com/anthropics/claude-code-playground":{"status":"working","http":200,"final":"https://github.com/anthropics/claude-code-playground"},"https://www.naturalearthdata.com/":{"status":"working","http":200,"final":"https://www.naturalearthdata.com/"},"https://europepmc.org/":{"status":"working","http":200,"final":"https://europepmc.org/"},"https://hailuoai.video/":{"status":"working","http":200,"final":"https://hailuoai.video/"},"https://github.com/anthropics/claude-plugins-official":{"status":"working","http":200,"final":"https://github.com/anthropics/claude-plugins-official"},"https://handbrake.fr/":{"status":"working","http":200,"final":"https://handbrake.fr/"},"https://github.com/topics/awesome-list":{"status":"working","http":200,"final":"https://github.com/topics/awesome-list"},"https://www.pexels.com/":{"status":"working","http":200,"final":"https://www.pexels.com/"},"https://www.deeplearning.ai/courses":{"status":"working","http":200,"final":"https://www.deeplearning.ai/courses"},"https://github.com/public-apis/public-apis":{"status":"working","http":200,"final":"https://github.com/public-apis/public-apis"},"https://latest-news32.blogspot.com/2026/11/free-ai-tools-for-students-to-write.html?m=1":{"status":"working","http":200,"final":"https://latest-news32.blogspot.com/2026/11/free-ai-tools-for-students-to-write.html?m=1"},"https://github.com/anthropics/claude-quickstarts":{"status":"working","http":200,"final":"https://github.com/anthropics/claude-quickstarts"},"https://caniuse.com/":{"status":"working","http":200,"final":"https://caniuse.com/"},"https://free-ai-video.vercel.app/tools/":{"status":"working","http":200,"final":"https://free-ai-video.vercel.app/tools/"},"https://github.com/radix-ui/primitives":{"status":"working","http":200,"final":"https://github.com/radix-ui/primitives"},"https://github.com/ClickHouse/agent-skills":{"status":"working","http":200,"final":"https://github.com/ClickHouse/agent-skills"},"https://www.heygen.com/":{"status":"working","http":200,"final":"https://www.heygen.com/"},"https://phosphoricons.com/":{"status":"working","http":200,"final":"https://phosphoricons.com/"},"https://aistudio.google.com/":{"status":"working","http":200,"final":"https://aistudio.google.com/welcome"},"https://www.photopea.com/":{"status":"working","http":200,"final":"https://www.photopea.com/"},"https://www.openstreetmap.org/":{"status":"working","http":200,"final":"https://www.openstreetmap.org/"},"https://www.genspark.ai/":{"status":"working","http":200,"final":"https://www.genspark.ai/"},"https://gamma.app/":{"status":"working","http":200,"final":"https://gamma.app/"},"https://huggingface.co/datasets":{"status":"unverified"},"https://huggingface.co/learn":{"status":"unverified"},"https://github.com/tabler/tabler-icons":{"status":"working","http":200,"final":"https://github.com/tabler/tabler-icons"},"https://pages.cloudflare.com/":{"status":"unverified"},"https://www.photoroom.com/":{"status":"working","http":200,"final":"https://www.photoroom.com/"},"https://spline.design/":{"status":"unverified"},"https://huggingface.co/spaces":{"status":"unverified"},"https://ourworldindata.org/":{"status":"working","http":200,"final":"https://ourworldindata.org/"},"https://github.com/Lightricks/LTX-Video":{"status":"working","http":200,"final":"https://github.com/Lightricks/LTX-Video"},"https://invideo.io/ai/":{"status":"working","http":200,"final":"https://invideo.io/"},"https://www.un.org/development/desa/pd/content/international-migrant-stock":{"status":"unverified"},"https://github.com/lemomo-ai/lemo-opuscar":{"status":"working","http":200,"final":"https://github.com/lemomo-ai/lemo-opuscar"},"https://huggingface.co/papers/trending":{"status":"unverified"},"https://archive.org/":{"status":"unverified"},"https://polyhaven.com/":{"status":"working","http":200,"final":"https://polyhaven.com/"},"https://workers.cloudflare.com/":{"status":"unverified"},"https://www.unhcr.org/refugee-statistics/":{"status":"unverified"},"https://overturemaps.org/":{"status":"working","http":200,"final":"https://overturemaps.org/"},"https://github.com/huggingface/skills":{"status":"working","http":200,"final":"https://github.com/huggingface/skills"},"https://www.humata.ai/":{"status":"unverified"},"https://lumalabs.ai/":{"status":"unverified"},"https://www.coderabbit.ai/":{"status":"unverified"},"https://www.census.gov/topics/population/international-migration.html":{"status":"unverified"},"https://github.com/cloudflare/skills":{"status":"working","http":200,"final":"https://github.com/cloudflare/skills"},"https://www.jasper.ai/":{"status":"unverified"},"https://lmarena.ai/":{"status":"unverified"},"https://goodsnooze.gumroad.com/l/macwhisper":{"status":"unverified"},"https://openai.com/codex/":{"status":"unverified"},"https://earthexplorer.usgs.gov/":{"status":"unverified"},"https://github.com/felt/tippecanoe":{"status":"working","http":200,"final":"https://github.com/felt/tippecanoe"},"https://github.com/Stability-AI/stable-fast-3d":{"status":"working","http":200,"final":"https://github.com/Stability-AI/stable-fast-3d"},"https://www.langchain.com/langsmith":{"status":"unverified"},"https://observablehq.com/plot/":{"status":"working","http":200,"final":"https://observablehq.github.io/plot/"},"https://composio.dev/":{"status":"unverified"},"https://flow.google.com/":{"status":"working","http":200,"final":"https://flow.google.com/"},"https://github.com/anthropics/knowledge-work-plugins":{"status":"working","http":200,"final":"https://github.com/anthropics/knowledge-work-plugins"},"https://data.worldbank.org/":{"status":"unverified"},"https://www.metmuseum.org/art/collection":{"status":"unverified"},"https://obsproject.com/":{"status":"unverified"},"https://www.litmaps.com/":{"status":"unverified"},"https://www.continue.dev/":{"status":"unverified"},"https://deck.gl/":{"status":"unverified"},"https://www.tripo3d.ai/":{"status":"unverified"},"https://mlflow.org/":{"status":"unverified"},"https://platform.openai.com/docs/guides/text-to-speech":{"status":"unverified"},"https://www.copy.ai/":{"status":"unverified"},"https://www.kapwing.com/":{"status":"working","http":200,"final":"https://www.kapwing.com/"},"https://github.com/microsoft/TRELLIS":{"status":"working","http":200,"final":"https://github.com/microsoft/TRELLIS"},"https://manus.im/":{"status":"unverified"},"https://platform.openai.com/docs/guides/speech-to-text":{"status":"unverified"},"https://www.crewai.com/":{"status":"unverified"},"https://unsplash.com/":{"status":"unverified"},"https://www.napkin.ai/":{"status":"unverified"},"https://copilot.microsoft.com/":{"status":"unverified"},"https://www.opus.pro/":{"status":"unverified"},"https://cursor.com/":{"status":"unverified"},"https://www.vectary.com/":{"status":"unverified"},"https://github.com/KwaiVGI/LivePortrait":{"status":"working","http":200,"final":"https://github.com/KlingAIResearch/LivePortrait"},"https://notebooklm.google.com/":{"status":"unverified"},"https://pika.art/":{"status":"unverified"},"https://dspy.ai/":{"status":"unverified"},"https://commons.wikimedia.org/":{"status":"unverified"},"https://github.com/Leonxlnx/taste-skill":{"status":"working","http":200,"final":"https://github.com/Leonxlnx/taste-skill"},"https://www.krea.ai/video":{"status":"working","http":200,"final":"https://www.krea.ai/video"},"https://www.notion.so/product/ai":{"status":"unverified"},"https://chat.deepseek.com/":{"status":"unverified"},"https://www.remove.bg/":{"status":"unverified"},"https://openrouter.ai/":{"status":"unverified"},"https://obsidian.md/":{"status":"unverified"},"https://pixverse.ai/":{"status":"unverified"},"https://devin.ai/":{"status":"unverified"},"https://github.com/tailwindlabs/tailwindcss":{"status":"working","http":200,"final":"https://github.com/tailwindlabs/tailwindcss"},"https://openvibes.si/uncensored-ai":{"status":"unverified"},"https://cookbook.openai.com/":{"status":"unverified"},"https://podcastle.ai/":{"status":"unverified"},"https://dify.ai/":{"status":"unverified"},"https://datasetsearch.research.google.com/":{"status":"working","http":200,"final":"https://datasetsearch.research.google.com/"},"https://github.com/facebookresearch/audiocraft":{"status":"working","http":200,"final":"https://github.com/facebookresearch/audiocraft"},"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill":{"status":"working","http":200,"final":"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"},"https://duckdb.org/":{"status":"unverified"},"https://pocketweb.tools/":{"status":"unverified"},"https://openalex.org/":{"status":"unverified"},"https://github.com/andriksantos/keebox":{"status":"working","http":200,"final":"https://github.com/andriksantos/keebox"},"https://www.11ty.dev/":{"status":"unverified"},"https://www.producthunt.com/topics/artificial-intelligence":{"status":"unverified"},"https://otter.ai/":{"status":"unverified"},"https://riverside.fm/":{"status":"unverified"},"https://www.figma.com/ai/":{"status":"unverified"},"https://quillbot.com/":{"status":"unverified"},"https://www.perplexity.ai/":{"status":"unverified"},"https://runwayml.com/":{"status":"unverified"},"https://www.firecrawl.dev/":{"status":"unverified"},"https://replicate.com/":{"status":"unverified"},"https://www.perseus.tufts.edu/hopper/":{"status":"unverified"},"https://seed.bytedance.com/en/seedance2_0":{"status":"unverified"},"https://flowiseai.com/":{"status":"unverified"},"https://rytr.me/":{"status":"unverified"},"https://poe.com/":{"status":"unverified"},"https://shotcut.org/":{"status":"unverified"},"https://www.grammarly.com/":{"status":"working","http":200,"final":"https://www.grammarly.com/"},"https://github.com/jnv/lists":{"status":"working","http":200,"final":"https://github.com/jnv/lists"},"https://www.gutenberg.org/":{"status":"unverified"},"https://openai.com/sora/":{"status":"unverified"},"https://kdenlive.org/":{"status":"working","http":200,"final":"https://kdenlive.org/"},"https://www.theailibrary.co/":{"status":"unverified"},"https://github.com/nodegenie/awesome-agent-skills":{"status":"working","http":200,"final":"https://github.com/nodegenie/awesome-agent-skills"},"https://suno.com/":{"status":"unverified"},"https://pages.github.com/":{"status":"unverified"},"https://theresanaiforthat.com/":{"status":"unverified"},"https://pubmed.ncbi.nlm.nih.gov/":{"status":"unverified"},"https://www.synthesia.io/":{"status":"unverified"},"https://google.github.io/adk-docs/":{"status":"unverified"},"https://todaytechblog.com/best-free-ai-tools-in-2026/":{"status":"unverified"},"https://docs.ragas.io/":{"status":"unverified"},"https://turboscribe.ai/":{"status":"unverified"},"https://www.gumloop.com/":{"status":"unverified"},"https://www.together.ai/":{"status":"unverified"},"https://readwise.io/":{"status":"unverified"},"https://www.udio.com/":{"status":"unverified"},"https://www.granola.ai/":{"status":"working","http":200,"final":"https://www.granola.ai/"},"https://qgis.org/":{"status":"working","http":200,"final":"https://qgis.org/"},"https://replit.com/":{"status":"unverified"},"https://inkscape.org/":{"status":"unverified"},"https://github.com/open-agent-craft/awesome-agent-skills":{"status":"working","http":200,"final":"https://github.com/open-agent-craft/awesome-agent-skills"},"https://uncensored-ai-pc.pages.dev/":{"status":"unverified"},"https://www.researchrabbit.ai/":{"status":"unverified"},"https://www.veed.io/tools/ai-avatar":{"status":"unverified"},"https://haystack.deepset.ai/":{"status":"unverified"},"https://sketchfab.com/":{"status":"working","http":200,"final":"https://sketchfab.com/"},"https://www.stepbible.org/":{"status":"unverified"},"https://deepmind.google/models/veo/":{"status":"unverified"},"https://huggingface.co/":{"status":"working","http":200,"final":"https://huggingface.co/"},"https://github.com/m-fyi/awesome-claude-skills":{"status":"working","http":200,"final":"https://github.com/m-fyi/awesome-claude-skills"},"https://www.scholarcy.com/":{"status":"unverified"},"https://www.vidu.com/":{"status":"unverified"},"https://github.com/rhasspy/piper":{"status":"working","http":200,"final":"https://github.com/rhasspy/piper"},"https://github.com/shadcn-ui/ui":{"status":"working","http":200,"final":"https://github.com/shadcn-ui/ui"},"https://typeset.io/":{"status":"unverified"},"https://github.com/pbans-agent/awesome-agent-skills":{"status":"working","http":200,"final":"https://github.com/pbans-agent/awesome-agent-skills"},"https://kilocode.ai/":{"status":"unverified"},"https://writesonic.com/":{"status":"unverified"},"https://scite.ai/":{"status":"unverified"},"https://gemini.google.com/":{"status":"unverified"},"https://github.com/openai/evals":{"status":"working","http":200,"final":"https://github.com/openai/evals"},"https://github.com/JuneYaooo/rea-video":{"status":"working","http":200,"final":"https://github.com/JuneYaooo/rea-video"},"https://www.sefaria.org/":{"status":"unverified"},"https://wisprflow.ai/":{"status":"unverified"},"https://www.langchain.com/langgraph":{"status":"unverified"},"https://fal.ai/":{"status":"unverified"},"https://www.semanticscholar.org/":{"status":"unverified"},"https://cline.bot/":{"status":"working","http":200,"final":"https://cline.bot/"},"https://www.langflow.org/":{"status":"unverified"},"https://crfm.stanford.edu/helm/":{"status":"unverified"},"https://youart.ai/":{"status":"unverified"},"https://www.anthropic.com/claude-code":{"status":"working","http":200,"final":"https://claude.com/product/claude-code"},"https://unpaywall.org/":{"status":"unverified"},"https://www.youlearn.ai/":{"status":"unverified"},"https://www.letta.com/":{"status":"unverified"},"https://wandb.ai/":{"status":"unverified"},"https://books.google.com/":{"status":"working","http":204,"final":"https://books.google.com/"},"https://query.wikidata.org/":{"status":"unverified"},"https://www.lindy.ai/":{"status":"unverified"},"https://www.zotero.org/":{"status":"unverified"},"https://www.llamaindex.ai/":{"status":"unverified"},"https://www.fast.ai/":{"status":"unverified"},"https://lovable.dev/":{"status":"unverified"},"https://n8n.io/":{"status":"unverified"},"https://github.com/remotion-dev/remotion":{"status":"working","http":200,"final":"https://github.com/remotion-dev/remotion"},"https://www.promptfoo.dev/":{"status":"unverified"},"https://modelcontextprotocol.io/":{"status":"unverified"},"https://github.com/features/actions":{"status":"working","http":200,"final":"https://github.com/features/actions"},"https://developer.mozilla.org/":{"status":"unverified"},"https://www.make.com/":{"status":"unverified"},"https://mastra.ai/":{"status":"unverified"},"https://github.com/features/copilot":{"status":"working","http":200,"final":"https://github.com/features/copilot"},"https://github.com/anthropics/prompt-eng-interactive-tutorial":{"status":"working","http":200,"final":"https://github.com/anthropics/prompt-eng-interactive-tutorial"},"https://www.netlify.com/":{"status":"unverified"},"https://github.com/httptoolkit/httptoolkit":{"status":"working","http":200,"final":"https://github.com/httptoolkit/httptoolkit"},"https://openai.github.io/openai-agents-python/":{"status":"unverified"},"https://klingai.com/":{"status":"unverified"},"https://opencode.ai/":{"status":"unverified"},"https://observablehq.com/framework/":{"status":"working","http":200,"final":"https://observablehq.github.io/framework/"},"https://github.com/hashicorp/agent-skills":{"status":"working","http":200,"final":"https://github.com/hashicorp/agent-skills"},"https://github.com/andrew/ultimate-awesome":{"status":"working","http":200,"final":"https://github.com/andrew/ultimate-awesome"},"https://github.com/upscayl/upscayl":{"status":"working","http":200,"final":"https://github.com/upscayl/upscayl"},"https://github.com/huggingface/smolagents":{"status":"working","http":200,"final":"https://github.com/huggingface/smolagents"},"https://github.com/VoltAgent/awesome-agent-skills":{"status":"working","http":200,"final":"https://github.com/VoltAgent/awesome-agent-skills"},"https://github.com/openai/whisper":{"status":"working","http":200,"final":"https://github.com/openai/whisper"},"https://github.com/Integuru-AI/Integuru":{"status":"working","http":200,"final":"https://github.com/Integuru-AI/Integuru"},"https://github.com/ggml-org/whisper.cpp":{"status":"working","http":200,"final":"https://github.com/ggml-org/whisper.cpp"},"https://github.com/yeasy/awesome-agent-skills":{"status":"working","http":200,"final":"https://github.com/yeasy/awesome-agent-skills"},"https://www.si.edu/openaccess":{"status":"working","http":200,"final":"https://www.si.edu/openaccess"},"https://github.com/coqui-ai/TTS":{"status":"working","http":200,"final":"https://github.com/coqui-ai/TTS"},"https://github.com/Wan-Video/Wan2.2":{"status":"working","http":200,"final":"https://github.com/Wan-Video/Wan2.2"},"https://github.com/anthropics/launch-your-agent":{"status":"working","http":200,"final":"https://github.com/anthropics/launch-your-agent"},"https://github.com/lycheeverse/lychee":{"status":"working","http":200,"final":"https://github.com/lycheeverse/lychee"},"https://github.com/mattpocock/skills":{"status":"working","http":200,"final":"https://github.com/mattpocock/skills"},"https://github.com/modelcontextprotocol/servers":{"status":"working","http":200,"final":"https://github.com/modelcontextprotocol/servers"},"https://github.com/GoogleChrome/lighthouse":{"status":"working","http":200,"final":"https://github.com/GoogleChrome/lighthouse"},"https://www.veed.io/":{"status":"working","http":200,"final":"https://www.veed.io/"},"https://github.com/All-Hands-AI/OpenHands":{"status":"working","http":200,"final":"https://github.com/OpenHands/OpenHands"},"https://github.com/microsoft/autogen":{"status":"working","http":200,"final":"https://github.com/microsoft/autogen"},"https://tally.so/":{"status":"working","http":200,"final":"https://tally.so/"},"https://github.com/OpenAPITools/openapi-generator":{"status":"working","http":200,"final":"https://github.com/OpenAPITools/openapi-generator"},"https://www.langchain.com/":{"status":"working","http":200,"final":"https://www.langchain.com/"},"https://posthog.com/":{"status":"working","http":200,"final":"https://posthog.com/"},"https://www.sqlite.org/":{"status":"working","http":200,"final":"https://www.sqlite.org/"},"https://github.com/microsoft/playwright":{"status":"working","http":200,"final":"https://github.com/microsoft/playwright"},"https://wave.webaim.org/":{"status":"working","http":200,"final":"https://wave.webaim.org/"},"https://www.qodo.ai/products/qodo-merge/":{"status":"working","http":200,"final":"https://www.qodo.ai/features/qodo-git/"},"https://github.com/ai-openshell/openshell":{"status":"working","http":200,"final":"https://github.com/ai-openshell/openshell"},"https://relevanceai.com/":{"status":"working","http":200,"final":"https://relevanceai.com/"},"https://huggingface.co/docs/transformers.js/":{"status":"working","http":200,"final":"https://huggingface.co/docs/transformers.js/index"},"https://www.webpagetest.org/":{"status":"unverified","http":403,"final":"https://www.webpagetest.org/"},"https://pyodide.org/":{"status":"working","http":200,"final":"https://pyodide.org/en/stable/"},"https://zapier.com/":{"status":"working","http":200,"final":"https://zapier.com/"},"https://v0.app/":{"status":"working","http":200,"final":"https://v0.app/"},"https://zapier.com/ai":{"status":"working","http":200,"final":"https://zapier.com/ai"},"https://sentry.io/":{"status":"working","http":200,"final":"https://sentry.io/welcome/"},"https://sourcegraph.com/docs/cody":{"status":"working","http":200,"final":"https://sourcegraph.com/docs/cody"},"https://github.com/lovell/sharp":{"status":"working","http":200,"final":"https://github.com/lovell/sharp"},"https://github.com/GoogleChrome/web-vitals":{"status":"working","http":200,"final":"https://github.com/GoogleChrome/web-vitals"},"https://github.com/vitejs/vite":{"status":"working","http":200,"final":"https://github.com/vitejs/vite"},"https://pagespeed.web.dev/":{"status":"working","http":200,"final":"https://pagespeed.web.dev/"},"https://github.com/dequelabs/axe-core":{"status":"working","http":200,"final":"https://github.com/dequelabs/axe-core"},"https://supabase.com/":{"status":"working","http":200,"final":"https://supabase.com/"},"https://github.com/supabase/agent-skills":{"status":"working","http":200,"final":"https://github.com/supabase/agent-skills"},"https://github.com/trailofbits/skills":{"status":"working","http":200,"final":"https://github.com/trailofbits/skills"},"https://github.com/RooCodeInc/Roo-Code":{"status":"working","http":200,"final":"https://github.com/RooCodeInc/Roo-Code"},"https://github.com/SWE-agent/SWE-agent":{"status":"working","http":200,"final":"https://github.com/SWE-agent/SWE-agent"},"https://github.com/browserbase/stagehand":{"status":"working","http":200,"final":"https://github.com/browserbase/stagehand"},"https://github.com/remotion-dev/skills":{"status":"working","http":200,"final":"https://github.com/remotion-dev/skills"},"https://github.com/ScrapeGraphAI/Scrapegraph-ai":{"status":"working","http":200,"final":"https://github.com/ScrapeGraphAI/Scrapegraph-ai"},"https://github.com/mitmproxy/mitmproxy":{"status":"working","http":200,"final":"https://github.com/mitmproxy/mitmproxy"},"https://github.com/obra/superpowers":{"status":"working","http":200,"final":"https://github.com/obra/superpowers"},"https://github.com/alufers/mitmproxy2swagger":{"status":"working","http":200,"final":"https://github.com/alufers/mitmproxy2swagger"},"https://ai.pydantic.dev/":{"status":"working","http":200,"final":"https://pydantic.dev/docs/ai/overview/"},"https://windsurf.com/":{"status":"working","http":200,"final":"https://devin.ai/desktop"}}
+{
+  "https://firefly.adobe.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://firefly.adobe.com/"
+  },
+  "https://www.canva.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.canva.com/"
+  },
+  "https://github.com/addyosmani/agent-skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/addyosmani/agent-skills"
+  },
+  "https://github.com/juliangarnier/anime": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/juliangarnier/anime"
+  },
+  "https://github.com/apache/echarts": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/apache/echarts"
+  },
+  "https://www.adobe.com/express/": {
+    "status": "unverified",
+    "http": null,
+    "final": "https://www.adobe.com/express/"
+  },
+  "https://www.nomic.ai/gpt4all": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.nomic.ai/gpt4all"
+  },
+  "https://www.audacityteam.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.audacityteam.org/"
+  },
+  "https://anythingllm.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://anythingllm.com/"
+  },
+  "https://github.com/anthropics/skills/tree/main/skills/pptx": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/anthropics/skills/tree/main/skills/pptx"
+  },
+  "https://www.beautiful.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.beautiful.ai/"
+  },
+  "https://www.blender.org/": {
+    "status": "unverified",
+    "http": null,
+    "final": "https://www.blender.org/"
+  },
+  "https://github.com/openteams-ai/awesome-jupyter-ai": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/openteams-ai/awesome-jupyter-ai"
+  },
+  "https://artificialanalysis.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://artificialanalysis.ai/"
+  },
+  "https://github.com/topkyo/agent-fuse": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/topkyo/agent-fuse"
+  },
+  "https://github.com/emijrp/awesome-awesome": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/emijrp/awesome-awesome"
+  },
+  "https://github.com/agentskills/agentskills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/agentskills/agentskills"
+  },
+  "https://github.com/formkit/auto-animate": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/formkit/auto-animate"
+  },
+  "https://www.futurepedia.io/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.futurepedia.io/"
+  },
+  "https://github.com/bayandin/awesome-awesomeness": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/bayandin/awesome-awesomeness"
+  },
+  "https://github.com/awesomedata/awesome-public-datasets": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/awesomedata/awesome-public-datasets"
+  },
+  "https://github.com/google-ai-edge/gallery": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/google-ai-edge/gallery"
+  },
+  "https://github.com/greensock/GSAP": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/greensock/GSAP"
+  },
+  "https://github.com/TsinghuaC3I/Awesome-Memory-for-Agents": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/TsinghuaC3I/Awesome-Memory-for-Agents"
+  },
+  "https://github.com/agno-agi/agno": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/agno-agi/agno"
+  },
+  "https://github.com/chartjs/Chart.js": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/chartjs/Chart.js"
+  },
+  "https://github.com/darkroomengineering/lenis": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/darkroomengineering/lenis"
+  },
+  "https://github.com/Amrithasuresh/awesome-index": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/Amrithasuresh/awesome-index"
+  },
+  "https://github.com/AIWorldLab/Awesome-Vision-World-Model": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/AIWorldLab/Awesome-Vision-World-Model"
+  },
+  "https://github.com/yihui-dev/awesome-opus5-5-videos": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/yihui-dev/awesome-opus5-5-videos"
+  },
+  "https://github.com/LostRuins/koboldcpp": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/LostRuins/koboldcpp"
+  },
+  "https://github.com/sindresorhus/awesome": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/sindresorhus/awesome"
+  },
+  "https://github.com/anthropics/skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/anthropics/skills"
+  },
+  "https://github.com/airbnb/lottie-web": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/airbnb/lottie-web"
+  },
+  "https://www.canva.com/whiteboards/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.canva.com/online-whiteboard/"
+  },
+  "https://github.com/motiondivision/motion": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/motiondivision/motion"
+  },
+  "https://github.com/josephmisiti/awesome-machine-learning": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/josephmisiti/awesome-machine-learning"
+  },
+  "https://github.com/patch-gg/pixelfx": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/patch-gg/pixelfx"
+  },
+  "https://github.com/awesome-selfhosted/awesome-selfhosted": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+  },
+  "https://www.jan.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.jan.ai/"
+  },
+  "https://chatgpt.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://chatgpt.com/"
+  },
+  "https://excalidraw.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://excalidraw.com/"
+  },
+  "https://bfl.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://bfl.ai/"
+  },
+  "https://auphonic.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://auphonic.com/"
+  },
+  "https://github.com/zai-org/CogVideo": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/zai-org/CogVideo"
+  },
+  "https://github.com/tt-a1i/archify": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/tt-a1i/archify"
+  },
+  "https://github.com/Tencent-Hunyuan/Hunyuan3D-2": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2"
+  },
+  "https://aider.chat/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://aider.chat/"
+  },
+  "https://www.framer.com/ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.framer.com/ai/"
+  },
+  "https://github.com/glincker/awesome-selfhosted-ai": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/glincker/awesome-selfhosted-ai"
+  },
+  "https://github.com/pixijs/pixijs": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/pixijs/pixijs"
+  },
+  "https://phoenix.arize.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://arize.com/phoenix/"
+  },
+  "https://www.bibleodyssey.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.bibleodyssey.org/"
+  },
+  "https://github.com/marp-team/marp": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/marp-team/marp"
+  },
+  "https://github.com/best-of-lists/best-of": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/best-of-lists/best-of"
+  },
+  "https://d3js.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://d3js.org/"
+  },
+  "https://www.figma.com/community": {
+    "status": "unverified",
+    "http": null,
+    "final": "https://www.figma.com/community"
+  },
+  "https://github.com/pmndrs/react-spring": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/pmndrs/react-spring"
+  },
+  "https://www.capcut.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.capcut.com/"
+  },
+  "https://www.gimp.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.gimp.org/"
+  },
+  "https://browser.dataspace.copernicus.eu/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://browser.dataspace.copernicus.eu/"
+  },
+  "https://core.ac.uk/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://core.ac.uk/"
+  },
+  "https://github.com/cuihuan/awesome-ai-gateway": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/cuihuan/awesome-ai-gateway"
+  },
+  "https://ohss.dhs.gov/": {
+    "status": "unverified",
+    "http": 403,
+    "final": "https://ohss.dhs.gov/"
+  },
+  "https://lmstudio.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://lmstudio.ai/"
+  },
+  "https://github.com/open-webui/open-webui": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/open-webui/open-webui"
+  },
+  "https://github.com/theatre-js/theatre": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/theatre-js/theatre"
+  },
+  "https://fonts.google.com/": {
+    "status": "unverified",
+    "http": null,
+    "final": "https://fonts.google.com/"
+  },
+  "https://github.com/veggiemonk/awesome-docker": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/veggiemonk/awesome-docker"
+  },
+  "https://captions.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://captions.ai/"
+  },
+  "https://localai.io/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://localai.io/"
+  },
+  "https://astro.build/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://astro.build/"
+  },
+  "https://www.libreoffice.org/discover/impress/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.libreoffice.org/#screenshots"
+  },
+  "https://github.com/mrdoob/three.js": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/mrdoob/three.js"
+  },
+  "https://github.com/mlc-ai/web-llm": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/mlc-ai/web-llm"
+  },
+  "https://claude.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://claude.ai/login"
+  },
+  "https://msty.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://msty.ai/"
+  },
+  "https://github.com/gitbrent/PptxGenJS": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/gitbrent/PptxGenJS"
+  },
+  "https://www.blackmagicdesign.com/products/davinciresolve": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.blackmagicdesign.com/products/davinciresolve"
+  },
+  "https://ollama.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://ollama.com/"
+  },
+  "https://github.com/vinta/awesome-python": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/vinta/awesome-python"
+  },
+  "https://github.com/storytold/effectcraft": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/storytold/effectcraft"
+  },
+  "https://flourish.studio/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://flourish.studio/"
+  },
+  "https://github.com/hakimel/reveal.js": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/hakimel/reveal.js"
+  },
+  "https://github.com/tsparticles/tsparticles": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/tsparticles/tsparticles"
+  },
+  "https://github.com/ggml-org/llama.cpp": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/ggml-org/llama.cpp"
+  },
+  "https://www.datawrapper.de/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.datawrapper.de/"
+  },
+  "https://github.com/kubai087/kubai-icons": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/kubai087/kubai-icons"
+  },
+  "https://github.com/ethibox/awesome-stacks": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/ethibox/awesome-stacks"
+  },
+  "https://github.com/iconify/iconify": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/iconify/iconify"
+  },
+  "https://ideogram.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://ideogram.ai/"
+  },
+  "https://www.geoboundaries.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.geoboundaries.org/"
+  },
+  "https://github.com/Comfy-Org/ComfyUI": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/Comfy-Org/ComfyUI"
+  },
+  "https://github.com/slidevjs/slidev": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/slidevjs/slidev"
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices": {
+    "status": "working",
+    "http": 200,
+    "final": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+  },
+  "https://github.com/zapier/awesome-zaps": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/zapier/awesome-zaps"
+  },
+  "https://github.com/lucide-icons/lucide": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/lucide-icons/lucide"
+  },
+  "https://civitai.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://civitai.com/"
+  },
+  "https://pitch.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://pitch.com/"
+  },
+  "https://github.com/FFmpeg/FFmpeg": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/FFmpeg/FFmpeg"
+  },
+  "https://github.com/Ezeafk/awesome-agent-skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/Ezeafk/awesome-agent-skills"
+  },
+  "https://coda.io/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://coda.io/"
+  },
+  "https://www.portfoliotab.io/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.portfoliotab.io/"
+  },
+  "https://www.descript.com/underlord": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.descript.com/underlord"
+  },
+  "https://www.descript.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.descript.com/"
+  },
+  "https://github.com/ahujasid/mcp-for-blender": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/ahujasid/mcp-for-blender"
+  },
+  "https://apify.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://apify.com/"
+  },
+  "https://github.com/scanny/python-pptx": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/scanny/python-pptx"
+  },
+  "https://www.krea.ai/": {
+    "status": "unverified",
+    "http": null,
+    "final": "https://www.krea.ai/"
+  },
+  "https://geojson.io/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://geojson.io/"
+  },
+  "https://clickup.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://clickup.com/"
+  },
+  "https://www.migrationdataportal.org/": {
+    "status": "unverified",
+    "http": 403,
+    "final": "https://www.migrationdataportal.org/"
+  },
+  "https://krita.org/": {
+    "status": "unverified",
+    "http": null,
+    "final": "https://krita.org/"
+  },
+  "https://www.connectedpapers.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.connectedpapers.com/"
+  },
+  "https://search.crossref.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://search.crossref.org/"
+  },
+  "https://elevenlabs.io/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://elevenlabs.io/"
+  },
+  "https://github.com/mermaid-js/mermaid": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/mermaid-js/mermaid"
+  },
+  "https://elevenlabs.io/dubbing": {
+    "status": "working",
+    "http": 200,
+    "final": "https://elevenlabs.io/dubbing-studio"
+  },
+  "https://consensus.app/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://consensus.app/"
+  },
+  "https://app.diagrams.net/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://app.diagrams.net/"
+  },
+  "https://maplibre.org/maplibre-gl-js/docs/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://maplibre.org/maplibre-gl-js/docs/"
+  },
+  "https://deepeval.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://deepeval.com/"
+  },
+  "https://leonardo.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://leonardo.ai/"
+  },
+  "https://x.com/falconhere1/status/2125531244314153247": {
+    "status": "unverified",
+    "http": 403,
+    "final": "https://x.com/falconhere1/status/2125531244314153247"
+  },
+  "https://www.meshy.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.meshy.ai/"
+  },
+  "https://clipchamp.com/en/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://clipchamp.com/en/"
+  },
+  "https://github.com/usebruno/bruno": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/usebruno/bruno"
+  },
+  "https://designer.microsoft.com/": {
+    "status": "unverified",
+    "http": null,
+    "final": "https://designer.microsoft.com/"
+  },
+  "https://slides.google.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/presentation/?usp%3Ddirect_url&followup=https://docs.google.com/presentation/?usp%3Ddirect_url&ltmpl=slides&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S154157189:1796128493105394"
+  },
+  "https://mapshaper.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://mapshaper.org/"
+  },
+  "https://www.tldraw.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.tldraw.com/"
+  },
+  "https://www.deepl.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.deepl.com/en"
+  },
+  "https://fable.movie/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://fable.movie/"
+  },
+  "https://bolt.new/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://bolt.new/"
+  },
+  "https://appstackbuilder.com/launches/findaiforwork": {
+    "status": "working",
+    "http": 200,
+    "final": "https://appstackbuilder.com/launches/findaiforwork"
+  },
+  "https://github.com/EbookFoundation/free-programming-books": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/EbookFoundation/free-programming-books"
+  },
+  "https://freesound.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://freesound.org/"
+  },
+  "https://browser-use.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://browser-use.com/"
+  },
+  "https://fireflies.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://fireflies.ai/"
+  },
+  "https://www.midjourney.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.midjourney.com/"
+  },
+  "https://www.dimensions.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.dimensions.ai/"
+  },
+  "https://github.com/ChromeDevTools/chrome-devtools-mcp": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
+  "https://grok.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://grok.com/"
+  },
+  "https://github.com/openbibleinfo/Bible-Geocoding-Data": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/openbibleinfo/Bible-Geocoding-Data"
+  },
+  "https://freeaitools.deed.page/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://freeaitools.deed.page/"
+  },
+  "https://github.com/gamedev-skills/awesome-gamedev-agent-skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
+  },
+  "https://www.browserbase.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.browserbase.com/"
+  },
+  "https://github.com/Tencent-Hunyuan/HunyuanVideo": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/Tencent-Hunyuan/HunyuanVideo"
+  },
+  "https://github.com/heygen-com/hyperframes": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/heygen-com/hyperframes"
+  },
+  "https://openmoji.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://openmoji.org/"
+  },
+  "https://www.earthdata.nasa.gov/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.earthdata.nasa.gov/"
+  },
+  "https://elicit.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://elicit.com/"
+  },
+  "https://openverse.org/": {
+    "status": "unverified",
+    "http": 403,
+    "final": "https://openverse.org/"
+  },
+  "https://github.com/anthropics/claude-code-playground": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/anthropics/claude-code-playground"
+  },
+  "https://www.naturalearthdata.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.naturalearthdata.com/"
+  },
+  "https://europepmc.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://europepmc.org/"
+  },
+  "https://hailuoai.video/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://hailuoai.video/"
+  },
+  "https://github.com/anthropics/claude-plugins-official": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/anthropics/claude-plugins-official"
+  },
+  "https://handbrake.fr/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://handbrake.fr/"
+  },
+  "https://github.com/topics/awesome-list": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/topics/awesome-list"
+  },
+  "https://www.pexels.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.pexels.com/"
+  },
+  "https://www.deeplearning.ai/courses": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.deeplearning.ai/courses"
+  },
+  "https://github.com/public-apis/public-apis": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/public-apis/public-apis"
+  },
+  "https://latest-news32.blogspot.com/2026/11/free-ai-tools-for-students-to-write.html?m=1": {
+    "status": "working",
+    "http": 200,
+    "final": "https://latest-news32.blogspot.com/2026/11/free-ai-tools-for-students-to-write.html?m=1"
+  },
+  "https://github.com/anthropics/claude-quickstarts": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/anthropics/claude-quickstarts"
+  },
+  "https://caniuse.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://caniuse.com/"
+  },
+  "https://free-ai-video.vercel.app/tools/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://free-ai-video.vercel.app/tools/"
+  },
+  "https://github.com/radix-ui/primitives": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/radix-ui/primitives"
+  },
+  "https://github.com/ClickHouse/agent-skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/ClickHouse/agent-skills"
+  },
+  "https://www.heygen.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.heygen.com/"
+  },
+  "https://phosphoricons.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://phosphoricons.com/"
+  },
+  "https://aistudio.google.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://aistudio.google.com/welcome"
+  },
+  "https://www.photopea.com/": {
+    "status": "unverified",
+    "http": null,
+    "final": "https://www.photopea.com/"
+  },
+  "https://www.openstreetmap.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.openstreetmap.org/"
+  },
+  "https://www.genspark.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.genspark.ai/"
+  },
+  "https://gamma.app/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://gamma.app/"
+  },
+  "https://huggingface.co/datasets": {
+    "status": "working",
+    "http": 200,
+    "final": "https://huggingface.co/datasets"
+  },
+  "https://huggingface.co/learn": {
+    "status": "working",
+    "http": 200,
+    "final": "https://huggingface.co/learn"
+  },
+  "https://github.com/tabler/tabler-icons": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/tabler/tabler-icons"
+  },
+  "https://pages.cloudflare.com/": {
+    "status": "unverified",
+    "http": 503,
+    "final": "https://www.cloudflare.com/products/pages/"
+  },
+  "https://www.photoroom.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.photoroom.com/"
+  },
+  "https://spline.design/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://spline.design/"
+  },
+  "https://huggingface.co/spaces": {
+    "status": "working",
+    "http": 200,
+    "final": "https://huggingface.co/spaces"
+  },
+  "https://ourworldindata.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://ourworldindata.org/"
+  },
+  "https://github.com/Lightricks/LTX-Video": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/Lightricks/LTX-Video"
+  },
+  "https://invideo.io/ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://invideo.io/"
+  },
+  "https://www.un.org/development/desa/pd/content/international-migrant-stock": {
+    "status": "unverified",
+    "http": 403,
+    "final": "https://www.un.org/development/desa/pd/content/international-migrant-stock"
+  },
+  "https://github.com/lemomo-ai/lemo-opuscar": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/lemomo-ai/lemo-opuscar"
+  },
+  "https://huggingface.co/papers/trending": {
+    "status": "working",
+    "http": 200,
+    "final": "https://huggingface.co/papers/trending"
+  },
+  "https://archive.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://archive.org/"
+  },
+  "https://polyhaven.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://polyhaven.com/"
+  },
+  "https://workers.cloudflare.com/": {
+    "status": "unverified",
+    "http": 503,
+    "final": "https://www.cloudflare.com/products/workers/"
+  },
+  "https://www.unhcr.org/refugee-statistics/": {
+    "status": "unverified",
+    "http": 429,
+    "final": "https://www.unhcr.org/refugee-statistics/"
+  },
+  "https://overturemaps.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://overturemaps.org/"
+  },
+  "https://github.com/huggingface/skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/huggingface/skills"
+  },
+  "https://www.humata.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.humata.ai/"
+  },
+  "https://lumalabs.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://lumalabs.ai/"
+  },
+  "https://www.coderabbit.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.coderabbit.ai/"
+  },
+  "https://github.com/cloudflare/skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/cloudflare/skills"
+  },
+  "https://www.jasper.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.jasper.ai/"
+  },
+  "https://lmarena.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://arena.ai/"
+  },
+  "https://goodsnooze.gumroad.com/l/macwhisper": {
+    "status": "working",
+    "http": 200,
+    "final": "https://goodsnooze.gumroad.com/l/macwhisper"
+  },
+  "https://openai.com/codex/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://openai.com/codex/"
+  },
+  "https://earthexplorer.usgs.gov/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://earthexplorer.usgs.gov/"
+  },
+  "https://github.com/felt/tippecanoe": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/felt/tippecanoe"
+  },
+  "https://github.com/Stability-AI/stable-fast-3d": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/Stability-AI/stable-fast-3d"
+  },
+  "https://www.langchain.com/langsmith": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.langchain.com/langsmith/observability"
+  },
+  "https://observablehq.com/plot/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://observablehq.github.io/plot/"
+  },
+  "https://composio.dev/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://composio.dev/"
+  },
+  "https://flow.google.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://flow.google.com/"
+  },
+  "https://github.com/anthropics/knowledge-work-plugins": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/anthropics/knowledge-work-plugins"
+  },
+  "https://data.worldbank.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://data.worldbank.org/"
+  },
+  "https://www.metmuseum.org/art/collection": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.metmuseum.org/art/collection"
+  },
+  "https://obsproject.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://obsproject.com/"
+  },
+  "https://www.litmaps.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.litmaps.com/"
+  },
+  "https://www.continue.dev/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://continue.dev/"
+  },
+  "https://deck.gl/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://deck.gl/"
+  },
+  "https://www.tripo3d.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.tripo3d.ai/"
+  },
+  "https://mlflow.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://mlflow.org/"
+  },
+  "https://platform.openai.com/docs/guides/text-to-speech": {
+    "status": "working",
+    "http": 200,
+    "final": "https://developers.openai.com/api/docs/guides/text-to-speech"
+  },
+  "https://www.copy.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.copy.ai/"
+  },
+  "https://www.kapwing.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.kapwing.com/"
+  },
+  "https://github.com/microsoft/TRELLIS": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/microsoft/TRELLIS"
+  },
+  "https://manus.im/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://manus.im/"
+  },
+  "https://platform.openai.com/docs/guides/speech-to-text": {
+    "status": "working",
+    "http": 200,
+    "final": "https://developers.openai.com/api/docs/guides/speech-to-text"
+  },
+  "https://www.crewai.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://crewai.com/"
+  },
+  "https://unsplash.com/": {
+    "status": "unverified",
+    "http": null,
+    "final": "https://unsplash.com/"
+  },
+  "https://www.napkin.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.napkin.ai/"
+  },
+  "https://copilot.microsoft.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://copilot.com/"
+  },
+  "https://www.opus.pro/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.opus.pro/"
+  },
+  "https://cursor.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://cursor.com/"
+  },
+  "https://www.vectary.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.vectary.com/"
+  },
+  "https://github.com/KwaiVGI/LivePortrait": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/KlingAIResearch/LivePortrait"
+  },
+  "https://notebooklm.google.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://notebook.google.com/"
+  },
+  "https://pika.art/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://pika.art/"
+  },
+  "https://dspy.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://dspy.ai/current/"
+  },
+  "https://commons.wikimedia.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://commons.wikimedia.org/wiki/Main_Page"
+  },
+  "https://github.com/Leonxlnx/taste-skill": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/Leonxlnx/taste-skill"
+  },
+  "https://www.krea.ai/video": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.krea.ai/video"
+  },
+  "https://www.notion.so/product/ai": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.notion.com/product/ai"
+  },
+  "https://chat.deepseek.com/": {
+    "status": "unverified",
+    "http": 403,
+    "final": "https://chat.deepseek.com/"
+  },
+  "https://www.remove.bg/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.canva.com/features/background-remover/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting"
+  },
+  "https://openrouter.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://openrouter.ai/"
+  },
+  "https://obsidian.md/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://obsidian.md/"
+  },
+  "https://pixverse.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://pixverse.ai/en"
+  },
+  "https://devin.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://devin.ai/"
+  },
+  "https://github.com/tailwindlabs/tailwindcss": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/tailwindlabs/tailwindcss"
+  },
+  "https://openvibes.si/uncensored-ai": {
+    "status": "working",
+    "http": 200,
+    "final": "https://openvibes.si/uncensored-ai"
+  },
+  "https://cookbook.openai.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://developers.openai.com/cookbook"
+  },
+  "https://podcastle.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://async.com/"
+  },
+  "https://dify.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://dify.ai/"
+  },
+  "https://datasetsearch.research.google.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://datasetsearch.research.google.com/"
+  },
+  "https://github.com/facebookresearch/audiocraft": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/facebookresearch/audiocraft"
+  },
+  "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  "https://duckdb.org/": {
+    "status": "unverified",
+    "http": 503,
+    "final": "https://duckdb.org/"
+  },
+  "https://pocketweb.tools/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://pocketweb.tools/"
+  },
+  "https://openalex.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://openalex.org/"
+  },
+  "https://github.com/andriksantos/keebox": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/andriksantos/keebox"
+  },
+  "https://www.11ty.dev/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.11ty.dev/"
+  },
+  "https://www.producthunt.com/topics/artificial-intelligence": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.producthunt.com/topics/artificial-intelligence"
+  },
+  "https://otter.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://otter.ai/"
+  },
+  "https://riverside.fm/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://riverside.com/"
+  },
+  "https://www.figma.com/ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.figma.com/ai/"
+  },
+  "https://quillbot.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://quillbot.com/"
+  },
+  "https://www.perplexity.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.perplexity.ai/"
+  },
+  "https://runwayml.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://runway.com/"
+  },
+  "https://www.firecrawl.dev/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.firecrawl.dev/"
+  },
+  "https://replicate.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://replicate.com/"
+  },
+  "https://www.perseus.tufts.edu/hopper/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.perseus.tufts.edu/hopper/"
+  },
+  "https://seed.bytedance.com/en/seedance2_0": {
+    "status": "working",
+    "http": 200,
+    "final": "https://seed.bytedance.com/en/seedance2_0"
+  },
+  "https://flowiseai.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://flowiseai.com/"
+  },
+  "https://rytr.me/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://rytr.me/"
+  },
+  "https://poe.com/": {
+    "status": "unverified",
+    "http": 403,
+    "final": "https://poe.com/"
+  },
+  "https://shotcut.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://shotcut.org/"
+  },
+  "https://www.grammarly.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.grammarly.com/"
+  },
+  "https://github.com/jnv/lists": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/jnv/lists"
+  },
+  "https://www.gutenberg.org/": {
+    "status": "unverified",
+    "http": 503,
+    "final": "https://www.gutenberg.org/"
+  },
+  "https://openai.com/sora/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+  },
+  "https://kdenlive.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://kdenlive.org/"
+  },
+  "https://www.theailibrary.co/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.theailibrary.co/"
+  },
+  "https://github.com/nodegenie/awesome-agent-skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/nodegenie/awesome-agent-skills"
+  },
+  "https://suno.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://suno.com/"
+  },
+  "https://pages.github.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://pages.github.com/"
+  },
+  "https://theresanaiforthat.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://theresanaiforthat.com/"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://pubmed.ncbi.nlm.nih.gov/"
+  },
+  "https://www.synthesia.io/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.synthesia.io/"
+  },
+  "https://google.github.io/adk-docs/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://adk.dev/"
+  },
+  "https://todaytechblog.com/best-free-ai-tools-in-2026/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://todaytechblog.com/best-free-ai-tools-in-2026/"
+  },
+  "https://docs.ragas.io/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://docs.ragas.io/en/stable/"
+  },
+  "https://turboscribe.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://turboscribe.ai/"
+  },
+  "https://www.gumloop.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.gumloop.com/"
+  },
+  "https://www.together.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.together.ai/"
+  },
+  "https://readwise.io/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://readwise.io/"
+  },
+  "https://www.udio.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.udio.com/"
+  },
+  "https://www.granola.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.granola.ai/"
+  },
+  "https://qgis.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://qgis.org/"
+  },
+  "https://replit.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://replit.com/"
+  },
+  "https://inkscape.org/": {
+    "status": "unverified",
+    "http": null,
+    "final": "https://inkscape.org/"
+  },
+  "https://github.com/open-agent-craft/awesome-agent-skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/open-agent-craft/awesome-agent-skills"
+  },
+  "https://uncensored-ai-pc.pages.dev/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://uncensored-ai-pc.pages.dev/"
+  },
+  "https://www.researchrabbit.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.researchrabbit.ai/"
+  },
+  "https://www.veed.io/tools/ai-avatar": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.veed.io/tools/ai-avatar"
+  },
+  "https://haystack.deepset.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://haystack.deepset.ai/"
+  },
+  "https://sketchfab.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://sketchfab.com/"
+  },
+  "https://www.stepbible.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.stepbible.org/"
+  },
+  "https://deepmind.google/models/veo/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://deepmind.google/models/veo/"
+  },
+  "https://huggingface.co/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://huggingface.co/"
+  },
+  "https://github.com/m-fyi/awesome-claude-skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/m-fyi/awesome-claude-skills"
+  },
+  "https://www.scholarcy.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.scholarcy.com/"
+  },
+  "https://www.vidu.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.vidu.com/"
+  },
+  "https://github.com/rhasspy/piper": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/rhasspy/piper"
+  },
+  "https://github.com/shadcn-ui/ui": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/shadcn-ui/ui"
+  },
+  "https://typeset.io/": {
+    "status": "working",
+    "http": 202,
+    "final": "https://scispace.com/"
+  },
+  "https://github.com/pbans-agent/awesome-agent-skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/pbans-agent/awesome-agent-skills"
+  },
+  "https://kilocode.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://kilo.ai/"
+  },
+  "https://writesonic.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://writesonic.com/"
+  },
+  "https://scite.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://scite.ai/"
+  },
+  "https://gemini.google.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://gemini.google.com/"
+  },
+  "https://github.com/openai/evals": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/openai/evals"
+  },
+  "https://github.com/JuneYaooo/rea-video": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/JuneYaooo/rea-video"
+  },
+  "https://www.sefaria.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.sefaria.org/texts"
+  },
+  "https://wisprflow.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://wisprflow.ai/"
+  },
+  "https://www.langchain.com/langgraph": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.langchain.com/langgraph"
+  },
+  "https://fal.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://fal.ai/"
+  },
+  "https://www.semanticscholar.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.semanticscholar.org/"
+  },
+  "https://cline.bot/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://cline.bot/"
+  },
+  "https://www.langflow.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.langflow.org/"
+  },
+  "https://crfm.stanford.edu/helm/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://crfm.stanford.edu/helm/"
+  },
+  "https://youart.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://youart.ai/"
+  },
+  "https://www.anthropic.com/claude-code": {
+    "status": "working",
+    "http": 200,
+    "final": "https://claude.com/product/claude-code"
+  },
+  "https://unpaywall.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://unpaywall.org/"
+  },
+  "https://www.youlearn.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.youlearn.ai/"
+  },
+  "https://www.letta.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.letta.com/"
+  },
+  "https://wandb.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://forge.coreweave.com/wandb"
+  },
+  "https://books.google.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://books.google.com/"
+  },
+  "https://query.wikidata.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://query.wikidata.org/"
+  },
+  "https://www.lindy.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.lindy.ai/"
+  },
+  "https://www.zotero.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.zotero.org/"
+  },
+  "https://www.llamaindex.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.llamaindex.ai/"
+  },
+  "https://www.fast.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.fast.ai/"
+  },
+  "https://lovable.dev/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://lovable.dev/"
+  },
+  "https://n8n.io/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://n8n.io/"
+  },
+  "https://github.com/remotion-dev/remotion": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/remotion-dev/remotion"
+  },
+  "https://www.promptfoo.dev/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.promptfoo.dev/"
+  },
+  "https://modelcontextprotocol.io/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro"
+  },
+  "https://github.com/features/actions": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/features/actions"
+  },
+  "https://developer.mozilla.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://developer.mozilla.org/en-US/"
+  },
+  "https://www.make.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.make.com/"
+  },
+  "https://mastra.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://mastra.ai/"
+  },
+  "https://github.com/features/copilot": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/features/copilot"
+  },
+  "https://github.com/anthropics/prompt-eng-interactive-tutorial": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/anthropics/prompt-eng-interactive-tutorial"
+  },
+  "https://www.netlify.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.netlify.com/"
+  },
+  "https://github.com/httptoolkit/httptoolkit": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/httptoolkit/httptoolkit"
+  },
+  "https://openai.github.io/openai-agents-python/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://openai.github.io/openai-agents-python/"
+  },
+  "https://klingai.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://kling.ai/"
+  },
+  "https://opencode.ai/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://opencode.ai/"
+  },
+  "https://observablehq.com/framework/": {
+    "status": "unverified",
+    "http": null,
+    "final": "https://observablehq.com/framework/"
+  },
+  "https://github.com/hashicorp/agent-skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/hashicorp/agent-skills"
+  },
+  "https://github.com/andrew/ultimate-awesome": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/andrew/ultimate-awesome"
+  },
+  "https://github.com/upscayl/upscayl": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/upscayl/upscayl"
+  },
+  "https://github.com/huggingface/smolagents": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/huggingface/smolagents"
+  },
+  "https://github.com/VoltAgent/awesome-agent-skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/VoltAgent/awesome-agent-skills"
+  },
+  "https://github.com/openai/whisper": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/openai/whisper"
+  },
+  "https://github.com/Integuru-AI/Integuru": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/Integuru-AI/Integuru"
+  },
+  "https://github.com/ggml-org/whisper.cpp": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/ggml-org/whisper.cpp"
+  },
+  "https://github.com/yeasy/awesome-agent-skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/yeasy/awesome-agent-skills"
+  },
+  "https://www.si.edu/openaccess": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.si.edu/openaccess"
+  },
+  "https://github.com/coqui-ai/TTS": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/coqui-ai/TTS"
+  },
+  "https://github.com/Wan-Video/Wan2.2": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/Wan-Video/Wan2.2"
+  },
+  "https://github.com/anthropics/launch-your-agent": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/anthropics/launch-your-agent"
+  },
+  "https://github.com/lycheeverse/lychee": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/lycheeverse/lychee"
+  },
+  "https://github.com/mattpocock/skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/mattpocock/skills"
+  },
+  "https://github.com/modelcontextprotocol/servers": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/modelcontextprotocol/servers"
+  },
+  "https://github.com/GoogleChrome/lighthouse": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/GoogleChrome/lighthouse"
+  },
+  "https://www.veed.io/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.veed.io/"
+  },
+  "https://github.com/All-Hands-AI/OpenHands": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/OpenHands/OpenHands"
+  },
+  "https://github.com/microsoft/autogen": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/microsoft/autogen"
+  },
+  "https://tally.so/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://tally.so/"
+  },
+  "https://github.com/OpenAPITools/openapi-generator": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/OpenAPITools/openapi-generator"
+  },
+  "https://www.langchain.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.langchain.com/"
+  },
+  "https://posthog.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://posthog.com/"
+  },
+  "https://www.sqlite.org/": {
+    "status": "unverified",
+    "http": 503,
+    "final": "https://www.sqlite.org/"
+  },
+  "https://github.com/microsoft/playwright": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/microsoft/playwright"
+  },
+  "https://wave.webaim.org/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://wave.webaim.org/"
+  },
+  "https://www.qodo.ai/products/qodo-merge/": {
+    "status": "unverified",
+    "http": null,
+    "final": "https://www.qodo.ai/products/qodo-merge/"
+  },
+  "https://github.com/ai-openshell/openshell": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/ai-openshell/openshell"
+  },
+  "https://relevanceai.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://relevanceai.com/"
+  },
+  "https://huggingface.co/docs/transformers.js/": {
+    "status": "unverified",
+    "http": null,
+    "final": "https://huggingface.co/docs/transformers.js/"
+  },
+  "https://www.webpagetest.org/": {
+    "status": "unverified",
+    "http": 403,
+    "final": "https://www.webpagetest.org/"
+  },
+  "https://pyodide.org/": {
+    "status": "unverified",
+    "http": 503,
+    "final": "https://pyodide.org/"
+  },
+  "https://zapier.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://zapier.com/"
+  },
+  "https://v0.app/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://v0.app/"
+  },
+  "https://zapier.com/ai": {
+    "status": "working",
+    "http": 200,
+    "final": "https://zapier.com/ai"
+  },
+  "https://sentry.io/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://sentry.io/welcome/"
+  },
+  "https://sourcegraph.com/docs/cody": {
+    "status": "working",
+    "http": 200,
+    "final": "https://sourcegraph.com/docs/cody"
+  },
+  "https://github.com/lovell/sharp": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/lovell/sharp"
+  },
+  "https://github.com/GoogleChrome/web-vitals": {
+    "status": "unverified",
+    "http": null,
+    "final": "https://github.com/GoogleChrome/web-vitals"
+  },
+  "https://github.com/vitejs/vite": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/vitejs/vite"
+  },
+  "https://pagespeed.web.dev/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://pagespeed.web.dev/"
+  },
+  "https://github.com/dequelabs/axe-core": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/dequelabs/axe-core"
+  },
+  "https://supabase.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://supabase.com/"
+  },
+  "https://github.com/supabase/agent-skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/supabase/agent-skills"
+  },
+  "https://github.com/trailofbits/skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/trailofbits/skills"
+  },
+  "https://github.com/RooCodeInc/Roo-Code": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/RooCodeInc/Roo-Code"
+  },
+  "https://github.com/SWE-agent/SWE-agent": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/SWE-agent/SWE-agent"
+  },
+  "https://github.com/browserbase/stagehand": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/browserbase/stagehand"
+  },
+  "https://github.com/remotion-dev/skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/remotion-dev/skills"
+  },
+  "https://github.com/ScrapeGraphAI/Scrapegraph-ai": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/ScrapeGraphAI/Scrapegraph-ai"
+  },
+  "https://github.com/mitmproxy/mitmproxy": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/mitmproxy/mitmproxy"
+  },
+  "https://github.com/obra/superpowers": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/obra/superpowers"
+  },
+  "https://github.com/alufers/mitmproxy2swagger": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/alufers/mitmproxy2swagger"
+  },
+  "https://ai.pydantic.dev/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://pydantic.dev/docs/ai/overview/"
+  },
+  "https://windsurf.com/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://devin.ai/desktop"
+  },
+  "https://pocketpal.dev/": {
+    "status": "working",
+    "http": 200,
+    "final": "https://pocketpal.dev/"
+  },
+  "https://github.com/vercel-labs/agent-skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/vercel-labs/agent-skills"
+  },
+  "https://github.com/langflow-ai/langflow": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/langflow-ai/langflow"
+  },
+  "https://github.com/infiniflow/ragflow": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/infiniflow/ragflow"
+  },
+  "https://github.com/bytedance/deer-flow": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/bytedance/deer-flow"
+  },
+  "https://github.com/headroomlabs-ai/headroom": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/headroomlabs-ai/headroom"
+  },
+  "https://github.com/topoteretes/cognee": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/topoteretes/cognee"
+  },
+  "https://github.com/anthropics/claude-code": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/anthropics/claude-code"
+  },
+  "https://github.com/invoke-ai/InvokeAI": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/invoke-ai/InvokeAI"
+  },
+  "https://github.com/Mintplex-Labs/anything-llm": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/Mintplex-Labs/anything-llm"
+  },
+  "https://github.com/Helicone/helicone": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/Helicone/helicone"
+  },
+  "https://github.com/janhq/jan": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/janhq/jan"
+  },
+  "https://github.com/google/mantis": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/google/mantis"
+  },
+  "https://github.com/Shubhamsaboo/awesome-llm-apps": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+  },
+  "https://github.com/firecrawl/skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/firecrawl/skills"
+  },
+  "https://github.com/microsoft/agent-framework": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/microsoft/agent-framework"
+  },
+  "https://github.com/NVIDIA/garak": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/NVIDIA/garak"
+  },
+  "https://github.com/OpenMontageInc/OpenMontage": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/OpenMontageInc/OpenMontage"
+  },
+  "https://github.com/coreyhaines31/marketingskills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/coreyhaines31/marketingskills"
+  },
+  "https://github.com/alirezarezvani/claude-skills": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/alirezarezvani/claude-skills"
+  },
+  "https://github.com/slowmist/MCP-Security-Checklist": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/slowmist/MCP-Security-Checklist"
+  },
+  "https://github.com/guardrails-ai/guardrails": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/guardrails-ai/guardrails"
+  },
+  "https://github.com/Anil-matcha/Open-Generative-AI": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/Anil-matcha/Open-Generative-AI"
+  },
+  "https://github.com/jasonppy/VoiceCraft": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/jasonppy/VoiceCraft"
+  },
+  "https://github.com/NirDiamant/Prompt_Engineering": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/NirDiamant/Prompt_Engineering"
+  },
+  "https://github.com/idiap/coqui-ai-TTS": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/idiap/coqui-ai-TTS"
+  },
+  "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering": {
+    "status": "working",
+    "http": 200,
+    "final": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"
+  },
+  "https://www.npmjs.com/package/@mendable/n8n-nodes-firecrawl": {
+    "status": "unverified",
+    "http": 403,
+    "final": "https://www.npmjs.com/package/@mendable/n8n-nodes-firecrawl"
+  },
+  "https://www.npmjs.com/package/@openrouter/sdk": {
+    "status": "unverified",
+    "http": 403,
+    "final": "https://www.npmjs.com/package/@openrouter/sdk"
+  },
+  "https://www.npmjs.com/package/@vercel/agent-eval": {
+    "status": "unverified",
+    "http": 403,
+    "final": "https://www.npmjs.com/package/@vercel/agent-eval"
+  },
+  "https://www.census.gov/topics/population/migration.html": {
+    "status": "working",
+    "http": 200,
+    "final": "https://www.census.gov/topics/population/migration.html"
+  }
+}

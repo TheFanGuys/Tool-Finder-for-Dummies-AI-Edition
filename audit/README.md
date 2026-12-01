@@ -1,0 +1,36 @@
+# Tool Finder catalog audit
+
+The downloadable [row-by-row audit](catalog-audit.csv.gz) covers **all 121,407 catalog records**: 444 home catalog entries, 21,302 imported links, and 99,661 expanded-library links. Each row includes its URL, origin, main category, subcategory, description, first-step status, image status, historical link check, current HTTP result when available, and whether a real-world example site was verified. Regenerate it with `python scripts/audit_catalog.py`.
+
+## Findings
+
+| Check | Result |
+| --- | ---: |
+| Stored URLs with valid HTTP(S) syntax | 121,407 / 121,407 |
+| Exact normalized URL duplicates | 0 |
+| Entries with a short or missing description | 19,897 |
+| Entries with reused or generic first steps | 121,372 |
+| Main entries with uniquely worded first steps (accuracy still unverified) | 35 |
+| Home entries with distinct, present local images | 444 / 444 |
+| Imported and expanded entries with generated illustrations instead of independently verified tool examples | 120,963 |
+| Latest recorded response status across catalogs | 3,374 |
+| Earlier checks recorded as broken | 33 |
+| No definitive response status recorded | 118,000 |
+| Main entries checked in this audit with a responding destination | 412 / 444 |
+| Main entries whose current HTTP checks were inconclusive | 32 / 444 |
+| Main entries still pointing to a confirmed 404 after correction | 0 |
+| Independently verified real-world sites using each tool | Not collected |
+
+An HTTP response shows that a destination responded at a point in time. It does not prove the resource is the intended one, is safe, has current features, or has an example site using it. HTTP 403, 429, bot challenges, timeouts, and unavailable networks are **unverified**, not broken. Historical checks are not current checks.
+
+The broken Census migration link found among the 444 main entries was replaced with the Census Bureau's working [Migration/Geographic Mobility page](https://www.census.gov/topics/population/migration.html). The 33 historically broken imported URLs remain recorded in the catalog data; the home finder already excludes those from its imported results. They have not all been replaced with confirmed equivalents.
+
+## Changes made during this audit
+
+- The expanded library now opens with **main categories**, followed by its original topic **subcategories**. Every expanded entry shows both category levels.
+- Imported and expanded resource cards now have a distinct local-generated illustration based on their name, purpose, and URL. These are explicitly labeled as illustrations; they are not screenshots or verified examples of the product.
+- A reproducible inventory lists what still needs description, instruction, destination, visual, category, and real-world-example review for each link.
+
+## Remaining review
+
+The directory is too large to claim that every external destination and use case has been manually verified. The row-by-row report makes the outstanding work explicit. Start with `description_review=needs review`, `instruction_review=generic`, `current_http_check=not checked` or `unverified`, and `real_world_example=not supplied or verified`. For a tool used by another website, add that example only after confirming it actually uses the tool; a tool's own homepage is not such evidence.
