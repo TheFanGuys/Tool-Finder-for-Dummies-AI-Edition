@@ -1,1 +1,42 @@
-{}
+{
+  "https://semgrep.dev/blog/2026/semgrep-mcp-server/": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official documentation or provider repository reviewed"
+  },
+  "https://github.com/stripe/ai/blob/main/tools/modelcontextprotocol/README.md": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official documentation or provider repository reviewed"
+  },
+  "https://www.tinybird.co/docs/forward/query-data/mcp": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official documentation or provider repository reviewed"
+  },
+  "https://docs.zapier.com/mcp/quickstart": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official documentation or provider repository reviewed"
+  },
+  "https://learn.microsoft.com/en-us/azure/devops/mcp-server/remote-mcp-server?view=azure-devops": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official documentation or provider repository reviewed"
+  },
+  "https://baserow.io/user-docs/mcp-server": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official documentation or provider repository reviewed"
+  },
+  "https://www.browserbase.com/mcp": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official documentation or provider repository reviewed"
+  },
+  "https://github.com/browserstack/mcp-server": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official documentation or provider repository reviewed"
+  }
+}
