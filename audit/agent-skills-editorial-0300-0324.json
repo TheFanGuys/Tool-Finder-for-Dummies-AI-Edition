@@ -1,0 +1,152 @@
+[
+  {
+    "name": "deanpeters/pol-probe",
+    "description": "Define lightweight validation experiments to test hypotheses",
+    "example": "Test whether users understand a prototype before building the full feature.",
+    "steps": "Read its proof-of-learning experiment format. State one risky assumption, create a low-cost probe, define what evidence would change your mind, and record the outcome."
+  },
+  {
+    "name": "deanpeters/pol-probe-advisor",
+    "description": "Recommend prototype type: Feasibility, Task-Focused, Narrative, Synthetic, or Vibe",
+    "example": "Choose a prototype style for an uncertain product idea.",
+    "steps": "Read the feasibility, task-focused, narrative, synthetic and visual options. Describe the risk, choose the lightest test that addresses it, and review what that test cannot prove."
+  },
+  {
+    "name": "deanpeters/positioning-statement",
+    "description": "Define target audience, problem solved, and differentiation using Geoffrey Moore's framework",
+    "example": "Draft a clear positioning statement for a sample service.",
+    "steps": "Read the target, problem, category and differentiation fields. Fill them with evidence, compare the statement with competitor claims, and test it with a potential customer."
+  },
+  {
+    "name": "deanpeters/positioning-workshop",
+    "description": "Guide positioning definition with adaptive discovery questions",
+    "example": "Facilitate a short positioning discussion with a small team.",
+    "steps": "Read its adaptive question sequence. Gather customer evidence and alternatives, answer one question at a time, and document unresolved disagreements before final wording."
+  },
+  {
+    "name": "deanpeters/prd-development",
+    "description": "Structured PRD process: problem → personas → solution → metrics → stories (2-4 days)",
+    "example": "Create a product requirements draft for a small app feature.",
+    "steps": "Read the problem-to-metrics sequence. Supply research, users and constraints, draft a narrow PRD with acceptance criteria, and mark assumptions that still need validation."
+  },
+  {
+    "name": "deanpeters/press-release",
+    "description": "Clarify product vision with a future press release using Amazon's Working Backwards method",
+    "example": "Write a future announcement to clarify what a proposed product must deliver.",
+    "steps": "Read the Working Backwards structure. Draft a fictional release with customer benefit and proof, then identify promises the team cannot yet substantiate."
+  },
+  {
+    "name": "deanpeters/prioritization-advisor",
+    "description": "Recommend the right prioritization framework (RICE, ICE, Kano, etc.) for your situation",
+    "example": "Choose a sensible way to compare three competing feature ideas.",
+    "steps": "Read when to use RICE, ICE, Kano and other frameworks. Supply decision context and evidence quality, apply the chosen method, and test how uncertain inputs affect the ranking."
+  },
+  {
+    "name": "deanpeters/problem-framing-canvas",
+    "description": "Lead through MITRE Problem Framing: Look Inward, Outward, and Reframe",
+    "example": "Reframe a vague problem before choosing a solution.",
+    "steps": "Read the inward, outward and reframe stages. List current assumptions and external evidence, write a revised problem statement, and check it with affected users."
+  },
+  {
+    "name": "deanpeters/problem-statement",
+    "description": "Frame customer problems with evidence before jumping to solutions",
+    "example": "State a customer problem in observable terms.",
+    "steps": "Read its evidence requirements. Describe who experiences the problem, when and how often, add supporting observations, and remove a proposed solution from the statement."
+  },
+  {
+    "name": "deanpeters/product-strategy-session",
+    "description": "Full strategy session: positioning → framing → exploration → roadmap (2-4 weeks)",
+    "example": "Plan a multi-week product strategy workshop.",
+    "steps": "Read its positioning, problem, exploration and roadmap phases. Set participants and evidence, schedule decisions across sessions, and record open assumptions and owners."
+  },
+  {
+    "name": "deanpeters/proto-persona",
+    "description": "Create hypothesis-driven personas before conducting full research",
+    "example": "Draft a provisional user persona before interviews.",
+    "steps": "Read the hypothesis fields. Describe one likely user and their task, label every assumption, then revise the persona after real interviews."
+  },
+  {
+    "name": "deanpeters/recommendation-canvas",
+    "description": "Document AI-powered product recommendations",
+    "example": "Plan an AI recommendation feature with clear data inputs and user control.",
+    "steps": "Read the canvas questions. Define what is recommended, available signals, feedback and success measure, then test a small example for errors and unwanted bias."
+  },
+  {
+    "name": "deanpeters/roadmap-planning",
+    "description": "Strategic roadmap process: inputs → epics → prioritize → sequence → communicate (1-2 weeks)",
+    "example": "Turn a few product goals into a sequenced roadmap.",
+    "steps": "Read the input, epic and communication stages. Gather evidence and dependencies, draft near-term outcomes rather than promises, and review capacity with the team."
+  },
+  {
+    "name": "deanpeters/saas-economics-efficiency-metrics",
+    "description": "Calculate unit economics and capital efficiency including CAC, LTV, payback, and Rule of 40",
+    "example": "Calculate customer acquisition cost and payback for sample SaaS data.",
+    "steps": "Read metric formulas and period definitions. Compute CAC, LTV and payback from a small table, verify inputs and cohort boundaries, and label assumptions."
+  },
+  {
+    "name": "deanpeters/saas-revenue-growth-metrics",
+    "description": "Track revenue, retention, and growth metrics including MRR/ARR, churn, NRR, and expansion",
+    "example": "Chart monthly recurring revenue and retention from a sample cohort.",
+    "steps": "Read MRR, ARR, churn and NRR definitions. Recalculate each from raw accounts and dates, avoid mixing periods, and check expansion and contraction separately."
+  },
+  {
+    "name": "deanpeters/skill-authoring-workflow",
+    "description": "Meta workflow for authoring skills: choose path → validate → update docs → package",
+    "example": "Write one narrow product-management skill for an AI assistant.",
+    "steps": "Read its choose, validate, documentation and package stages. Draft SKILL.md for a small repeatable task, test several triggers, and revise ambiguous instructions."
+  },
+  {
+    "name": "deanpeters/storyboard",
+    "description": "Visualize user journeys with 6-frame narrative storyboards",
+    "example": "Show a user’s feature journey in six simple frames.",
+    "steps": "Read the narrative storyboard format. Choose one user goal, sketch actions and outcomes in order, and check the sequence with someone unfamiliar with the feature."
+  },
+  {
+    "name": "deanpeters/tam-sam-som-calculator",
+    "description": "Project market size with real-world data and citations",
+    "example": "Estimate the reachable market for a sample product.",
+    "steps": "Read the market-size formulas and citation rules. Use dated primary data, show each narrowing assumption from TAM to SAM to SOM, and test a range instead of one precise-looking guess."
+  },
+  {
+    "name": "deanpeters/user-story",
+    "description": "Write user stories with acceptance criteria using Mike Cohn and Gherkin formats",
+    "example": "Write a user story with a concrete acceptance test.",
+    "steps": "Read the Mike Cohn and Gherkin formats. Describe one user goal, add Given/When/Then cases for success and failure, and confirm each is testable."
+  },
+  {
+    "name": "deanpeters/user-story-mapping",
+    "description": "Organize stories by user workflow using Jeff Patton's story mapping approach",
+    "example": "Arrange feature stories along the user’s actual workflow.",
+    "steps": "Read the story mapping approach. Lay out activities and tasks, choose a thin first release, and check that it completes an end-to-end user job."
+  },
+  {
+    "name": "deanpeters/user-story-splitting",
+    "description": "Break down large stories using 8 proven splitting patterns",
+    "example": "Break a large account-management story into smaller releasable pieces.",
+    "steps": "Read the eight splitting patterns. Pick one boundary, write a smaller story with its acceptance criteria, and verify it still delivers a useful outcome."
+  },
+  {
+    "name": "deanpeters/vp-cpo-readiness-advisor",
+    "description": "Coach the Director→VP/CPO transition including a CEO interview framework",
+    "example": "Assess readiness for broader product leadership responsibilities.",
+    "steps": "Read its transition and CEO-interview framework. Use concrete examples of strategy and organizational decisions, identify evidence gaps, and set a practice goal."
+  },
+  {
+    "name": "deanpeters/workshop-facilitation",
+    "description": "Add step-by-step facilitation with numbered recommendations to any workshop",
+    "example": "Create a timed agenda for a product decision workshop.",
+    "steps": "Read the numbered facilitation recommendations. Set an explicit outcome, timebox individual reflection and discussion, and end with decisions, owners and open questions."
+  },
+  {
+    "name": "dembrandt/dembrandt-skills",
+    "description": "UX and design system skills: hierarchy, typography, accessibility, interactions",
+    "example": "Review the typography and hierarchy of a sample website screen.",
+    "steps": "Read the design-system skill list and choose one focused review. Provide a test screenshot, inspect contrast and spacing suggestions, and verify them at phone size."
+  },
+  {
+    "name": "deusyu/translate-book",
+    "description": "Translate books (PDF/DOCX/EPUB) via parallel sub-agents with resume",
+    "example": "Translate a short public-domain document while preserving structure.",
+    "steps": "Read PDF, DOCX and EPUB support and resume workflow. Use a small rights-cleared sample, compare translated passages with the original, and inspect formatting before scaling."
+  }
+]
