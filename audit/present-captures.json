@@ -1,0 +1,120 @@
+[
+  {
+    "name": "PortfolioTab",
+    "url": "https://www.portfoliotab.io/",
+    "status": "captured",
+    "captureUrl": "https://www.portfoliotab.io/",
+    "title": "Portfolio Tab",
+    "image": "assets/present-sources/portfoliotab.webp"
+  },
+  {
+    "name": "Gamma",
+    "url": "https://gamma.app/",
+    "status": "unavailable",
+    "reason": "HTTP 403; title Just a moment..."
+  },
+  {
+    "name": "Beautiful.ai",
+    "url": "https://www.beautiful.ai/",
+    "status": "unavailable",
+    "reason": "Mostly blank screenshot"
+  },
+  {
+    "name": "Anthropic PPTX skill",
+    "url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+    "status": "captured",
+    "captureUrl": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+    "title": "skills/skills/pptx at main \u00b7 anthropics/skills \u00b7 GitHub",
+    "image": "assets/present-sources/anthropic-pptx-skill.webp"
+  },
+  {
+    "name": "PptxGenJS",
+    "url": "https://github.com/gitbrent/PptxGenJS",
+    "status": "captured",
+    "captureUrl": "https://github.com/gitbrent/PptxGenJS",
+    "title": "GitHub - gitbrent/PptxGenJS: Build PowerPoint presentations with JavaScript. Works with Node, React, web browsers, and more. \u00b7 GitHub",
+    "image": "assets/present-sources/pptxgenjs.webp"
+  },
+  {
+    "name": "python-pptx",
+    "url": "https://github.com/scanny/python-pptx",
+    "status": "captured",
+    "captureUrl": "https://github.com/scanny/python-pptx",
+    "title": "GitHub - scanny/python-pptx: Create Open XML PowerPoint documents in Python \u00b7 GitHub",
+    "image": "assets/present-sources/python-pptx.webp"
+  },
+  {
+    "name": "Slidev",
+    "url": "https://github.com/slidevjs/slidev",
+    "status": "captured",
+    "captureUrl": "https://github.com/slidevjs/slidev",
+    "title": "GitHub - slidevjs/slidev: Presentation Slides for Developers \u00b7 GitHub",
+    "image": "assets/present-sources/slidev.webp"
+  },
+  {
+    "name": "Marp",
+    "url": "https://github.com/marp-team/marp",
+    "status": "captured",
+    "captureUrl": "https://github.com/marp-team/marp",
+    "title": "GitHub - marp-team/marp: The entrance repository of Markdown presentation ecosystem \u00b7 GitHub",
+    "image": "assets/present-sources/marp.webp"
+  },
+  {
+    "name": "Reveal.js",
+    "url": "https://github.com/hakimel/reveal.js",
+    "status": "captured",
+    "captureUrl": "https://github.com/hakimel/reveal.js",
+    "title": "GitHub - hakimel/reveal.js: The HTML Presentation Framework \u00b7 GitHub",
+    "image": "assets/present-sources/reveal-js.webp"
+  },
+  {
+    "name": "Excalidraw",
+    "url": "https://excalidraw.com/",
+    "status": "captured",
+    "captureUrl": "https://excalidraw.com/",
+    "title": "Excalidraw Whiteboard",
+    "image": "assets/present-sources/excalidraw.webp"
+  },
+  {
+    "name": "tldraw",
+    "url": "https://www.tldraw.com/",
+    "status": "captured",
+    "captureUrl": "https://www.tldraw.com/",
+    "title": "tldraw \u2022 very good free whiteboard",
+    "image": "assets/present-sources/tldraw.webp"
+  },
+  {
+    "name": "Pitch",
+    "url": "https://pitch.com/",
+    "status": "captured",
+    "captureUrl": "https://pitch.com/",
+    "title": "The AI presentation workspace",
+    "image": "assets/present-sources/pitch.webp"
+  },
+  {
+    "name": "Google Slides",
+    "url": "https://slides.google.com/",
+    "status": "unavailable",
+    "reason": "Mostly blank screenshot"
+  },
+  {
+    "name": "LibreOffice Impress",
+    "url": "https://www.libreoffice.org/download/",
+    "status": "captured",
+    "captureUrl": "https://www.libreoffice.org/download/",
+    "title": "Download \u2014 LibreOffice",
+    "image": "assets/present-sources/libreoffice-impress.webp"
+  },
+  {
+    "name": "diagrams.net",
+    "url": "https://app.diagrams.net/",
+    "status": "unavailable",
+    "reason": "HTTP 200; title Flowchart Maker & Online Diagram Software"
+  },
+  {
+    "name": "Canva Whiteboards",
+    "url": "https://www.canva.com/online-whiteboard/",
+    "status": "unavailable",
+    "reason": "HTTP 403; title Just a moment..."
+  }
+]
