@@ -1,0 +1,152 @@
+[
+  {
+    "name": "DeadInternetStudios/100x-engineer-skill",
+    "description": "Agentic engineering with formal verification and independent model review.",
+    "example": "Check a small code change with independent model review and a formal assertion.",
+    "steps": "Read its review and verification gates. Use a disposable repository, define one invariant, run checks, and compare claims with tests and source before merging."
+  },
+  {
+    "name": "datadog-labs/dd-monitors",
+    "description": "Manage Datadog monitors through the pup CLI",
+    "example": "Review a test alert threshold for a Datadog service.",
+    "steps": "Read pup CLI monitor commands and current configuration. Query an existing test monitor, draft a threshold change, and inspect its notification target before applying it."
+  },
+  {
+    "name": "datadog-labs/dd-pup",
+    "description": "Rust-based CLI (pup) for talking to the Datadog API",
+    "example": "Query one Datadog resource through the pup command-line client.",
+    "steps": "Read CLI installation and auth scope. Configure a read-only test token, request a small list such as services, and inspect JSON output without writing changes."
+  },
+  {
+    "name": "deanpeters/acquisition-channel-advisor",
+    "description": "Evaluate channels using unit economics and recommend scale/test/kill decisions",
+    "example": "Compare two customer acquisition channels for a sample SaaS product.",
+    "steps": "Read the unit-economics intake. Supply plausible cost and conversion data, calculate payback for each channel, and flag assumptions requiring real measurement."
+  },
+  {
+    "name": "deanpeters/ai-shaped-readiness-advisor",
+    "description": "Assess automation vs. redesign opportunities across five competencies",
+    "example": "Assess whether one business process is ready for AI-assisted automation.",
+    "steps": "Read its five competency areas. Describe a real workflow and data constraints, score each area with evidence, and identify a small reversible pilot."
+  },
+  {
+    "name": "deanpeters/altitude-horizon-framework",
+    "description": "Navigate the PM→Director mindset shift covering scope, time horizons, and failure modes",
+    "example": "Plan how a product manager’s decisions change at director scope.",
+    "steps": "Read the scope and time-horizon framework. Apply it to a fictional portfolio decision, separate near-term team tasks from longer-term organizational choices, and review tradeoffs."
+  },
+  {
+    "name": "deanpeters/business-health-diagnostic",
+    "description": "Diagnose SaaS health, identify red flags, and prioritize recovery actions",
+    "example": "Find warning signs in a sample SaaS business dashboard.",
+    "steps": "Read the diagnostic inputs. Supply a small fictional set of retention, growth and margin metrics, recompute ratios, and prioritize only issues supported by the figures."
+  },
+  {
+    "name": "deanpeters/company-research",
+    "description": "Deep-dive competitor or company analysis",
+    "example": "Prepare a source-backed profile of a competing company.",
+    "steps": "Read the research checklist. Gather primary pages and dated filings for one company, separate facts from inference, and verify citations before using the profile."
+  },
+  {
+    "name": "deanpeters/context-engineering-advisor",
+    "description": "Diagnose context stuffing vs. engineering and guide memory and retrieval design",
+    "example": "Reduce irrelevant material sent to a coding agent.",
+    "steps": "Read its context diagnosis. Try a small repository task, identify which files were truly needed, set a focused retrieval rule, and compare answer quality and token use."
+  },
+  {
+    "name": "deanpeters/customer-journey-map",
+    "description": "Map customer experience across touchpoints using the NNGroup framework",
+    "example": "Map a sample buyer’s path from first visit to support request.",
+    "steps": "Read the journey-map stages and evidence fields. Use a fictional scenario, add touchpoints and pain points, then test the map against real customer interviews."
+  },
+  {
+    "name": "deanpeters/customer-journey-mapping-workshop",
+    "description": "Guide journey mapping sessions with pain point identification",
+    "example": "Run a short workshop to identify friction across a service experience.",
+    "steps": "Read its workshop agenda. Define one customer scenario, collect participant observations by stage, and record evidence and owners for proposed fixes."
+  },
+  {
+    "name": "deanpeters/director-readiness-advisor",
+    "description": "Coach the PM→Director transition across four key situations",
+    "example": "Identify skills a product manager would need for a director role.",
+    "steps": "Read the four situation prompts. Use a fictional career case, collect concrete examples of scope and influence, and identify one practice opportunity."
+  },
+  {
+    "name": "deanpeters/discovery-interview-prep",
+    "description": "Plan customer interviews using Mom Test style based on research goals",
+    "example": "Draft neutral questions for a customer interview.",
+    "steps": "Read its research-goal and Mom Test guidance. Pick one behavior to learn about, draft open questions about past actions, and remove leading or hypothetical sales prompts."
+  },
+  {
+    "name": "deanpeters/discovery-process",
+    "description": "Full discovery cycle: frame problem → research → synthesize → validate (3-4 weeks)",
+    "example": "Work from a product problem statement to a small validation test.",
+    "steps": "Read the frame, research, synthesis and validation stages. Start with a narrow problem, gather a few observations, state a hypothesis, and define what would disprove it."
+  },
+  {
+    "name": "deanpeters/eol-message",
+    "description": "Communicate product or feature deprecation gracefully",
+    "example": "Draft an honest notice that a sample product feature is ending.",
+    "steps": "Read the deprecation communication checklist. Specify actual dates, alternatives, data export and support path, then review wording with affected users before sending."
+  },
+  {
+    "name": "deanpeters/epic-breakdown-advisor",
+    "description": "Split epics into stories using Richard Lawrence's 9 splitting patterns",
+    "example": "Split a large product feature into testable small stories.",
+    "steps": "Read the nine splitting patterns. Give one oversized epic, choose a vertical slice, and check that it delivers observable value without hidden dependencies."
+  },
+  {
+    "name": "deanpeters/epic-hypothesis",
+    "description": "Turn initiatives into testable hypotheses with measurable success metrics",
+    "example": "Turn a feature proposal into a measurable experiment.",
+    "steps": "Read the hypothesis template. State who benefits, what behavior should change and by when, then define baseline and a falsifying result."
+  },
+  {
+    "name": "deanpeters/executive-onboarding-playbook",
+    "description": "30-60-90 day diagnostic playbook for VP/CPO onboarding transitions",
+    "example": "Draft a 30-60-90 day listening and diagnosis plan for a fictional product leader.",
+    "steps": "Read the transition phases. List stakeholders, existing metrics and decision rights, schedule fact-finding first, and avoid promising unvalidated changes."
+  },
+  {
+    "name": "deanpeters/feature-investment-advisor",
+    "description": "Evaluate features using ROI and strategic value scoring",
+    "example": "Compare two product features using cost, value and strategic fit.",
+    "steps": "Read the scoring criteria. Supply realistic estimates and uncertainty ranges, score both options, and test whether the ranking changes under different assumptions."
+  },
+  {
+    "name": "deanpeters/finance-based-pricing-advisor",
+    "description": "Evaluate pricing changes using financial impact analysis",
+    "example": "Estimate how a price change affects revenue and churn.",
+    "steps": "Read its financial input definitions. Model a fictional customer cohort with old and new prices, calculate sensitivity, and validate with real willingness-to-pay evidence."
+  },
+  {
+    "name": "deanpeters/finance-metrics-quickref",
+    "description": "Reference guide for 32+ SaaS finance metrics with formulas and benchmarks",
+    "example": "Check the formula for a SaaS metric before making a chart.",
+    "steps": "Read the metric definition and benchmark caveats. Recalculate one example from raw counts, label the reporting period, and avoid mixing gross and net measures."
+  },
+  {
+    "name": "deanpeters/jobs-to-be-done",
+    "description": "Understand customer objectives using the JTBD framework",
+    "example": "Describe the outcome a customer wants from a product.",
+    "steps": "Read the JTBD interview framework. Gather a past purchase story, identify the trigger and desired progress, and separate observations from guessed motivations."
+  },
+  {
+    "name": "deanpeters/lean-ux-canvas",
+    "description": "Set up hypothesis-driven planning using Jeff Gothelf's Lean UX Canvas v2",
+    "example": "Frame a small feature experiment on a Lean UX canvas.",
+    "steps": "Read the canvas sections. Fill in business problem, users, outcomes, hypotheses and test, then check each assumption has a way to gather evidence."
+  },
+  {
+    "name": "deanpeters/opportunity-solution-tree",
+    "description": "Generate opportunities and solutions and recommend proof-of-concept tests",
+    "example": "Connect a desired outcome to customer opportunities and possible solutions.",
+    "steps": "Read the tree structure. Start with one measurable outcome, add interview-backed needs, brainstorm two solutions, and choose a small test for the riskiest branch."
+  },
+  {
+    "name": "deanpeters/pestel-analysis",
+    "description": "Analyze external factors across Political, Economic, Social, Tech, Environmental, and Legal dimensions",
+    "example": "Scan external forces that may affect a sample business plan.",
+    "steps": "Read the six PESTEL factors. Gather dated primary evidence for each relevant factor, identify an impact and uncertainty, and revisit assumptions as conditions change."
+  }
+]
