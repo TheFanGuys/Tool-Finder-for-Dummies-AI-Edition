@@ -1,0 +1,507 @@
+{
+  "start": 850,
+  "endExclusive": 900,
+  "results": [
+    {
+      "index": 850,
+      "name": "microsoft/azure-speech-to-text-rest-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-speech-to-text-rest-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-speech-to-text-rest-py",
+      "title": "Microsoft/azure-speech-to-text-rest-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0850.webp"
+    },
+    {
+      "index": 851,
+      "name": "microsoft/azure-storage-blob-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-storage-blob-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-storage-blob-java",
+      "title": "Microsoft/azure-storage-blob-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0851.webp"
+    },
+    {
+      "index": 852,
+      "name": "microsoft/azure-storage-blob-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-storage-blob-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-storage-blob-py",
+      "title": "Microsoft/azure-storage-blob-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0852.webp"
+    },
+    {
+      "index": 853,
+      "name": "microsoft/azure-storage-blob-rust",
+      "url": "https://officialskills.sh/microsoft/skills/azure-storage-blob-rust",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-storage-blob-rust",
+      "title": "Microsoft/azure-storage-blob-rust \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0853.webp"
+    },
+    {
+      "index": 854,
+      "name": "microsoft/azure-storage-blob-ts",
+      "url": "https://officialskills.sh/microsoft/skills/azure-storage-blob-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-storage-blob-ts",
+      "title": "Microsoft/azure-storage-blob-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0854.webp"
+    },
+    {
+      "index": 855,
+      "name": "microsoft/azure-storage-file-datalake-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-storage-file-datalake-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-storage-file-datalake-py",
+      "title": "Microsoft/azure-storage-file-datalake-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0855.webp"
+    },
+    {
+      "index": 856,
+      "name": "microsoft/azure-storage-file-share-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-storage-file-share-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-storage-file-share-py",
+      "title": "Microsoft/azure-storage-file-share-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0856.webp"
+    },
+    {
+      "index": 857,
+      "name": "microsoft/azure-storage-file-share-ts",
+      "url": "https://officialskills.sh/microsoft/skills/azure-storage-file-share-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-storage-file-share-ts",
+      "title": "Microsoft/azure-storage-file-share-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0857.webp"
+    },
+    {
+      "index": 858,
+      "name": "microsoft/azure-storage-queue-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-storage-queue-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-storage-queue-py",
+      "title": "Microsoft/azure-storage-queue-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0858.webp"
+    },
+    {
+      "index": 859,
+      "name": "microsoft/azure-storage-queue-ts",
+      "url": "https://officialskills.sh/microsoft/skills/azure-storage-queue-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-storage-queue-ts",
+      "title": "Microsoft/azure-storage-queue-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0859.webp"
+    },
+    {
+      "index": 860,
+      "name": "microsoft/azure-web-pubsub-ts",
+      "url": "https://officialskills.sh/microsoft/skills/azure-web-pubsub-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-web-pubsub-ts",
+      "title": "Microsoft/azure-web-pubsub-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0860.webp"
+    },
+    {
+      "index": 861,
+      "name": "microsoft/cloud-solution-architect",
+      "url": "https://officialskills.sh/microsoft/skills/cloud-solution-architect",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/cloud-solution-architect",
+      "title": "Microsoft/cloud-solution-architect \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0861.webp"
+    },
+    {
+      "index": 862,
+      "name": "microsoft/continual-learning",
+      "url": "https://officialskills.sh/microsoft/skills/continual-learning",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/continual-learning",
+      "title": "Microsoft/continual-learning \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0862.webp"
+    },
+    {
+      "index": 863,
+      "name": "microsoft/copilot-sdk",
+      "url": "https://officialskills.sh/microsoft/skills/copilot-sdk",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/copilot-sdk",
+      "title": "Microsoft/copilot-sdk \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0863.webp"
+    },
+    {
+      "index": 864,
+      "name": "microsoft/entra-agent-id",
+      "url": "https://officialskills.sh/microsoft/skills/entra-agent-id",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/entra-agent-id",
+      "title": "Microsoft/entra-agent-id \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0864.webp"
+    },
+    {
+      "index": 865,
+      "name": "microsoft/fastapi-router-py",
+      "url": "https://officialskills.sh/microsoft/skills/fastapi-router-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/fastapi-router-py",
+      "title": "Microsoft/fastapi-router-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0865.webp"
+    },
+    {
+      "index": 866,
+      "name": "microsoft/frontend-design-review",
+      "url": "https://officialskills.sh/microsoft/skills/frontend-design-review",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/frontend-design-review",
+      "title": "Microsoft/frontend-design-review \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0866.webp"
+    },
+    {
+      "index": 867,
+      "name": "microsoft/frontend-ui-dark-ts",
+      "url": "https://officialskills.sh/microsoft/skills/frontend-ui-dark-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/frontend-ui-dark-ts",
+      "title": "Microsoft/frontend-ui-dark-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0867.webp"
+    },
+    {
+      "index": 868,
+      "name": "microsoft/github-issue-creator",
+      "url": "https://officialskills.sh/microsoft/skills/github-issue-creator",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/github-issue-creator",
+      "title": "Microsoft/github-issue-creator \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0868.webp"
+    },
+    {
+      "index": 869,
+      "name": "microsoft/m365-agents-dotnet",
+      "url": "https://officialskills.sh/microsoft/skills/m365-agents-dotnet",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/m365-agents-dotnet",
+      "title": "Microsoft/m365-agents-dotnet \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0869.webp"
+    },
+    {
+      "index": 870,
+      "name": "microsoft/m365-agents-py",
+      "url": "https://officialskills.sh/microsoft/skills/m365-agents-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/m365-agents-py",
+      "title": "Microsoft/m365-agents-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0870.webp"
+    },
+    {
+      "index": 871,
+      "name": "microsoft/m365-agents-ts",
+      "url": "https://officialskills.sh/microsoft/skills/m365-agents-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/m365-agents-ts",
+      "title": "Microsoft/m365-agents-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0871.webp"
+    },
+    {
+      "index": 872,
+      "name": "microsoft/mcp-builder",
+      "url": "https://officialskills.sh/microsoft/skills/mcp-builder",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/mcp-builder",
+      "title": "Microsoft/mcp-builder \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0872.webp"
+    },
+    {
+      "index": 873,
+      "name": "microsoft/microsoft-azure-webjobs-extensions-authentication-events-dotnet",
+      "url": "https://officialskills.sh/microsoft/skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet",
+      "title": "Microsoft/microsoft-azure-webjobs-extensions-authentication-events-dotnet \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0873.webp"
+    },
+    {
+      "index": 874,
+      "name": "microsoft/podcast-generation",
+      "url": "https://officialskills.sh/microsoft/skills/podcast-generation",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/podcast-generation",
+      "title": "Microsoft/podcast-generation \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0874.webp"
+    },
+    {
+      "index": 875,
+      "name": "microsoft/pydantic-models-py",
+      "url": "https://officialskills.sh/microsoft/skills/pydantic-models-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/pydantic-models-py",
+      "title": "Microsoft/pydantic-models-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0875.webp"
+    },
+    {
+      "index": 876,
+      "name": "microsoft/react-flow-node-ts",
+      "url": "https://officialskills.sh/microsoft/skills/react-flow-node-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/react-flow-node-ts",
+      "title": "Microsoft/react-flow-node-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0876.webp"
+    },
+    {
+      "index": 877,
+      "name": "microsoft/skill-creator",
+      "url": "https://officialskills.sh/microsoft/skills/skill-creator",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/skill-creator",
+      "title": "Microsoft/skill-creator \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0877.webp"
+    },
+    {
+      "index": 878,
+      "name": "microsoft/zustand-store-ts",
+      "url": "https://officialskills.sh/microsoft/skills/zustand-store-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/zustand-store-ts",
+      "title": "Microsoft/zustand-store-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0878.webp"
+    },
+    {
+      "index": 879,
+      "name": "mims-harvard/ToolUniverse",
+      "url": "https://github.com/mims-harvard/ToolUniverse/tree/main/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/mims-harvard/ToolUniverse/tree/main/skills",
+      "title": "ToolUniverse/skills at main \u00b7 mims-harvard/ToolUniverse \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0879.webp"
+    },
+    {
+      "index": 880,
+      "name": "MiniMax-AI/android-native-dev",
+      "url": "https://officialskills.sh/MiniMax-AI/skills/android-native-dev",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/MiniMax-AI/skills/android-native-dev",
+      "title": "MiniMax/android-native-dev \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0880.webp"
+    },
+    {
+      "index": 881,
+      "name": "MiniMax-AI/cli",
+      "url": "https://officialskills.sh/MiniMax-AI/skills/cli",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/MiniMax-AI/skills/cli",
+      "title": "Skill Not Found \u2014 officialskills.sh",
+      "image": "assets/agent-skill-sources/0881.webp"
+    },
+    {
+      "index": 882,
+      "name": "MiniMax-AI/frontend-dev",
+      "url": "https://officialskills.sh/MiniMax-AI/skills/frontend-dev",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/MiniMax-AI/skills/frontend-dev",
+      "title": "MiniMax/frontend-dev \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0882.webp"
+    },
+    {
+      "index": 883,
+      "name": "MiniMax-AI/fullstack-dev",
+      "url": "https://officialskills.sh/MiniMax-AI/skills/fullstack-dev",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/MiniMax-AI/skills/fullstack-dev",
+      "title": "MiniMax/fullstack-dev \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0883.webp"
+    },
+    {
+      "index": 884,
+      "name": "MiniMax-AI/gif-sticker-maker",
+      "url": "https://officialskills.sh/MiniMax-AI/skills/gif-sticker-maker",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/MiniMax-AI/skills/gif-sticker-maker",
+      "title": "MiniMax/gif-sticker-maker \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0884.webp"
+    },
+    {
+      "index": 885,
+      "name": "MiniMax-AI/ios-application-dev",
+      "url": "https://officialskills.sh/MiniMax-AI/skills/ios-application-dev",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/MiniMax-AI/skills/ios-application-dev",
+      "title": "MiniMax/ios-application-dev \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0885.webp"
+    },
+    {
+      "index": 886,
+      "name": "MiniMax-AI/minimax-docx",
+      "url": "https://officialskills.sh/MiniMax-AI/skills/minimax-docx",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/MiniMax-AI/skills/minimax-docx",
+      "title": "MiniMax/minimax-docx \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0886.webp"
+    },
+    {
+      "index": 887,
+      "name": "MiniMax-AI/minimax-pdf",
+      "url": "https://officialskills.sh/MiniMax-AI/skills/minimax-pdf",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/MiniMax-AI/skills/minimax-pdf",
+      "title": "MiniMax/minimax-pdf \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0887.webp"
+    },
+    {
+      "index": 888,
+      "name": "MiniMax-AI/minimax-xlsx",
+      "url": "https://officialskills.sh/MiniMax-AI/skills/minimax-xlsx",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/MiniMax-AI/skills/minimax-xlsx",
+      "title": "MiniMax/minimax-xlsx \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0888.webp"
+    },
+    {
+      "index": 889,
+      "name": "MiniMax-AI/pptx-generator",
+      "url": "https://officialskills.sh/MiniMax-AI/skills/pptx-generator",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/MiniMax-AI/skills/pptx-generator",
+      "title": "MiniMax/pptx-generator \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0889.webp"
+    },
+    {
+      "index": 890,
+      "name": "MiniMax-AI/shader-dev",
+      "url": "https://officialskills.sh/MiniMax-AI/skills/shader-dev",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/MiniMax-AI/skills/shader-dev",
+      "title": "MiniMax/shader-dev \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0890.webp"
+    },
+    {
+      "index": 891,
+      "name": "mobbin/redesign-screen",
+      "url": "https://github.com/mobbin/skills/tree/main/skills/redesign-screen",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/mobbin/skills/tree/main/skills/redesign-screen",
+      "title": "skills/skills/redesign-screen at main \u00b7 mobbin/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0891.webp"
+    },
+    {
+      "index": 892,
+      "name": "mobbin/search",
+      "url": "https://github.com/mobbin/skills/tree/main/skills/search",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/mobbin/skills/tree/main/skills/search",
+      "title": "skills/skills/search at main \u00b7 mobbin/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0892.webp"
+    },
+    {
+      "index": 893,
+      "name": "modem-dev/skills",
+      "url": "https://github.com/modem-dev/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/modem-dev/skills",
+      "title": "GitHub - modem-dev/skills: Agent skills from Modem \u2014 starting with write-discoverable-code \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0893.webp"
+    },
+    {
+      "index": 894,
+      "name": "MohamedAbdallah-14/unslop",
+      "url": "https://github.com/MohamedAbdallah-14/unslop",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/MohamedAbdallah-14/unslop",
+      "title": "GitHub - MohamedAbdallah-14/unslop: Make AI output sound human. Strips AI-isms (sycophancy, stock vocab, hedging stacks, em-dash pileups), preserves code/URLs/headings. Plugin for Claude Code, Cursor, Windsurf, Codex, Cline, Copilot, Gemini. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0894.webp"
+    },
+    {
+      "index": 895,
+      "name": "momentic-ai/skills",
+      "url": "https://github.com/momentic-ai/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/momentic-ai/skills",
+      "title": "GitHub - momentic-ai/skills: Agent skills and MCP servers that teach coding agents to write, run, and repair Momentic tests. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0895.webp"
+    },
+    {
+      "index": 896,
+      "name": "mongodb/atlas-stream-processing",
+      "url": "https://officialskills.sh/mongodb/skills/atlas-stream-processing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/mongodb/skills/atlas-stream-processing",
+      "title": "MongoDB/atlas-stream-processing \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0896.webp"
+    },
+    {
+      "index": 897,
+      "name": "mongodb/mongodb-connection",
+      "url": "https://officialskills.sh/mongodb/skills/mongodb-connection",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/mongodb/skills/mongodb-connection",
+      "title": "MongoDB/mongodb-connection \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0897.webp"
+    },
+    {
+      "index": 898,
+      "name": "mongodb/mongodb-mcp-setup",
+      "url": "https://officialskills.sh/mongodb/skills/mongodb-mcp-setup",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/mongodb/skills/mongodb-mcp-setup",
+      "title": "MongoDB/mongodb-mcp-setup \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0898.webp"
+    },
+    {
+      "index": 899,
+      "name": "mongodb/mongodb-natural-language-querying",
+      "url": "https://officialskills.sh/mongodb/skills/mongodb-natural-language-querying",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/mongodb/skills/mongodb-natural-language-querying",
+      "title": "MongoDB/mongodb-natural-language-querying \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0899.webp"
+    }
+  ],
+  "categoryComplete": false
+}
