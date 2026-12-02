@@ -1,0 +1,507 @@
+{
+  "start": 500,
+  "endExclusive": 550,
+  "results": [
+    {
+      "index": 500,
+      "name": "gal-a/qikly",
+      "url": "https://github.com/gal-a/qikly/tree/main/.claude/skills/qikly",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/gal-a/qikly/tree/main/.claude/skills/qikly",
+      "title": "qikly/.claude/skills/qikly at main \u00b7 gal-a/qikly \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0500.webp"
+    },
+    {
+      "index": 501,
+      "name": "GanyuanRan/Aegis",
+      "url": "https://github.com/GanyuanRan/Aegis",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/GanyuanRan/Aegis",
+      "title": "GitHub - GanyuanRan/Aegis: Make AI coding agents architecture-aware: baseline-first, evidence-verified, drift-checked, and safe across long tasks. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0501.webp"
+    },
+    {
+      "index": 502,
+      "name": "GarethManning/assessment-validity-checker",
+      "url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/assessment-validity-checker",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/assessment-validity-checker",
+      "title": "education-agent-skills/skills/curriculum-assessment/assessment-validity-checker at main \u00b7 GarethManning/education-agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0502.webp"
+    },
+    {
+      "index": 503,
+      "name": "GarethManning/competency-unpacker",
+      "url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/competency-unpacker",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/competency-unpacker",
+      "title": "education-agent-skills/skills/curriculum-assessment/competency-unpacker at main \u00b7 GarethManning/education-agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0503.webp"
+    },
+    {
+      "index": 504,
+      "name": "GarethManning/learning-target-authoring-guide",
+      "url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/learning-target-authoring-guide",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/learning-target-authoring-guide",
+      "title": "education-agent-skills/skills/original-frameworks/learning-target-authoring-guide at main \u00b7 GarethManning/education-agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0504.webp"
+    },
+    {
+      "index": 505,
+      "name": "GarethManning/progressive-hint-ladder",
+      "url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/progressive-hint-ladder",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/progressive-hint-ladder",
+      "title": "education-agent-skills/skills/student-learning/progressive-hint-ladder at main \u00b7 GarethManning/education-agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0505.webp"
+    },
+    {
+      "index": 506,
+      "name": "GarethManning/regenerative-project-design-orchestrator",
+      "url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/regenerative-project-design-orchestrator",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/regenerative-project-design-orchestrator",
+      "title": "education-agent-skills/skills/original-frameworks/regenerative-project-design-orchestrator at main \u00b7 GarethManning/education-agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0506.webp"
+    },
+    {
+      "index": 507,
+      "name": "garrytan/autoplan",
+      "url": "https://officialskills.sh/garrytan/skills/autoplan",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/autoplan",
+      "title": "Garry Tan/autoplan \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0507.webp"
+    },
+    {
+      "index": 508,
+      "name": "garrytan/benchmark",
+      "url": "https://officialskills.sh/garrytan/skills/benchmark",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/benchmark",
+      "title": "Garry Tan/benchmark \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0508.webp"
+    },
+    {
+      "index": 509,
+      "name": "garrytan/browse",
+      "url": "https://officialskills.sh/garrytan/skills/browse",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/browse",
+      "title": "Garry Tan/browse \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0509.webp"
+    },
+    {
+      "index": 510,
+      "name": "garrytan/canary",
+      "url": "https://officialskills.sh/garrytan/skills/canary",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/canary",
+      "title": "Garry Tan/canary \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0510.webp"
+    },
+    {
+      "index": 511,
+      "name": "garrytan/careful",
+      "url": "https://officialskills.sh/garrytan/skills/careful",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/careful",
+      "title": "Garry Tan/careful \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0511.webp"
+    },
+    {
+      "index": 512,
+      "name": "garrytan/codex",
+      "url": "https://officialskills.sh/garrytan/skills/codex",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/codex",
+      "title": "Garry Tan/codex \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0512.webp"
+    },
+    {
+      "index": 513,
+      "name": "garrytan/cso",
+      "url": "https://officialskills.sh/garrytan/skills/cso",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/cso",
+      "title": "Garry Tan/cso \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0513.webp"
+    },
+    {
+      "index": 514,
+      "name": "garrytan/design-consultation",
+      "url": "https://officialskills.sh/garrytan/skills/design-consultation",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/design-consultation",
+      "title": "Garry Tan/design-consultation \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0514.webp"
+    },
+    {
+      "index": 515,
+      "name": "garrytan/design-review",
+      "url": "https://officialskills.sh/garrytan/skills/design-review",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/design-review",
+      "title": "Garry Tan/design-review \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0515.webp"
+    },
+    {
+      "index": 516,
+      "name": "garrytan/document-release",
+      "url": "https://officialskills.sh/garrytan/skills/document-release",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/document-release",
+      "title": "Garry Tan/document-release \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0516.webp"
+    },
+    {
+      "index": 517,
+      "name": "garrytan/freeze",
+      "url": "https://officialskills.sh/garrytan/skills/freeze",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/freeze",
+      "title": "Garry Tan/freeze \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0517.webp"
+    },
+    {
+      "index": 518,
+      "name": "garrytan/gstack-upgrade",
+      "url": "https://officialskills.sh/garrytan/skills/gstack-upgrade",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/gstack-upgrade",
+      "title": "Garry Tan/gstack-upgrade \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0518.webp"
+    },
+    {
+      "index": 519,
+      "name": "garrytan/guard",
+      "url": "https://officialskills.sh/garrytan/skills/guard",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/guard",
+      "title": "Garry Tan/guard \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0519.webp"
+    },
+    {
+      "index": 520,
+      "name": "garrytan/investigate",
+      "url": "https://officialskills.sh/garrytan/skills/investigate",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/investigate",
+      "title": "Garry Tan/investigate \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0520.webp"
+    },
+    {
+      "index": 521,
+      "name": "garrytan/land-and-deploy",
+      "url": "https://officialskills.sh/garrytan/skills/land-and-deploy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/land-and-deploy",
+      "title": "Garry Tan/land-and-deploy \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0521.webp"
+    },
+    {
+      "index": 522,
+      "name": "garrytan/office-hours",
+      "url": "https://officialskills.sh/garrytan/skills/office-hours",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/office-hours",
+      "title": "Garry Tan/office-hours \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0522.webp"
+    },
+    {
+      "index": 523,
+      "name": "garrytan/plan-ceo-review",
+      "url": "https://officialskills.sh/garrytan/skills/plan-ceo-review",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/plan-ceo-review",
+      "title": "Garry Tan/plan-ceo-review \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0523.webp"
+    },
+    {
+      "index": 524,
+      "name": "garrytan/plan-design-review",
+      "url": "https://officialskills.sh/garrytan/skills/plan-design-review",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/plan-design-review",
+      "title": "Garry Tan/plan-design-review \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0524.webp"
+    },
+    {
+      "index": 525,
+      "name": "garrytan/plan-eng-review",
+      "url": "https://officialskills.sh/garrytan/skills/plan-eng-review",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/plan-eng-review",
+      "title": "Garry Tan/plan-eng-review \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0525.webp"
+    },
+    {
+      "index": 526,
+      "name": "garrytan/qa",
+      "url": "https://officialskills.sh/garrytan/skills/qa",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/qa",
+      "title": "Garry Tan/qa \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0526.webp"
+    },
+    {
+      "index": 527,
+      "name": "garrytan/qa-only",
+      "url": "https://officialskills.sh/garrytan/skills/qa-only",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/qa-only",
+      "title": "Garry Tan/qa-only \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0527.webp"
+    },
+    {
+      "index": 528,
+      "name": "garrytan/retro",
+      "url": "https://officialskills.sh/garrytan/skills/retro",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/retro",
+      "title": "Garry Tan/retro \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0528.webp"
+    },
+    {
+      "index": 529,
+      "name": "garrytan/review",
+      "url": "https://officialskills.sh/garrytan/skills/review",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/review",
+      "title": "Garry Tan/review \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0529.webp"
+    },
+    {
+      "index": 530,
+      "name": "garrytan/setup-browser-cookies",
+      "url": "https://officialskills.sh/garrytan/skills/setup-browser-cookies",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/setup-browser-cookies",
+      "title": "Garry Tan/setup-browser-cookies \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0530.webp"
+    },
+    {
+      "index": 531,
+      "name": "garrytan/setup-deploy",
+      "url": "https://officialskills.sh/garrytan/skills/setup-deploy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/setup-deploy",
+      "title": "Garry Tan/setup-deploy \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0531.webp"
+    },
+    {
+      "index": 532,
+      "name": "garrytan/ship",
+      "url": "https://officialskills.sh/garrytan/skills/ship",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/ship",
+      "title": "Garry Tan/ship \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0532.webp"
+    },
+    {
+      "index": 533,
+      "name": "garrytan/unfreeze",
+      "url": "https://officialskills.sh/garrytan/skills/unfreeze",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/garrytan/skills/unfreeze",
+      "title": "Garry Tan/unfreeze \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0533.webp"
+    },
+    {
+      "index": 534,
+      "name": "GAURAV-1313/codecall",
+      "url": "https://github.com/GAURAV-1313/codecall/tree/main/plugins/codecall/skills/codecall",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/GAURAV-1313/codecall/tree/main/plugins/codecall/skills/codecall",
+      "title": "codecall/plugins/codecall/skills/codecall at main \u00b7 GAURAV-1313/codecall \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0534.webp"
+    },
+    {
+      "index": 535,
+      "name": "get-shit-done",
+      "url": "https://github.com/gsd-build/get-shit-done",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/gsd-build/get-shit-done",
+      "title": "GitHub - gsd-build/get-shit-done: A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by T\u00c2CHES. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0535.webp"
+    },
+    {
+      "index": 536,
+      "name": "getsentry/sentry-android-sdk",
+      "url": "https://officialskills.sh/getsentry/skills/sentry-android-sdk",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/getsentry/skills/sentry-android-sdk",
+      "title": "Sentry/sentry-android-sdk \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0536.webp"
+    },
+    {
+      "index": 537,
+      "name": "getsentry/sentry-browser-sdk",
+      "url": "https://officialskills.sh/getsentry/skills/sentry-browser-sdk",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/getsentry/skills/sentry-browser-sdk",
+      "title": "Sentry/sentry-browser-sdk \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0537.webp"
+    },
+    {
+      "index": 538,
+      "name": "getsentry/sentry-cloudflare-sdk",
+      "url": "https://officialskills.sh/getsentry/skills/sentry-cloudflare-sdk",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/getsentry/skills/sentry-cloudflare-sdk",
+      "title": "Sentry/sentry-cloudflare-sdk \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0538.webp"
+    },
+    {
+      "index": 539,
+      "name": "getsentry/sentry-cocoa-sdk",
+      "url": "https://officialskills.sh/getsentry/skills/sentry-cocoa-sdk",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/getsentry/skills/sentry-cocoa-sdk",
+      "title": "Sentry/sentry-cocoa-sdk \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0539.webp"
+    },
+    {
+      "index": 540,
+      "name": "getsentry/sentry-code-review",
+      "url": "https://officialskills.sh/getsentry/skills/sentry-code-review",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/getsentry/skills/sentry-code-review",
+      "title": "Sentry/sentry-code-review \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0540.webp"
+    },
+    {
+      "index": 541,
+      "name": "getsentry/sentry-create-alert",
+      "url": "https://officialskills.sh/getsentry/skills/sentry-create-alert",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/getsentry/skills/sentry-create-alert",
+      "title": "Sentry/sentry-create-alert \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0541.webp"
+    },
+    {
+      "index": 542,
+      "name": "getsentry/sentry-dotnet-sdk",
+      "url": "https://officialskills.sh/getsentry/skills/sentry-dotnet-sdk",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/getsentry/skills/sentry-dotnet-sdk",
+      "title": "Sentry/sentry-dotnet-sdk \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0542.webp"
+    },
+    {
+      "index": 543,
+      "name": "getsentry/sentry-elixir-sdk",
+      "url": "https://officialskills.sh/getsentry/skills/sentry-elixir-sdk",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/getsentry/skills/sentry-elixir-sdk",
+      "title": "Sentry/sentry-elixir-sdk \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0543.webp"
+    },
+    {
+      "index": 544,
+      "name": "getsentry/sentry-feature-setup",
+      "url": "https://officialskills.sh/getsentry/skills/sentry-feature-setup",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/getsentry/skills/sentry-feature-setup",
+      "title": "Sentry/sentry-feature-setup \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0544.webp"
+    },
+    {
+      "index": 545,
+      "name": "getsentry/sentry-fix-issues",
+      "url": "https://officialskills.sh/getsentry/skills/sentry-fix-issues",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/getsentry/skills/sentry-fix-issues",
+      "title": "Sentry/sentry-fix-issues \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0545.webp"
+    },
+    {
+      "index": 546,
+      "name": "getsentry/sentry-flutter-sdk",
+      "url": "https://officialskills.sh/getsentry/skills/sentry-flutter-sdk",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/getsentry/skills/sentry-flutter-sdk",
+      "title": "Sentry/sentry-flutter-sdk \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0546.webp"
+    },
+    {
+      "index": 547,
+      "name": "getsentry/sentry-go-sdk",
+      "url": "https://officialskills.sh/getsentry/skills/sentry-go-sdk",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/getsentry/skills/sentry-go-sdk",
+      "title": "Sentry/sentry-go-sdk \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0547.webp"
+    },
+    {
+      "index": 548,
+      "name": "getsentry/sentry-nestjs-sdk",
+      "url": "https://officialskills.sh/getsentry/skills/sentry-nestjs-sdk",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/getsentry/skills/sentry-nestjs-sdk",
+      "title": "Sentry/sentry-nestjs-sdk \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0548.webp"
+    },
+    {
+      "index": 549,
+      "name": "getsentry/sentry-nextjs-sdk",
+      "url": "https://officialskills.sh/getsentry/skills/sentry-nextjs-sdk",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/getsentry/skills/sentry-nextjs-sdk",
+      "title": "Sentry/sentry-nextjs-sdk \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0549.webp"
+    }
+  ],
+  "categoryComplete": false
+}
