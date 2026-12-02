@@ -1,0 +1,405 @@
+{
+  "start": 200,
+  "endExclusive": 250,
+  "results": [
+    {
+      "index": 489,
+      "name": "flutter/flutter-setting-up-on-linux",
+      "directoryUrl": "https://officialskills.sh/flutter/skills/flutter-setting-up-on-linux",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 490,
+      "name": "flutter/flutter-setting-up-on-macos",
+      "directoryUrl": "https://officialskills.sh/flutter/skills/flutter-setting-up-on-macos",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 491,
+      "name": "flutter/flutter-setting-up-on-windows",
+      "directoryUrl": "https://officialskills.sh/flutter/skills/flutter-setting-up-on-windows",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 492,
+      "name": "flutter/flutter-testing-apps",
+      "directoryUrl": "https://officialskills.sh/flutter/skills/flutter-testing-apps",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 493,
+      "name": "flutter/flutter-theming-apps",
+      "directoryUrl": "https://officialskills.sh/flutter/skills/flutter-theming-apps",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 494,
+      "name": "flutter/flutter-working-with-databases",
+      "directoryUrl": "https://officialskills.sh/flutter/skills/flutter-working-with-databases",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 511,
+      "name": "garrytan/autoplan",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/autoplan",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/tree/main/autoplan",
+      "image": "assets/agent-skill-sources/0507.webp",
+      "installCommand": null
+    },
+    {
+      "index": 512,
+      "name": "garrytan/benchmark",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/benchmark",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/tree/main/benchmark",
+      "image": "assets/agent-skill-sources/0508.webp",
+      "installCommand": null
+    },
+    {
+      "index": 513,
+      "name": "garrytan/browse",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/browse",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/tree/main/browse",
+      "image": "assets/agent-skill-sources/0509.webp",
+      "installCommand": null
+    },
+    {
+      "index": 514,
+      "name": "garrytan/canary",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/canary",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/tree/main/canary",
+      "image": "assets/agent-skill-sources/0510.webp",
+      "installCommand": null
+    },
+    {
+      "index": 515,
+      "name": "garrytan/careful",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/careful",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/tree/main/careful",
+      "image": "assets/agent-skill-sources/0511.webp",
+      "installCommand": null
+    },
+    {
+      "index": 516,
+      "name": "garrytan/codex",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/codex",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/tree/main/codex",
+      "image": "assets/agent-skill-sources/0512.webp",
+      "installCommand": null
+    },
+    {
+      "index": 517,
+      "name": "garrytan/cso",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/cso",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 518,
+      "name": "garrytan/design-consultation",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/design-consultation",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/tree/main/design-consultation",
+      "image": "assets/agent-skill-sources/0514.webp",
+      "installCommand": null
+    },
+    {
+      "index": 519,
+      "name": "garrytan/design-review",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/design-review",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/tree/main/design-review",
+      "image": "assets/agent-skill-sources/0515.webp",
+      "installCommand": null
+    },
+    {
+      "index": 520,
+      "name": "garrytan/document-release",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/document-release",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/document-release/SKILL.md",
+      "image": "assets/agent-skill-sources/0516.webp",
+      "installCommand": null
+    },
+    {
+      "index": 521,
+      "name": "garrytan/freeze",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/freeze",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/tree/main/freeze",
+      "image": "assets/agent-skill-sources/0517.webp",
+      "installCommand": null
+    },
+    {
+      "index": 522,
+      "name": "garrytan/gstack-upgrade",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/gstack-upgrade",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/tree/main/gstack-upgrade",
+      "image": "assets/agent-skill-sources/0518.webp",
+      "installCommand": null
+    },
+    {
+      "index": 523,
+      "name": "garrytan/guard",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/guard",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/tree/main/guard",
+      "image": "assets/agent-skill-sources/0519.webp",
+      "installCommand": null
+    },
+    {
+      "index": 524,
+      "name": "garrytan/investigate",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/investigate",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 525,
+      "name": "garrytan/land-and-deploy",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/land-and-deploy",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/land-and-deploy/SKILL.md",
+      "image": "assets/agent-skill-sources/0521.webp",
+      "installCommand": null
+    },
+    {
+      "index": 526,
+      "name": "garrytan/office-hours",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/office-hours",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/tree/main/office-hours",
+      "image": "assets/agent-skill-sources/0522.webp",
+      "installCommand": null
+    },
+    {
+      "index": 527,
+      "name": "garrytan/plan-ceo-review",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/plan-ceo-review",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/plan-ceo-review/SKILL.md",
+      "image": "assets/agent-skill-sources/0523.webp",
+      "installCommand": null
+    },
+    {
+      "index": 528,
+      "name": "garrytan/plan-design-review",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/plan-design-review",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/plan-design-review/SKILL.md",
+      "image": "assets/agent-skill-sources/0524.webp",
+      "installCommand": null
+    },
+    {
+      "index": 529,
+      "name": "garrytan/plan-eng-review",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/plan-eng-review",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/plan-eng-review/SKILL.md",
+      "image": "assets/agent-skill-sources/0525.webp",
+      "installCommand": null
+    },
+    {
+      "index": 530,
+      "name": "garrytan/qa",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/qa",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/qa/SKILL.md",
+      "image": "assets/agent-skill-sources/0526.webp",
+      "installCommand": null
+    },
+    {
+      "index": 531,
+      "name": "garrytan/qa-only",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/qa-only",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/qa-only/SKILL.md",
+      "image": "assets/agent-skill-sources/0527.webp",
+      "installCommand": null
+    },
+    {
+      "index": 532,
+      "name": "garrytan/retro",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/retro",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/phuryn/pm-skills/blob/main/pm-execution/skills/retro/SKILL.md",
+      "image": "assets/agent-skill-sources/0528.webp",
+      "installCommand": null
+    },
+    {
+      "index": 533,
+      "name": "garrytan/review",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/review",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/review/SKILL.md",
+      "image": "assets/agent-skill-sources/0529.webp",
+      "installCommand": null
+    },
+    {
+      "index": 534,
+      "name": "garrytan/setup-browser-cookies",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/setup-browser-cookies",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/setup-browser-cookies/SKILL.md",
+      "image": "assets/agent-skill-sources/0530.webp",
+      "installCommand": null
+    },
+    {
+      "index": 535,
+      "name": "garrytan/setup-deploy",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/setup-deploy",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/setup-deploy/SKILL.md",
+      "image": "assets/agent-skill-sources/0531.webp",
+      "installCommand": null
+    },
+    {
+      "index": 536,
+      "name": "garrytan/ship",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/ship",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 537,
+      "name": "garrytan/unfreeze",
+      "directoryUrl": "https://officialskills.sh/garrytan/skills/unfreeze",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/unfreeze/SKILL.md",
+      "image": "assets/agent-skill-sources/0533.webp",
+      "installCommand": null
+    },
+    {
+      "index": 540,
+      "name": "getsentry/sentry-android-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-android-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 541,
+      "name": "getsentry/sentry-browser-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-browser-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 542,
+      "name": "getsentry/sentry-cloudflare-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-cloudflare-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 543,
+      "name": "getsentry/sentry-cocoa-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-cocoa-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 544,
+      "name": "getsentry/sentry-code-review",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-code-review",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 545,
+      "name": "getsentry/sentry-create-alert",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-create-alert",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 546,
+      "name": "getsentry/sentry-dotnet-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-dotnet-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 547,
+      "name": "getsentry/sentry-elixir-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-elixir-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 548,
+      "name": "getsentry/sentry-feature-setup",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-feature-setup",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 549,
+      "name": "getsentry/sentry-fix-issues",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-fix-issues",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 550,
+      "name": "getsentry/sentry-flutter-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-flutter-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 551,
+      "name": "getsentry/sentry-go-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-go-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 552,
+      "name": "getsentry/sentry-nestjs-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-nestjs-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 553,
+      "name": "getsentry/sentry-nextjs-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-nextjs-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 554,
+      "name": "getsentry/sentry-node-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-node-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 555,
+      "name": "getsentry/sentry-otel-exporter-setup",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-otel-exporter-setup",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 556,
+      "name": "getsentry/sentry-php-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-php-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    }
+  ],
+  "categoryComplete": false
+}
