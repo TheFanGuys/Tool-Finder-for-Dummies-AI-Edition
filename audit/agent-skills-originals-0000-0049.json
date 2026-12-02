@@ -7,7 +7,7 @@
       "name": "addyosmani/accessibility",
       "directoryUrl": "https://officialskills.sh/addyosmani/skills/accessibility",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/accessibility",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/blob/main/skills/accessibility/SKILL.md",
       "image": "assets/agent-skill-sources/0055.webp",
       "installCommand": null
     },
@@ -16,7 +16,7 @@
       "name": "addyosmani/best-practices",
       "directoryUrl": "https://officialskills.sh/addyosmani/skills/best-practices",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/best-practices",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/blob/main/skills/best-practices/SKILL.md",
       "image": "assets/agent-skill-sources/0056.webp",
       "installCommand": null
     },
@@ -25,7 +25,7 @@
       "name": "addyosmani/core-web-vitals",
       "directoryUrl": "https://officialskills.sh/addyosmani/skills/core-web-vitals",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/core-web-vitals",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/blob/main/skills/core-web-vitals/SKILL.md",
       "image": "assets/agent-skill-sources/0057.webp",
       "installCommand": null
     },
@@ -34,7 +34,7 @@
       "name": "addyosmani/performance",
       "directoryUrl": "https://officialskills.sh/addyosmani/skills/performance",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/performance",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/blob/main/skills/performance/SKILL.md",
       "image": "assets/agent-skill-sources/0058.webp",
       "installCommand": null
     },
@@ -43,7 +43,7 @@
       "name": "addyosmani/seo",
       "directoryUrl": "https://officialskills.sh/addyosmani/skills/seo",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/seo",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/blob/main/skills/seo/SKILL.md",
       "image": "assets/agent-skill-sources/0059.webp",
       "installCommand": null
     },
@@ -52,7 +52,7 @@
       "name": "addyosmani/web-quality-audit",
       "directoryUrl": "https://officialskills.sh/addyosmani/skills/web-quality-audit",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/web-quality-audit",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/blob/main/skills/web-quality-audit/SKILL.md",
       "image": "assets/agent-skill-sources/0060.webp",
       "installCommand": null
     },
@@ -61,7 +61,7 @@
       "name": "anthropics/algorithmic-art",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/algorithmic-art",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md",
       "image": "assets/agent-skill-sources/0075.webp",
       "installCommand": null
     },
@@ -70,7 +70,7 @@
       "name": "anthropics/brand-guidelines",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/brand-guidelines",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/SKILL.md",
       "image": "assets/agent-skill-sources/0076.webp",
       "installCommand": null
     },
@@ -79,7 +79,7 @@
       "name": "anthropics/canvas-design",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/canvas-design",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
       "image": "assets/agent-skill-sources/0077.webp",
       "installCommand": null
     },
@@ -88,7 +88,7 @@
       "name": "anthropics/doc-coauthoring",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/doc-coauthoring",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md",
       "image": "assets/agent-skill-sources/0078.webp",
       "installCommand": null
     },
@@ -97,7 +97,7 @@
       "name": "anthropics/docx",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/docx",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/docx",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md",
       "image": "assets/agent-skill-sources/0079.webp",
       "installCommand": null
     },
@@ -106,7 +106,7 @@
       "name": "anthropics/frontend-design",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/frontend-design",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
       "image": "assets/agent-skill-sources/0080.webp",
       "installCommand": null
     },
@@ -115,7 +115,7 @@
       "name": "anthropics/internal-comms",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/internal-comms",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/internal-comms/SKILL.md",
       "image": "assets/agent-skill-sources/0081.webp",
       "installCommand": null
     },
@@ -124,7 +124,7 @@
       "name": "anthropics/mcp-builder",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/mcp-builder",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/mcp-builder/SKILL.md",
       "image": "assets/agent-skill-sources/0082.webp",
       "installCommand": null
     },
@@ -133,7 +133,7 @@
       "name": "anthropics/pdf",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/pdf",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
       "image": "assets/agent-skill-sources/0083.webp",
       "installCommand": null
     },
@@ -142,7 +142,7 @@
       "name": "anthropics/pptx",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/pptx",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md",
       "image": "assets/agent-skill-sources/0084.webp",
       "installCommand": null
     },
@@ -151,7 +151,7 @@
       "name": "anthropics/skill-creator",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/skill-creator",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
       "image": "assets/agent-skill-sources/0085.webp",
       "installCommand": null
     },
@@ -160,7 +160,7 @@
       "name": "anthropics/slack-gif-creator",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/slack-gif-creator",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/slack-gif-creator/SKILL.md",
       "image": "assets/agent-skill-sources/0086.webp",
       "installCommand": null
     },
@@ -176,7 +176,7 @@
       "name": "anthropics/theme-factory",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/theme-factory",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/theme-factory/SKILL.md",
       "image": "assets/agent-skill-sources/0088.webp",
       "installCommand": null
     },
@@ -185,7 +185,7 @@
       "name": "anthropics/web-artifacts-builder",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/web-artifacts-builder",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/web-artifacts-builder/SKILL.md",
       "image": "assets/agent-skill-sources/0089.webp",
       "installCommand": null
     },
@@ -194,7 +194,7 @@
       "name": "anthropics/webapp-testing",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/webapp-testing",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md",
       "image": "assets/agent-skill-sources/0090.webp",
       "installCommand": null
     },
@@ -203,7 +203,7 @@
       "name": "anthropics/xlsx",
       "directoryUrl": "https://officialskills.sh/anthropics/skills/xlsx",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+      "sourceUrl": "https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md",
       "image": "assets/agent-skill-sources/0091.webp",
       "installCommand": null
     },
@@ -212,7 +212,7 @@
       "name": "apollographql/apollo-client",
       "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-client",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-client",
+      "sourceUrl": "https://github.com/apollographql/skills/blob/main/skills/apollo-client/SKILL.md",
       "image": "assets/agent-skill-sources/0097.webp",
       "installCommand": null
     },
@@ -221,7 +221,7 @@
       "name": "apollographql/apollo-connectors",
       "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-connectors",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-connectors",
+      "sourceUrl": "https://github.com/apollographql/skills/blob/main/skills/apollo-connectors/SKILL.md",
       "image": "assets/agent-skill-sources/0098.webp",
       "installCommand": null
     },
@@ -230,7 +230,7 @@
       "name": "apollographql/apollo-federation",
       "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-federation",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-federation",
+      "sourceUrl": "https://github.com/apollographql/skills/blob/main/skills/apollo-federation/SKILL.md",
       "image": "assets/agent-skill-sources/0099.webp",
       "installCommand": null
     },
@@ -239,7 +239,7 @@
       "name": "apollographql/apollo-kotlin",
       "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-kotlin",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-kotlin",
+      "sourceUrl": "https://github.com/apollographql/skills/blob/main/skills/apollo-kotlin/SKILL.md",
       "image": "assets/agent-skill-sources/0100.webp",
       "installCommand": null
     },
@@ -248,7 +248,7 @@
       "name": "apollographql/apollo-mcp-server",
       "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-mcp-server",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-mcp-server",
+      "sourceUrl": "https://github.com/apollographql/skills/blob/main/skills/apollo-mcp-server/SKILL.md",
       "image": "assets/agent-skill-sources/0101.webp",
       "installCommand": null
     },
@@ -257,7 +257,7 @@
       "name": "apollographql/apollo-router",
       "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-router",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-router",
+      "sourceUrl": "https://github.com/apollographql/skills/blob/main/skills/apollo-router/SKILL.md",
       "image": "assets/agent-skill-sources/0102.webp",
       "installCommand": null
     },
@@ -266,7 +266,7 @@
       "name": "apollographql/apollo-router-plugin-creator",
       "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-router-plugin-creator",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-router-plugin-creator",
+      "sourceUrl": "https://github.com/apollographql/skills/blob/main/skills/apollo-router-plugin-creator/SKILL.md",
       "image": "assets/agent-skill-sources/0103.webp",
       "installCommand": null
     },
@@ -275,7 +275,7 @@
       "name": "apollographql/apollo-server",
       "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-server",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-server",
+      "sourceUrl": "https://github.com/apollographql/skills/blob/main/skills/apollo-server/SKILL.md",
       "image": "assets/agent-skill-sources/0104.webp",
       "installCommand": null
     },
@@ -284,7 +284,7 @@
       "name": "apollographql/graphql-operations",
       "directoryUrl": "https://officialskills.sh/apollographql/skills/graphql-operations",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/graphql-operations",
+      "sourceUrl": "https://github.com/apollographql/skills/blob/main/skills/graphql-operations/SKILL.md",
       "image": "assets/agent-skill-sources/0105.webp",
       "installCommand": null
     },
@@ -293,7 +293,7 @@
       "name": "apollographql/graphql-schema",
       "directoryUrl": "https://officialskills.sh/apollographql/skills/graphql-schema",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/graphql-schema",
+      "sourceUrl": "https://github.com/apollographql/skills/blob/main/skills/graphql-schema/SKILL.md",
       "image": "assets/agent-skill-sources/0106.webp",
       "installCommand": null
     },
@@ -302,7 +302,7 @@
       "name": "apollographql/rover",
       "directoryUrl": "https://officialskills.sh/apollographql/skills/rover",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/rover",
+      "sourceUrl": "https://github.com/apollographql/skills/blob/main/skills/rover/SKILL.md",
       "image": "assets/agent-skill-sources/0107.webp",
       "installCommand": null
     },
@@ -311,7 +311,7 @@
       "name": "apollographql/rust-best-practices",
       "directoryUrl": "https://officialskills.sh/apollographql/skills/rust-best-practices",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/rust-best-practices",
+      "sourceUrl": "https://github.com/apollographql/skills/blob/main/skills/rust-best-practices/SKILL.md",
       "image": "assets/agent-skill-sources/0108.webp",
       "installCommand": null
     },
@@ -320,7 +320,7 @@
       "name": "apollographql/skill-creator",
       "directoryUrl": "https://officialskills.sh/apollographql/skills/skill-creator",
       "status": "original_source_captured",
-      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/skill-creator",
+      "sourceUrl": "https://github.com/apollographql/skills/blob/main/skills/skill-creator/SKILL.md",
       "image": "assets/agent-skill-sources/0109.webp",
       "installCommand": null
     },
