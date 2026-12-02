@@ -3,7 +3,7 @@ import json,re
 from pathlib import Path
 root=Path(__file__).resolve().parents[1];p=root/'index.html';html=p.read_text()
 m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',html,re.S);assert m
-rows=json.loads(m.group(2));original=[r for r in rows if r['category']=='Discover'];assert len(original)==56
+rows=json.loads(m.group(2));original=[r for r in rows if r['category']=='Discover'];assert len(original) in (56,20)
 move={
 'Fireflies.ai':'Research','Napkin AI':'Design','Humata':'Research','QuillBot':'Research','Grammarly':'Research','Jasper':'Research','Writesonic':'Research','Rytr':'Research','PocketWebTools':'Build','Civitai':'Design','Google Flow':'Video & audio','Krea':'Design','Clipchamp':'Video & audio','Wan 2.2 source':'Video & audio','ComfyUI':'Design','Upscayl':'Design','Hugging Face':'Build','Hugging Face Datasets':'Data','OpenRouter':'Build','Replicate':'Build','fal.ai':'Build','Together AI':'Build','Hugging Face Trending Papers':'Research'}
 remove={'Free AI tools for student essays','Today Tech Blog: best free AI tools','Falcon’s 100 agent skills guide','GitHub Awesome Lists','Awesome Lists','Lists of Lists','Awesome Awesomeness','Awesome Awesome','Ultimate Awesome','Awesome Index','Best-of Lists','Keebox','Awesome Self-Hosted'}
@@ -29,6 +29,28 @@ examples={
 'Yeasy Agent Skills':('Open one skill entry, check its author and dependencies, and run a small example.','Find an agent skill for summarizing a repository.'),
 'Pbans Agent Skills':('Choose a knowledge-work skill, read its instructions and tool permissions, and try a sample document.','Find a skill for extracting action items from notes.'),
 }
+descriptions={
+'The AI Library':'A browsable catalog of AI tools, prompts, and startup resources. Start with a task, then inspect the individual product before using it.',
+'FreeAiVideo: tools':'A list focused on AI video and image creation tools, including web apps and software you can run locally.',
+'Free AI Tools':'A compact collection of AI video tools. It groups options for making clips and points out hosted and local choices.',
+'FindAIforWork launch page':'An announcement for FindAIforWork, a directory arranged around workplace tasks. Follow its launch link to reach the actual directory.',
+'Uncensored AI for your PC':'A guide to AI models and apps you can run on a personal computer. It includes device requirements to help narrow your choices.',
+'OpenVibes: uncensored AI':'An article linking to local AI models, runners, and related comparisons. Use it as a starting list, then check the original projects.',
+'Hugging Face Spaces':'A gallery of working AI demos made by different creators. Some run immediately in a browser; each Space has its own details and limitations.',
+'AI Tools Directory by Futurepedia':'A searchable directory of AI products arranged by task. A listing helps you discover candidates; the maker’s own site has current details.',
+'There’s An AI For That':'A search site for AI tools. Describe the job you need done, then compare the products it lists.',
+'Product Hunt AI':'A feed of newly launched products tagged with artificial intelligence. Useful for discovery, with launch posts that need independent checking.',
+'Awesome Self-Hosted AI':'A GitHub list of AI software that you can host yourself. Each item links onward to its own installation and requirements.',
+'Awesome Machine Learning':'A GitHub index of machine-learning libraries and learning resources organized by programming language and topic.',
+'Game Dev Agent Skills':'A GitHub collection of instructions for AI assistants that help with game-making tasks. Individual skills may need specific tools.',
+'VoltAgent Agent Skills':'A categorized GitHub collection of reusable AI assistant skills. Open a skill file to see what it instructs the assistant to do.',
+'Nodegenie Agent Skills':'A GitHub index of agent skills grouped by task. The index is for finding a skill; the linked instructions define its actual behavior.',
+'M-FYI Claude Skills':'A GitHub list of skills for Claude workflows. Check the individual skill’s instructions and prerequisites before installing it.',
+'Open Agent Craft Skills':'A collection of reusable agent instructions and workflows. Read a specific skill file to decide if it fits your assistant.',
+'Ezeafk Agent Skills':'A community GitHub collection of agent skills. Browse by task and inspect the source instructions for a chosen entry.',
+'Yeasy Agent Skills':'A GitHub collection of AI agent skills and examples. Each linked entry is a separate set of instructions or a project.',
+'Pbans Agent Skills':'A collection of agent skills aimed at research and knowledge work. Try one skill on a small example to see its output.',
+}
 # Spaces and Civitai are searchable AI discovery hubs; retain in Discover.
 for r in rows:
  if r['category']!='Discover':continue
@@ -38,7 +60,8 @@ for r in rows:
  else:
   assert n in examples,n
   r['firstStep'],r['use']=examples[n];r['beginnerUse']=r['use']
-  r['plain']='A directory or collection to discover AI resources. Open the original maker page before choosing a tool; listings, costs and licenses can change.'
+  r['description']=descriptions[n]
+  r['plain']='Start with the linked collection, then open the original project or maker page for current setup, cost, and license details.'
   r['preview']='assets/discover-pages/'+re.sub('[^a-z0-9]+','-',n.lower()).strip('-')+'.webp'
 rows=[r for r in rows if r['name'] not in remove]
 retained=[r for r in rows if r['category']=='Discover'];assert len(retained)==len(examples)==20

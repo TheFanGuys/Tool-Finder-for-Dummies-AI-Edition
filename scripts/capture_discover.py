@@ -27,7 +27,8 @@ with sync_playwright() as browser_runtime:
    unavailable.append((r['name'],str(e)[:120]));continue
   page.wait_for_timeout(900)
   title=page.title()
-  if not response or response.status>=400 or not title or any(x in title.lower() for x in ('404','just a moment','access denied','sign in','log in')):
+  gate=page.locator('body').inner_text(timeout=5000)[:1800].lower()
+  if not response or response.status>=400 or not title or any(x in title.lower() for x in ('404','just a moment','access denied','sign in','log in')) or ('adults only' in gate and '18 or older' in gate):
    r['imagePending']=True;r['accessNote']='Actual page capture unavailable at review time; open the maker’s site to inspect it.'
    unavailable.append((r['name'],str(response.status if response else 'no response')+' '+title));continue
   dest=root/r['preview'];dest.parent.mkdir(parents=True,exist_ok=True)
