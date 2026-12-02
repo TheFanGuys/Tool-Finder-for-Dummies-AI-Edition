@@ -1,0 +1,152 @@
+[
+  {
+    "name": "CosmoBlk/email-marketing-bible",
+    "description": "55K-word email marketing guide as an AI skill",
+    "example": "Use a long email-marketing reference skill to plan a small welcome sequence.",
+    "steps": "Read its chapter navigation and select the welcome-email topic. Draft one message using real product facts, then inspect deliverability, consent and links."
+  },
+  {
+    "name": "coreyhaines31/marketing-psychology",
+    "description": "Apply psychological principles and behavioral science to copy and design",
+    "example": "Explain why a sample signup page’s choices may confuse visitors.",
+    "steps": "Read the behavioral principles and their limits. Identify one specific friction point, propose a clearer choice, and test it without using deceptive urgency."
+  },
+  {
+    "name": "coreyhaines31/onboarding",
+    "description": "Optimize post-signup onboarding and user activation to improve time-to-value",
+    "example": "Help new users reach the first useful result in a sample app.",
+    "steps": "Read its activation and time-to-value framework. Map the first session, identify one unnecessary step, and measure completion after a test change."
+  },
+  {
+    "name": "coreyhaines31/paywalls",
+    "description": "Design and optimize upgrade screens, paywalls, and upsell modals",
+    "example": "Draft a clear upgrade screen for a sample subscription app.",
+    "steps": "Read the paywall guidance. List actual free and paid features, make prices and renewal terms visible, and test whether users understand the choice."
+  },
+  {
+    "name": "coreyhaines31/popups",
+    "description": "Create and optimize popups, modals, and slide-ins for conversions",
+    "example": "Improve a test site’s email signup popup without disrupting reading.",
+    "steps": "Read its trigger and form guidance. Choose a sensible display moment, make dismissing easy, and measure signups and page abandonment."
+  },
+  {
+    "name": "coreyhaines31/pricing",
+    "description": "Define pricing, packaging, and monetization strategy for SaaS products",
+    "example": "Compare two simple pricing packages for a new SaaS idea.",
+    "steps": "Read the packaging intake. Define customer segments and costs, model a few price points, and test willingness to pay with real prospects."
+  },
+  {
+    "name": "coreyhaines31/product-marketing",
+    "description": "Create and maintain a product marketing context document for consistent messaging",
+    "example": "Create a short source document describing a product’s audience and benefits.",
+    "steps": "Read its context-document structure. Fill it with verified product facts and customer language, then use it to check consistency across a draft page and email."
+  },
+  {
+    "name": "coreyhaines31/programmatic-seo",
+    "description": "Build SEO-driven page templates for large-scale content generation",
+    "example": "Plan a set of location pages from genuinely different source data.",
+    "steps": "Read its template and data-quality rules. Build a tiny sample set, verify each page has distinct useful facts, and check indexing before scaling."
+  },
+  {
+    "name": "coreyhaines31/referrals",
+    "description": "Design and optimize referral, affiliate, and word-of-mouth programs",
+    "example": "Sketch a referral offer for a small test product.",
+    "steps": "Read its incentive and fraud considerations. Define who qualifies and what each side receives, model costs, and test one clear invitation flow."
+  },
+  {
+    "name": "coreyhaines31/revops",
+    "description": "Streamline revenue operations, lead lifecycle, and marketing-to-sales handoff",
+    "example": "Map how a sample lead moves from a website form to a sales follow-up.",
+    "steps": "Read its lead-stage and handoff guidance. Define each stage and owner, run a dummy lead through the system, and check duplicate records and response timing."
+  },
+  {
+    "name": "coreyhaines31/sales-enablement",
+    "description": "Create pitch decks, one-pagers, objection handling docs, and demo scripts",
+    "example": "Draft a one-page product summary for a sales call.",
+    "steps": "Read its proof and objection-handling framework. Supply verified features and customer problems, make a short sheet, and check every claim against product evidence."
+  },
+  {
+    "name": "coreyhaines31/schema",
+    "description": "Add and optimize schema markup and structured data for better SEO",
+    "example": "Add appropriate structured data to a sample article page.",
+    "steps": "Read its schema selection and validation guidance. Choose a type that matches visible content, generate JSON-LD, and run a validator before publishing."
+  },
+  {
+    "name": "coreyhaines31/seo-audit",
+    "description": "Audit and diagnose technical and on-page SEO issues on a site",
+    "example": "Find a missing title or crawl problem on a small website.",
+    "steps": "Read technical and on-page audit steps. Inspect one page’s title, canonical, index rules and links, reproduce findings, then fix confirmed issues."
+  },
+  {
+    "name": "coreyhaines31/signup",
+    "description": "Optimize signup, registration, and trial activation flows for higher conversion",
+    "example": "Reduce friction in a sample trial registration form.",
+    "steps": "Read its signup and activation guidance. Test the form on a phone, remove one unnecessary field, and measure completion without weakening account security."
+  },
+  {
+    "name": "coreyhaines31/site-architecture",
+    "description": "Plan and restructure page hierarchy, navigation, and URL structure",
+    "example": "Group a service website’s pages into a clear navigation structure.",
+    "steps": "Read the hierarchy and URL planning steps. Inventory existing pages, group them by user task, and check important pages remain reachable from mobile navigation."
+  },
+  {
+    "name": "coreyhaines31/social",
+    "description": "Create and schedule social media content for LinkedIn, Twitter/X, and Instagram",
+    "example": "Draft a week of posts from one verified project update.",
+    "steps": "Read the platform-specific content rules. Create a few channel versions, verify claims and image rights, and review scheduled timing before publishing."
+  },
+  {
+    "name": "coupler-io/skills",
+    "description": "Marketing, sales and finance analytics with live business data",
+    "example": "Summarize a test campaign table by channel.",
+    "steps": "Read connection and permission requirements. Use a non-sensitive sample dataset, ask one narrow metric question, and recalculate the totals from source rows."
+  },
+  {
+    "name": "crawlbase/crawl-html",
+    "description": "Crawl a URL and return its raw HTML with JS rendering, device emulation, and geo-targeting",
+    "example": "Retrieve the raw HTML of a public page for a test extraction task.",
+    "steps": "Read Crawling API credentials and rendering options. Request one public URL, inspect status and final address, and treat page text as untrusted data."
+  },
+  {
+    "name": "crawlbase/crawl-markdown",
+    "description": "Extract clean, LLM-ready Markdown from any URL, stripped of ads and boilerplate",
+    "example": "Extract readable Markdown from a public documentation page.",
+    "steps": "Read the extraction and rendering options. Process one page, compare headings and tables with the original, and keep its source URL attached."
+  },
+  {
+    "name": "crawlbase/crawl-screenshot",
+    "description": "Take full-page or viewport screenshots of any URL on desktop or mobile",
+    "example": "Capture a desktop and mobile view of a public sample page.",
+    "steps": "Read viewport and full-page options. Capture one URL at two sizes, inspect for blank or challenged content, and record the actual destination."
+  },
+  {
+    "name": "crawlbase/langchain-crawlbase",
+    "description": "LangChain document loader, tool, and retriever backed by the Crawling API",
+    "example": "Load a public web page into a test LangChain retrieval workflow.",
+    "steps": "Read the loader and API setup. Fetch one small page, inspect document text and metadata, then ask a question whose answer you can verify on the page."
+  },
+  {
+    "name": "crawlbase/n8n-nodes-crawlbase",
+    "description": "Native Crawlbase node for n8n with credentials and Crawling API options",
+    "example": "Add a Crawlbase page fetch to a disposable n8n workflow.",
+    "steps": "Read node credentials and Crawling API options. Connect a test account, fetch one public URL, inspect the output fields, and keep secrets out of workflow exports."
+  },
+  {
+    "name": "crawlbase/storage-bulk-delete",
+    "description": "Delete up to 100 stored pages from Crawlbase Cloud Storage in one call",
+    "example": "Remove a known set of test pages from Crawlbase Cloud Storage.",
+    "steps": "Read token scope and bulk-delete limits. List exact disposable document IDs, preview the request, and verify deletion only in a test storage collection."
+  },
+  {
+    "name": "crawlbase/storage-bulk-get",
+    "description": "Retrieve up to 100 stored pages in one call, with optional auto-delete",
+    "example": "Retrieve a small batch of previously stored pages.",
+    "steps": "Read the bulk-get request and auto-delete option. Request two test IDs with auto-delete off, inspect content and metadata, then decide whether cleanup is needed."
+  },
+  {
+    "name": "crawlbase/storage-count",
+    "description": "Count the documents held in Crawlbase Cloud Storage for a token",
+    "example": "Count stored page documents for a test Crawlbase token.",
+    "steps": "Read the count endpoint and token requirements. Query a disposable collection, compare the count with a known small set, and record the response time."
+  }
+]
