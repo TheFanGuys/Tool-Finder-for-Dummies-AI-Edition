@@ -16,6 +16,11 @@ with sync_playwright() as p:
   page.wait_for_timeout(1200)
   title=page.title()
   if not response or response.status>=400 or not title or '404' in title.lower():raise RuntimeError(f'Cannot capture {row["n"]}: {response.status if response else "no response"} {title}')
+  if 'github.com' in url:
+   readme=page.locator('#readme')
+   if readme.count():
+    readme.scroll_into_view_if_needed(timeout=8000)
+    page.evaluate('window.scrollBy(0, -24)')
   raw=dest.with_suffix('.png');page.screenshot(path=str(raw),animations='disabled')
   im=Image.open(raw).convert('RGB')
   # Preserve an unaltered viewport capture, scaled to a practical card size.
