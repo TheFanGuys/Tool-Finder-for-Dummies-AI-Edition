@@ -1,0 +1,445 @@
+{
+  "start": 400,
+  "endExclusive": 450,
+  "results": [
+    {
+      "index": 826,
+      "name": "microsoft/azure-mgmt-mongodbatlas-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-mgmt-mongodbatlas-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-mongodbatlas-dotnet",
+      "image": "assets/agent-skill-sources/0822.webp",
+      "installCommand": null
+    },
+    {
+      "index": 827,
+      "name": "microsoft/azure-mgmt-weightsandbiases-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-mgmt-weightsandbiases-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-weightsandbiases-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0823.webp",
+      "installCommand": null
+    },
+    {
+      "index": 828,
+      "name": "microsoft/azure-microsoft-playwright-testing-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-microsoft-playwright-testing-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-microsoft-playwright-testing-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0824.webp",
+      "installCommand": null
+    },
+    {
+      "index": 829,
+      "name": "microsoft/azure-monitor-ingestion-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-monitor-ingestion-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-monitor-ingestion-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0825.webp",
+      "installCommand": null
+    },
+    {
+      "index": 830,
+      "name": "microsoft/azure-monitor-ingestion-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-monitor-ingestion-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-monitor-ingestion-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0826.webp",
+      "installCommand": null
+    },
+    {
+      "index": 831,
+      "name": "microsoft/azure-monitor-opentelemetry-exporter-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-monitor-opentelemetry-exporter-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0827.webp",
+      "installCommand": null
+    },
+    {
+      "index": 832,
+      "name": "microsoft/azure-monitor-opentelemetry-exporter-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-monitor-opentelemetry-exporter-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-monitor-opentelemetry-exporter-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0828.webp",
+      "installCommand": null
+    },
+    {
+      "index": 833,
+      "name": "microsoft/azure-monitor-opentelemetry-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-monitor-opentelemetry-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-monitor-opentelemetry-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0829.webp",
+      "installCommand": null
+    },
+    {
+      "index": 834,
+      "name": "microsoft/azure-monitor-opentelemetry-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-monitor-opentelemetry-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-monitor-opentelemetry-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0830.webp",
+      "installCommand": null
+    },
+    {
+      "index": 835,
+      "name": "microsoft/azure-monitor-query-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-monitor-query-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-monitor-query-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0831.webp",
+      "installCommand": null
+    },
+    {
+      "index": 836,
+      "name": "microsoft/azure-monitor-query-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-monitor-query-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-monitor-query-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0832.webp",
+      "installCommand": null
+    },
+    {
+      "index": 837,
+      "name": "microsoft/azure-postgres-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-postgres-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/azure-postgres-ts",
+      "image": "assets/agent-skill-sources/0833.webp",
+      "installCommand": null
+    },
+    {
+      "index": 838,
+      "name": "microsoft/azure-resource-manager-cosmosdb-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-resource-manager-cosmosdb-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-cosmosdb-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0834.webp",
+      "installCommand": null
+    },
+    {
+      "index": 839,
+      "name": "microsoft/azure-resource-manager-durabletask-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-resource-manager-durabletask-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-durabletask-dotnet",
+      "image": "assets/agent-skill-sources/0835.webp",
+      "installCommand": null
+    },
+    {
+      "index": 840,
+      "name": "microsoft/azure-resource-manager-mysql-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-resource-manager-mysql-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-mysql-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0836.webp",
+      "installCommand": null
+    },
+    {
+      "index": 841,
+      "name": "microsoft/azure-resource-manager-playwright-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-resource-manager-playwright-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-playwright-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0837.webp",
+      "installCommand": null
+    },
+    {
+      "index": 842,
+      "name": "microsoft/azure-resource-manager-postgresql-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-resource-manager-postgresql-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-postgresql-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0838.webp",
+      "installCommand": null
+    },
+    {
+      "index": 843,
+      "name": "microsoft/azure-resource-manager-redis-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-resource-manager-redis-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-redis-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0839.webp",
+      "installCommand": null
+    },
+    {
+      "index": 844,
+      "name": "microsoft/azure-resource-manager-sql-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-resource-manager-sql-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-sql-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0840.webp",
+      "installCommand": null
+    },
+    {
+      "index": 845,
+      "name": "microsoft/azure-search-documents-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-search-documents-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-search-documents-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0841.webp",
+      "installCommand": null
+    },
+    {
+      "index": 846,
+      "name": "microsoft/azure-search-documents-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-search-documents-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-search-documents-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0842.webp",
+      "installCommand": null
+    },
+    {
+      "index": 847,
+      "name": "microsoft/azure-search-documents-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-search-documents-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-search-documents-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0843.webp",
+      "installCommand": null
+    },
+    {
+      "index": 848,
+      "name": "microsoft/azure-security-keyvault-keys-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-security-keyvault-keys-dotnet",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 849,
+      "name": "microsoft/azure-security-keyvault-keys-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-security-keyvault-keys-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-security-keyvault-keys-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0845.webp",
+      "installCommand": null
+    },
+    {
+      "index": 850,
+      "name": "microsoft/azure-security-keyvault-secrets-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-security-keyvault-secrets-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-security-keyvault-secrets-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0846.webp",
+      "installCommand": null
+    },
+    {
+      "index": 851,
+      "name": "microsoft/azure-servicebus-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-servicebus-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-servicebus-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0847.webp",
+      "installCommand": null
+    },
+    {
+      "index": 852,
+      "name": "microsoft/azure-servicebus-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-servicebus-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-servicebus-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0848.webp",
+      "installCommand": null
+    },
+    {
+      "index": 853,
+      "name": "microsoft/azure-servicebus-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-servicebus-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-servicebus-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0849.webp",
+      "installCommand": null
+    },
+    {
+      "index": 854,
+      "name": "microsoft/azure-speech-to-text-rest-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-speech-to-text-rest-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-speech-to-text-rest-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0850.webp",
+      "installCommand": null
+    },
+    {
+      "index": 855,
+      "name": "microsoft/azure-storage-blob-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-storage-blob-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-java/skills/azure-storage-blob-java",
+      "image": "assets/agent-skill-sources/0851.webp",
+      "installCommand": null
+    },
+    {
+      "index": 856,
+      "name": "microsoft/azure-storage-blob-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-storage-blob-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-storage-blob-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0852.webp",
+      "installCommand": null
+    },
+    {
+      "index": 857,
+      "name": "microsoft/azure-storage-blob-rust",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-storage-blob-rust",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-storage-blob-rust/SKILL.md",
+      "image": "assets/agent-skill-sources/0853.webp",
+      "installCommand": null
+    },
+    {
+      "index": 858,
+      "name": "microsoft/azure-storage-blob-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-storage-blob-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/azure-storage-blob-ts",
+      "image": "assets/agent-skill-sources/0854.webp",
+      "installCommand": null
+    },
+    {
+      "index": 859,
+      "name": "microsoft/azure-storage-file-datalake-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-storage-file-datalake-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-python/skills/azure-storage-file-datalake-py",
+      "image": "assets/agent-skill-sources/0855.webp",
+      "installCommand": null
+    },
+    {
+      "index": 860,
+      "name": "microsoft/azure-storage-file-share-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-storage-file-share-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-storage-file-share-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0856.webp",
+      "installCommand": null
+    },
+    {
+      "index": 861,
+      "name": "microsoft/azure-storage-file-share-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-storage-file-share-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-storage-file-share-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0857.webp",
+      "installCommand": null
+    },
+    {
+      "index": 862,
+      "name": "microsoft/azure-storage-queue-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-storage-queue-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-storage-queue-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0858.webp",
+      "installCommand": null
+    },
+    {
+      "index": 863,
+      "name": "microsoft/azure-storage-queue-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-storage-queue-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/azure-storage-queue-ts",
+      "image": "assets/agent-skill-sources/0859.webp",
+      "installCommand": null
+    },
+    {
+      "index": 864,
+      "name": "microsoft/azure-web-pubsub-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-web-pubsub-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-web-pubsub-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0860.webp",
+      "installCommand": null
+    },
+    {
+      "index": 865,
+      "name": "microsoft/cloud-solution-architect",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/cloud-solution-architect",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 866,
+      "name": "microsoft/continual-learning",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/continual-learning",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 867,
+      "name": "microsoft/copilot-sdk",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/copilot-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 868,
+      "name": "microsoft/entra-agent-id",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/entra-agent-id",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-skills/skills/entra-agent-id",
+      "image": "assets/agent-skill-sources/0864.webp",
+      "installCommand": null
+    },
+    {
+      "index": 869,
+      "name": "microsoft/fastapi-router-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/fastapi-router-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/fastapi-router-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0865.webp",
+      "installCommand": null
+    },
+    {
+      "index": 870,
+      "name": "microsoft/frontend-design-review",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/frontend-design-review",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 871,
+      "name": "microsoft/frontend-ui-dark-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/frontend-ui-dark-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/frontend-ui-dark-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0867.webp",
+      "installCommand": null
+    },
+    {
+      "index": 872,
+      "name": "microsoft/github-issue-creator",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/github-issue-creator",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 873,
+      "name": "microsoft/m365-agents-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/m365-agents-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/m365-agents-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0869.webp",
+      "installCommand": null
+    },
+    {
+      "index": 874,
+      "name": "microsoft/m365-agents-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/m365-agents-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/m365-agents-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0870.webp",
+      "installCommand": null
+    },
+    {
+      "index": 875,
+      "name": "microsoft/m365-agents-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/m365-agents-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/m365-agents-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0871.webp",
+      "installCommand": null
+    }
+  ],
+  "categoryComplete": false
+}
