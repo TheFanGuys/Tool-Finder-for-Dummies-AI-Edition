@@ -1,0 +1,397 @@
+{
+  "start": 100,
+  "endExclusive": 150,
+  "results": [
+    {
+      "index": 233,
+      "name": "coderabbitai/code-review",
+      "directoryUrl": "https://officialskills.sh/coderabbitai/skills/code-review",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 236,
+      "name": "coinbase/authenticate-wallet",
+      "directoryUrl": "https://officialskills.sh/coinbase/skills/authenticate-wallet",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 237,
+      "name": "coinbase/fund",
+      "directoryUrl": "https://officialskills.sh/coinbase/skills/fund",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 238,
+      "name": "coinbase/monetize-service",
+      "directoryUrl": "https://officialskills.sh/coinbase/skills/monetize-service",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 239,
+      "name": "coinbase/pay-for-service",
+      "directoryUrl": "https://officialskills.sh/coinbase/skills/pay-for-service",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 240,
+      "name": "coinbase/query-onchain-data",
+      "directoryUrl": "https://officialskills.sh/coinbase/skills/query-onchain-data",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 241,
+      "name": "coinbase/search-for-service",
+      "directoryUrl": "https://officialskills.sh/coinbase/skills/search-for-service",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 242,
+      "name": "coinbase/send-usdc",
+      "directoryUrl": "https://officialskills.sh/coinbase/skills/send-usdc",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 243,
+      "name": "coinbase/trade",
+      "directoryUrl": "https://officialskills.sh/coinbase/skills/trade",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 244,
+      "name": "coinbase/x402",
+      "directoryUrl": "https://officialskills.sh/coinbase/skills/x402",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 246,
+      "name": "composiohq/composio",
+      "directoryUrl": "https://officialskills.sh/composiohq/skills/composio",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/composio-community/skills",
+      "image": "assets/agent-skill-sources/0242.webp",
+      "installCommand": null
+    },
+    {
+      "index": 283,
+      "name": "crawlbase/crawl-html",
+      "directoryUrl": "https://officialskills.sh/crawlbase/skills/crawl-html",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/crawlbase/crawlbase-codex-plugin/tree/main/skills/crawl-html",
+      "image": "assets/agent-skill-sources/0279.webp",
+      "installCommand": null
+    },
+    {
+      "index": 284,
+      "name": "crawlbase/crawl-markdown",
+      "directoryUrl": "https://officialskills.sh/crawlbase/skills/crawl-markdown",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 285,
+      "name": "crawlbase/crawl-screenshot",
+      "directoryUrl": "https://officialskills.sh/crawlbase/skills/crawl-screenshot",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/crawlbase/crawlbase-codex-plugin/blob/main/skills/crawl-screenshot/SKILL.md",
+      "image": "assets/agent-skill-sources/0281.webp",
+      "installCommand": null
+    },
+    {
+      "index": 288,
+      "name": "crawlbase/storage-bulk-delete",
+      "directoryUrl": "https://officialskills.sh/crawlbase/skills/storage-bulk-delete",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/crawlbase/crawlbase-codex-plugin/tree/main/skills/storage-bulk-delete",
+      "image": "assets/agent-skill-sources/0284.webp",
+      "installCommand": null
+    },
+    {
+      "index": 289,
+      "name": "crawlbase/storage-bulk-get",
+      "directoryUrl": "https://officialskills.sh/crawlbase/skills/storage-bulk-get",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/crawlbase/crawlbase-codex-plugin/tree/main/skills/storage-bulk-get",
+      "image": "assets/agent-skill-sources/0285.webp",
+      "installCommand": null
+    },
+    {
+      "index": 290,
+      "name": "crawlbase/storage-count",
+      "directoryUrl": "https://officialskills.sh/crawlbase/skills/storage-count",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/crawlbase/crawlbase-codex-plugin/tree/main/skills/storage-count",
+      "image": "assets/agent-skill-sources/0286.webp",
+      "installCommand": null
+    },
+    {
+      "index": 291,
+      "name": "crawlbase/storage-delete",
+      "directoryUrl": "https://officialskills.sh/crawlbase/skills/storage-delete",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 292,
+      "name": "crawlbase/storage-get",
+      "directoryUrl": "https://officialskills.sh/crawlbase/skills/storage-get",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/crawlbase/crawlbase-codex-plugin/tree/main/skills/storage-get",
+      "image": "assets/agent-skill-sources/0288.webp",
+      "installCommand": null
+    },
+    {
+      "index": 293,
+      "name": "crawlbase/storage-list",
+      "directoryUrl": "https://officialskills.sh/crawlbase/skills/storage-list",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/crawlbase/crawlbase-codex-plugin/tree/main/skills/storage-list",
+      "image": "assets/agent-skill-sources/0289.webp",
+      "installCommand": null
+    },
+    {
+      "index": 313,
+      "name": "datadog-labs/dd-apm",
+      "directoryUrl": "https://officialskills.sh/datadog-labs/skills/dd-apm",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/datadog-labs/agent-skills/tree/main/dd-apm",
+      "image": "assets/agent-skill-sources/0309.webp",
+      "installCommand": null
+    },
+    {
+      "index": 314,
+      "name": "datadog-labs/dd-docs",
+      "directoryUrl": "https://officialskills.sh/datadog-labs/skills/dd-docs",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/datadog-labs/agent-skills/tree/main/dd-docs",
+      "image": "assets/agent-skill-sources/0310.webp",
+      "installCommand": null
+    },
+    {
+      "index": 315,
+      "name": "datadog-labs/dd-llmo-eval-bootstrap",
+      "directoryUrl": "https://officialskills.sh/datadog-labs/skills/dd-llmo-eval-bootstrap",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 316,
+      "name": "datadog-labs/dd-llmo-eval-trace-rca",
+      "directoryUrl": "https://officialskills.sh/datadog-labs/skills/dd-llmo-eval-trace-rca",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 317,
+      "name": "datadog-labs/dd-llmo-experiment-analyzer",
+      "directoryUrl": "https://officialskills.sh/datadog-labs/skills/dd-llmo-experiment-analyzer",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 318,
+      "name": "datadog-labs/dd-logs",
+      "directoryUrl": "https://officialskills.sh/datadog-labs/skills/dd-logs",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/datadog-labs/agent-skills/tree/main/dd-logs",
+      "image": "assets/agent-skill-sources/0314.webp",
+      "installCommand": null
+    },
+    {
+      "index": 319,
+      "name": "datadog-labs/dd-monitors",
+      "directoryUrl": "https://officialskills.sh/datadog-labs/skills/dd-monitors",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/datadog-labs/agent-skills/tree/main/dd-monitors",
+      "image": "assets/agent-skill-sources/0315.webp",
+      "installCommand": null
+    },
+    {
+      "index": 320,
+      "name": "datadog-labs/dd-pup",
+      "directoryUrl": "https://officialskills.sh/datadog-labs/skills/dd-pup",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/datadog-labs/agent-skills/tree/main/dd-pup",
+      "image": "assets/agent-skill-sources/0316.webp",
+      "installCommand": null
+    },
+    {
+      "index": 392,
+      "name": "duckdb/attach-db",
+      "directoryUrl": "https://officialskills.sh/duckdb/skills/attach-db",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/duckdb/duckdb-skills/tree/main/skills/attach-db",
+      "image": "assets/agent-skill-sources/0388.webp",
+      "installCommand": null
+    },
+    {
+      "index": 393,
+      "name": "duckdb/duckdb-docs",
+      "directoryUrl": "https://officialskills.sh/duckdb/skills/duckdb-docs",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/duckdb/duckdb-skills/tree/main/skills/duckdb-docs",
+      "image": "assets/agent-skill-sources/0389.webp",
+      "installCommand": null
+    },
+    {
+      "index": 394,
+      "name": "duckdb/install-duckdb",
+      "directoryUrl": "https://officialskills.sh/duckdb/skills/install-duckdb",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/duckdb/duckdb-skills/tree/main/skills/install-duckdb",
+      "image": "assets/agent-skill-sources/0390.webp",
+      "installCommand": null
+    },
+    {
+      "index": 395,
+      "name": "duckdb/query",
+      "directoryUrl": "https://officialskills.sh/duckdb/skills/query",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/duckdb/duckdb-skills/tree/main/skills/query",
+      "image": "assets/agent-skill-sources/0391.webp",
+      "installCommand": null
+    },
+    {
+      "index": 396,
+      "name": "duckdb/read-file",
+      "directoryUrl": "https://officialskills.sh/duckdb/skills/read-file",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/duckdb/duckdb-skills/tree/main/skills/read-file",
+      "image": "assets/agent-skill-sources/0392.webp",
+      "installCommand": null
+    },
+    {
+      "index": 397,
+      "name": "duckdb/read-memories",
+      "directoryUrl": "https://officialskills.sh/duckdb/skills/read-memories",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/duckdb/duckdb-skills/tree/main/skills/read-memories",
+      "image": "assets/agent-skill-sources/0393.webp",
+      "installCommand": null
+    },
+    {
+      "index": 416,
+      "name": "expo/building-native-ui",
+      "directoryUrl": "https://officialskills.sh/expo/skills/building-native-ui",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 417,
+      "name": "expo/expo-api-routes",
+      "directoryUrl": "https://officialskills.sh/expo/skills/expo-api-routes",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 418,
+      "name": "expo/expo-cicd-workflows",
+      "directoryUrl": "https://officialskills.sh/expo/skills/expo-cicd-workflows",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 419,
+      "name": "expo/expo-deployment",
+      "directoryUrl": "https://officialskills.sh/expo/skills/expo-deployment",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 420,
+      "name": "expo/expo-dev-client",
+      "directoryUrl": "https://officialskills.sh/expo/skills/expo-dev-client",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-dev-client/SKILL.md",
+      "image": "assets/agent-skill-sources/0416.webp",
+      "installCommand": null
+    },
+    {
+      "index": 421,
+      "name": "expo/expo-tailwind-setup",
+      "directoryUrl": "https://officialskills.sh/expo/skills/expo-tailwind-setup",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 422,
+      "name": "expo/expo-ui-jetpack-compose",
+      "directoryUrl": "https://officialskills.sh/expo/skills/expo-ui-jetpack-compose",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 423,
+      "name": "expo/expo-ui-swift-ui",
+      "directoryUrl": "https://officialskills.sh/expo/skills/expo-ui-swift-ui",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 424,
+      "name": "expo/native-data-fetching",
+      "directoryUrl": "https://officialskills.sh/expo/skills/native-data-fetching",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 425,
+      "name": "expo/upgrading-expo",
+      "directoryUrl": "https://officialskills.sh/expo/skills/upgrading-expo",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 426,
+      "name": "expo/use-dom",
+      "directoryUrl": "https://officialskills.sh/expo/skills/use-dom",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 427,
+      "name": "fal-ai-community/fal-3d",
+      "directoryUrl": "https://officialskills.sh/fal-ai-community/skills/fal-3d",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 428,
+      "name": "fal-ai-community/fal-audio",
+      "directoryUrl": "https://officialskills.sh/fal-ai-community/skills/fal-audio",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 429,
+      "name": "fal-ai-community/fal-generate",
+      "directoryUrl": "https://officialskills.sh/fal-ai-community/skills/fal-generate",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 430,
+      "name": "fal-ai-community/fal-image-edit",
+      "directoryUrl": "https://officialskills.sh/fal-ai-community/skills/fal-image-edit",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 431,
+      "name": "fal-ai-community/fal-kling-o3",
+      "directoryUrl": "https://officialskills.sh/fal-ai-community/skills/fal-kling-o3",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    }
+  ],
+  "categoryComplete": false
+}
