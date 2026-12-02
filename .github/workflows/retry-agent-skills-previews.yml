@@ -1,0 +1,32 @@
+name: Retry Agent skills previews
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/retry-agent-skills-previews.yml]
+permissions:
+  contents: write
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: browser-actions/setup-chrome@v1
+        id: chrome
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow playwright
+      - name: Retry source captures
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: python scripts/retry_skill_previews.py
+      - name: Commit review
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deep-library.json audit/agent-skills-retries.json assets/agent-skill-sources
+          git commit -m "Recover transient Agent skills previews"
+          git push origin HEAD:main
