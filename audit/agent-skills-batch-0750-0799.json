@@ -1,0 +1,507 @@
+{
+  "start": 750,
+  "endExclusive": 800,
+  "results": [
+    {
+      "index": 750,
+      "name": "microsoft/azure-ai-contentsafety-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-contentsafety-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-contentsafety-py",
+      "title": "Microsoft/azure-ai-contentsafety-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0750.webp"
+    },
+    {
+      "index": 751,
+      "name": "microsoft/azure-ai-contentsafety-ts",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-contentsafety-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-contentsafety-ts",
+      "title": "Microsoft/azure-ai-contentsafety-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0751.webp"
+    },
+    {
+      "index": 752,
+      "name": "microsoft/azure-ai-contentunderstanding-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-contentunderstanding-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-contentunderstanding-py",
+      "title": "Microsoft/azure-ai-contentunderstanding-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0752.webp"
+    },
+    {
+      "index": 753,
+      "name": "microsoft/azure-ai-document-intelligence-dotnet",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-document-intelligence-dotnet",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-document-intelligence-dotnet",
+      "title": "Microsoft/azure-ai-document-intelligence-dotnet \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0753.webp"
+    },
+    {
+      "index": 754,
+      "name": "microsoft/azure-ai-document-intelligence-ts",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-document-intelligence-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-document-intelligence-ts",
+      "title": "Microsoft/azure-ai-document-intelligence-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0754.webp"
+    },
+    {
+      "index": 755,
+      "name": "microsoft/azure-ai-formrecognizer-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-formrecognizer-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-formrecognizer-java",
+      "title": "Microsoft/azure-ai-formrecognizer-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0755.webp"
+    },
+    {
+      "index": 756,
+      "name": "microsoft/azure-ai-ml-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-ml-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-ml-py",
+      "title": "Microsoft/azure-ai-ml-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0756.webp"
+    },
+    {
+      "index": 757,
+      "name": "microsoft/azure-ai-openai-dotnet",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-openai-dotnet",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-openai-dotnet",
+      "title": "Microsoft/azure-ai-openai-dotnet \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0757.webp"
+    },
+    {
+      "index": 758,
+      "name": "microsoft/azure-ai-projects-dotnet",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-projects-dotnet",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-projects-dotnet",
+      "title": "Microsoft/azure-ai-projects-dotnet \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0758.webp"
+    },
+    {
+      "index": 759,
+      "name": "microsoft/azure-ai-projects-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-projects-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-projects-java",
+      "title": "Microsoft/azure-ai-projects-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0759.webp"
+    },
+    {
+      "index": 760,
+      "name": "microsoft/azure-ai-projects-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-projects-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-projects-py",
+      "title": "Microsoft/azure-ai-projects-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0760.webp"
+    },
+    {
+      "index": 761,
+      "name": "microsoft/azure-ai-projects-ts",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-projects-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-projects-ts",
+      "title": "Microsoft/azure-ai-projects-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0761.webp"
+    },
+    {
+      "index": 762,
+      "name": "microsoft/azure-ai-textanalytics-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-textanalytics-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-textanalytics-py",
+      "title": "Microsoft/azure-ai-textanalytics-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0762.webp"
+    },
+    {
+      "index": 763,
+      "name": "microsoft/azure-ai-transcription-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-transcription-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-transcription-py",
+      "title": "Microsoft/azure-ai-transcription-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0763.webp"
+    },
+    {
+      "index": 764,
+      "name": "microsoft/azure-ai-translation-document-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-translation-document-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-translation-document-py",
+      "title": "Microsoft/azure-ai-translation-document-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0764.webp"
+    },
+    {
+      "index": 765,
+      "name": "microsoft/azure-ai-translation-text-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-translation-text-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-translation-text-py",
+      "title": "Microsoft/azure-ai-translation-text-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0765.webp"
+    },
+    {
+      "index": 766,
+      "name": "microsoft/azure-ai-translation-ts",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-translation-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-translation-ts",
+      "title": "Microsoft/azure-ai-translation-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0766.webp"
+    },
+    {
+      "index": 767,
+      "name": "microsoft/azure-ai-vision-imageanalysis-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-vision-imageanalysis-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-vision-imageanalysis-java",
+      "title": "Microsoft/azure-ai-vision-imageanalysis-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0767.webp"
+    },
+    {
+      "index": 768,
+      "name": "microsoft/azure-ai-vision-imageanalysis-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-vision-imageanalysis-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-vision-imageanalysis-py",
+      "title": "Microsoft/azure-ai-vision-imageanalysis-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0768.webp"
+    },
+    {
+      "index": 769,
+      "name": "microsoft/azure-ai-voicelive-dotnet",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-voicelive-dotnet",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-voicelive-dotnet",
+      "title": "Microsoft/azure-ai-voicelive-dotnet \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0769.webp"
+    },
+    {
+      "index": 770,
+      "name": "microsoft/azure-ai-voicelive-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-voicelive-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-voicelive-java",
+      "title": "Microsoft/azure-ai-voicelive-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0770.webp"
+    },
+    {
+      "index": 771,
+      "name": "microsoft/azure-ai-voicelive-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-voicelive-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-voicelive-py",
+      "title": "Microsoft/azure-ai-voicelive-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0771.webp"
+    },
+    {
+      "index": 772,
+      "name": "microsoft/azure-ai-voicelive-ts",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-voicelive-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-voicelive-ts",
+      "title": "Microsoft/azure-ai-voicelive-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0772.webp"
+    },
+    {
+      "index": 773,
+      "name": "microsoft/azure-appconfiguration-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-appconfiguration-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-appconfiguration-java",
+      "title": "Microsoft/azure-appconfiguration-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0773.webp"
+    },
+    {
+      "index": 774,
+      "name": "microsoft/azure-appconfiguration-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-appconfiguration-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-appconfiguration-py",
+      "title": "Microsoft/azure-appconfiguration-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0774.webp"
+    },
+    {
+      "index": 775,
+      "name": "microsoft/azure-appconfiguration-ts",
+      "url": "https://officialskills.sh/microsoft/skills/azure-appconfiguration-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-appconfiguration-ts",
+      "title": "Microsoft/azure-appconfiguration-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0775.webp"
+    },
+    {
+      "index": 776,
+      "name": "microsoft/azure-communication-callautomation-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-communication-callautomation-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-communication-callautomation-java",
+      "title": "Microsoft/azure-communication-callautomation-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0776.webp"
+    },
+    {
+      "index": 777,
+      "name": "microsoft/azure-communication-callingserver-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-communication-callingserver-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-communication-callingserver-java",
+      "title": "Microsoft/azure-communication-callingserver-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0777.webp"
+    },
+    {
+      "index": 778,
+      "name": "microsoft/azure-communication-chat-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-communication-chat-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-communication-chat-java",
+      "title": "Microsoft/azure-communication-chat-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0778.webp"
+    },
+    {
+      "index": 779,
+      "name": "microsoft/azure-communication-common-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-communication-common-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-communication-common-java",
+      "title": "Microsoft/azure-communication-common-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0779.webp"
+    },
+    {
+      "index": 780,
+      "name": "microsoft/azure-communication-sms-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-communication-sms-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-communication-sms-java",
+      "title": "Microsoft/azure-communication-sms-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0780.webp"
+    },
+    {
+      "index": 781,
+      "name": "microsoft/azure-compute-batch-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-compute-batch-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-compute-batch-java",
+      "title": "Microsoft/azure-compute-batch-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0781.webp"
+    },
+    {
+      "index": 782,
+      "name": "microsoft/azure-containerregistry-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-containerregistry-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-containerregistry-py",
+      "title": "Microsoft/azure-containerregistry-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0782.webp"
+    },
+    {
+      "index": 783,
+      "name": "microsoft/azure-cosmos-db-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-cosmos-db-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-cosmos-db-py",
+      "title": "Microsoft/azure-cosmos-db-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0783.webp"
+    },
+    {
+      "index": 784,
+      "name": "microsoft/azure-cosmos-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-cosmos-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-cosmos-java",
+      "title": "Microsoft/azure-cosmos-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0784.webp"
+    },
+    {
+      "index": 785,
+      "name": "microsoft/azure-cosmos-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-cosmos-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-cosmos-py",
+      "title": "Microsoft/azure-cosmos-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0785.webp"
+    },
+    {
+      "index": 786,
+      "name": "microsoft/azure-cosmos-rust",
+      "url": "https://officialskills.sh/microsoft/skills/azure-cosmos-rust",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-cosmos-rust",
+      "title": "Microsoft/azure-cosmos-rust \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0786.webp"
+    },
+    {
+      "index": 787,
+      "name": "microsoft/azure-cosmos-ts",
+      "url": "https://officialskills.sh/microsoft/skills/azure-cosmos-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-cosmos-ts",
+      "title": "Microsoft/azure-cosmos-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0787.webp"
+    },
+    {
+      "index": 788,
+      "name": "microsoft/azure-data-tables-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-data-tables-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-data-tables-java",
+      "title": "Microsoft/azure-data-tables-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0788.webp"
+    },
+    {
+      "index": 789,
+      "name": "microsoft/azure-data-tables-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-data-tables-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-data-tables-py",
+      "title": "Microsoft/azure-data-tables-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0789.webp"
+    },
+    {
+      "index": 790,
+      "name": "microsoft/azure-eventgrid-dotnet",
+      "url": "https://officialskills.sh/microsoft/skills/azure-eventgrid-dotnet",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-eventgrid-dotnet",
+      "title": "Microsoft/azure-eventgrid-dotnet \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0790.webp"
+    },
+    {
+      "index": 791,
+      "name": "microsoft/azure-eventgrid-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-eventgrid-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-eventgrid-java",
+      "title": "Microsoft/azure-eventgrid-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0791.webp"
+    },
+    {
+      "index": 792,
+      "name": "microsoft/azure-eventgrid-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-eventgrid-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-eventgrid-py",
+      "title": "Microsoft/azure-eventgrid-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0792.webp"
+    },
+    {
+      "index": 793,
+      "name": "microsoft/azure-eventhub-dotnet",
+      "url": "https://officialskills.sh/microsoft/skills/azure-eventhub-dotnet",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-eventhub-dotnet",
+      "title": "Microsoft/azure-eventhub-dotnet \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0793.webp"
+    },
+    {
+      "index": 794,
+      "name": "microsoft/azure-eventhub-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-eventhub-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-eventhub-java",
+      "title": "Microsoft/azure-eventhub-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0794.webp"
+    },
+    {
+      "index": 795,
+      "name": "microsoft/azure-eventhub-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-eventhub-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-eventhub-py",
+      "title": "Microsoft/azure-eventhub-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0795.webp"
+    },
+    {
+      "index": 796,
+      "name": "microsoft/azure-eventhub-rust",
+      "url": "https://officialskills.sh/microsoft/skills/azure-eventhub-rust",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-eventhub-rust",
+      "title": "Microsoft/azure-eventhub-rust \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0796.webp"
+    },
+    {
+      "index": 797,
+      "name": "microsoft/azure-eventhub-ts",
+      "url": "https://officialskills.sh/microsoft/skills/azure-eventhub-ts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-eventhub-ts",
+      "title": "Microsoft/azure-eventhub-ts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0797.webp"
+    },
+    {
+      "index": 798,
+      "name": "microsoft/azure-identity-dotnet",
+      "url": "https://officialskills.sh/microsoft/skills/azure-identity-dotnet",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-identity-dotnet",
+      "title": "Microsoft/azure-identity-dotnet \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0798.webp"
+    },
+    {
+      "index": 799,
+      "name": "microsoft/azure-identity-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-identity-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-identity-java",
+      "title": "Microsoft/azure-identity-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0799.webp"
+    }
+  ],
+  "categoryComplete": false
+}
