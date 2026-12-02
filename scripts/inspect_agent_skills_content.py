@@ -23,8 +23,13 @@ for position,row in enumerate(batch,start):
   if len(seg)>=5 and seg[2] in ('blob','tree'):
    path='/'.join(seg[4:]);path=path if path.lower().endswith(('.md','.mdx')) else path.rstrip('/')+'/SKILL.md'
    candidates=[f'https://api.github.com/repos/{owner}/{repo}/contents/{path}']
-  else:candidates=[f'https://api.github.com/repos/{owner}/{repo}/readme']
-  data=get(candidates[0]);body=base64.b64decode(data['content']).decode('utf-8','replace')
+  else:candidates=[f'https://api.github.com/repos/{owner}/{repo}/readme',f'https://api.github.com/repos/{owner}/{repo}/contents/SKILL.md']
+  data=None
+  for candidate in candidates:
+   try:data=get(candidate);break
+   except urllib.error.HTTPError as error:
+    if error.code!=404 or candidate==candidates[-1]:raise
+  body=base64.b64decode(data['content']).decode('utf-8','replace')
   lines=[line.strip() for line in body.splitlines() if line.strip()]
   selected=[line[:240] for line in lines if re.search(r'^(#{1,4}\s|```|(?:npx|npm|pip|uv|claude|git|curl)\s|[-*] )',line,re.I)][:35]
   item.update(status='read',documentUrl=data.get('html_url'),documentLines=len(lines),excerpt='\n'.join(lines[:22])[:3400],headingsAndCommands=selected)
