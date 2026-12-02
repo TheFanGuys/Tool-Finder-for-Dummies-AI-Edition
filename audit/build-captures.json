@@ -1,0 +1,123 @@
+{
+  "actualPageCaptures": [
+    {
+      "name": "Bolt.new",
+      "source": "https://bolt.new/",
+      "title": "Bolt AI builder: Websites, apps & prototypes"
+    },
+    {
+      "name": "Cursor",
+      "source": "https://cursor.com/",
+      "title": "AI Coding Agent for Building Ambitious Software | Cursor"
+    },
+    {
+      "name": "Windsurf",
+      "source": "https://windsurf.com/",
+      "title": "Devin Desktop | Devin"
+    },
+    {
+      "name": "Framer",
+      "source": "https://www.framer.com/ai/",
+      "title": "Framer AI: AI agents to design, build, and manage websites"
+    },
+    {
+      "name": "v0 by Vercel",
+      "source": "https://v0.app/",
+      "title": "v0 by Vercel - Build Full-Stack Web Apps with AI"
+    },
+    {
+      "name": "Devin",
+      "source": "https://devin.ai/",
+      "title": "Devin: the autonomous software engineer"
+    },
+    {
+      "name": "Claude Code",
+      "source": "https://www.anthropic.com/claude-code",
+      "title": "Claude Code by Anthropic | AI coding agent and assistant"
+    },
+    {
+      "name": "Cline",
+      "source": "https://cline.bot/",
+      "title": "Cline - AI Coding, Open Source and Open Choice"
+    },
+    {
+      "name": "OpenCode",
+      "source": "https://opencode.ai/",
+      "title": "OpenCode | The open source coding agent for any model"
+    },
+    {
+      "name": "Kilo Code",
+      "source": "https://kilocode.ai/",
+      "title": "Kilo \u2013 Open Source AI Coding Agent in IDE, CLI and Cloud"
+    },
+    {
+      "name": "Aider",
+      "source": "https://aider.chat/",
+      "title": "Aider - AI Pair Programming in Your Terminal"
+    },
+    {
+      "name": "Continue",
+      "source": "https://www.continue.dev/",
+      "title": "Continue (acquired by Cursor)"
+    },
+    {
+      "name": "GitHub Copilot",
+      "source": "https://github.com/features/copilot",
+      "title": "GitHub Copilot \u00b7 Your AI coding agent \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "name": "Sourcegraph Cody",
+      "source": "https://sourcegraph.com/docs/cody",
+      "title": "Cody documentation"
+    },
+    {
+      "name": "CodeRabbit",
+      "source": "https://www.coderabbit.ai/",
+      "title": "CodeRabbit | Governance & Control for Agentic Development"
+    },
+    {
+      "name": "Qodo Merge",
+      "source": "https://www.qodo.ai/products/qodo-merge/",
+      "title": "AI Pull Request Review in Git, with Full Codebase Context | Qodo"
+    },
+    {
+      "name": "LangChain",
+      "source": "https://www.langchain.com/",
+      "title": "LangChain: The open agent platform to own your intelligence"
+    },
+    {
+      "name": "LangGraph",
+      "source": "https://www.langchain.com/langgraph",
+      "title": "LangGraph: Agent Orchestration Framework for Reliable AI Agents"
+    },
+    {
+      "name": "LlamaIndex",
+      "source": "https://www.llamaindex.ai/",
+      "title": "LlamaIndex \u2013 Turn documents into AI-ready context"
+    },
+    {
+      "name": "Haystack",
+      "source": "https://haystack.deepset.ai/",
+      "title": "Haystack | Open-Source AI Framework for Production-Grade Agents"
+    },
+    {
+      "name": "DSPy",
+      "source": "https://dspy.ai/",
+      "title": "DSPy: Program, don't prompt, your LLMs"
+    }
+  ],
+  "unavailable": [
+    {
+      "name": "Lovable",
+      "reason": "403 Just a moment..."
+    },
+    {
+      "name": "Replit",
+      "reason": "403 Attention Required! | Cloudflare"
+    },
+    {
+      "name": "Codex by OpenAI",
+      "reason": "403 Just a moment..."
+    }
+  ]
+}
