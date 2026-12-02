@@ -1,0 +1,503 @@
+{
+  "start": 950,
+  "endExclusive": 1000,
+  "results": [
+    {
+      "index": 950,
+      "name": "obendidi/trackflow",
+      "url": "https://github.com/obendidi/trackflow/tree/main/skills/trackflow",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obendidi/trackflow/tree/main/skills/trackflow",
+      "title": "trackflow/skills/trackflow at main \u00b7 obendidi/trackflow \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0950.webp"
+    },
+    {
+      "index": 951,
+      "name": "obra/brainstorming",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md",
+      "title": "superpowers/skills/brainstorming/SKILL.md at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0951.webp"
+    },
+    {
+      "index": 952,
+      "name": "obra/dispatching-parallel-agents",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/dispatching-parallel-agents/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/blob/main/skills/dispatching-parallel-agents/SKILL.md",
+      "title": "superpowers/skills/dispatching-parallel-agents/SKILL.md at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0952.webp"
+    },
+    {
+      "index": 953,
+      "name": "obra/executing-plans",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md",
+      "title": "superpowers/skills/executing-plans/SKILL.md at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0953.webp"
+    },
+    {
+      "index": 954,
+      "name": "obra/finishing-a-development-branch",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md",
+      "title": "superpowers/skills/finishing-a-development-branch/SKILL.md at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0954.webp"
+    },
+    {
+      "index": 955,
+      "name": "obra/receiving-code-review",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/receiving-code-review/SKILL.md",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "HTTP 503; title Unicorn! \u00b7 GitHub"
+    },
+    {
+      "index": 956,
+      "name": "obra/requesting-code-review",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md",
+      "title": "superpowers/skills/requesting-code-review/SKILL.md at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0956.webp"
+    },
+    {
+      "index": 957,
+      "name": "obra/subagent-driven-development",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/SKILL.md",
+      "title": "superpowers/skills/subagent-driven-development/SKILL.md at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0957.webp"
+    },
+    {
+      "index": 958,
+      "name": "obra/systematic-debugging",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md",
+      "title": "superpowers/skills/systematic-debugging/SKILL.md at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0958.webp"
+    },
+    {
+      "index": 959,
+      "name": "obra/test-driven-development",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md",
+      "title": "superpowers/skills/test-driven-development/SKILL.md at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0959.webp"
+    },
+    {
+      "index": 960,
+      "name": "obra/using-git-worktrees",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/SKILL.md",
+      "title": "superpowers/skills/using-git-worktrees/SKILL.md at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0960.webp"
+    },
+    {
+      "index": 961,
+      "name": "obra/using-superpowers",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/using-superpowers/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/blob/main/skills/using-superpowers/SKILL.md",
+      "title": "superpowers/skills/using-superpowers/SKILL.md at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0961.webp"
+    },
+    {
+      "index": 962,
+      "name": "obra/verification-before-completion",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md",
+      "title": "superpowers/skills/verification-before-completion/SKILL.md at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0962.webp"
+    },
+    {
+      "index": 963,
+      "name": "obra/writing-plans",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md",
+      "title": "superpowers/skills/writing-plans/SKILL.md at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0963.webp"
+    },
+    {
+      "index": 964,
+      "name": "obra/writing-skills",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md",
+      "title": "superpowers/skills/writing-skills/SKILL.md at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0964.webp"
+    },
+    {
+      "index": 965,
+      "name": "off-grid-ai/skills",
+      "url": "https://github.com/off-grid-ai/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/wednesday-solutions/alfred",
+      "title": "GitHub - wednesday-solutions/alfred: Alfred: the free, open-source AI that makes Claude Code, Codex, Cursor and 60+ agents build, test and ship like a senior team. By Wednesday Solutions. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0965.webp"
+    },
+    {
+      "index": 966,
+      "name": "ognjengt/founder-skills",
+      "url": "https://github.com/ognjengt/founder-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/ognjengt/founder-skills",
+      "title": "GitHub - ognjengt/founder-skills: Claude skills for founders \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0966.webp"
+    },
+    {
+      "index": 967,
+      "name": "oil-oil/oil-ui",
+      "url": "https://github.com/oil-oil/oil-ui",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/oil-oil/oil-ui",
+      "title": "GitHub - oil-oil/oil-ui: UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. \u7ed9 AI Agent \u7528\u7684 UI \u8bbe\u8ba1 Skill\u3002 \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0967.webp"
+    },
+    {
+      "index": 968,
+      "name": "oliver-zehentleitner/keep-the-why",
+      "url": "https://github.com/oliver-zehentleitner/keep-the-why",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/oliver-zehentleitner/keep-the-why",
+      "title": "GitHub - oliver-zehentleitner/keep-the-why: The why layer of repo-native project memory: the reasoning behind a codebase as Markdown in the repo, versioned by Git, for coding agents and humans, so nothing rejected is proposed twice. No database, no daemon, no account. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0968.webp"
+    },
+    {
+      "index": 969,
+      "name": "ollygarden/opentelemetry-agent-skills",
+      "url": "https://github.com/ollygarden/opentelemetry-agent-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/ollygarden/opentelemetry-agent-skills",
+      "title": "GitHub - ollygarden/opentelemetry-agent-skills: Vendor-neutral OpenTelemetry skills for AI coding agents like Claude Code, Cursor, and Codex, grounded in upstream sources \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0969.webp"
+    },
+    {
+      "index": 970,
+      "name": "omkamal/pypict-skill",
+      "url": "https://github.com/omkamal/pypict-claude-skill/blob/main/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/omkamal/pypict-claude-skill/blob/main/SKILL.md",
+      "title": "pypict-claude-skill/SKILL.md at main \u00b7 omkamal/pypict-claude-skill \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0970.webp"
+    },
+    {
+      "index": 971,
+      "name": "OneWave-AI/claude-skills",
+      "url": "https://github.com/OneWave-AI/claude-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/OneWave-AI/claude-skills",
+      "title": "GitHub - OneWave-AI/claude-skills: 200+ production-ready Claude Code skills for sales, marketing, design, engineering, and AI agent architecture. Built and maintained by OneWave AI. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0971.webp"
+    },
+    {
+      "index": 972,
+      "name": "op7418/NanoBanana-PPT-Skills",
+      "url": "https://github.com/op7418/NanoBanana-PPT-Skills",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "Mostly blank screenshot"
+    },
+    {
+      "index": 973,
+      "name": "op7418/Youtube-clipper-skill",
+      "url": "https://github.com/op7418/Youtube-clipper-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/op7418/Youtube-clipper-skill",
+      "title": "GitHub - op7418/Youtube-clipper-skill \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0973.webp"
+    },
+    {
+      "index": 974,
+      "name": "open-salesblink/cold-email-salesblink",
+      "url": "https://github.com/open-salesblink/skill/tree/main/skills/cold-email-salesblink",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/open-salesblink/skill/tree/main/skills/cold-email-salesblink",
+      "title": "skill/skills/cold-email-salesblink at main \u00b7 open-salesblink/skill \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0974.webp"
+    },
+    {
+      "index": 975,
+      "name": "openai/aspnet-core",
+      "url": "https://officialskills.sh/openai/skills/aspnet-core",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/aspnet-core",
+      "title": "OpenAI/aspnet-core \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0975.webp"
+    },
+    {
+      "index": 976,
+      "name": "openai/chatgpt-apps",
+      "url": "https://officialskills.sh/openai/skills/chatgpt-apps",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/chatgpt-apps",
+      "title": "OpenAI/chatgpt-apps \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0976.webp"
+    },
+    {
+      "index": 977,
+      "name": "openai/cloudflare-deploy",
+      "url": "https://officialskills.sh/openai/skills/cloudflare-deploy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/cloudflare-deploy",
+      "title": "OpenAI/cloudflare-deploy \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0977.webp"
+    },
+    {
+      "index": 978,
+      "name": "openai/doc",
+      "url": "https://officialskills.sh/openai/skills/doc",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/doc",
+      "title": "OpenAI/doc \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0978.webp"
+    },
+    {
+      "index": 979,
+      "name": "openai/figma",
+      "url": "https://officialskills.sh/openai/skills/figma",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/figma",
+      "title": "OpenAI/figma \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0979.webp"
+    },
+    {
+      "index": 980,
+      "name": "openai/figma-code-connect-components",
+      "url": "https://officialskills.sh/openai/skills/figma-code-connect-components",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/figma-code-connect-components",
+      "title": "OpenAI/figma-code-connect-components \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0980.webp"
+    },
+    {
+      "index": 981,
+      "name": "openai/figma-create-design-system-rules",
+      "url": "https://officialskills.sh/openai/skills/figma-create-design-system-rules",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/figma-create-design-system-rules",
+      "title": "OpenAI/figma-create-design-system-rules \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0981.webp"
+    },
+    {
+      "index": 982,
+      "name": "openai/figma-create-new-file",
+      "url": "https://officialskills.sh/openai/skills/figma-create-new-file",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/figma-create-new-file",
+      "title": "OpenAI/figma-create-new-file \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0982.webp"
+    },
+    {
+      "index": 983,
+      "name": "openai/figma-generate-design",
+      "url": "https://officialskills.sh/openai/skills/figma-generate-design",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/figma-generate-design",
+      "title": "OpenAI/figma-generate-design \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0983.webp"
+    },
+    {
+      "index": 984,
+      "name": "openai/figma-generate-library",
+      "url": "https://officialskills.sh/openai/skills/figma-generate-library",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/figma-generate-library",
+      "title": "OpenAI/figma-generate-library \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0984.webp"
+    },
+    {
+      "index": 985,
+      "name": "openai/figma-implement-design",
+      "url": "https://officialskills.sh/openai/skills/figma-implement-design",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/figma-implement-design",
+      "title": "OpenAI/figma-implement-design \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0985.webp"
+    },
+    {
+      "index": 986,
+      "name": "openai/figma-use",
+      "url": "https://officialskills.sh/openai/skills/figma-use",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/figma-use",
+      "title": "OpenAI/figma-use \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0986.webp"
+    },
+    {
+      "index": 987,
+      "name": "openai/gh-address-comments",
+      "url": "https://officialskills.sh/openai/skills/gh-address-comments",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/gh-address-comments",
+      "title": "OpenAI/gh-address-comments \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0987.webp"
+    },
+    {
+      "index": 988,
+      "name": "openai/gh-fix-ci",
+      "url": "https://officialskills.sh/openai/skills/gh-fix-ci",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/gh-fix-ci",
+      "title": "OpenAI/gh-fix-ci \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0988.webp"
+    },
+    {
+      "index": 989,
+      "name": "openai/imagegen",
+      "url": "https://officialskills.sh/openai/skills/imagegen",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/imagegen",
+      "title": "OpenAI/imagegen \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0989.webp"
+    },
+    {
+      "index": 990,
+      "name": "openai/jupyter-notebook",
+      "url": "https://officialskills.sh/openai/skills/jupyter-notebook",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/jupyter-notebook",
+      "title": "OpenAI/jupyter-notebook \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0990.webp"
+    },
+    {
+      "index": 991,
+      "name": "openai/linear",
+      "url": "https://officialskills.sh/openai/skills/linear",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/linear",
+      "title": "OpenAI/linear \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0991.webp"
+    },
+    {
+      "index": 992,
+      "name": "openai/netlify-deploy",
+      "url": "https://officialskills.sh/openai/skills/netlify-deploy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/netlify-deploy",
+      "title": "OpenAI/netlify-deploy \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0992.webp"
+    },
+    {
+      "index": 993,
+      "name": "openai/notion-knowledge-capture",
+      "url": "https://officialskills.sh/openai/skills/notion-knowledge-capture",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/notion-knowledge-capture",
+      "title": "OpenAI/notion-knowledge-capture \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0993.webp"
+    },
+    {
+      "index": 994,
+      "name": "openai/notion-meeting-intelligence",
+      "url": "https://officialskills.sh/openai/skills/notion-meeting-intelligence",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/notion-meeting-intelligence",
+      "title": "OpenAI/notion-meeting-intelligence \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0994.webp"
+    },
+    {
+      "index": 995,
+      "name": "openai/notion-research-documentation",
+      "url": "https://officialskills.sh/openai/skills/notion-research-documentation",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/notion-research-documentation",
+      "title": "OpenAI/notion-research-documentation \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0995.webp"
+    },
+    {
+      "index": 996,
+      "name": "openai/notion-spec-to-implementation",
+      "url": "https://officialskills.sh/openai/skills/notion-spec-to-implementation",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/notion-spec-to-implementation",
+      "title": "OpenAI/notion-spec-to-implementation \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0996.webp"
+    },
+    {
+      "index": 997,
+      "name": "openai/openai-docs",
+      "url": "https://officialskills.sh/openai/skills/openai-docs",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/openai-docs",
+      "title": "OpenAI/openai-docs \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0997.webp"
+    },
+    {
+      "index": 998,
+      "name": "openai/pdf",
+      "url": "https://officialskills.sh/openai/skills/pdf",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/pdf",
+      "title": "OpenAI/pdf \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0998.webp"
+    },
+    {
+      "index": 999,
+      "name": "openai/playwright",
+      "url": "https://officialskills.sh/openai/skills/playwright",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/openai/skills/playwright",
+      "title": "OpenAI/playwright \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0999.webp"
+    }
+  ],
+  "categoryComplete": false
+}
