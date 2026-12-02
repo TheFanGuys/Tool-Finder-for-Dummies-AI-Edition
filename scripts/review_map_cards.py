@@ -82,3 +82,5 @@ with (root / 'audit/map-card-review.md').open('a') as note:
 
 with (root / 'audit/map-card-review.md').open('a') as note:
  note.write('Historical Basemaps: replaced the unverified Europe 1815 border map with an illustrative uncertainty-aware research scene. Updated instructions from the project README, which warns about disputed, overlapping and changing boundaries.\n')
+
+import finalize_map_category
