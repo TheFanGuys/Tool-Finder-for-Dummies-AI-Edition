@@ -1,0 +1,34 @@
+name: Replace remaining skill directory captures
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/replace-remaining-skill-directory-captures.yml]
+permissions:
+  contents: write
+jobs:
+  originals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: browser-actions/setup-chrome@v1
+        id: chrome
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow playwright
+      - name: Capture actual skill instruction pages
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+          DIRECTORY_BATCH_SIZE: '50'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for start in $(seq 50 50 550); do
+            DIRECTORY_BATCH_START="$start" python scripts/replace_skill_directory_captures.py
+            git add deep-library.json audit/agent-skills-originals-*.json assets/agent-skill-sources
+            git commit -m "Capture original skill instructions starting at $start"
+            git push origin HEAD:main
+          done
