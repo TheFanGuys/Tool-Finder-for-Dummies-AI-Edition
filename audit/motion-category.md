@@ -1,8 +1,8 @@
-# Motion category audit — December 1, 2026
+# Motion category audit — December 1, 2026 (Arizona)
 
-All **12 Motion entries** were reviewed against their intended official GitHub repositories. Each repository was available at its listed URL during the review. The 12 URLs are unique within the main and imported catalogs. No address or category entry needed removal.
+All **12 Motion entries** have distinct beginner instructions and were checked against their linked source repositories. The previous simulated images were replaced by 12 actual captures: 11 repository/README pages and the official PixiJS site. Capture URLs, titles, image paths, and results are in `motion-captures.json`. A contact sheet was inspected; some screenshots show documentation rather than visual demos.
 
-The cards now have individual plain-English descriptions, concrete first projects, tool-specific setup steps, and 12 distinct detailed simulated project screens. These images are fictional examples of what one could build, not actual screenshots or evidence that the product made them.
+Published verification: the live `index.html` contains 12 Motion cards, 12 distinct source image paths, no remaining `motion-projects` previews, and all 12 image URLs returned HTTP 200. The PixiJS screenshot was subsequently renamed to `assets/motion-sources/pixijs.webp` verified locally as a valid 960 × 675 image and on the live site with HTTP 200.
 
 | Subcategory | Entries |
 | --- | --- |
@@ -12,4 +12,4 @@ The cards now have individual plain-English descriptions, concrete first project
 | 2D & 3D scenes | Three.js, PixiJS |
 | Effects & particles | tsParticles, PixelFX |
 
-The entry pages distinguish code libraries from ready-to-use apps and explain setup. External production sites using every project were not independently verified, so none were invented as example links. Repository availability does not prove installation, maintenance, licensing, or compatibility with a particular website.
+These are code libraries or source examples, with Theatre.js also providing a visual editor. External production sites using every project were not independently verified. Repository availability does not establish installation, ongoing maintenance, or compatibility.
