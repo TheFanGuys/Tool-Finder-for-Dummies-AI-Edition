@@ -87,3 +87,5 @@ import finalize_map_category
 
 # Refresh canonical Maps link-status keys during publication.
 # Keep beginner type labels aligned with the actual map resources.
+
+import finalize_javascript_category
