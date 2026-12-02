@@ -1,0 +1,258 @@
+[
+  {
+    "name": "Apache ECharts",
+    "url": "https://github.com/apache/echarts",
+    "status": "captured",
+    "captureUrl": "https://github.com/apache/echarts",
+    "title": "GitHub - apache/echarts: Apache ECharts is a powerful, interactive charting and data visualization library for browser \u00b7 GitHub",
+    "image": "assets/data-sources/apache-echarts.webp"
+  },
+  {
+    "name": "Chart.js",
+    "url": "https://github.com/chartjs/Chart.js",
+    "status": "captured",
+    "captureUrl": "https://github.com/chartjs/Chart.js",
+    "title": "GitHub - chartjs/Chart.js: Simple HTML5 Charts using the <canvas> tag \u00b7 GitHub",
+    "image": "assets/data-sources/chart-js.webp"
+  },
+  {
+    "name": "Mermaid",
+    "url": "https://github.com/mermaid-js/mermaid",
+    "status": "captured",
+    "captureUrl": "https://github.com/mermaid-js/mermaid",
+    "title": "GitHub - mermaid-js/mermaid: Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown \u00b7 GitHub",
+    "image": "assets/data-sources/mermaid.webp"
+  },
+  {
+    "name": "Hugging Face Datasets",
+    "url": "https://huggingface.co/datasets",
+    "status": "captured",
+    "captureUrl": "https://huggingface.co/datasets",
+    "title": "Datasets \u2013 Hugging Face",
+    "image": "assets/data-sources/hugging-face-datasets.webp"
+  },
+  {
+    "name": "Observable Framework",
+    "url": "https://observablehq.com/framework/",
+    "status": "unavailable",
+    "reason": "HTTP 429; title Vercel Security Checkpoint"
+  },
+  {
+    "name": "DuckDB",
+    "url": "https://duckdb.org/",
+    "status": "captured",
+    "captureUrl": "https://duckdb.org/",
+    "title": "An analytical SQL database management system \u2013 DuckDB",
+    "image": "assets/data-sources/duckdb.webp"
+  },
+  {
+    "name": "Our World in Data",
+    "url": "https://ourworldindata.org/",
+    "status": "captured",
+    "captureUrl": "https://ourworldindata.org/",
+    "title": "Our World in Data",
+    "image": "assets/data-sources/our-world-in-data.webp"
+  },
+  {
+    "name": "UN DESA International Migrant Stock",
+    "url": "https://www.un.org/development/desa/pd/content/international-migrant-stock/",
+    "status": "unavailable",
+    "reason": "HTTP 403; title 403 Forbidden"
+  },
+  {
+    "name": "UNHCR Refugee Data Finder",
+    "url": "https://www.unhcr.org/refugee-statistics",
+    "status": "unavailable",
+    "reason": "HTTP 403; title Just a moment..."
+  },
+  {
+    "name": "World Bank Data",
+    "url": "https://data.worldbank.org/",
+    "status": "captured",
+    "captureUrl": "https://data.worldbank.org/",
+    "title": "World Bank Open Data | Data",
+    "image": "assets/data-sources/world-bank-data.webp"
+  },
+  {
+    "name": "IOM Migration Data Portal",
+    "url": "https://www.migrationdataportal.org/",
+    "status": "unavailable",
+    "reason": "HTTP 403; title Access Denied"
+  },
+  {
+    "name": "US Census International Migration",
+    "url": "https://www.census.gov/topics/population/migration.html",
+    "status": "captured",
+    "captureUrl": "https://www.census.gov/topics/population/migration.html",
+    "title": "Migration/Geographic Mobility",
+    "image": "assets/data-sources/us-census-international-migration.webp"
+  },
+  {
+    "name": "DHS Immigration Statistics",
+    "url": "https://ohss.dhs.gov/",
+    "status": "captured",
+    "captureUrl": "https://ohss.dhs.gov/",
+    "title": "Homepage | OHSS",
+    "image": "assets/data-sources/dhs-immigration-statistics.webp"
+  },
+  {
+    "name": "Natural Earth",
+    "url": "https://www.naturalearthdata.com/",
+    "status": "captured",
+    "captureUrl": "https://www.naturalearthdata.com/",
+    "title": "Natural Earth - Free vector and raster map data at 1:10m, 1:50m, and 1:110m scales",
+    "image": "assets/data-sources/natural-earth.webp"
+  },
+  {
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/",
+    "status": "captured",
+    "captureUrl": "https://www.openstreetmap.org/#map=4/38.01/-95.84",
+    "title": "OpenStreetMap",
+    "image": "assets/data-sources/openstreetmap.webp"
+  },
+  {
+    "name": "MapLibre GL JS",
+    "url": "https://maplibre.org/maplibre-gl-js/docs/",
+    "status": "captured",
+    "captureUrl": "https://maplibre.org/maplibre-gl-js/docs/",
+    "title": "Introduction - MapLibre GL JS",
+    "image": "assets/data-sources/maplibre-gl-js.webp"
+  },
+  {
+    "name": "deck.gl",
+    "url": "https://deck.gl/",
+    "status": "captured",
+    "captureUrl": "https://deck.gl/",
+    "title": "Home | deck.gl",
+    "image": "assets/data-sources/deck-gl.webp"
+  },
+  {
+    "name": "D3.js",
+    "url": "https://d3js.org/",
+    "status": "captured",
+    "captureUrl": "https://d3js.org/",
+    "title": "D3 by Observable | The JavaScript library for bespoke data visualization",
+    "image": "assets/data-sources/d3-js.webp"
+  },
+  {
+    "name": "Observable Plot",
+    "url": "https://observablehq.github.io/plot/",
+    "status": "captured",
+    "captureUrl": "https://observablehq.github.io/plot/",
+    "title": "Plot | The JavaScript library for exploratory data visualization",
+    "image": "assets/data-sources/observable-plot.webp"
+  },
+  {
+    "name": "Datawrapper",
+    "url": "https://www.datawrapper.de/",
+    "status": "captured",
+    "captureUrl": "https://www.datawrapper.de/",
+    "title": "Datawrapper: Create charts, maps, and tables",
+    "image": "assets/data-sources/datawrapper.webp"
+  },
+  {
+    "name": "Flourish",
+    "url": "https://flourish.studio/",
+    "status": "captured",
+    "captureUrl": "https://flourish.studio/",
+    "title": "Flourish: Interactive Data Visualization Tool",
+    "image": "assets/data-sources/flourish.webp"
+  },
+  {
+    "name": "QGIS",
+    "url": "https://qgis.org/",
+    "status": "captured",
+    "captureUrl": "https://qgis.org/",
+    "title": "Spatial without Compromise \u00b7 QGIS",
+    "image": "assets/data-sources/qgis.webp"
+  },
+  {
+    "name": "GeoBoundaries",
+    "url": "https://www.geoboundaries.org/",
+    "status": "captured",
+    "captureUrl": "https://www.geoboundaries.org/",
+    "title": "Open administrative boundary data | geoBoundaries",
+    "image": "assets/data-sources/geoboundaries.webp"
+  },
+  {
+    "name": "Overture Maps",
+    "url": "https://overturemaps.org/",
+    "status": "captured",
+    "captureUrl": "https://overturemaps.org/",
+    "title": "Home - Overture Maps Foundation",
+    "image": "assets/data-sources/overture-maps.webp"
+  },
+  {
+    "name": "OpenBible Geocoding",
+    "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data",
+    "status": "captured",
+    "captureUrl": "https://github.com/openbibleinfo/Bible-Geocoding-Data",
+    "title": "GitHub - openbibleinfo/Bible-Geocoding-Data: Geographic data for every place mentioned in the Protestant Bible. \u00b7 GitHub",
+    "image": "assets/data-sources/openbible-geocoding.webp"
+  },
+  {
+    "name": "Mapshaper",
+    "url": "https://mapshaper.org/",
+    "status": "captured",
+    "captureUrl": "https://mapshaper.org/",
+    "title": "Mapshaper",
+    "image": "assets/data-sources/mapshaper.webp"
+  },
+  {
+    "name": "Tippecanoe",
+    "url": "https://github.com/felt/tippecanoe",
+    "status": "captured",
+    "captureUrl": "https://github.com/felt/tippecanoe",
+    "title": "GitHub - felt/tippecanoe: Build vector tilesets from large collections of GeoJSON features. \u00b7 GitHub",
+    "image": "assets/data-sources/tippecanoe.webp"
+  },
+  {
+    "name": "GeoJSON.io",
+    "url": "https://geojson.io/",
+    "status": "captured",
+    "captureUrl": "https://geojson.io/",
+    "title": "geojson.io | Powered by Mapbox",
+    "image": "assets/data-sources/geojson-io.webp"
+  },
+  {
+    "name": "NASA Earthdata",
+    "url": "https://www.earthdata.nasa.gov/",
+    "status": "unavailable",
+    "reason": "HTTP 403; title ERROR: The request could not be satisfied"
+  },
+  {
+    "name": "USGS EarthExplorer",
+    "url": "https://earthexplorer.usgs.gov/",
+    "status": "unavailable",
+    "reason": "HTTP 500; title The URL you requested has been blocked"
+  },
+  {
+    "name": "Copernicus Browser",
+    "url": "https://browser.dataspace.copernicus.eu/",
+    "status": "unavailable",
+    "reason": "HTTP 200; title Copernicus Browser"
+  },
+  {
+    "name": "Public APIs",
+    "url": "https://github.com/public-apis/public-apis",
+    "status": "unavailable",
+    "reason": "Page.goto: net::ERR_ABORTED at https://github.com/public-apis/public-apis\nCall log:\n  - navigating to \"https://github.com/public-apis/public-apis\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "name": "Awesome Public Datasets",
+    "url": "https://github.com/awesomedata/awesome-public-datasets",
+    "status": "captured",
+    "captureUrl": "https://github.com/awesomedata/awesome-public-datasets",
+    "title": "GitHub - awesomedata/awesome-public-datasets: A topic-centric list of HQ open datasets. \u00b7 GitHub",
+    "image": "assets/data-sources/awesome-public-datasets.webp"
+  },
+  {
+    "name": "Awesome Jupyter AI",
+    "url": "https://github.com/openteams-ai/awesome-jupyter-ai",
+    "status": "captured",
+    "captureUrl": "https://github.com/openteams-ai/awesome-jupyter-ai",
+    "title": "GitHub - openteams-ai/awesome-jupyter-ai: AI extensions for JupyterLab and Jupyter Notebook 7 \u00b7 GitHub",
+    "image": "assets/data-sources/awesome-jupyter-ai.webp"
+  }
+]
