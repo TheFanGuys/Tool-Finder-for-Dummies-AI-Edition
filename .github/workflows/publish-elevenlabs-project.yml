@@ -1,0 +1,38 @@
+name: Publish ElevenLabs project image
+on:
+  push:
+    paths:
+      - 'scripts/elevenlabs-publish.trigger'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore generated example and curate card
+        run: |
+          mkdir -p assets/voice-projects
+          cat scripts/elevenlabs-image-b64/part-* | base64 -d > assets/voice-projects/elevenlabs-night-sky.webp
+          python scripts/curate_elevenlabs_example.py
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          import json,re
+          im=Image.open('assets/voice-projects/elevenlabs-night-sky.webp'); assert im.size==(960,600)
+          s=Path('index.html').read_text();m=re.search(r'<script id="resource-data" type="application/json">(.*?)</script>',s,re.S)
+          a=[x for x in json.loads(m.group(1)) if x['name']=='ElevenLabs'];assert len(a)==1
+          assert a[0]['preview']=='assets/voice-projects/elevenlabs-night-sky.webp'
+          rows=json.load(open('deep-library.json'));assert len(rows)==10216
+          assert not any(x['n'] in ('Eleven Labs','Eleven Labs Beta') and x['c']=='AI tools & LLM apps' for x in rows)
+          PY
+      - name: Commit published card
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -r scripts/elevenlabs-image-b64
+          git add index.html deep-library.json CONTINUATION-PLAN.md assets/voice-projects/elevenlabs-night-sky.webp
+          git diff --cached --check
+          git commit -m 'Replace generic ElevenLabs preview with narrated project'
+          git push
