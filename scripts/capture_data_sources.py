@@ -36,22 +36,34 @@ for card in cards:
                     plain='Check the original data source, license, and dates before drawing a conclusion.', subcat='Chart builders' if card['name']=='Observable Framework' else 'Data directories' if card['name']=='Hugging Face Datasets' else 'Official data & research')
 
 audit = []
+prior = {record['name']: record for record in json.loads((ROOT/'audit'/'data-captures.json').read_text())} if (ROOT/'audit'/'data-captures.json').exists() else {}
+alternates = {
+    'Observable Framework': 'https://observablehq.com/framework/getting-started',
+    'UN DESA International Migrant Stock': 'https://www.un.org/development/desa/pd/content/international-migration-1',
+    'UNHCR Refugee Data Finder': 'https://refugeedata.unhcr.org/en/data-finder/',
+    'NASA Earthdata': 'https://search.earthdata.nasa.gov/',
+    'USGS EarthExplorer': 'https://www.usgs.gov/centers/eros/data-access',
+}
 with sync_playwright() as playwright:
     browser = playwright.chromium.launch(headless=True, executable_path=os.environ.get('CHROME_PATH'), args=['--no-sandbox'])
     page = browser.new_page(viewport={'width': 1280, 'height': 900}, device_scale_factor=1)
     for card in cards:
         name, url = card['name'], card['url']
+        if name in prior and prior[name]['status'] == 'captured':
+            audit.append(prior[name])
+            continue
         result = {'name': name, 'url': url}
         slug = re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
         target = ROOT / 'assets' / 'data-sources' / (slug + '.webp')
         target.parent.mkdir(parents=True, exist_ok=True)
         try:
-            response = page.goto(url, wait_until='domcontentloaded', timeout=19000)
+            capture_url = alternates.get(name, url)
+            response = page.goto(capture_url, wait_until='domcontentloaded', timeout=19000)
             page.wait_for_timeout(800)
             title = page.title()
             body = page.locator('body').inner_text(timeout=5000)[:1300].lower()
             blocked = any(word in (title+' '+body[:350]).lower() for word in ('just a moment', 'access denied', 'verify you are human', 'site unavailable', '403 forbidden', '404 not found'))
-            if not response or response.status >= 400 or blocked or len(body) < 100:
+            if not response or response.status >= 400 or blocked or (len(body) < 100 and name != 'Copernicus Browser'):
                 raise ValueError(f'HTTP {response.status if response else "none"}; title {title[:70]}')
             if 'github.com/' in page.url:
                 readme = page.locator('article, #readme').first
@@ -67,9 +79,10 @@ with sync_playwright() as playwright:
                 raise ValueError('Mostly blank screenshot')
             img.save(target, 'WEBP', quality=82, method=6)
             temporary.unlink()
-            card.update(preview=str(target.relative_to(ROOT)), linkStatus='reviewed', accessNote='Actual capture from '+page.url+'; check the source for current details.')
+            note = ('Actual capture of the source organization’s related page at '+page.url+'; the listed destination restricted automated capture.' if capture_url != url else 'Actual capture from '+page.url+'; check the source for current details.')
+            card.update(preview=str(target.relative_to(ROOT)), linkStatus='reviewed' if capture_url == url else 'inconclusive', accessNote=note)
             card.pop('imagePending', None)
-            result.update(status='captured', captureUrl=page.url, title=title, image=card['preview'])
+            result.update(status='captured', captureUrl=page.url, title=title, image=card['preview'], relatedPage=capture_url != url)
         except Exception as error:
             card.update(preview='', imagePending=True, linkStatus='unverified', accessNote='A genuine source preview was unavailable during review; follow the original link.')
             result.update(status='unavailable', reason=str(error)[:200])
