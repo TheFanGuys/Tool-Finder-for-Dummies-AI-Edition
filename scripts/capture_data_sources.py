@@ -38,11 +38,12 @@ for card in cards:
 audit = []
 prior = {record['name']: record for record in json.loads((ROOT/'audit'/'data-captures.json').read_text())} if (ROOT/'audit'/'data-captures.json').exists() else {}
 alternates = {
-    'Observable Framework': 'https://observablehq.com/framework/getting-started',
+    'Observable Framework': 'https://github.com/observablehq/framework',
     'UN DESA International Migrant Stock': 'https://www.un.org/development/desa/pd/content/international-migration-1',
     'UNHCR Refugee Data Finder': 'https://refugeedata.unhcr.org/en/data-finder/',
     'NASA Earthdata': 'https://search.earthdata.nasa.gov/',
     'USGS EarthExplorer': 'https://www.usgs.gov/centers/eros/data-access',
+    'Copernicus Browser': 'https://dataspace.copernicus.eu/browser/',
 }
 with sync_playwright() as playwright:
     browser = playwright.chromium.launch(headless=True, executable_path=os.environ.get('CHROME_PATH'), args=['--no-sandbox'])
