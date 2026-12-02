@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Anthropic Agent Skills",
+    "url": "https://github.com/anthropics/skills",
+    "status": "captured",
+    "captureUrl": "https://github.com/anthropics/skills",
+    "image": "assets/featured-agent-skills/00.webp"
+  },
+  {
+    "name": "Supabase Agent Skills",
+    "url": "https://github.com/supabase/agent-skills",
+    "status": "captured",
+    "captureUrl": "https://github.com/supabase/agent-skills",
+    "image": "assets/featured-agent-skills/01.webp"
+  },
+  {
+    "name": "Cloudflare Skills",
+    "url": "https://github.com/cloudflare/skills",
+    "status": "captured",
+    "captureUrl": "https://github.com/cloudflare/skills",
+    "image": "assets/featured-agent-skills/02.webp"
+  },
+  {
+    "name": "HashiCorp Agent Skills",
+    "url": "https://github.com/hashicorp/agent-skills",
+    "status": "captured",
+    "captureUrl": "https://github.com/hashicorp/agent-skills",
+    "image": "assets/featured-agent-skills/03.webp"
+  },
+  {
+    "name": "Trail of Bits Skills",
+    "url": "https://github.com/trailofbits/skills",
+    "status": "captured",
+    "captureUrl": "https://github.com/trailofbits/skills",
+    "image": "assets/featured-agent-skills/04.webp"
+  },
+  {
+    "name": "Hugging Face Skills",
+    "url": "https://github.com/huggingface/skills",
+    "status": "captured",
+    "captureUrl": "https://github.com/huggingface/skills",
+    "image": "assets/featured-agent-skills/05.webp"
+  },
+  {
+    "name": "ClickHouse Agent Skills",
+    "url": "https://github.com/ClickHouse/agent-skills",
+    "status": "captured",
+    "captureUrl": "https://github.com/ClickHouse/agent-skills",
+    "image": "assets/featured-agent-skills/06.webp"
+  },
+  {
+    "name": "Remotion Skills",
+    "url": "https://github.com/remotion-dev/skills",
+    "status": "captured",
+    "captureUrl": "https://github.com/remotion-dev/skills",
+    "image": "assets/featured-agent-skills/07.webp"
+  },
+  {
+    "name": "Claude Plugins Official",
+    "url": "https://github.com/anthropics/claude-plugins-official",
+    "status": "captured",
+    "captureUrl": "https://github.com/anthropics/claude-plugins-official",
+    "image": "assets/featured-agent-skills/08.webp"
+  },
+  {
+    "name": "Knowledge Work Plugins",
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "status": "captured",
+    "captureUrl": "https://github.com/anthropics/knowledge-work-plugins",
+    "image": "assets/featured-agent-skills/09.webp"
+  },
+  {
+    "name": "Agent Skills Specification",
+    "url": "https://github.com/agentskills/agentskills",
+    "status": "captured",
+    "captureUrl": "https://github.com/agentskills/agentskills",
+    "image": "assets/featured-agent-skills/10.webp"
+  },
+  {
+    "name": "Superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "status": "captured",
+    "captureUrl": "https://github.com/obra/superpowers",
+    "image": "assets/featured-agent-skills/11.webp"
+  },
+  {
+    "name": "Matt Pocock Skills",
+    "url": "https://github.com/mattpocock/skills",
+    "status": "captured",
+    "captureUrl": "https://github.com/mattpocock/skills",
+    "image": "assets/featured-agent-skills/12.webp"
+  },
+  {
+    "name": "Addy Osmani Agent Skills",
+    "url": "https://github.com/addyosmani/agent-skills",
+    "status": "captured",
+    "captureUrl": "https://github.com/addyosmani/agent-skills",
+    "image": "assets/featured-agent-skills/13.webp"
+  },
+  {
+    "name": "Vercel Agent Skills",
+    "url": "https://github.com/vercel-labs/agent-skills",
+    "status": "captured",
+    "captureUrl": "https://github.com/vercel-labs/agent-skills",
+    "image": "assets/featured-agent-skills/14.webp"
+  },
+  {
+    "name": "Firecrawl Skills",
+    "url": "https://github.com/firecrawl/skills",
+    "status": "captured",
+    "captureUrl": "https://github.com/firecrawl/skills",
+    "image": "assets/featured-agent-skills/15.webp"
+  },
+  {
+    "name": "Marketing Skills",
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "status": "captured",
+    "captureUrl": "https://github.com/coreyhaines31/marketingskills",
+    "image": "assets/featured-agent-skills/16.webp"
+  },
+  {
+    "name": "Claude Skills Collection",
+    "url": "https://github.com/alirezarezvani/claude-skills",
+    "status": "captured",
+    "captureUrl": "https://github.com/alirezarezvani/claude-skills",
+    "image": "assets/featured-agent-skills/17.webp"
+  },
+  {
+    "name": "Context Engineering Skills",
+    "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "status": "captured",
+    "captureUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "image": "assets/featured-agent-skills/18.webp"
+  }
+]
