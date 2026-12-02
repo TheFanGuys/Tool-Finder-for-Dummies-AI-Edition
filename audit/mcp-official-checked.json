@@ -93,5 +93,55 @@
     "status": "reviewed",
     "checked_at": "2026-12-01",
     "method": "Official provider documentation or repository reviewed"
+  },
+  "https://docs.devin.ai/work-with-devin/deepwiki-mcp": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider page or repository reviewed"
+  },
+  "https://elevenlabs.io/docs/eleven-api/resources/mcp-server": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider page or repository reviewed"
+  },
+  "https://fibery.com/features/mcp-server": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider page or repository reviewed"
+  },
+  "https://www.financialdatasets.ai/": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider page or repository reviewed"
+  },
+  "https://findadomain.dev/mcp": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider page or repository reviewed"
+  },
+  "https://academy.dreamfactory.com/modules/docs/module-01-full": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider page or repository reviewed"
+  },
+  "https://github.com/firecrawl/firecrawl-mcp-server": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider page or repository reviewed"
+  },
+  "https://docs.cloud.google.com/run/docs/use-cloud-run-mcp": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider page or repository reviewed"
+  },
+  "https://developer.harness.io/docs/platform/harness-ai/connect-with-ai/harness-mcp-server/hosted-mcp/": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider page or repository reviewed"
+  },
+  "https://www.hostinger.com/support/11079316-hostinger-api-mcp-server/": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider page or repository reviewed"
   }
 }
