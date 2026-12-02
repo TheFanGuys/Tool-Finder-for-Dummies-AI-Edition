@@ -7,6 +7,7 @@ root=Path(__file__).resolve().parents[1]
 rows=[x for x in json.loads((root/'deep-library.json').read_text()) if x.get('c')=='JavaScript']
 assert len(rows)==16
 chrome=os.environ['CHROME_PATH']
+readme_branches={'Brain.js':'master','DN2A':'main','Factor':'dev','JS-PyTorch':'main','KaibanJS':'main','liter-llm':'main','m2cgen':'master','Markstream':'main','OpenAI SDK':'main','Synapses':'main','Synaptic.js':'master','tracking.js':'master'}
 with sync_playwright() as p:
  browser=p.chromium.launch(headless=True,executable_path=chrome,args=['--no-sandbox'])
  page=browser.new_page(viewport={'width':1280,'height':920},device_scale_factor=1)
@@ -14,10 +15,10 @@ with sync_playwright() as p:
   url=row['u'];dest=root/row['i'];dest.parent.mkdir(parents=True,exist_ok=True)
   capture_url=url
   if 'github.com' in url:
-   readme_url=url.rstrip('/')+'/blob/HEAD/README.md'
+   readme_url=url.rstrip('/')+'/blob/'+readme_branches.get(row['n'],'main')+'/README.md'
    try:
     test=page.goto(readme_url,wait_until='domcontentloaded',timeout=25000)
-    if test and test.status==200:capture_url=readme_url
+    if test and test.status==200 and '/blob/' in page.url:capture_url=readme_url
    except Exception:pass
   response=page.goto(capture_url,wait_until='domcontentloaded',timeout=45000)
   page.wait_for_timeout(1200)
