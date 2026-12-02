@@ -1,6 +1,6 @@
 # Tool Finder for Dummies AI Edition — continuation plan
 
-Updated December 1, 2026 (Arizona). Repository: TheFanGuys/Tool-Finder-for-Dummies-AI-Edition. Live: https://thefanguys.github.io/Tool-Finder-for-Dummies-AI-Edition/
+Updated December 2, 2026 (Arizona). Repository: TheFanGuys/Tool-Finder-for-Dummies-AI-Edition. Live: https://thefanguys.github.io/Tool-Finder-for-Dummies-AI-Edition/
 
 ## Start here in a new chat
 
@@ -24,8 +24,8 @@ Read the current branch, this file, and the category audits. Continue in the sit
 - Data: 34 retained cards reviewed; 31 genuine source captures, including four explicitly labeled related pages from the same source organization. UN DESA, IOM, and USGS remain source-restricted with visible unavailable previews. Live filter showed all 34 after Show more; all 31 captured image URLs responded. Audit: `audit/data-category.md`, `audit/data-captures.json`.
 - Present: 16 cards, 15 real source captures (five marked as related official pages) and one plainly unavailable Canva Whiteboards preview due to an automated access challenge. Live filter and all 15 image URLs checked. Audit: `audit/present-category.md`, `audit/present-captures.json`.
 - Local AI: 14 cards (13 tools plus one guide), 13 real source captures and one plainly unavailable guide preview obscured by sign-in. Live filter showed all 14 and all 13 image URLs responded. Audit: `audit/local-ai-category.md`, `audit/local-ai-captures.json`.
-- Agent skills: **not complete**. The 1,404 imported cards were source-captured and audited. After removing 214 invalid entries, 1,190 imported cards remain; 1,188 have unique image paths and two are marked unavailable. The live Agent skills filter rendered 1,212 cards, including core entries, after Show more. All imported beginner steps still use a template. All 19 featured Agent skills now have actual source-page captures; their prose still needs review. See `audit/agent-skills-category.md` and machine audits.
-- Remaining main and imported categories: **not complete**. `deep-library.json` has more than 10,000 imported rows, most without reviewed images. Previous category art or template images do not establish per-link completion. Continue in page order: finish Agent skills, Claude Code, MCP servers, Prompts, AI agents, AI tools, Self-hosted, JavaScript, Python, Dev tools, No-code, etc.
+- Agent skills: **not complete**. The 1,404 imported cards were source-captured and audited. After removing 214 invalid entries, 1,190 imported cards remain; 1,188 have unique image paths and two are marked unavailable. The live Agent skills filter rendered 1,212 cards, including core entries, after Show more. The first 50 imported cards now have source-guided descriptions, examples, and starting steps; 1,140 imported beginner steps remain template-based. All 19 featured Agent skills now have actual source-page captures; their prose still needs review. See `audit/agent-skills-category.md` and machine audits.
+- Remaining main and imported categories: **not complete**. `deep-library.json` has more than 10,000 imported rows, most without reviewed images. Previous category art or template images do not establish per-link completion. Continue the Agent skills editorial review from imported position 50. Then continue in page order: Claude Code, MCP servers, Prompts, AI agents, AI tools, Self-hosted, JavaScript, Python, Dev tools, No-code, etc.
 
 ## Repository and publish notes
 
