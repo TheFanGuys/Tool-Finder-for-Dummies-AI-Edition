@@ -710,7 +710,7 @@
   {
     "name": "zg3d",
     "url": "https://data.zagreb.hr/dataset/zg3d-2022-3d-model-gz",
-    "image": "assets/map-projects/119-c57f20bf70.webp",
-    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
+    "image": "assets/map-projects/119-zg3d-reviewed.webp",
+    "note": "Reviewed simulated 3D city-model example, no fictitious height labels. Not an actual dataset rendering."
   }
 ]

@@ -1,0 +1,3 @@
+# Maps image quality review
+
+December 1, 2026: Inspected all 119 card images in six contact sheets. All 119 paths exist and have distinct bytes. Several images contain tiny or questionable labels, and the earlier claim of a complete visual review was too strong. The Zagreb 3D dataset card had garbled text and invented height values. Replaced it with a text-free simulated city model; updated its description and steps after reading the City of Zagreb dataset page. The page lists GeoJSON, CSV, XLSX and geodatabase resources and describes LoD 2.2 models derived from aerial imagery and LiDAR. No actual dataset was rendered. The remaining 118 need individual source-to-art inspection; do not count this category complete yet.
