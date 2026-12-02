@@ -1,0 +1,25 @@
+name: Clean Agent skills import
+on:
+  push:
+    branches: [main]
+    paths: [scripts/clean_agent_skills_import.py]
+permissions:
+  contents: write
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/clean_agent_skills_import.py
+      - name: Commit cleanup and audit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deep-library.json audit/agent-skills-import-cleanup.json
+          git commit -m "Remove Agent skills ads and correct import taxonomy"
+          git push origin HEAD:main
