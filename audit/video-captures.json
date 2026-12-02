@@ -1,0 +1,329 @@
+{
+  "actualPageCaptures": [
+    {
+      "name": "Kling AI",
+      "source": "https://klingai.com/",
+      "title": "Kling AI: Next-Gen AI Video & Image Generator"
+    },
+    {
+      "name": "CapCut",
+      "source": "https://www.capcut.com/",
+      "title": "CapCut AI Video Editor: Smart Online Video Editing with Advanced AI Tools"
+    },
+    {
+      "name": "ElevenLabs",
+      "source": "https://elevenlabs.io/text-to-speech",
+      "title": "Free Text To Speech Online With Lifelike AI Voices"
+    },
+    {
+      "name": "Podcastle",
+      "source": "https://podcastle.ai/",
+      "title": "Async | Make videos like you have a team"
+    },
+    {
+      "name": "HeyGen",
+      "source": "https://www.heygen.com/",
+      "title": "HeyGen: Create AI Videos with Your Personal Avatar"
+    },
+    {
+      "name": "Synthesia",
+      "source": "https://www.synthesia.io/",
+      "title": "Synthesia: #1 AI Video Platform for Business"
+    },
+    {
+      "name": "Runway",
+      "source": "https://runwayml.com/",
+      "title": "Runway | Intelligent tools for scaling content and teams."
+    },
+    {
+      "name": "Pika",
+      "source": "https://pika.art/",
+      "title": "Pika: AI Creative Tools for Video, Image & Audio"
+    },
+    {
+      "name": "Luma AI",
+      "source": "https://lumalabs.ai/",
+      "title": "Luma | AI Agents for Creative Work"
+    },
+    {
+      "name": "Suno",
+      "source": "https://suno.com/",
+      "title": "Suno | AI Music Generator"
+    },
+    {
+      "name": "Udio",
+      "source": "https://www.udio.com/",
+      "title": "Udio | AI Music Generator - Official Website"
+    },
+    {
+      "name": "Adobe Firefly",
+      "source": "https://firefly.adobe.com/",
+      "title": "Adobe Firefly"
+    },
+    {
+      "name": "Hailuo AI",
+      "source": "https://hailuoai.video/",
+      "title": "Hailuo AI: MiniMax H3 LIVE NOW. Top-Tier Quality, Versatile References"
+    },
+    {
+      "name": "PixVerse",
+      "source": "https://pixverse.ai/",
+      "title": "The Generative Core Behind Digital Worlds and Experiences | PixVerse"
+    },
+    {
+      "name": "Vidu",
+      "source": "https://www.vidu.com/",
+      "title": "AI Video Generator for Text, Image & Reference Videos | Vidu AI"
+    },
+    {
+      "name": "YouArt",
+      "source": "https://youart.ai/",
+      "title": "YouArt | Free AI Image & Video Generator, Unlimited Models"
+    },
+    {
+      "name": "Fable",
+      "source": "https://fable.movie/",
+      "title": "Fable AI Video Generator | Fable"
+    },
+    {
+      "name": "InVideo AI",
+      "source": "https://invideo.io/ai/",
+      "title": "invideo Editor - Create videos without limits"
+    },
+    {
+      "name": "OpusClip",
+      "source": "https://www.opus.pro/",
+      "title": "OpusClip: #1 AI video clipping and editing tool"
+    },
+    {
+      "name": "Captions",
+      "source": "https://captions.ai/",
+      "title": "Captions: AI That Edits Like a Professional Editor"
+    },
+    {
+      "name": "Descript",
+      "source": "https://www.descript.com/",
+      "title": "Descript: AI Video & Audio Text-based Editor \u2014 Try Free"
+    },
+    {
+      "name": "Veo by Google",
+      "source": "https://deepmind.google/models/veo/",
+      "title": "Veo 3.1 \u2014 Google DeepMind"
+    },
+    {
+      "name": "Seedance by ByteDance",
+      "source": "https://seed.bytedance.com/en/seedance2_0",
+      "title": "Seedance 2.0"
+    },
+    {
+      "name": "Google Flow",
+      "source": "https://flow.google.com/",
+      "title": "Google Flow - AI Creative Studio for Video, Images & Custom Tools"
+    },
+    {
+      "name": "Krea",
+      "source": "https://www.krea.ai/video",
+      "title": "Video | Krea"
+    },
+    {
+      "name": "Clipchamp",
+      "source": "https://clipchamp.com/en/",
+      "title": "Online video editor by Microsoft Clipchamp"
+    },
+    {
+      "name": "Wan 2.2 source",
+      "source": "https://github.com/Wan-Video/Wan2.2/blob/main/README.md",
+      "title": "Wan2.2/README.md at main \u00b7 Wan-Video/Wan2.2 \u00b7 GitHub"
+    },
+    {
+      "name": "DaVinci Resolve",
+      "source": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "title": "DaVinci Resolve | Blackmagic Design"
+    },
+    {
+      "name": "Kdenlive",
+      "source": "https://kdenlive.org/",
+      "title": "Kdenlive - Free and Open Source Video Editor"
+    },
+    {
+      "name": "Shotcut",
+      "source": "https://shotcut.org/",
+      "title": "Shotcut - Home"
+    },
+    {
+      "name": "OBS Studio",
+      "source": "https://obsproject.com/",
+      "title": "Open Broadcaster Software | OBS"
+    },
+    {
+      "name": "FFmpeg",
+      "source": "https://github.com/FFmpeg/FFmpeg/blob/master/README.md",
+      "title": "FFmpeg/README.md at master \u00b7 FFmpeg/FFmpeg \u00b7 GitHub"
+    },
+    {
+      "name": "HandBrake",
+      "source": "https://handbrake.fr/",
+      "title": "HandBrake: Open Source Video Transcoder"
+    },
+    {
+      "name": "Whisper",
+      "source": "https://github.com/openai/whisper/blob/main/README.md",
+      "title": "whisper/README.md at main \u00b7 openai/whisper \u00b7 GitHub"
+    },
+    {
+      "name": "Whisper.cpp",
+      "source": "https://github.com/ggml-org/whisper.cpp/blob/master/README.md",
+      "title": "whisper.cpp/README.md at master \u00b7 ggml-org/whisper.cpp \u00b7 GitHub"
+    },
+    {
+      "name": "Audacity",
+      "source": "https://www.audacityteam.org/",
+      "title": "Audacity | Free, Open Source Audio Editor and Recorder"
+    },
+    {
+      "name": "Auphonic",
+      "source": "https://auphonic.com/",
+      "title": "Auphonic"
+    },
+    {
+      "name": "Riverside",
+      "source": "https://riverside.fm/",
+      "title": "Riverside: HD Podcast & Video Software | Record, Edit, Publish"
+    },
+    {
+      "name": "LTX Video",
+      "source": "https://github.com/Lightricks/LTX-Video/blob/main/README.md",
+      "title": "LTX-Video/README.md at main \u00b7 Lightricks/LTX-Video \u00b7 GitHub"
+    },
+    {
+      "name": "HunyuanVideo",
+      "source": "https://github.com/Tencent-Hunyuan/HunyuanVideo/blob/main/README.md",
+      "title": "HunyuanVideo/README.md at main \u00b7 Tencent-Hunyuan/HunyuanVideo \u00b7 GitHub"
+    },
+    {
+      "name": "CogVideoX",
+      "source": "https://github.com/zai-org/CogVideo/blob/master/README.md",
+      "title": "CogVideo/README.md at main \u00b7 zai-org/CogVideo \u00b7 GitHub"
+    },
+    {
+      "name": "LivePortrait",
+      "source": "https://github.com/KwaiVGI/LivePortrait",
+      "title": "GitHub - KlingAIResearch/LivePortrait: Bring portraits to life! \u00b7 GitHub"
+    },
+    {
+      "name": "XTTS by Coqui",
+      "source": "https://github.com/coqui-ai/TTS/blob/main/README.md",
+      "title": "TTS/README.md at main \u00b7 coqui-ai/TTS \u00b7 GitHub"
+    },
+    {
+      "name": "Piper TTS",
+      "source": "https://github.com/rhasspy/piper",
+      "title": "GitHub - rhasspy/piper: A fast, local neural text to speech system \u00b7 GitHub"
+    },
+    {
+      "name": "MusicGen",
+      "source": "https://github.com/facebookresearch/audiocraft",
+      "title": "GitHub - facebookresearch/audiocraft: Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning. \u00b7 GitHub"
+    },
+    {
+      "name": "Freesound",
+      "source": "https://freesound.org/",
+      "title": "Freesound"
+    },
+    {
+      "name": "Descript Underlord",
+      "source": "https://www.descript.com/underlord",
+      "title": "Underlord | Your AI Video & Podcast Editing Assistant | Descript"
+    },
+    {
+      "name": "VEED",
+      "source": "https://www.veed.io/",
+      "title": "VEED \u2013 AI Video Creation Platform | Idea to Video Workflow"
+    },
+    {
+      "name": "Kapwing",
+      "source": "https://www.kapwing.com/",
+      "title": "Kapwing: Make a Video About Anything"
+    },
+    {
+      "name": "VEED AI Avatars",
+      "source": "https://www.veed.io/tools/ai-avatar",
+      "title": "Free AI Avatar Generator - Realistic Talking Avatars - VEED"
+    },
+    {
+      "name": "MacWhisper",
+      "source": "https://goodsnooze.gumroad.com/l/macwhisper",
+      "title": "\ud83c\udf99\ufe0f MacWhisper"
+    },
+    {
+      "name": "OpenAI TTS docs",
+      "source": "https://platform.openai.com/docs/guides/text-to-speech",
+      "title": "Text to speech | OpenAI API"
+    },
+    {
+      "name": "OpenAI speech-to-text docs",
+      "source": "https://platform.openai.com/docs/guides/speech-to-text",
+      "title": "File transcription | OpenAI API"
+    },
+    {
+      "name": "ElevenLabs Dubbing",
+      "source": "https://elevenlabs.io/dubbing",
+      "title": "AI Dubbing Studio: Localize Content in 90+ Languages"
+    },
+    {
+      "name": "Rea-Video",
+      "source": "https://github.com/JuneYaooo/rea-video/blob/main/README.md",
+      "title": "rea-video/README.md at main \u00b7 JuneYaooo/rea-video \u00b7 GitHub"
+    },
+    {
+      "name": "Awesome Opus 5.5 Videos",
+      "source": "https://github.com/yihui-dev/awesome-opus5-5-videos/blob/main/README.md",
+      "title": "awesome-opus5-5-videos/README.md at main \u00b7 yihui-dev/awesome-opus5-5-videos \u00b7 GitHub"
+    },
+    {
+      "name": "Lemo-Opuscar",
+      "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/main/README.md",
+      "title": "lemo-opuscar/README.md at main \u00b7 lemomo-ai/lemo-opuscar \u00b7 GitHub"
+    },
+    {
+      "name": "EffectCraft",
+      "source": "https://github.com/storytold/effectcraft/blob/main/README.md",
+      "title": "effectcraft/README.md at main \u00b7 storytold/effectcraft \u00b7 GitHub"
+    },
+    {
+      "name": "Remotion",
+      "source": "https://github.com/remotion-dev/remotion/blob/main/README.md",
+      "title": "remotion/README.md at main \u00b7 remotion-dev/remotion \u00b7 GitHub"
+    },
+    {
+      "name": "HyperFrames",
+      "source": "https://github.com/heygen-com/hyperframes/blob/main/README.md",
+      "title": "hyperframes/README.md at main \u00b7 heygen-com/hyperframes \u00b7 GitHub"
+    },
+    {
+      "name": "OpenMontage",
+      "source": "https://github.com/OpenMontageInc/OpenMontage/blob/main/README.md",
+      "title": "OpenMontage/README.md at main \u00b7 OpenMontageInc/OpenMontage \u00b7 GitHub"
+    },
+    {
+      "name": "VoiceCraft",
+      "source": "https://github.com/jasonppy/VoiceCraft/blob/master/README.md",
+      "title": "VoiceCraft/README.md at master \u00b7 jasonppy/VoiceCraft \u00b7 GitHub"
+    },
+    {
+      "name": "Coqui AI TTS",
+      "source": "https://github.com/idiap/coqui-ai-TTS/blob/main/README.md",
+      "title": "coqui-ai-TTS/README.md at main \u00b7 idiap/coqui-ai-TTS \u00b7 GitHub"
+    }
+  ],
+  "unavailable": [
+    {
+      "name": "Sora by OpenAI",
+      "reason": "403 Just a moment..."
+    },
+    {
+      "name": "Turboscribe",
+      "reason": "403 Just a moment..."
+    }
+  ]
+}
