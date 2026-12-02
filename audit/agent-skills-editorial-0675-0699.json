@@ -1,0 +1,152 @@
+[
+  {
+    "name": "microsoft/azure-servicebus-dotnet",
+    "description": "Enterprise messaging with queues and topics",
+    "example": "Queue a document-processing job for a .NET AI worker.",
+    "steps": "Read Service Bus sender, processor and session examples. Use a test queue, send one job, confirm completion and inspect dead-letter handling."
+  },
+  {
+    "name": "microsoft/azure-servicebus-py",
+    "description": "Enterprise messaging with queues and topics",
+    "example": "Distribute a batch of Python transcription jobs through Service Bus.",
+    "steps": "Read queue and receiver lock semantics. Send a test message, process it once, complete it and verify retry and dead-letter behavior."
+  },
+  {
+    "name": "microsoft/azure-servicebus-ts",
+    "description": "Messaging with queues and topics",
+    "example": "Send a TypeScript AI summarization request to a worker queue.",
+    "steps": "Read @azure/service-bus sender and processor APIs. Use a test namespace, receive a message, acknowledge it and check duplicate handling."
+  },
+  {
+    "name": "microsoft/azure-speech-to-text-rest-py",
+    "description": "REST speech-to-text for short audio",
+    "example": "Transcribe a short voice command for an assistant with Python.",
+    "steps": "Read the REST endpoint, audio format and 60-second limit. Submit a consented sample, inspect recognized text and handle silence and errors."
+  },
+  {
+    "name": "microsoft/azure-storage-blob-java",
+    "description": "Blob storage for file management",
+    "example": "Store a permitted training document for a Java retrieval pipeline.",
+    "steps": "Read BlobClient upload and identity setup. Upload a small test file to a private container, download it and verify access and content."
+  },
+  {
+    "name": "microsoft/azure-storage-blob-py",
+    "description": "Blob object storage client",
+    "example": "Save AI-generated report files in a private Python Blob container.",
+    "steps": "Read container and BlobClient examples. Upload one sample, list it, download it and check permissions and retention."
+  },
+  {
+    "name": "microsoft/azure-storage-blob-rust",
+    "description": "Blob object storage client",
+    "example": "Upload a test inference artifact with a Rust service.",
+    "steps": "Read Rust Blob client authentication and async setup. Use a private test container, verify checksum on download and limit write access."
+  },
+  {
+    "name": "microsoft/azure-storage-blob-ts",
+    "description": "Blob upload, download, and management",
+    "example": "Upload a user-approved image for an AI workflow from a TypeScript backend.",
+    "steps": "Read @azure/storage-blob identity and block upload. Use a private test container, verify content type and access and download the original."
+  },
+  {
+    "name": "microsoft/azure-storage-file-datalake-py",
+    "description": "Hierarchical data lake storage",
+    "example": "Organize batch AI input and output files by project in Data Lake Storage Gen2.",
+    "steps": "Read filesystem, directory and file clients. Write a small test file, list its path and verify hierarchical permissions and retrieval."
+  },
+  {
+    "name": "microsoft/azure-storage-file-share-py",
+    "description": "SMB file share management",
+    "example": "Share a test model artifact with a Python worker using Azure Files.",
+    "steps": "Read ShareFileClient and directory operations. Upload a small file, retrieve it from a second worker and verify access controls."
+  },
+  {
+    "name": "microsoft/azure-storage-file-share-ts",
+    "description": "SMB file share operations",
+    "example": "Place a test AI workflow output in an Azure Files share from TypeScript.",
+    "steps": "Read share, directory and file client examples. Upload a sample, download it and inspect size and permissions."
+  },
+  {
+    "name": "microsoft/azure-storage-queue-py",
+    "description": "Azure Queue Storage SDK for Python wraps the Azure Queue Storage REST API for sending, receiving, and managing messages in cloud queues.",
+    "example": "Queue a lightweight image-analysis task for a Python worker.",
+    "steps": "Read send, receive, visibility timeout and delete operations. Process one test message and verify retries and poison-message handling."
+  },
+  {
+    "name": "microsoft/azure-storage-queue-ts",
+    "description": "Azure Queue Storage SDK for TypeScript and JavaScript.",
+    "example": "Send a TypeScript classification job to Azure Queue Storage.",
+    "steps": "Read @azure/storage-queue client setup. Receive one test message, delete it after success and inspect visibility timeout on failure."
+  },
+  {
+    "name": "microsoft/azure-web-pubsub-ts",
+    "description": "Real-time WebSocket pub/sub messaging",
+    "example": "Stream progress from an AI generation job to a browser.",
+    "steps": "Read service and client WebSocket authentication. Send test progress to a disposable hub, check recipient access and reconnect behavior."
+  },
+  {
+    "name": "microsoft/entra-agent-id",
+    "description": "Microsoft Entra Agent ID OAuth2 identities via Graph API",
+    "example": "Give each test AI agent instance a distinct Microsoft Entra identity.",
+    "steps": "Read blueprint, principal and Graph permissions. Provision a test identity, request a narrowly scoped token and confirm audit and revocation paths."
+  },
+  {
+    "name": "microsoft/fastapi-router-py",
+    "description": "FastAPI routers with CRUD and auth",
+    "example": "Expose a document summarization endpoint through a FastAPI router.",
+    "steps": "Read router, request model and dependency examples. Add a small authenticated test route, validate error responses and keep model credentials server-side."
+  },
+  {
+    "name": "microsoft/frontend-ui-dark-ts",
+    "description": "Dark-themed React with Tailwind and animations",
+    "example": "Prototype a dark React interface for an AI assistant dashboard.",
+    "steps": "Read Tailwind theme and animation patterns. Build one responsive chat/status view, check contrast and motion preferences on a phone."
+  },
+  {
+    "name": "microsoft/m365-agents-dotnet",
+    "description": "M365, Teams, and Copilot Studio agents",
+    "example": "Build a .NET agent that answers a test Teams message.",
+    "steps": "Read AgentApplication routing and ASP.NET Core hosting. Connect a test channel, respond to one message and verify tenant permissions."
+  },
+  {
+    "name": "microsoft/m365-agents-py",
+    "description": "M365, Teams, and Copilot Studio agents",
+    "example": "Create a Python M365 agent that handles one test Copilot Studio request.",
+    "steps": "Read aiohttp hosting and activity handlers. Configure a test identity, return a sample response and inspect authentication and logs."
+  },
+  {
+    "name": "microsoft/m365-agents-ts",
+    "description": "M365, Teams, and Copilot Studio agents",
+    "example": "Create a TypeScript agent that replies in a test Teams channel.",
+    "steps": "Read AgentApplication and channel configuration. Register a test bot, handle one message and verify identity and conversation state."
+  },
+  {
+    "name": "microsoft/microsoft-azure-webjobs-extensions-authentication-events-dotnet",
+    "description": "Entra ID custom auth events handler",
+    "example": "Add a test Entra sign-in event handler that evaluates an agent access claim.",
+    "steps": "Read Azure Functions authentication-event triggers and response contract. Run a test event, verify the returned claim and audit failures before deployment."
+  },
+  {
+    "name": "microsoft/pydantic-models-py",
+    "description": "Pydantic models for API schemas",
+    "example": "Validate structured output from a Python AI extraction endpoint.",
+    "steps": "Read Base, Create, Update and Response model variants. Define a small schema, reject malformed sample output and check serialization."
+  },
+  {
+    "name": "microsoft/react-flow-node-ts",
+    "description": "React Flow node components with Zustand",
+    "example": "Draw a custom node for an AI workflow editor.",
+    "steps": "Read React Flow handles and TypeScript props. Build a test model-call node, connect two steps and verify state persistence and keyboard access."
+  },
+  {
+    "name": "microsoft/zustand-store-ts",
+    "description": "Zustand stores with middleware patterns",
+    "example": "Keep a React agent workflow editor’s node and selection state consistent.",
+    "steps": "Read store/action separation and subscribeWithSelector examples. Add a small test store, update a node and verify subscriptions and reset behavior."
+  },
+  {
+    "name": "mims-harvard/ToolUniverse",
+    "description": "Biomedical research skills for drug discovery, oncology and rare disease",
+    "example": "Ask an AI research agent to retrieve a cited biomedical fact using ToolUniverse.",
+    "steps": "Open the repository skills directory and choose one research skill. Read its setup and data-source limits, try a narrow test question and verify the original scientific source."
+  }
+]
