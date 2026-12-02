@@ -25,15 +25,20 @@ async def run():
      candidates=[u for u in anchors if urlparse(u).netloc.lower()=='github.com']
      if not candidates:raise ValueError('Original GitHub skill link not present')
      source=candidates[0]
+     file_source=source.replace('/tree/','/blob/').rstrip('/')+'/SKILL.md' if '/tree/' in source else source
      codes=await page.locator('code').all_text_contents()
      install=next((re.sub(r'\s+',' ',x).strip() for x in codes if x.strip().startswith('npx skills add ')),None)
      target=await browser.new_page(viewport={'width':1280,'height':900})
      try:
-      original=await target.goto(source,wait_until='domcontentloaded',timeout=17000)
+      original=await target.goto(file_source,wait_until='domcontentloaded',timeout=17000)
       await target.wait_for_timeout(650)
       title=await target.title();body=(await target.locator('body').inner_text(timeout=4000))[:950].lower()
+      if (not original or original.status>=400 or 'file not found' in title.lower()) and file_source!=source:
+       original=await target.goto(source,wait_until='domcontentloaded',timeout=17000)
+       await target.wait_for_timeout(500)
+       title=await target.title();body=(await target.locator('body').inner_text(timeout=4000))[:950].lower()
       if not original or original.status>=400 or 'file not found' in title.lower() or len(body)<90:raise ValueError(f'Source HTTP {original.status if original else "none"}; {title[:55]}')
-      readme=target.locator('article, #readme').first
+      readme=target.locator('article, #readme, [data-testid="readme"]').first
       if await readme.count():
        await readme.scroll_into_view_if_needed(timeout=3000)
        await target.evaluate('window.scrollBy(0,-85)')
@@ -45,11 +50,11 @@ async def run():
       pic=Image.open(temporary).convert('RGB');pic.thumbnail((960,680))
       if sum(ImageStat.Stat(pic.resize((64,48))).stddev)/3<8:raise ValueError('Mostly blank original source image')
       pic.save(image,'WEBP',quality=78,method=5);temporary.unlink()
-      row['v']=directory;row['u']=source;row['i']=str(image.relative_to(root));row['t']='Original skill source'
+      row['v']=directory;row['u']=target.url;row['i']=str(image.relative_to(root));row['t']='Original skill source'
       row.pop('x',None)
       if install:
        row['h']='Read the original SKILL.md and its permissions. Install this specific skill with `'+install+'`. In a small test project, ask your assistant for an example covering '+row['d'].rstrip('.')+'. Inspect the result before relying on it.'
-      result.update(status='original_source_captured',sourceUrl=source,image=row['i'],installCommand=install)
+      result.update(status='original_source_captured',sourceUrl=target.url,image=row['i'],installCommand=install)
      finally:await target.close()
     except Exception as error:result.update(status='directory_capture_retained',reason=str(error)[:180])
     finally:await page.close()
