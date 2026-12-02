@@ -48,7 +48,7 @@
     {
       "name": "CORE",
       "source": "https://core.ac.uk/",
-      "title": "The world\u2019s largest collection of open access research papers"
+      "title": "The world’s largest collection of open access research papers"
     },
     {
       "name": "Unpaywall",
@@ -114,12 +114,12 @@
     {
       "name": "Awesome Memory for Agents",
       "source": "https://github.com/TsinghuaC3I/Awesome-Memory-for-Agents",
-      "title": "GitHub - TsinghuaC3I/Awesome-Memory-for-Agents: A Collection of Papers about Memory for Language Agents \u00b7 GitHub"
+      "title": "GitHub - TsinghuaC3I/Awesome-Memory-for-Agents: A Collection of Papers about Memory for Language Agents · GitHub"
     },
     {
       "name": "Awesome Vision World Model",
       "source": "https://github.com/AIWorldLab/Awesome-Vision-World-Model",
-      "title": "GitHub - AIWorldLab/Awesome-Vision-World-Model: From Seeing to Knowing the World: A Survey of Vision World Models \u00b7 GitHub"
+      "title": "GitHub - AIWorldLab/Awesome-Vision-World-Model: From Seeing to Knowing the World: A Survey of Vision World Models · GitHub"
     },
     {
       "name": "Genspark",
@@ -194,4 +194,4 @@
       "reason": "503 Temporarily Down for Maintenance"
     }
   ]
-}\n
+}
