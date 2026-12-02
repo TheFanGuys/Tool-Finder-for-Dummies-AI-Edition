@@ -1,0 +1,47 @@
+{
+  "start": 1400,
+  "endExclusive": 1404,
+  "results": [
+    {
+      "index": 1400,
+      "name": "zilliztech/mfs",
+      "url": "https://github.com/zilliztech/mfs",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/zilliztech/mfs",
+      "title": "GitHub - zilliztech/mfs: A context harness for AI agents: all your scattered context \u2014 code, memory, docs, databases, SaaS \u2014 in one searchable, browsable, file-like interface. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1400.webp"
+    },
+    {
+      "index": 1401,
+      "name": "zilliztech/milvus-skill",
+      "url": "https://github.com/zilliztech/milvus-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/zilliztech/milvus-skill",
+      "title": "GitHub - zilliztech/milvus-skill: Agent skill that teaches LLMs to operate Milvus vector database using pymilvus \u2014 connection, collections, vector CRUD, search, hybrid search, full-text search, indexing, RBAC, and common patterns like RAG \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1401.webp"
+    },
+    {
+      "index": 1402,
+      "name": "zincio/universal-checkout",
+      "url": "https://github.com/zincio/skills/tree/master/skills/universal-checkout",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/zincio/skills/tree/master/skills/universal-checkout",
+      "title": "skills/skills/universal-checkout at master \u00b7 zincio/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1402.webp"
+    },
+    {
+      "index": 1403,
+      "name": "zscole/model-hierarchy-skill",
+      "url": "https://github.com/zscole/model-hierarchy-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/zscole/model-hierarchy-skill",
+      "title": "GitHub - zscole/model-hierarchy-skill: OpenClaw skill for cost-optimized model routing based on task complexity \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1403.webp"
+    }
+  ],
+  "categoryComplete": false
+}
