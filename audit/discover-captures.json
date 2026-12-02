@@ -1,0 +1,35 @@
+{
+  "actualPageCaptures": [
+    "The AI Library",
+    "FreeAiVideo: tools",
+    "Free AI Tools",
+    "FindAIforWork launch page",
+    "Uncensored AI for your PC",
+    "OpenVibes: uncensored AI",
+    "Hugging Face Spaces",
+    "Awesome Self-Hosted AI",
+    "Awesome Machine Learning",
+    "Game Dev Agent Skills",
+    "VoltAgent Agent Skills",
+    "Nodegenie Agent Skills",
+    "M-FYI Claude Skills",
+    "Open Agent Craft Skills",
+    "Ezeafk Agent Skills",
+    "Yeasy Agent Skills",
+    "Pbans Agent Skills"
+  ],
+  "unavailable": [
+    [
+      "AI Tools Directory by Futurepedia",
+      "403 Just a moment..."
+    ],
+    [
+      "There\u2019s An AI For That",
+      "403 Just a moment..."
+    ],
+    [
+      "Product Hunt AI",
+      "403 Just a moment..."
+    ]
+  ]
+}
