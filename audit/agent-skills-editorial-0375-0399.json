@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Frihet-io/frihet-mcp",
+    "description": "AI-native ERP skills for invoicing, CRM, expenses, and tax compliance",
+    "example": "Explore a test ERP workflow for invoices and expenses with an AI assistant.",
+    "steps": "Read MCP connection and data scope. Use a disposable organization, start with a read-only invoice lookup, and inspect permissions before any financial write."
+  },
+  {
+    "name": "Full-Page Screenshot",
+    "description": "Captures full-page screenshots of web pages via Chrome DevTools Protocol with zero dependencies. *By @LewisLiu007",
+    "example": "Capture an entire public page for a visual audit.",
+    "steps": "Read Chrome DevTools Protocol and output requirements. Capture a short test page, inspect that its footer and lazy-loaded sections appear, and record the source URL."
+  },
+  {
+    "name": "GanyuanRan/Aegis",
+    "description": "Evidence-driven method pack for AI coding agents",
+    "example": "Require evidence for a proposed coding-agent fix.",
+    "steps": "Read the method pack and verification gates. Try a small test bug, demand file and test evidence for each finding, and compare the patch with expected behavior."
+  },
+  {
+    "name": "GarethManning/assessment-validity-checker",
+    "description": "Audits assessments for validity, reliability, and learning alignment",
+    "example": "Review whether a sample quiz measures its stated learning objective.",
+    "steps": "Read validity and reliability criteria. Supply a fictional lesson and test, map items to objectives, check ambiguous wording, and pilot the revised questions."
+  },
+  {
+    "name": "GarethManning/competency-unpacker",
+    "description": "Unpacks broad competencies into assessable sub-skills and success criteria",
+    "example": "Break a broad skill such as data analysis into observable sub-skills.",
+    "steps": "Read the unpacking format. State the competency and context, draft measurable behaviors and success criteria, then review them with a subject expert."
+  },
+  {
+    "name": "figma/figma-use",
+    "description": "Run Figma Plugin API scripts for canvas writes, inspections, variables, and design-system work",
+    "example": "Inspect a sample Figma file’s variables through the Plugin API.",
+    "steps": "Read its script execution and permission rules. Start with a read-only inspection, review component and variable IDs, then test one reversible canvas edit in a duplicate file."
+  },
+  {
+    "name": "finishing-a-development-branch",
+    "description": "Guides completion of development work by presenting clear options and handling chosen workflow.",
+    "example": "Close out a small coding branch with a clear review choice.",
+    "steps": "Read its completion options. Run relevant tests, inspect the diff, choose whether to merge, open a PR or preserve the branch, and document any unresolved issue."
+  },
+  {
+    "name": "finom/vovk",
+    "description": "Next.js API routes as MCP tools and typed clients",
+    "example": "Expose a sample Next.js API route as a typed MCP tool.",
+    "steps": "Read the repository’s current setup and route registration. Use a disposable app, generate one read-only route, inspect the tool schema and authentication, and test locally."
+  },
+  {
+    "name": "firebase/firebase-ai-logic-basics",
+    "description": "Call Gemini models from web and mobile apps via Firebase AI Logic",
+    "example": "Add one Gemini-powered prompt to a test web app with Firebase AI Logic.",
+    "steps": "Read SDK and provider setup. Use a disposable Firebase project, send a non-sensitive prompt, inspect response and quota usage, and keep API configuration out of client secrets."
+  },
+  {
+    "name": "firebase/firebase-app-hosting-basics",
+    "description": "Deploy and manage full-stack web apps (Next.js, Angular, etc.)",
+    "example": "Deploy a test full-stack app to Firebase App Hosting.",
+    "steps": "Read framework support and billing prerequisites. Use a disposable project, build locally, inspect backend and environment variables, then verify the preview URL."
+  },
+  {
+    "name": "firebase/firebase-auth-basics",
+    "description": "Set up Firebase Authentication with sign-in providers",
+    "example": "Add a test sign-in provider to a small Firebase app.",
+    "steps": "Read provider and authorized-domain setup. Configure a disposable Firebase project, sign in with a test account, then verify sign-out and protected data rules."
+  },
+  {
+    "name": "firebase/firebase-basics",
+    "description": "Handle Firebase CLI install, auth, and day-to-day workflow",
+    "example": "Initialize Firebase CLI in a disposable project.",
+    "steps": "Read CLI installation and project selection. Authenticate, confirm the selected project ID, run a local emulator, and review changes before deploying."
+  },
+  {
+    "name": "firebase/firebase-data-connect-basics",
+    "description": "Build Firebase Data Connect backends backed by Cloud SQL",
+    "example": "Query a small test Cloud SQL dataset through Firebase Data Connect.",
+    "steps": "Read service and connector setup. Define a sample schema and read-only query, run it locally or in a test project, and inspect generated types and access rules."
+  },
+  {
+    "name": "firebase/firebase-hosting-basics",
+    "description": "Deploy static sites, SPAs, and microservices to Firebase Hosting",
+    "example": "Publish a static test page to Firebase Hosting.",
+    "steps": "Read site selection and preview-channel guidance. Deploy a disposable page to a preview, open the exact URL, and inspect cache and redirect behavior before live release."
+  },
+  {
+    "name": "firebase/firebase-security-rules-auditor",
+    "description": "Audit Firestore security rules and flag risky patterns",
+    "example": "Check whether a sample Firestore collection is open to unintended users.",
+    "steps": "Read the audit patterns and emulator instructions. Run the rules against test users, reproduce a flagged read or write, and fix confirmed access gaps."
+  },
+  {
+    "name": "firecrawl/firecrawl-alexandria",
+    "description": "Find and run Firecrawl Alexandria tools for structured data",
+    "example": "Find the right Firecrawl Alexandria tool for a structured public-data question.",
+    "steps": "Read the tool discovery and schema guidance. Ask a narrow question, inspect the selected tool and returned fields, then open primary sources for important claims."
+  },
+  {
+    "name": "fishzjp/qa-skills",
+    "description": "QA engineering for AI coding agents: full lifecycle, measured gains",
+    "example": "Choose a QA skill to test one changed app feature.",
+    "steps": "Read the lifecycle skill catalog. Give a test repository and acceptance criterion, run the relevant check, and reproduce findings before reporting quality gains."
+  },
+  {
+    "name": "forjd/better-writing",
+    "description": "Rewrites AI-sounding prose without inventing facts; eval-tested",
+    "example": "Revise a short AI-sounding paragraph without inventing facts.",
+    "steps": "Read the style examples and evaluation notes. Give it a copy of a draft, compare factual claims sentence by sentence, and keep only improvements in clarity."
+  },
+  {
+    "name": "foryourhealth111-pixel/Vibe-Skills",
+    "description": "A skills governed plug-and-play harness for staged, test-driven skill orchestration",
+    "example": "Run a small coding task through staged skill checks.",
+    "steps": "Read the orchestration and gate rules. Use a disposable project, inspect the plan and each stage output, and verify tests before accepting the final change."
+  },
+  {
+    "name": "frmoretto/clarity-gate",
+    "description": "Epistemic quality verification for RAG systems",
+    "example": "Check whether a RAG answer is supported by its retrieved passages.",
+    "steps": "Read its epistemic verification stages. Ask a test question with known documents, inspect cited spans and unsupported claims, then revise retrieval or answer rules."
+  },
+  {
+    "name": "frontend-design",
+    "description": "Instructs Claude to avoid \"AI slop\" or generic aesthetics and to make bold design decisions. Works very well for React & Tailwind.",
+    "example": "Design a sample page with a deliberate visual hierarchy.",
+    "steps": "Read the skill’s style and implementation guidance. Give a specific audience and content, preview the page on phone and desktop, and check type, spacing and contrast."
+  },
+  {
+    "name": "fujibee/agmsg",
+    "description": "Message passing between Claude Code, Codex and Gemini CLI sessions",
+    "example": "Send a small task note between two local coding-agent sessions.",
+    "steps": "Read setup and session-addressing rules. Use disposable sessions, send a non-sensitive message, verify receipt and attribution, and inspect logs."
+  },
+  {
+    "name": "fullselfbrowsing/fsb",
+    "description": "Drive your signed-in Chromium browser through FSB's MCP tools",
+    "example": "Run a read-only action in a signed-in Chromium test profile.",
+    "steps": "Read FSB connection and permissions. Use a throwaway account, inspect accessible tabs and cookies, perform one safe lookup, and review the result before allowing edits."
+  },
+  {
+    "name": "fvadicamo/dev-agent-skills",
+    "description": "Git and GitHub workflow skills for commits, PRs, and code reviews",
+    "example": "Use a focused Git skill to review a sample pull request.",
+    "steps": "Read the repository’s Git and GitHub skill list. Choose one review workflow, inspect branch and diff, run relevant tests, and verify conclusions before merging."
+  },
+  {
+    "name": "gal-a/qikly",
+    "description": "Writes pytest suites from criteria the coding agent never sees",
+    "example": "Test a function against criteria withheld from the coding agent.",
+    "steps": "Read the independent test generation setup. Use a disposable Python module, state observable behavior, generate pytest checks separately, and inspect failures and false positives."
+  }
+]
