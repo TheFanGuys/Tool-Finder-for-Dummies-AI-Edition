@@ -54,3 +54,7 @@ The Agent skills source-guided editorial pass reached positions 650–699. All 5
 The user wants a dedicated AI Education section inside Tool Finder: a plain-language path to learn AI, a keyword glossary linked from lessons, educational sources the user will add, and cross-links to relevant catalog categories and cards. The detailed product requirements and completion standard are in `AI-EDUCATION-PLAN.md`.
 
 **Kickoff trigger:** When the user tells a new chat to work on the “Tool Finder AI Education section,” read that plan and start by asking its five numbered questions together. Use the answers to set the curriculum and page structure before implementation. This education workstream is planned; it is not yet built and does not mark any existing category complete. Continue the separate catalog editorial pass from Agent skills position 700 unless the user directs a different priority.
+
+## Theme and education review checkpoint — December 2, 2026
+
+A reviewable Kyoto dusk palette change is prepared for `index.html`, `deep-library.html`, `catalog-auditor.html`, and the new `education.html`. Colors come from the owner-provided image. The education page has 12 lessons, three learning paths, 30 glossary terms and links to catalog categories. The change should be reviewed on iPhone Safari and published only after explicit approval; do not mark the education workstream or catalog categories complete based on a local syntax pass.

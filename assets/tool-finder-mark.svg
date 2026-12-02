@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tool Finder monogram">
+  <defs><linearGradient id="dusk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#183729"/><stop offset="1" stop-color="#0B1C16"/></linearGradient></defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="url(#dusk)" stroke="#8AAED8" stroke-width="3"/>
+  <path d="M14 17h36M31 17v31M31 33h16" fill="none" stroke="#F4FFF6" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="44" y="29.5" width="7" height="7" rx="1" fill="#9BC79F"/>
+</svg>
