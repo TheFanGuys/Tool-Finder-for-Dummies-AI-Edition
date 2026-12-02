@@ -1,0 +1,152 @@
+[
+  {
+    "name": "HKTITAN/skills",
+    "description": "UI craft, design tokens, SVG, sound and launch film skills",
+    "example": "Choose a UI design or SVG skill for a small project.",
+    "steps": "Read the skills catalog and installation command. Install one focused skill, render a test artifact, and inspect output sizes, colors and accessibility."
+  },
+  {
+    "name": "googleworkspace/gws-sheets",
+    "description": "Read and write Google Sheets spreadsheets",
+    "example": "Read a sample spreadsheet and calculate one total.",
+    "steps": "Read Sheets v4 scopes and range syntax. Fetch a small test range, check numeric types and blank cells, and review the exact sheet before writing."
+  },
+  {
+    "name": "googleworkspace/gws-slides",
+    "description": "Read and write Google Slides presentations",
+    "example": "Inspect slide titles in a test presentation.",
+    "steps": "Read Slides v1 resource and object ID rules. Fetch a non-sensitive deck, inspect page order and text, then test edits only on a duplicate."
+  },
+  {
+    "name": "googleworkspace/gws-workflow",
+    "description": "Cross-service Google Workspace productivity workflows",
+    "example": "Connect a test Calendar event to a draft Google Doc.",
+    "steps": "Read cross-service authentication and workflow commands. Use disposable data, inspect each service scope and output, and verify the final document link."
+  },
+  {
+    "name": "gooseworks-ai/goose-skills",
+    "description": "125 growth and GTM skills: ads, content, lead gen, SEO",
+    "example": "Choose one growth skill for a sample service business.",
+    "steps": "Read the catalog and Quick Start. Pick a narrow content or lead task, supply real audience constraints, and verify all claims and sources."
+  },
+  {
+    "name": "goul4rt/lgpd-skills",
+    "description": "LGPD privacy audits, consent ledgers and DSAR endpoints",
+    "example": "Review a sample signup form for Brazilian LGPD consent handling.",
+    "steps": "Read the privacy toolkit scope and installation. Map personal data and consent events in a test app, inspect a sample request flow, and get qualified legal review before production."
+  },
+  {
+    "name": "greensock/gsap-core",
+    "description": "Core API with gsap.to(), from(), fromTo(), easing, duration, stagger, and defaults",
+    "example": "Animate a sample button and panel with controlled timing.",
+    "steps": "Read the core tween and easing examples. Use gsap.to in a disposable page, inspect reduced-motion behavior, and check the animation at phone size."
+  },
+  {
+    "name": "greensock/gsap-frameworks",
+    "description": "Vue, Svelte, and other frameworks with lifecycle, scoping, and cleanup patterns",
+    "example": "Animate a Vue component without leaving an animation running after it unmounts.",
+    "steps": "Read lifecycle and scoping principles. Build a small component, create its tween after mount, then verify cleanup on navigation."
+  },
+  {
+    "name": "greensock/gsap-performance",
+    "description": "Performance tips for transforms, will-change, batching, and ScrollTrigger optimization",
+    "example": "Smooth a janky card transition on a test page.",
+    "steps": "Read transform and opacity recommendations. Measure the baseline, change a layout-triggering property to a transform where appropriate, and compare frame behavior."
+  },
+  {
+    "name": "greensock/gsap-plugins",
+    "description": "Plugins including ScrollToPlugin, Flip, Draggable, SplitText, SVG, and physics",
+    "example": "Choose a GSAP plugin for a draggable sample card.",
+    "steps": "Read plugin installation and licensing notes. Install the public gsap package in a test project, register the needed plugin, and inspect touch and keyboard alternatives."
+  },
+  {
+    "name": "greensock/gsap-react",
+    "description": "React integration with useGSAP hook, refs, gsap.context(), cleanup, and SSR",
+    "example": "Animate a React component on mount and clean it up on unmount.",
+    "steps": "Read useGSAP and context guidance. Build a disposable component with refs, navigate away and back, and check that duplicate animations do not remain."
+  },
+  {
+    "name": "greensock/gsap-scrolltrigger",
+    "description": "ScrollTrigger for scroll-linked animations, pinning, scrub, and refresh handling",
+    "example": "Reveal a chart section as it enters the viewport.",
+    "steps": "Read ScrollTrigger registration and start/end rules. Build a test page, check pinning and scrubbing at different widths, and offer a reduced-motion path."
+  },
+  {
+    "name": "greensock/gsap-timeline",
+    "description": "Timelines with sequencing, position parameter, labels, nesting, and playback control",
+    "example": "Sequence a title, subtitle and call-to-action in one short intro.",
+    "steps": "Read timeline labels and position parameters. Build a three-step animation, replay it, and check timing and readability on a phone."
+  },
+  {
+    "name": "greensock/gsap-utils",
+    "description": "Utility functions like clamp, mapRange, interpolate, snap, selector, and wrap",
+    "example": "Map a slider value to an animation scale in a test UI.",
+    "steps": "Read gsap.utils mapRange and clamp examples. Try known input boundaries, verify output values, and inspect behavior outside the intended range."
+  },
+  {
+    "name": "hanfang/claude-memory-skill",
+    "description": "Minimal, low-friction hierarchical memory system with background agents and filesystem-based persistence",
+    "example": "Carry a project decision into a later Claude Code session.",
+    "steps": "Read the hierarchical memory and background update rules. Save a non-sensitive test note, restart a session, check retrieval, and inspect what was persisted."
+  },
+  {
+    "name": "hanhuark/mechanical-engineering-research-skill",
+    "description": "Thermal-fluid research writing, proposals, DOE, and presentation feedback",
+    "example": "Outline a thermal-fluid experiment with measurable variables.",
+    "steps": "Read the research workflow and example. Define a fictional fan-flow question, list measurements and uncertainty, then review equations and sources with a qualified engineer."
+  },
+  {
+    "name": "harshmaur/apify-reddit-scraper",
+    "description": "Scrape Reddit posts, comments and subreddits without an API key",
+    "example": "Collect a few recent public Reddit discussions about a product category.",
+    "steps": "Read Apify actor setup and query fields. Run a small date-bounded test, inspect post and comment URLs, and respect platform and privacy requirements."
+  },
+  {
+    "name": "hasuwini77/3d-logo",
+    "description": "Turn any logo into a 3D spinning coin React component",
+    "example": "Turn a test logo into a rotating React 3D component.",
+    "steps": "Read input format and install instructions. Use a logo you own, build the sample, inspect geometry and load time, and preview on mobile."
+  },
+  {
+    "name": "hedralab/eskill",
+    "description": "Meta-skill to build top-tier Agent Skills: spec-compliant SKILL.md, eval loop, validator, market research, numbered-file pipeline",
+    "example": "Write and validate a narrow Agent Skill for one repeated task.",
+    "steps": "Read its spec, UX, validation and documentation stages. Draft a small SKILL.md, test realistic triggers, and revise ambiguous steps."
+  },
+  {
+    "name": "helius-labs/helius-skills",
+    "description": "Ship Solana apps end-to-end; transaction sending, asset queries, real-time streaming, token swaps, prediction markets, browser wallets, and deep research into protocol internals all powered by Helius",
+    "example": "Find a Helius skill for a read-only Solana asset query.",
+    "steps": "Open the source catalog when available, inspect the exact skill and API scope, use a test wallet address, and verify the returned asset details independently."
+  },
+  {
+    "name": "helloo1568/slidemuse",
+    "description": "Turn PDFs and papers into styled slides",
+    "example": "Turn a short technical paper into an editable presentation.",
+    "steps": "Read SlideMuse input and narrative guidance. Import a rights-cleared sample, inspect diagrams and citations, and open exported slides for overflow and editing."
+  },
+  {
+    "name": "hermes-labs-ai/lintlang",
+    "description": "Lint agent instructions for ambiguous tools and missing bounds",
+    "example": "Find an ambiguous tool description in a sample agent configuration.",
+    "steps": "Read the lint checks for missing bounds and stop conditions. Run on a disposable skill file, inspect each finding, and rewrite only demonstrated ambiguities."
+  },
+  {
+    "name": "hermes-labs-ai/little-canary",
+    "description": "Screen inbound text with a sacrificial canary",
+    "example": "Screen untrusted page text before an assistant uses it.",
+    "steps": "Read structural checks and canary model behavior. Feed a harmless test prompt-injection sample, inspect the flag and false positives, and keep the main assistant’s rules separate."
+  },
+  {
+    "name": "hermoso-ai/hermoso",
+    "description": "Ad research, image and video ads, posting, campaign management",
+    "example": "Explore a sample ad-research workflow before connecting a live account.",
+    "steps": "Open the project’s current documentation when available. Check supported media and account scopes, start with read-only research, and review any campaign write separately."
+  },
+  {
+    "name": "hlibsuslov/telegram-bot-ui",
+    "description": "Design Telegram bot keyboards, widgets and Mini Apps",
+    "example": "Design a test Telegram bot menu with clear button labels.",
+    "steps": "Read quick start and Mini App options. Build a small keyboard in a disposable bot, test taps and back navigation, and check narrow phone screens."
+  }
+]
