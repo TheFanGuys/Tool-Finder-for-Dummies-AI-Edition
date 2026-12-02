@@ -1,0 +1,227 @@
+[
+  {
+    "name": "abdiraimov-otabek/dashboard-design-skill",
+    "example": "Plan a small service dashboard with readable figures and no misleading charts.",
+    "steps": "Read its Quick Start and choose either web or SwiftUI. Ask an assistant for a three-metric dashboard, then inspect labels, scales and empty states."
+  },
+  {
+    "name": "Aboudjem/humanizer-skill",
+    "example": "Revise a draft that sounds repetitive while keeping its meaning.",
+    "steps": "Install with `npx skills add Aboudjem/humanizer-skill -g` as the README shows. Try `/humanizer --file draft.md --voice casual` on a copy and compare facts with the original."
+  },
+  {
+    "name": "AbubakrChan/product-launch-motion",
+    "example": "Make a short launch clip from a sample product website.",
+    "steps": "Follow the README’s `npx skills add` instructions. Give it a website URL, preview the resulting clip, and check text, motion and music before sharing."
+  },
+  {
+    "name": "AceDataCloud/fish-audio",
+    "example": "Turn a short script into a sample spoken recording.",
+    "steps": "Read the first-time API setup and pricing. Try its text-to-speech request on a short sentence, listen to the result, and inspect the permissions before any voice cloning."
+  },
+  {
+    "name": "addyosmani/accessibility",
+    "example": "Check keyboard navigation and screen reader labels on a sample page.",
+    "steps": "Open the original SKILL.md and its evidence-led WCAG workflow. Ask for an audit of one page, reproduce each finding with keyboard or accessibility tools, and fix confirmed issues."
+  },
+  {
+    "name": "addyosmani/best-practices",
+    "example": "Review a web page for mixed content, risky APIs and code quality.",
+    "steps": "Read the security and evidence-led sections. Have the agent inspect a test page, then verify each reported issue in the source before changing code."
+  },
+  {
+    "name": "addyosmani/core-web-vitals",
+    "example": "Improve one slow page based on measured LCP, INP and CLS.",
+    "steps": "Read the measure-first instructions. Capture baseline metrics, choose the largest confirmed bottleneck, make one change and measure again."
+  },
+  {
+    "name": "addyosmani/performance",
+    "example": "Set and test a loading budget for a small website.",
+    "steps": "Read its performance budget and critical rendering path sections. Measure a page, adjust one heavy resource, and compare load time and visual behavior."
+  },
+  {
+    "name": "addyosmani/seo",
+    "example": "Check whether a page can be crawled and has suitable structured data.",
+    "steps": "Follow the skill’s technical SEO checklist. Inspect one page’s title, canonical, robots rules and JSON-LD; verify the suggested corrections in the source."
+  },
+  {
+    "name": "addyosmani/web-quality-audit",
+    "example": "Combine performance, accessibility and SEO checks for one website.",
+    "steps": "Open the skill’s audit categories and tool routing. Ask for a report on one test page, reproduce the highest-priority findings, and keep evidence with each fix."
+  },
+  {
+    "name": "adkit/ads-skills",
+    "example": "Draft and inspect an ad campaign without changing a live account.",
+    "steps": "Read supported platforms and account scopes. Install only the needed skill, prepare a test campaign, and review target, budget and destination before any edit."
+  },
+  {
+    "name": "agiwhitelist/auteur",
+    "example": "Build a test landing page and inspect its visual quality checks.",
+    "steps": "Read the install and motion QA sections. Generate one page in a disposable project, run the supplied checks, and preview on phone and desktop."
+  },
+  {
+    "name": "AgriciDaniel/claude-seo",
+    "example": "Audit one draft site for indexing and on-page SEO issues.",
+    "steps": "Read the plugin setup and supported audit types. Run a technical audit on a site you own, verify crawlability findings and edit only confirmed problems."
+  },
+  {
+    "name": "AIDevGTM/gtm-cofounder",
+    "example": "Sketch positioning and a first-user plan for a new product.",
+    "steps": "Read its GTM diagnosis example. Answer its intake questions for a fictional product, inspect the assumptions and test one proposed outreach message."
+  },
+  {
+    "name": "akii-technologies-ltd/schema-markup",
+    "example": "Create article or product JSON-LD for one sample page.",
+    "steps": "Check the supported schema types and choose the one matching your page. Generate JSON-LD, validate it, and compare each field to actual visible content."
+  },
+  {
+    "name": "aklofas/kicad-happy",
+    "example": "Review a sample KiCad board for design concerns.",
+    "steps": "Read the repository’s practice example and setup. Use a disposable KiCad project, inspect every reported issue in the schematic or board, and verify electrical claims yourself."
+  },
+  {
+    "name": "alexgaoth/find-reverse-engineered",
+    "example": "Find an open-source integration for a device with only a cloud app.",
+    "steps": "Read the workflow criteria. Search for one device, verify that a candidate actually supports the needed function, and inspect its maintenance and permissions."
+  },
+  {
+    "name": "algorithmic-art",
+    "example": "Create a reproducible generative p5.js sketch.",
+    "steps": "Open the skill’s philosophy and seeded-randomness instructions. Ask for a small flow-field sketch, run it twice with the same seed, and compare results."
+  },
+  {
+    "name": "alinaqi/maggy",
+    "example": "Set up a test coding project with explicit task and security rules.",
+    "steps": "Read the Bootstrap and Maggy setup. Initialize a disposable repository, inspect generated hooks and permissions, then try one atomic task."
+  },
+  {
+    "name": "Alisa0808/vibe-creating-skill",
+    "example": "Turn a short scene idea into a structured text-to-video prompt.",
+    "steps": "Read its story and shot guidance. Provide a five-second scene description, inspect the generated camera and mood instructions, and revise what is ambiguous."
+  },
+  {
+    "name": "allxsmith/bestax",
+    "example": "Prototype a Bulma React form with a consistent theme.",
+    "steps": "Read the project instructions for components and forms. Build a single test screen, preview its responsive layout, and check form labels and keyboard use."
+  },
+  {
+    "name": "amirkiarafiei/subagent-cli-skills",
+    "example": "Delegate a bounded test task to a chosen agent CLI.",
+    "steps": "Read the supported CLIs and setup. Give one agent a small read-only task in a disposable project, then inspect its command and result before allowing file changes."
+  },
+  {
+    "name": "anasfik/FlutterGuard",
+    "example": "Check a disposable Flutter APK for common security issues.",
+    "steps": "Read the APK audit and companion app instructions. Analyze a sample release build, inspect findings in the actual package, and treat the report as a starting point."
+  },
+  {
+    "name": "angular/angular-developer",
+    "example": "Draft an Angular component with suitable state and service boundaries.",
+    "steps": "Read the skill’s component and architecture guidance. Ask for one small feature in a test app, run Angular checks, and inspect the generated code."
+  },
+  {
+    "name": "anthropics/brand-guidelines",
+    "example": "Apply Anthropic’s published palette to a sample artifact.",
+    "steps": "Read the brand color and type rules. Style a disposable sample page, compare it with the instructions, and avoid presenting the result as an official Anthropic asset."
+  },
+  {
+    "name": "anthropics/canvas-design",
+    "example": "Make a simple poster with a deliberate composition.",
+    "steps": "Read the design philosophy and output sections. Give the skill one headline and size, render the PNG or PDF, and inspect margins and legibility."
+  },
+  {
+    "name": "anthropics/doc-coauthoring",
+    "example": "Draft a short proposal through a review and revision loop.",
+    "steps": "Read the workflow trigger and collaboration steps. Provide an outline, review the first draft for facts and audience, then request a targeted revision."
+  },
+  {
+    "name": "anthropics/frontend-design",
+    "example": "Design a small interface grounded in its actual subject matter.",
+    "steps": "Read the original design principles. Ask for one test page, preview it on desktop and phone, and inspect typography, contrast and controls."
+  },
+  {
+    "name": "anthropics/internal-comms",
+    "example": "Write a concise progress, plans and problems update.",
+    "steps": "Read its 3P example. Supply a few factual project notes, draft a short update, and verify every status and date before sharing."
+  },
+  {
+    "name": "anthropics/mcp-builder",
+    "example": "Plan a small MCP server for a read-only API.",
+    "steps": "Read the guide’s research and planning phases. Define one safe tool, test its inputs and output locally, and inspect permissions before connecting an assistant."
+  },
+  {
+    "name": "anthropics/pptx",
+    "example": "Build a short editable presentation with consistent slides.",
+    "steps": "Read the PptxGenJS guidance and set slide layout first. Make three sample slides, render the deck, and inspect text overflow and alignment."
+  },
+  {
+    "name": "anthropics/skill-creator",
+    "example": "Write and test a new skill for one repeatable job.",
+    "steps": "Follow the skill creator’s draft, test prompt and revision loop. Try several realistic triggers and adjust the instructions where the assistant fails."
+  },
+  {
+    "name": "anthropics/slack-gif-creator",
+    "example": "Make a small reaction GIF that fits Slack’s limits.",
+    "steps": "Read the emoji and message size guidance. Render a short loop, inspect frame count and file size, then preview it before uploading."
+  },
+  {
+    "name": "anthropics/theme-factory",
+    "example": "Choose a consistent color and font system for a draft report.",
+    "steps": "Read the theme outputs. Apply one palette and type pair to a disposable document, then check contrast, hierarchy and consistency."
+  },
+  {
+    "name": "anthropics/webapp-testing",
+    "example": "Check a local web app’s navigation with Playwright.",
+    "steps": "Read the server lifecycle helper and testing decision tree. Start a disposable app, run a click-through test, and inspect the browser result and script."
+  },
+  {
+    "name": "Antigravity Skills",
+    "example": "Learn how Antigravity organizes portable agent skill folders.",
+    "steps": "Read its skill format and installation guidance. Choose one sample skill, inspect SKILL.md and required files, and try it on a small test request."
+  },
+  {
+    "name": "antvis/ava",
+    "example": "Explore a small dataset and render an interactive chart.",
+    "steps": "Read AVA’s First Use. Import a sample table, inspect inferred fields and chart definitions, and verify that the chart reflects the original numbers."
+  },
+  {
+    "name": "anydesign",
+    "example": "Extract a design system from a visual reference.",
+    "steps": "Read the examples for image, URL and Figma input. Try one public screenshot, inspect the generated design.md tokens, and compare them with the reference."
+  },
+  {
+    "name": "anysearch-ai/anysearch",
+    "example": "Search the web and a known domain for a focused question.",
+    "steps": "Read API key and query guidance. Try one non-sensitive question, inspect returned sources and compare relevant pages before using its summary."
+  },
+  {
+    "name": "apitube/news-api-skills",
+    "example": "Search news on a topic with date and source filters.",
+    "steps": "Read API setup and install sections. Run a narrow historical query, inspect article dates and publishers, and open the original reporting."
+  },
+  {
+    "name": "apollographql/apollo-client",
+    "example": "Add a small GraphQL query to a React test app.",
+    "steps": "Read the client integration guide. Define a sample query, inspect schema and cache behavior, then run the app against a test endpoint."
+  },
+  {
+    "name": "apollographql/apollo-connectors",
+    "example": "Map a REST endpoint into a GraphQL supergraph.",
+    "steps": "Read the Connectors specification and schema guide. Try a read-only test endpoint, validate the composed schema, and inspect the actual response."
+  },
+  {
+    "name": "apollographql/apollo-federation",
+    "example": "Write two small subgraphs that compose correctly.",
+    "steps": "Read the Federation 2 schema directives. Make a sample entity shared across two subgraphs, run composition, and resolve any reported conflicts."
+  },
+  {
+    "name": "apollographql/apollo-kotlin",
+    "example": "Fetch one GraphQL field in a Kotlin sample app.",
+    "steps": "Confirm the target platform and schema source as the guide says. Generate a query client, run a test request, and inspect errors and null handling."
+  },
+  {
+    "name": "apollographql/apollo-mcp-server",
+    "example": "Expose one read-only GraphQL query to an AI assistant.",
+    "steps": "Read the MCP server Quick Start and authentication section. Connect a test GraphQL endpoint, inspect tool permissions, and call one safe query."
+  }
+]
