@@ -1,0 +1,33 @@
+name: Curate Video & audio category
+on:
+  push:
+    branches: [main]
+    paths: [scripts/curate_video.py]
+permissions:
+  contents: write
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: browser-actions/setup-chrome@v1
+        id: chrome
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow playwright
+      - name: Curate and capture
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: |
+          python scripts/curate_video.py
+          python scripts/capture_video.py
+      - name: Publish Video cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html assets/video-pages audit/video-category.md audit/video-captures.json
+          git commit -m "Publish Video and audio cards with real source pages"
+          git push origin HEAD:main
