@@ -1,0 +1,503 @@
+{
+  "start": 200,
+  "endExclusive": 250,
+  "results": [
+    {
+      "index": 200,
+      "name": "chrisryugj/kordoc",
+      "url": "https://github.com/chrisryugj/kordoc/tree/main/plugins/kordoc/skills/kordoc",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/chrisryugj/kordoc/tree/main/plugins/kordoc/skills/kordoc",
+      "title": "kordoc/plugins/kordoc/skills/kordoc at main \u00b7 chrisryugj/kordoc \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0200.webp"
+    },
+    {
+      "index": 201,
+      "name": "Chrome Relay",
+      "url": "https://chrome-relay.kushalsm.com/",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://chrome-relay.kushalsm.com/",
+      "title": "Chrome Relay - Terminal to Chrome",
+      "image": "assets/agent-skill-sources/0201.webp"
+    },
+    {
+      "index": 202,
+      "name": "chrono-meta/context-doctor",
+      "url": "https://github.com/chrono-meta/forge-harness/tree/main/plugins/fh-meta/skills/context-doctor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/chrono-meta/forge-harness/tree/main/plugins/fh-meta/skills/context-doctor",
+      "title": "forge-harness/plugins/fh-meta/skills/context-doctor at main \u00b7 chrono-meta/forge-harness \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0202.webp"
+    },
+    {
+      "index": 203,
+      "name": "CHSZLab/aae",
+      "url": "https://github.com/CHSZLab/AgenticAlgorithmEngineering",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/CHSZLab/AgenticAlgorithmEngineering",
+      "title": "GitHub - CHSZLab/AgenticAlgorithmEngineering: Agents that optimize code like an algorithm engineer: falsifiable hypotheses, benchmarks, verified patches, PDF report \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0203.webp"
+    },
+    {
+      "index": 204,
+      "name": "Citlyze/citlyze-skills",
+      "url": "https://github.com/citlyze/citlyze-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/citlyze/citlyze-skills",
+      "title": "GitHub - Citlyze/citlyze-skills: Agent skills (SKILL.md) for AI search visibility: audit pages for AEO readiness and analyze brand visibility, citations, and recommendations with Citlyze. Works with Claude Code, Codex, Cursor, Gemini CLI. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0204.webp"
+    },
+    {
+      "index": 205,
+      "name": "Claude Code Skills",
+      "url": "https://docs.anthropic.com/en/docs/claude-code/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://code.claude.com/docs/en/skills",
+      "title": "Extend Claude with skills - Claude Code Docs",
+      "image": "assets/agent-skill-sources/0205.webp"
+    },
+    {
+      "index": 206,
+      "name": "Claude Code Terminal Title",
+      "url": "https://github.com/bluzername/claude-code-terminal-title",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/bluzername/claude-code-terminal-title",
+      "title": "GitHub - bluzername/claude-code-terminal-title: Automatically updates terminal window titles based on Claude Code tasks\u2014stop guessing which terminal is which. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0206.webp"
+    },
+    {
+      "index": 207,
+      "name": "Claude Community",
+      "url": "https://community.anthropic.com",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://community.anthropic.com/\nCall log:\n  - navigating to \"https://community.anthropic.com/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "index": 208,
+      "name": "Claude Cookbooks - Skills",
+      "url": "https://github.com/anthropics/claude-cookbooks/tree/main/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/anthropics/claude-cookbooks/tree/main/skills",
+      "title": "claude-cookbooks/skills at main \u00b7 anthropics/claude-cookbooks \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0208.webp"
+    },
+    {
+      "index": 209,
+      "name": "Claude Developer Platform",
+      "url": "https://docs.claude.com/",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://platform.claude.com/docs/en/home",
+      "title": "Documentation - Claude Platform Docs",
+      "image": "assets/agent-skill-sources/0209.webp"
+    },
+    {
+      "index": 210,
+      "name": "claude-code-notion-plugin",
+      "url": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/makenotion/claude-code-notion-plugin/tree/main/skills/notion",
+      "title": "claude-code-notion-plugin/skills/notion at main \u00b7 makenotion/claude-code-notion-plugin \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0210.webp"
+    },
+    {
+      "index": 211,
+      "name": "claude-scientific-skills",
+      "url": "https://github.com/K-Dense-AI/claude-scientific-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "title": "GitHub - K-Dense-AI/scientific-agent-skills: Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0211.webp"
+    },
+    {
+      "index": 212,
+      "name": "clickhouse/chdb-datastore",
+      "url": "https://officialskills.sh/clickhouse/skills/chdb-datastore",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/clickhouse/skills/chdb-datastore",
+      "title": "ClickHouse/chdb-datastore \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0212.webp"
+    },
+    {
+      "index": 213,
+      "name": "clickhouse/chdb-sql",
+      "url": "https://officialskills.sh/clickhouse/skills/chdb-sql",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/clickhouse/skills/chdb-sql",
+      "title": "ClickHouse/chdb-sql \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0213.webp"
+    },
+    {
+      "index": 214,
+      "name": "clickhouse/clickhouse-architecture-advisor",
+      "url": "https://officialskills.sh/clickhouse/skills/clickhouse-architecture-advisor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/clickhouse/skills/clickhouse-architecture-advisor",
+      "title": "ClickHouse/clickhouse-architecture-advisor \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0214.webp"
+    },
+    {
+      "index": 215,
+      "name": "clickhouse/clickhouse-best-practices",
+      "url": "https://officialskills.sh/clickhouse/skills/clickhouse-best-practices",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/clickhouse/skills/clickhouse-best-practices",
+      "title": "ClickHouse/clickhouse-best-practices \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0215.webp"
+    },
+    {
+      "index": 216,
+      "name": "clickhouse/clickhousectl-cloud-deploy",
+      "url": "https://officialskills.sh/clickhouse/skills/clickhousectl-cloud-deploy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/clickhouse/skills/clickhousectl-cloud-deploy",
+      "title": "ClickHouse/clickhousectl-cloud-deploy \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0216.webp"
+    },
+    {
+      "index": 217,
+      "name": "clickhouse/clickhousectl-local-dev",
+      "url": "https://officialskills.sh/clickhouse/skills/clickhousectl-local-dev",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/clickhouse/skills/clickhousectl-local-dev",
+      "title": "ClickHouse/clickhousectl-local-dev \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0217.webp"
+    },
+    {
+      "index": 218,
+      "name": "CloudAI-X/threejs-skills",
+      "url": "https://github.com/CloudAI-X/threejs-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/CloudAI-X/threejs-skills",
+      "title": "GitHub - CloudAI-X/threejs-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0218.webp"
+    },
+    {
+      "index": 219,
+      "name": "cloudflare/agents-sdk",
+      "url": "https://officialskills.sh/cloudflare/skills/agents-sdk",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/cloudflare/skills/agents-sdk",
+      "title": "Cloudflare/agents-sdk \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0219.webp"
+    },
+    {
+      "index": 220,
+      "name": "cloudflare/cloudflare",
+      "url": "https://officialskills.sh/cloudflare/skills/cloudflare",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/cloudflare/skills/cloudflare",
+      "title": "Cloudflare/cloudflare \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0220.webp"
+    },
+    {
+      "index": 221,
+      "name": "cloudflare/cloudflare-email-service",
+      "url": "https://officialskills.sh/cloudflare/skills/cloudflare-email-service",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/cloudflare/skills/cloudflare-email-service",
+      "title": "Cloudflare/cloudflare-email-service \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0221.webp"
+    },
+    {
+      "index": 222,
+      "name": "cloudflare/durable-objects",
+      "url": "https://officialskills.sh/cloudflare/skills/durable-objects",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/cloudflare/skills/durable-objects",
+      "title": "Cloudflare/durable-objects \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0222.webp"
+    },
+    {
+      "index": 223,
+      "name": "cloudflare/sandbox-sdk",
+      "url": "https://officialskills.sh/cloudflare/skills/sandbox-sdk",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/cloudflare/skills/sandbox-sdk",
+      "title": "Cloudflare/sandbox-sdk \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0223.webp"
+    },
+    {
+      "index": 224,
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/cloudflare/security-audit-skill",
+      "title": "GitHub - cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0224.webp"
+    },
+    {
+      "index": 225,
+      "name": "cloudflare/web-perf",
+      "url": "https://officialskills.sh/cloudflare/skills/web-perf",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/cloudflare/skills/web-perf",
+      "title": "Cloudflare/web-perf \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0225.webp"
+    },
+    {
+      "index": 226,
+      "name": "cloudflare/workers-best-practices",
+      "url": "https://officialskills.sh/cloudflare/skills/workers-best-practices",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/cloudflare/skills/workers-best-practices",
+      "title": "Cloudflare/workers-best-practices \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0226.webp"
+    },
+    {
+      "index": 227,
+      "name": "cloudflare/wrangler",
+      "url": "https://officialskills.sh/cloudflare/skills/wrangler",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/cloudflare/skills/wrangler",
+      "title": "Cloudflare/wrangler \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0227.webp"
+    },
+    {
+      "index": 228,
+      "name": "coderabbitai/autofix",
+      "url": "https://officialskills.sh/coderabbitai/skills/autofix",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/coderabbitai/skills/autofix",
+      "title": "CodeRabbit/autofix \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0228.webp"
+    },
+    {
+      "index": 229,
+      "name": "coderabbitai/code-review",
+      "url": "https://officialskills.sh/coderabbitai/skills/code-review",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/coderabbitai/skills/code-review",
+      "title": "CodeRabbit/code-review \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0229.webp"
+    },
+    {
+      "index": 230,
+      "name": "coderabbitai/skills",
+      "url": "https://github.com/coderabbitai/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coderabbitai/skills",
+      "title": "GitHub - coderabbitai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0230.webp"
+    },
+    {
+      "index": 231,
+      "name": "Codex Skills",
+      "url": "https://developers.openai.com/codex/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://learn.chatgpt.com/docs/build-skills",
+      "title": "Build skills | ChatGPT Learn",
+      "image": "assets/agent-skill-sources/0231.webp"
+    },
+    {
+      "index": 232,
+      "name": "coinbase/authenticate-wallet",
+      "url": "https://officialskills.sh/coinbase/skills/authenticate-wallet",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/coinbase/skills/authenticate-wallet",
+      "title": "Coinbase/authenticate-wallet \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0232.webp"
+    },
+    {
+      "index": 233,
+      "name": "coinbase/fund",
+      "url": "https://officialskills.sh/coinbase/skills/fund",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/coinbase/skills/fund",
+      "title": "Coinbase/fund \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0233.webp"
+    },
+    {
+      "index": 234,
+      "name": "coinbase/monetize-service",
+      "url": "https://officialskills.sh/coinbase/skills/monetize-service",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/coinbase/skills/monetize-service",
+      "title": "Coinbase/monetize-service \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0234.webp"
+    },
+    {
+      "index": 235,
+      "name": "coinbase/pay-for-service",
+      "url": "https://officialskills.sh/coinbase/skills/pay-for-service",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/coinbase/skills/pay-for-service",
+      "title": "Coinbase/pay-for-service \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0235.webp"
+    },
+    {
+      "index": 236,
+      "name": "coinbase/query-onchain-data",
+      "url": "https://officialskills.sh/coinbase/skills/query-onchain-data",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/coinbase/skills/query-onchain-data",
+      "title": "Coinbase/query-onchain-data \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0236.webp"
+    },
+    {
+      "index": 237,
+      "name": "coinbase/search-for-service",
+      "url": "https://officialskills.sh/coinbase/skills/search-for-service",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/coinbase/skills/search-for-service",
+      "title": "Coinbase/search-for-service \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0237.webp"
+    },
+    {
+      "index": 238,
+      "name": "coinbase/send-usdc",
+      "url": "https://officialskills.sh/coinbase/skills/send-usdc",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/coinbase/skills/send-usdc",
+      "title": "Coinbase/send-usdc \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0238.webp"
+    },
+    {
+      "index": 239,
+      "name": "coinbase/trade",
+      "url": "https://officialskills.sh/coinbase/skills/trade",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/coinbase/skills/trade",
+      "title": "Coinbase/trade \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0239.webp"
+    },
+    {
+      "index": 240,
+      "name": "coinbase/x402",
+      "url": "https://officialskills.sh/coinbase/skills/x402",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/coinbase/skills/x402",
+      "title": "Coinbase/x402 \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0240.webp"
+    },
+    {
+      "index": 241,
+      "name": "ColinGPT9/clips-kitty",
+      "url": "https://github.com/ColinGPT9/clips-studio/tree/main/skills/clips-kitty",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/ColinGPT9/clips-studio/tree/main/skills/clips-kitty",
+      "title": "clips-studio/skills/clips-kitty at main \u00b7 ColinGPT9/clips-studio \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0241.webp"
+    },
+    {
+      "index": 242,
+      "name": "composiohq/composio",
+      "url": "https://officialskills.sh/composiohq/skills/composio",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/composiohq/skills/composio",
+      "title": "Composio/composio \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0242.webp"
+    },
+    {
+      "index": 243,
+      "name": "computer-forensics",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/computer-forensics",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "HTTP 404; title File not found \u00b7 GitHub"
+    },
+    {
+      "index": 244,
+      "name": "Continuum-AI-Corp/orca-replay",
+      "url": "https://github.com/Continuum-AI-Corp/OrcaReplay/tree/main/skills/orca-replay",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Continuum-AI-Corp/OrcaReplay/tree/main/skills/orca-replay",
+      "title": "OrcaReplay/skills/orca-replay at main \u00b7 Continuum-AI-Corp/OrcaReplay \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0244.webp"
+    },
+    {
+      "index": 245,
+      "name": "Copilot Skills",
+      "url": "https://docs.github.com/en/copilot/concepts/agents/about-agent-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://docs.github.com/en/copilot/concepts/customizations/agent-skills",
+      "title": "Agent skills - GitHub Docs",
+      "image": "assets/agent-skill-sources/0245.webp"
+    },
+    {
+      "index": 246,
+      "name": "coreyhaines31/ab-testing",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ab-testing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ab-testing",
+      "title": "marketingskills/skills/ab-testing at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0246.webp"
+    },
+    {
+      "index": 247,
+      "name": "coreyhaines31/ad-creative",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ad-creative",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ad-creative",
+      "title": "marketingskills/skills/ad-creative at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0247.webp"
+    },
+    {
+      "index": 248,
+      "name": "coreyhaines31/ads",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ads",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ads",
+      "title": "marketingskills/skills/ads at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0248.webp"
+    },
+    {
+      "index": 249,
+      "name": "coreyhaines31/ai-seo",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo",
+      "title": "marketingskills/skills/ai-seo at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0249.webp"
+    }
+  ],
+  "categoryComplete": false
+}
