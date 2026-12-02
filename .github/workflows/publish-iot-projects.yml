@@ -1,0 +1,62 @@
+name: Publish six reviewed IoT project cards
+on:
+  push:
+    paths:
+      - .github/workflows/publish-iot-projects.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Decode artwork and replace imported placeholders
+        run: |
+          mkdir -p assets/iot-projects audit
+          for file in scripts/iot-image-b64/*.txt; do
+            stem="$(basename "$file" .txt)"
+            base64 -d "$file" > "assets/iot-projects/$stem.webp"
+          done
+          python scripts/curate_iot_projects.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          rows=json.loads(Path('deep-library.json').read_text())
+          iot=[r for r in rows if r.get('c')=='IoT']
+          assert len(iot)==6
+          assert len({r['u'] for r in iot})==len({r['i'] for r in iot})==6
+          for r in iot:
+              assert Path(r['i']).stat().st_size>10000
+              assert 'small AI-related' not in r['h']
+              assert len(r['h'])>150
+          PY
+          cat > audit/iot-projects.md <<'EOF'
+          # IoT category review
+
+          Six imported IoT cards reviewed on December 1, 2026. Each has its own illustrated example project, a specific use case, and beginner steps. Project images are simulations, not screenshots or verified product outputs.
+
+          | Link | Example scene |
+          | --- | --- |
+          | BirdNET-Go | Backyard bird detection with a spectrogram |
+          | Coffee Edition | AI-written morning paper at the printer |
+          | Electrum | Sensor-controlled bubble machine plan |
+          | ForestHub | Factory motor anomaly monitoring |
+          | IoT DC3 | Building equipment telemetry and assistant |
+          | Tapo | Assistant-controlled home lamp and plug |
+
+          Maker pages and repository READMEs were reviewed for category fit and usage. All six belong in the AI edition. Their links already have working HTTP checks in link-audit.json. Other imported categories still contain generic placeholders and require their own review.
+          EOF
+          git rm scripts/iot-image-b64/*.txt
+      - name: Commit publication
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add deep-library.json assets/iot-projects audit/iot-projects.md scripts/curate_iot_projects.py
+          git diff --cached --quiet || git commit -m 'Replace six IoT placeholders with distinct project examples'
+          git push
