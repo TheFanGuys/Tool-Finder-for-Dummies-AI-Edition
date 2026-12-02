@@ -1,0 +1,34 @@
+name: Publish third official MCP batch
+on:
+  push:
+    paths:
+      - 'scripts/review_official_mcp_batch_3.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Review provider cards
+        run: |
+          python scripts/review_official_mcp_batch_3.py
+          python - <<'PY'
+          import json,xml.etree.ElementTree as ET
+          r=json.load(open('deep-library.json'))
+          assert len(r)==10218
+          assert sum(x['c']=='MCP servers' for x in r)==5428
+          art=[x for x in r if x['c']=='MCP servers' and x.get('i','').startswith('assets/mcp-official-examples/')]
+          assert len(art)==29
+          for x in art: ET.parse(x['i'])
+          assert len(json.load(open('audit/mcp-official-checked.json')))==29
+          PY
+      - name: Commit reviewed data and art
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add deep-library.json index.html audit/mcp-official-checked.json assets/mcp-official-examples CONTINUATION-PLAN.md
+          git diff --cached --check
+          git commit -m 'Review ten more MCP providers and merge duplicates'
+          git push
