@@ -1,14 +1,16 @@
-# Local AI category audit — December 1, 2026
+# Local AI category audit — December 1, 2026 (Arizona)
 
-Reviewed 15 featured records and reduced them to **13 distinct tools**. Jan and AnythingLLM each appeared twice, once as a product site and once as a GitHub repository. The approachable product pages remain the main cards; each card links its official source repository separately. No remaining exact URL duplicate appears in the featured and imported main catalogs. All 15 original addresses answered HTTP 200 in an automated GET check on December 1.
+The current category contains **14 distinct cards**, including “Uncensored AI for your PC,” a guide added after the earlier 13-tool audit. The 13 tools have descriptions, practical first projects, installation or model-download steps, and offline checks. The guide is identified as a link collection rather than an installable model. Jan and AnythingLLM duplicate site/repository cards were removed in the earlier pass.
 
-| Subcategory | Count | Resources |
+**Source images:** 13 genuine captures: 12 direct product or repository pages and PocketPal AI’s official repository as a clearly labeled related capture, because its product site returned a browser challenge. The guide’s old source capture was obscured by a sign-in overlay; that image was removed and the card plainly says “Screenshot unavailable.” Every result and capture URL is in `local-ai-captures.json`. A contact sheet was inspected to reject the obscured view.
+
+The live Local AI filter displayed all 14 cards and the explicit unavailable label. The 13 retained image URLs returned HTTP 200. The card’s Visit website links remain present; a screenshot or HTTP result does not prove installation success, model fit on a particular phone, or full offline operation.
+
+| Subcategory | Count of tools | Resources |
 | --- | ---: | --- |
 | Phone apps | 2 | PocketPal AI, Google AI Edge Gallery |
 | Desktop apps | 6 | Ollama, LM Studio, Jan, GPT4All, AnythingLLM, Msty |
 | Self-hosted interfaces | 3 | Open WebUI, KoboldCpp, LocalAI |
 | Model engines & libraries | 2 | llama.cpp, WebLLM |
 
-All 13 cards now describe the product type, one concrete first project, installation or model-download steps, and an explicit offline test. Hosted/cloud model choices are identified as online options; a product's local capabilities do not mean every connection or feature is offline. Phone tools are separated from desktop/server tools so an iPhone visitor can choose without assuming that desktop software runs on a phone. The 13 distinct SVG illustrations show plausible tasks on a phone, desktop chat, local service, or code editor. They are labeled **simulated examples**, not product screenshots or evidence that the software produced them.
-
-The cards do not promise that a given model fits every device, that all features run without a connection, or that its answers are correct. Model files generally need downloading first. HTTP 200 confirms a page responded; installation and Airplane Mode operation were not tested on every device. The separate expanded catalog remains outside this category pass.
+The one additional card is a guide to local tools. The expanded imported catalog is not certified by this review.
