@@ -26,7 +26,7 @@ Discover's detailed miniature project screens are the reference. Avoid generic i
 | Area | State | Next action |
 | --- | --- | --- |
 | Discover | Visual benchmark: detailed sample project screens | Audit its links and text when its turn comes. |
-| Maps & GeoJSON | 119 entries; eight subcategories; individually written steps; 114 URL checks responded, five npm checks inconclusive. See `audit/maps-category.md`. | 119 detailed simulated map-workspace screens are published; five blocked npm listings were replaced with responding project sources. Confirm the latest deployment and continue routine maintenance. |
+| Maps & GeoJSON | 118 retained entries after removing the unrelated Stopwatch Transit timetable; source and visual review remains in progress. See `audit/maps-category.md` and `audit/map-card-review.md`. | Three cards were individually corrected in this pass (Fiona, Historical Basemaps, Zagreb 3D); the other images and claims require individual source-to-art checks. Do not mark complete based on unique image paths alone. |
 | Learning | Three main entries have revised text, steps, and detailed PNG example screens. See `audit/learning-category.md`. | Maintain and recheck links when needed. |
 | Motion | 12 official repository URLs and descriptions reviewed; 12 individually written steps and detailed simulated project screens. See `audit/motion-category.md`. | Confirm live deployment and continue with another main category. |
 | Data | 31 featured entries reviewed, six subcategories and 31 project images. See `audit/data-category.md`. | Maintain and recheck links when needed. |
@@ -41,7 +41,7 @@ The older simple Maps SVGs remain in the repository as unused historical assets;
 ## Repository map and safe publishing
 
 - `index.html`: featured records in `<script id="resource-data">`, main menus, subcategory rules, card rendering.
-- `deep-library.json`: imported catalog, including the 119 Maps rows. Keys include `n` name, `u` URL, `d` description, `c` main category, `s` subcategory, `h` first step, `p` context, `i` image.
+- `deep-library.json`: imported catalog, including the retained Maps rows. Keys include `n` name, `u` URL, `d` description, `c` main category, `s` subcategory, `h` first step, `p` context, `i` image.
 - The broad `expanded-data/` export and topic pages were removed from `main`; old versions remain in git history.
 - `assets/learning-projects/*.png`: three detailed Learning sample screens.
 - `assets/map-screens/*.svg`: detailed simulated Maps project screens; `audit/map-image-manifest.json` maps URL to file.
@@ -62,3 +62,5 @@ GitHub Pages can lag behind `main`. Confirm the deployed site uses the new image
 - December 1, 2026: Third official MCP batch reviewed ten more provider cards, removed the defunct FetchSERP repository entry, and merged a duplicate Firecrawl repository row. There are now 29 bespoke official-provider card images and 5,428 imported MCP rows. The remaining entries are provisional. See `audit/mcp-official-batch-3.md`.
 
 - December 1, 2026: Replaced the generic ElevenLabs AI voice card with a distinct illustrated Arizona night-sky narration project. Corrected the core product URL and beginner instructions. Removed the imported Eleven Labs duplicate and obsolete Eleven Labs Beta article; the separate hosted ElevenLabs MCP connector remains in MCP servers. See `audit/elevenlabs-image-fix.md`.
+
+- December 1, 2026: Resumed Maps image QA. Removed the miscategorized Stopwatch Transit entry after its URL redirected to a timetable site; corrected Fiona, Historical Basemaps, and Zagreb 3D imagery and text. The live Maps category has 118 entries. Visual review of the remaining cards and the broader catalog is incomplete; see `audit/map-card-review.md`.
