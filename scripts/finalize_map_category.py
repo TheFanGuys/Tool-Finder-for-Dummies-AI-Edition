@@ -13,6 +13,7 @@ assert len(checks) == 118
 canonical = {x['url']: x['final'] for x in checks}
 canonical['https://github.com/dmfenton/winnow'] = 'https://github.com/koopjs/koop/tree/master/packages/winnow'
 images = {97, 98, 99, 101, 103, 104, 106, 107}
+subcategories = {'geojson minify':'conversion', 'geojson2image':'conversion', 'geojsonio-cli':'operations', 'geojsonio-extension':'editors & viewers', 'mapstarter':'resources', 'supercluster':'operations', 'strava-to-geojsonio':'conversion'}
 contexts = {
  'data': 'Downloadable geographic data to inspect and cite. Check its source, date and coverage before using it for an AI map or answer.',
  'conversion': 'A file or geometry conversion tool. It prepares map inputs or outputs for an AI-assisted mapping project; inspect the resulting coordinates and shapes.',
@@ -38,6 +39,7 @@ for i, r in enumerate(maps, 1):
  r['u'] = canonical[checks[i-1]['url']]
  r['e'] = EXAMPLES[i-1]
  if r['n'] in overrides: r.update(overrides[r['n']])
+ if r['n'] in subcategories: r['s'] = subcategories[r['n']]
  if i in images: r['i'] = f'assets/map-projects/{i:03d}-reviewed.webp'
  assert (root / r['i']).stat().st_size > 5000
  r['p'] = contexts[r['s']] + ' The illustration shows a simulated use of ' + r['n'] + ', not verified geographic results.'
