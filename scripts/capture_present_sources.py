@@ -15,6 +15,10 @@ cards = [r for r in rows if r.get('category') == 'Present']
 assert len(cards) == 16
 prior_path = root/'audit/present-captures.json'
 prior = {r['name']:r for r in json.loads(prior_path.read_text())} if prior_path.exists() else {}
+alternates={'Gamma':'https://help.gamma.app/en/articles/18343586-what-is-gamma-and-how-do-i-get-started',
+            'Beautiful.ai':'https://www.beautiful.ai/presentations',
+            'Google Slides':'https://workspace.google.com/products/slides/',
+            'diagrams.net':'https://www.drawio.com/docs/integrations/'}
 audit=[]
 with sync_playwright() as playwright:
     browser=playwright.chromium.launch(headless=True, executable_path=os.environ.get('CHROME_PATH'), args=['--no-sandbox'])
@@ -28,7 +32,8 @@ with sync_playwright() as playwright:
         target=root/'assets/present-sources'/f'{slug}.webp'
         target.parent.mkdir(parents=True,exist_ok=True)
         try:
-            response=page.goto(url,wait_until='domcontentloaded',timeout=20000)
+            capture_url=alternates.get(name,url)
+            response=page.goto(capture_url,wait_until='domcontentloaded',timeout=20000)
             page.wait_for_timeout(850)
             title=page.title();body=page.locator('body').inner_text(timeout=4000)[:1200].lower()
             blocked=any(x in (title+' '+body[:350]).lower() for x in ('access denied','just a moment','verify you are human','site unavailable','404 not found','403 forbidden'))
@@ -45,9 +50,10 @@ with sync_playwright() as playwright:
             img=Image.open(tmp).convert('RGB');img.thumbnail((960,680))
             if sum(ImageStat.Stat(img.resize((64,48))).stddev)/3<8:raise ValueError('Mostly blank screenshot')
             img.save(target,'WEBP',quality=82,method=6);tmp.unlink()
-            r.update(preview=str(target.relative_to(root)),linkStatus='reviewed',accessNote='Actual source-page capture from '+page.url+'; check current usage terms.')
+            note=('Official related-page capture from '+page.url+'; the original editor restricted automated capture.' if capture_url != url else 'Actual source-page capture from '+page.url+'; check current usage terms.')
+            r.update(preview=str(target.relative_to(root)),linkStatus='inconclusive' if capture_url != url else 'reviewed',accessNote=note)
             r.pop('imagePending',None)
-            result.update(status='captured',captureUrl=page.url,title=title,image=r['preview'])
+            result.update(status='captured',captureUrl=page.url,title=title,image=r['preview'],relatedPage=capture_url!=url)
         except Exception as err:
             r.update(preview='',imagePending=True,linkStatus='inconclusive',accessNote='Automated source-page capture unavailable; visit the original link directly.')
             result.update(status='unavailable',reason=str(err)[:220])
