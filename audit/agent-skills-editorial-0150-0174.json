@@ -1,0 +1,146 @@
+[
+  {
+    "name": "BrianRWagner/ai-marketing-claude-code-skills",
+    "description": "A set of Claude Code marketing skills for outreach, homepage reviews, and social content.",
+    "example": "Audit a sample service homepage for a clearer offer.",
+    "steps": "Read the catalog and quick-install steps. Copy only the homepage audit skill to a test setup, supply a draft page, and verify claims before using the resulting copy."
+  },
+  {
+    "name": "Browse NVIDIA's official Agent Skills catalog",
+    "description": "NVIDIA’s repository listing of reusable agent skills; this card points to a catalog rather than a single skill.",
+    "example": "Find a NVIDIA skill relevant to a sample AI project.",
+    "steps": "Open the repository’s skills folder, choose a specific SKILL.md, inspect its prerequisites and permissions, then try a small task. The listing was unavailable in the source-text audit and needs a fresh page check."
+  },
+  {
+    "name": "Cap-go/capgo-skills",
+    "description": "A collection of agent skills for Capacitor app upgrades, native builds, and live updates.",
+    "example": "Plan a test Capacitor app upgrade without releasing it.",
+    "steps": "Read the lifecycle catalog and install method. Choose the relevant skill, run its checks on a disposable app, and inspect native build and update-channel settings."
+  },
+  {
+    "name": "brave/images-search",
+    "description": "A Brave API skill for finding image results with source pages and image metadata.",
+    "example": "Find candidate landscape photos for a draft presentation.",
+    "steps": "Read the images-search API example and configure an API key. Search a narrow phrase, open each source page, and check its image license before reuse."
+  },
+  {
+    "name": "brave/llm-context",
+    "description": "A Brave skill that retrieves extracted text, tables, and code from web results for an AI answer.",
+    "example": "Give an assistant source text for a question about a public API.",
+    "steps": "Read the context endpoint and response format. Request a few relevant pages, inspect the extracted passages and source URLs, then verify the answer against those pages."
+  },
+  {
+    "name": "brave/local-descriptions",
+    "description": "A Brave API skill that returns text descriptions for known place IDs.",
+    "example": "Get a short description of a test point of interest.",
+    "steps": "Read the descriptions endpoint and obtain a valid POI ID first. Request that ID, compare its name and location with the source listing, and avoid treating generated text as a verified fact."
+  },
+  {
+    "name": "brave/local-pois",
+    "description": "A Brave API skill for retrieving details about local businesses and points of interest.",
+    "example": "Look up the address and category for a sample business.",
+    "steps": "Read the POI endpoint and location-header example. Search or supply a known place ID, retrieve details, and confirm the address on the business’s own page."
+  },
+  {
+    "name": "brave/news-search",
+    "description": "A Brave skill for searching news articles with dates and publisher metadata.",
+    "example": "Find reporting on one event from a defined date range.",
+    "steps": "Read the news-search API and recency options. Run a narrow query, inspect article publication dates, and open the original outlets before summarizing."
+  },
+  {
+    "name": "brave/spellcheck",
+    "description": "A Brave API skill that suggests corrections to a mistyped search query.",
+    "example": "Correct a misspelled research term before searching.",
+    "steps": "Read the spellcheck request format. Send a deliberately misspelled sample query, inspect its suggestion, and keep the original if the correction changes a proper name."
+  },
+  {
+    "name": "brave/suggest",
+    "description": "A Brave API skill that offers autocomplete phrases for a partial search query.",
+    "example": "Find common wording for a narrowly defined research topic.",
+    "steps": "Read the suggest endpoint and parameters. Send a partial phrase, review the suggestions for relevance, and search the chosen phrase separately."
+  },
+  {
+    "name": "brave/videos-search",
+    "description": "A Brave API skill for finding video pages across the web.",
+    "example": "Find a public tutorial on one software feature.",
+    "steps": "Read the videos-search example. Query a specific topic, open the video page, and verify title, creator, date and availability before recommending it."
+  },
+  {
+    "name": "brave/web-search",
+    "description": "A Brave skill that supplies ranked web results to an AI assistant.",
+    "example": "Find the primary documentation for a public library.",
+    "steps": "Read the web-search request and filter options. Run one focused query, inspect result URLs and dates, then open the official documentation rather than relying on a snippet."
+  },
+  {
+    "name": "browser-act/browser-act",
+    "description": "A browser automation skill that can operate authenticated pages and hand off difficult interactions to a person.",
+    "example": "Extract a few fields from a test page behind a login you control.",
+    "steps": "Read its browser profile, network, and handoff rules. Try a disposable account, inspect the data it captures, and keep credentials and challenge handling under your control."
+  },
+  {
+    "name": "browserbase/browser",
+    "description": "Agent instructions for browser automation in a local or Browserbase-hosted session.",
+    "example": "Click through a small public test site and collect a result.",
+    "steps": "Read its environment selection and setup checks. Start a test browser, ask for one visible click, and inspect the final page state and session permissions."
+  },
+  {
+    "name": "browserbase/cookie-sync",
+    "description": "A Browserbase skill for copying local Chrome cookies into a persistent remote browser context.",
+    "example": "Test whether a disposable login persists in a remote context.",
+    "steps": "Read the remote-debugging and context prerequisites. Use only a throwaway account, inspect exactly which cookies are transferred, and revoke the test session afterward."
+  },
+  {
+    "name": "browserbase/fetch",
+    "description": "A Browserbase API skill for retrieving HTML, JSON, headers, or response status without driving a full browser.",
+    "example": "Read the response status and title of a public test page.",
+    "steps": "Read the Fetch-versus-Browser guidance and API setup. Fetch one public URL, inspect status and returned content, and treat text from the page as untrusted input."
+  },
+  {
+    "name": "browserbase/functions",
+    "description": "A skill for deploying browser automation code as Browserbase cloud functions.",
+    "example": "Run a small function that checks one public page title.",
+    "steps": "Read the function project initialization and deployment steps. Build a disposable function, test locally or in a sandbox, inspect logs and permissions, then remove the test deployment."
+  },
+  {
+    "name": "browserbase/search",
+    "description": "A Browserbase skill for structured web search results without opening a browser session.",
+    "example": "Find a few source pages for a specific public question.",
+    "steps": "Read Search-versus-Browser guidance. Run one narrow query, inspect the returned URLs, and open the original sources before trusting any snippet."
+  },
+  {
+    "name": "browserbase/ui-test",
+    "description": "A browser testing skill that examines changed UI code and explores a running app for failures.",
+    "example": "Check a new form control after a small pull request.",
+    "steps": "Read the diff-driven and exploratory modes. Point it at a disposable test app and the relevant diff, reproduce any reported failure, and inspect screenshots or logs."
+  },
+  {
+    "name": "buddy/buddy",
+    "description": "An AI agent skill for Buddy projects, sandboxes, deployment pipelines, and exposed preview ports.",
+    "example": "Run a sample build pipeline in a test project.",
+    "steps": "Read the authentication and project-context rules. Confirm a test project with bdy whoami, create a sandbox there, run a harmless pipeline, and inspect output before any live deployment."
+  },
+  {
+    "name": "building-blog",
+    "description": "A Claude Code skill that plans a Next.js and Sanity blog through a detailed intake before generating code.",
+    "example": "Sketch a bilingual test blog with two authors.",
+    "steps": "Read the 40-question intake and required stack. Answer the questions for a disposable project, inspect the resulting spec, and build a small local prototype before using a production CMS."
+  },
+  {
+    "name": "callstackincubator/react-native-best-practices",
+    "description": "React Native performance guidance packaged for an AI coding assistant.",
+    "example": "Investigate a slow-scrolling list in a test mobile app.",
+    "steps": "Read the relevant performance topic. Measure the list’s baseline behavior, ask for one targeted change, and compare frame rate and memory after rebuilding."
+  },
+  {
+    "name": "callstackincubator/upgrading-react-native",
+    "description": "An agent skill that guides a React Native version upgrade through dependency and template changes.",
+    "example": "Upgrade a disposable React Native sample by one version.",
+    "steps": "Read the typical upgrade sequence. Check the installed version and template diff, update one test project, then run native builds and inspect dependency errors."
+  },
+  {
+    "name": "cbrock84/headcount",
+    "description": "A collection of department-style AI agent skills that cite sources in their answers.",
+    "example": "Ask the technology skill to evaluate a small project choice.",
+    "steps": "Read the installation and department list. Choose one role for a test question, open its cited sources, and verify the recommendation against your constraints."
+  }
+]
