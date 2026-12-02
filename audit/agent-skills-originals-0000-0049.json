@@ -1,0 +1,427 @@
+{
+  "start": 0,
+  "endExclusive": 50,
+  "results": [
+    {
+      "index": 58,
+      "name": "addyosmani/accessibility",
+      "directoryUrl": "https://officialskills.sh/addyosmani/skills/accessibility",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/accessibility",
+      "image": "assets/agent-skill-sources/0055.webp",
+      "installCommand": null
+    },
+    {
+      "index": 59,
+      "name": "addyosmani/best-practices",
+      "directoryUrl": "https://officialskills.sh/addyosmani/skills/best-practices",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/best-practices",
+      "image": "assets/agent-skill-sources/0056.webp",
+      "installCommand": null
+    },
+    {
+      "index": 60,
+      "name": "addyosmani/core-web-vitals",
+      "directoryUrl": "https://officialskills.sh/addyosmani/skills/core-web-vitals",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/core-web-vitals",
+      "image": "assets/agent-skill-sources/0057.webp",
+      "installCommand": null
+    },
+    {
+      "index": 61,
+      "name": "addyosmani/performance",
+      "directoryUrl": "https://officialskills.sh/addyosmani/skills/performance",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/performance",
+      "image": "assets/agent-skill-sources/0058.webp",
+      "installCommand": null
+    },
+    {
+      "index": 62,
+      "name": "addyosmani/seo",
+      "directoryUrl": "https://officialskills.sh/addyosmani/skills/seo",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/seo",
+      "image": "assets/agent-skill-sources/0059.webp",
+      "installCommand": null
+    },
+    {
+      "index": 63,
+      "name": "addyosmani/web-quality-audit",
+      "directoryUrl": "https://officialskills.sh/addyosmani/skills/web-quality-audit",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/web-quality-audit",
+      "image": "assets/agent-skill-sources/0060.webp",
+      "installCommand": null
+    },
+    {
+      "index": 79,
+      "name": "anthropics/algorithmic-art",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/algorithmic-art",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+      "image": "assets/agent-skill-sources/0075.webp",
+      "installCommand": null
+    },
+    {
+      "index": 80,
+      "name": "anthropics/brand-guidelines",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/brand-guidelines",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+      "image": "assets/agent-skill-sources/0076.webp",
+      "installCommand": null
+    },
+    {
+      "index": 81,
+      "name": "anthropics/canvas-design",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/canvas-design",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+      "image": "assets/agent-skill-sources/0077.webp",
+      "installCommand": null
+    },
+    {
+      "index": 82,
+      "name": "anthropics/doc-coauthoring",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/doc-coauthoring",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+      "image": "assets/agent-skill-sources/0078.webp",
+      "installCommand": null
+    },
+    {
+      "index": 83,
+      "name": "anthropics/docx",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/docx",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/docx",
+      "image": "assets/agent-skill-sources/0079.webp",
+      "installCommand": null
+    },
+    {
+      "index": 84,
+      "name": "anthropics/frontend-design",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/frontend-design",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "image": "assets/agent-skill-sources/0080.webp",
+      "installCommand": null
+    },
+    {
+      "index": 85,
+      "name": "anthropics/internal-comms",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/internal-comms",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+      "image": "assets/agent-skill-sources/0081.webp",
+      "installCommand": null
+    },
+    {
+      "index": 86,
+      "name": "anthropics/mcp-builder",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/mcp-builder",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+      "image": "assets/agent-skill-sources/0082.webp",
+      "installCommand": null
+    },
+    {
+      "index": 87,
+      "name": "anthropics/pdf",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/pdf",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+      "image": "assets/agent-skill-sources/0083.webp",
+      "installCommand": null
+    },
+    {
+      "index": 88,
+      "name": "anthropics/pptx",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/pptx",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+      "image": "assets/agent-skill-sources/0084.webp",
+      "installCommand": null
+    },
+    {
+      "index": 89,
+      "name": "anthropics/skill-creator",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/skill-creator",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+      "image": "assets/agent-skill-sources/0085.webp",
+      "installCommand": null
+    },
+    {
+      "index": 90,
+      "name": "anthropics/slack-gif-creator",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/slack-gif-creator",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
+      "image": "assets/agent-skill-sources/0086.webp",
+      "installCommand": null
+    },
+    {
+      "index": 91,
+      "name": "anthropics/template",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/template",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 92,
+      "name": "anthropics/theme-factory",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/theme-factory",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+      "image": "assets/agent-skill-sources/0088.webp",
+      "installCommand": null
+    },
+    {
+      "index": 93,
+      "name": "anthropics/web-artifacts-builder",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/web-artifacts-builder",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+      "image": "assets/agent-skill-sources/0089.webp",
+      "installCommand": null
+    },
+    {
+      "index": 94,
+      "name": "anthropics/webapp-testing",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/webapp-testing",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "image": "assets/agent-skill-sources/0090.webp",
+      "installCommand": null
+    },
+    {
+      "index": 95,
+      "name": "anthropics/xlsx",
+      "directoryUrl": "https://officialskills.sh/anthropics/skills/xlsx",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+      "image": "assets/agent-skill-sources/0091.webp",
+      "installCommand": null
+    },
+    {
+      "index": 101,
+      "name": "apollographql/apollo-client",
+      "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-client",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-client",
+      "image": "assets/agent-skill-sources/0097.webp",
+      "installCommand": null
+    },
+    {
+      "index": 102,
+      "name": "apollographql/apollo-connectors",
+      "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-connectors",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-connectors",
+      "image": "assets/agent-skill-sources/0098.webp",
+      "installCommand": null
+    },
+    {
+      "index": 103,
+      "name": "apollographql/apollo-federation",
+      "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-federation",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-federation",
+      "image": "assets/agent-skill-sources/0099.webp",
+      "installCommand": null
+    },
+    {
+      "index": 104,
+      "name": "apollographql/apollo-kotlin",
+      "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-kotlin",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-kotlin",
+      "image": "assets/agent-skill-sources/0100.webp",
+      "installCommand": null
+    },
+    {
+      "index": 105,
+      "name": "apollographql/apollo-mcp-server",
+      "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-mcp-server",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-mcp-server",
+      "image": "assets/agent-skill-sources/0101.webp",
+      "installCommand": null
+    },
+    {
+      "index": 106,
+      "name": "apollographql/apollo-router",
+      "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-router",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-router",
+      "image": "assets/agent-skill-sources/0102.webp",
+      "installCommand": null
+    },
+    {
+      "index": 107,
+      "name": "apollographql/apollo-router-plugin-creator",
+      "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-router-plugin-creator",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-router-plugin-creator",
+      "image": "assets/agent-skill-sources/0103.webp",
+      "installCommand": null
+    },
+    {
+      "index": 108,
+      "name": "apollographql/apollo-server",
+      "directoryUrl": "https://officialskills.sh/apollographql/skills/apollo-server",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/apollo-server",
+      "image": "assets/agent-skill-sources/0104.webp",
+      "installCommand": null
+    },
+    {
+      "index": 109,
+      "name": "apollographql/graphql-operations",
+      "directoryUrl": "https://officialskills.sh/apollographql/skills/graphql-operations",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/graphql-operations",
+      "image": "assets/agent-skill-sources/0105.webp",
+      "installCommand": null
+    },
+    {
+      "index": 110,
+      "name": "apollographql/graphql-schema",
+      "directoryUrl": "https://officialskills.sh/apollographql/skills/graphql-schema",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/graphql-schema",
+      "image": "assets/agent-skill-sources/0106.webp",
+      "installCommand": null
+    },
+    {
+      "index": 111,
+      "name": "apollographql/rover",
+      "directoryUrl": "https://officialskills.sh/apollographql/skills/rover",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/rover",
+      "image": "assets/agent-skill-sources/0107.webp",
+      "installCommand": null
+    },
+    {
+      "index": 112,
+      "name": "apollographql/rust-best-practices",
+      "directoryUrl": "https://officialskills.sh/apollographql/skills/rust-best-practices",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/rust-best-practices",
+      "image": "assets/agent-skill-sources/0108.webp",
+      "installCommand": null
+    },
+    {
+      "index": 113,
+      "name": "apollographql/skill-creator",
+      "directoryUrl": "https://officialskills.sh/apollographql/skills/skill-creator",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/apollographql/skills/tree/main/skills/skill-creator",
+      "image": "assets/agent-skill-sources/0109.webp",
+      "installCommand": null
+    },
+    {
+      "index": 124,
+      "name": "auth0/auth0-android",
+      "directoryUrl": "https://officialskills.sh/auth0/skills/auth0-android",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 125,
+      "name": "auth0/auth0-angular",
+      "directoryUrl": "https://officialskills.sh/auth0/skills/auth0-angular",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 126,
+      "name": "auth0/auth0-aspnetcore-api",
+      "directoryUrl": "https://officialskills.sh/auth0/skills/auth0-aspnetcore-api",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 127,
+      "name": "auth0/auth0-express",
+      "directoryUrl": "https://officialskills.sh/auth0/skills/auth0-express",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 128,
+      "name": "auth0/auth0-fastify",
+      "directoryUrl": "https://officialskills.sh/auth0/skills/auth0-fastify",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 129,
+      "name": "auth0/auth0-fastify-api",
+      "directoryUrl": "https://officialskills.sh/auth0/skills/auth0-fastify-api",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 130,
+      "name": "auth0/auth0-mfa",
+      "directoryUrl": "https://officialskills.sh/auth0/skills/auth0-mfa",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 131,
+      "name": "auth0/auth0-migration",
+      "directoryUrl": "https://officialskills.sh/auth0/skills/auth0-migration",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 132,
+      "name": "auth0/auth0-nextjs",
+      "directoryUrl": "https://officialskills.sh/auth0/skills/auth0-nextjs",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 133,
+      "name": "auth0/auth0-nuxt",
+      "directoryUrl": "https://officialskills.sh/auth0/skills/auth0-nuxt",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 134,
+      "name": "auth0/auth0-quickstart",
+      "directoryUrl": "https://officialskills.sh/auth0/skills/auth0-quickstart",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 135,
+      "name": "auth0/auth0-react",
+      "directoryUrl": "https://officialskills.sh/auth0/skills/auth0-react",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 136,
+      "name": "auth0/auth0-react-native",
+      "directoryUrl": "https://officialskills.sh/auth0/skills/auth0-react-native",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 137,
+      "name": "auth0/auth0-vue",
+      "directoryUrl": "https://officialskills.sh/auth0/skills/auth0-vue",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    }
+  ],
+  "categoryComplete": false
+}
