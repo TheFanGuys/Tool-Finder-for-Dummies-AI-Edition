@@ -62,8 +62,11 @@
   {
     "name": "UNHCR Refugee Data Finder",
     "url": "https://www.unhcr.org/refugee-statistics",
-    "status": "unavailable",
-    "reason": "HTTP 403; title Just a moment..."
+    "status": "captured",
+    "captureUrl": "https://refugeedata.unhcr.org/en/data-finder/",
+    "title": "Data Finder | UNHCR Refugee Data Portal",
+    "image": "assets/data-sources/unhcr-refugee-data-finder.webp",
+    "relatedPage": true
   },
   {
     "name": "World Bank Data",
@@ -218,26 +221,32 @@
   {
     "name": "NASA Earthdata",
     "url": "https://www.earthdata.nasa.gov/",
-    "status": "unavailable",
-    "reason": "HTTP 403; title ERROR: The request could not be satisfied"
+    "status": "captured",
+    "captureUrl": "https://search.earthdata.nasa.gov/",
+    "title": "Earthdata Search - Earthdata Search",
+    "image": "assets/data-sources/nasa-earthdata.webp",
+    "relatedPage": true
   },
   {
     "name": "USGS EarthExplorer",
     "url": "https://earthexplorer.usgs.gov/",
     "status": "unavailable",
-    "reason": "HTTP 500; title The URL you requested has been blocked"
+    "reason": "HTTP 403; title ERROR: The request could not be satisfied"
   },
   {
     "name": "Copernicus Browser",
     "url": "https://browser.dataspace.copernicus.eu/",
     "status": "unavailable",
-    "reason": "HTTP 200; title Copernicus Browser"
+    "reason": "Mostly blank screenshot"
   },
   {
     "name": "Public APIs",
     "url": "https://github.com/public-apis/public-apis",
-    "status": "unavailable",
-    "reason": "Page.goto: net::ERR_ABORTED at https://github.com/public-apis/public-apis\nCall log:\n  - navigating to \"https://github.com/public-apis/public-apis\", waiting until \"domcontentloaded\"\n"
+    "status": "captured",
+    "captureUrl": "https://github.com/public-apis/public-apis",
+    "title": "GitHub - public-apis/public-apis: A collective list of free APIs \u00b7 GitHub",
+    "image": "assets/data-sources/public-apis.webp",
+    "relatedPage": false
   },
   {
     "name": "Awesome Public Datasets",
