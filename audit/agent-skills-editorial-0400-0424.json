@@ -1,0 +1,152 @@
+[
+  {
+    "name": "GarethManning/learning-target-authoring-guide",
+    "description": "Authors observable competency learning targets across developmental bands",
+    "example": "Write an observable learning target for a sample course unit.",
+    "steps": "Read developmental-band and evidence rules. Choose a competency, specify what a learner can demonstrate, and test whether an assessor could see it."
+  },
+  {
+    "name": "GarethManning/progressive-hint-ladder",
+    "description": "Provides graduated hints while preserving learner thinking and agency",
+    "example": "Help a learner solve a math problem without giving away the answer.",
+    "steps": "Read its graduated hint levels. Start with the lightest prompt, advance only if needed, and check the learner can explain the final reasoning."
+  },
+  {
+    "name": "GarethManning/regenerative-project-design-orchestrator",
+    "description": "Orchestrates proportionate regenerative learning projects with safeguards and stewardship",
+    "example": "Design a proportionate community learning project.",
+    "steps": "Read its safeguard and project-size rules. Define learner goals and local partners, identify risks and consent needs, and choose a small pilot with measurable learning."
+  },
+  {
+    "name": "garrytan/autoplan",
+    "description": "One command, fully reviewed plan: runs CEO → design → eng review automatically",
+    "example": "Review a new feature plan from product, design and engineering perspectives.",
+    "steps": "Read the orchestrated review sequence. Provide a narrow test feature, inspect each review’s evidence and conflicts, and revise the plan before implementation."
+  },
+  {
+    "name": "garrytan/benchmark",
+    "description": "Performance Engineer: baseline page load times, Core Web Vitals, and resource sizes",
+    "example": "Measure a page before attempting a performance fix.",
+    "steps": "Read its baseline and repeat-measurement setup. Run a test page on a consistent device, record Core Web Vitals, change one resource, and compare results."
+  },
+  {
+    "name": "garrytan/browse",
+    "description": "Real Chromium browser for QA: real clicks, real screenshots, ~100ms per command",
+    "example": "Click through a sample app and collect real browser screenshots.",
+    "steps": "Read its browser setup and command scope. Open a disposable app, test one flow with visible controls, and inspect screenshots and URL after each action."
+  },
+  {
+    "name": "garrytan/canary",
+    "description": "SRE post-deploy monitoring: watches for console errors, performance regressions, and page failures",
+    "example": "Watch a test deployment for new console errors.",
+    "steps": "Read monitoring window and rollback signals. Deploy a disposable build, inspect errors and latency against baseline, and decide whether it is healthy."
+  },
+  {
+    "name": "garrytan/careful",
+    "description": "Safety Guardrails: warns before destructive commands (rm -rf, DROP TABLE, force-push)",
+    "example": "Prevent a coding agent from running a destructive shell command by surprise.",
+    "steps": "Read the guarded command patterns. In a disposable repository, propose a harmless cleanup and inspect the warning and approval behavior before relying on it."
+  },
+  {
+    "name": "garrytan/codex",
+    "description": "Second Opinion via OpenAI Codex CLI: review, adversarial challenge, and open consultation",
+    "example": "Get an independent code review of a small patch through Codex CLI.",
+    "steps": "Read CLI prerequisites and review modes. Give it a test diff, compare the second opinion with tests and code, and resolve only reproduced findings."
+  },
+  {
+    "name": "garrytan/design-consultation",
+    "description": "Build a complete design system from scratch with creative risks and realistic product mockups",
+    "example": "Define typography, color and component direction for a test product.",
+    "steps": "Read its design consultation prompts. Provide audience and content, review a proposed system and visual risks, then prototype one screen for mobile."
+  },
+  {
+    "name": "garrytan/design-review",
+    "description": "Designer Who Codes: visual audit then fixes with atomic commits and before/after screenshots",
+    "example": "Compare a rendered page with its intended design and fix one issue.",
+    "steps": "Read visual audit and atomic commit rules. Capture a test page before changing code, make one targeted fix, and compare screenshots at the same viewport."
+  },
+  {
+    "name": "garrytan/document-release",
+    "description": "Technical Writer: update all project docs to match what you just shipped",
+    "example": "Update release notes after a small feature ships.",
+    "steps": "Read its documentation inventory and change detection. Compare the actual diff with README and changelog, edit affected sections, and verify dates and commands."
+  },
+  {
+    "name": "garrytan/freeze",
+    "description": "Edit Lock: restrict file edits to one directory while debugging",
+    "example": "Keep an AI coding agent from editing outside one test directory.",
+    "steps": "Read the edit-lock scope. Apply it to a disposable repository, ask for a change inside and outside the boundary, and confirm the outside write is blocked."
+  },
+  {
+    "name": "garrytan/gstack-upgrade",
+    "description": "Self-Updater: upgrade gstack to latest version",
+    "example": "Check and update a test installation of gstack.",
+    "steps": "Read the self-update instructions and release notes. Record the current version, run the documented upgrade in a disposable environment, and test one command afterward."
+  },
+  {
+    "name": "garrytan/guard",
+    "description": "Full Safety: /careful + /freeze in one command for maximum safety",
+    "example": "Combine command warnings and a file edit boundary in a test project.",
+    "steps": "Read how careful and freeze work together. Define a directory, attempt a safe in-scope edit, and inspect warnings for an out-of-scope or destructive request."
+  },
+  {
+    "name": "garrytan/land-and-deploy",
+    "description": "Merge the PR, wait for CI and deploy, verify production health",
+    "example": "Take a reviewed test PR through CI and deployment checks.",
+    "steps": "Read merge, CI and health-check gates. Use a disposable repo, confirm approvals and target branch, watch deployment, and verify the live test page."
+  },
+  {
+    "name": "garrytan/office-hours",
+    "description": "YC Office Hours: six forcing questions that reframe your product before you write code",
+    "example": "Reframe a sample product idea using six founder questions.",
+    "steps": "Read the office-hours sequence. Answer with real audience evidence, challenge the biggest assumption, and choose one cheap test before building."
+  },
+  {
+    "name": "garrytan/plan-ceo-review",
+    "description": "CEO/Founder plan review with four modes: Expansion, Selective Expansion, Hold Scope, Reduction",
+    "example": "Review a feature plan for business impact and scope.",
+    "steps": "Read the four review modes. Choose the appropriate mode, inspect what was expanded or cut, and compare the result with actual goals and constraints."
+  },
+  {
+    "name": "garrytan/plan-design-review",
+    "description": "Senior Designer review: rates each design dimension 0-10, explains what a 10 looks like, AI Slop detection",
+    "example": "Score a sample interface plan across design dimensions.",
+    "steps": "Read the scoring rubric. Supply a test screen and target user, inspect each rating’s evidence, and address the clearest usability weakness first."
+  },
+  {
+    "name": "garrytan/plan-eng-review",
+    "description": "Eng Manager review: lock in architecture, data flow, diagrams, edge cases, and tests",
+    "example": "Check architecture and edge cases before building a small API feature.",
+    "steps": "Read its data-flow and failure-case checklist. Provide the plan and repository context, review the diagram and tests proposed, and resolve assumptions before coding."
+  },
+  {
+    "name": "garrytan/qa",
+    "description": "QA Lead: test your app, find bugs, fix them with atomic commits, auto-generate regression tests",
+    "example": "Find and fix a broken control in a disposable web app.",
+    "steps": "Read its QA and atomic-commit workflow. Reproduce the issue in a browser, inspect the proposed fix and tests, and verify the control afterward."
+  },
+  {
+    "name": "garrytan/qa-only",
+    "description": "QA Reporter: same methodology as /qa but report only, no code changes",
+    "example": "Get a browser QA report without changing code.",
+    "steps": "Read the report-only mode. Run it against a test page, inspect screenshots and reproduction steps, and confirm findings manually before assigning fixes."
+  },
+  {
+    "name": "garrytan/retro",
+    "description": "Eng Manager weekly retro with per-person breakdowns and shipping streaks",
+    "example": "Summarize a small team’s completed work from actual repository history.",
+    "steps": "Read the weekly retro data rules. Use a test period, verify commits and PR ownership, and discuss blockers without treating shipping count as the only measure."
+  },
+  {
+    "name": "garrytan/review",
+    "description": "Staff Engineer code review: finds bugs that pass CI but blow up in production",
+    "example": "Find a production-risk edge case in a small PR.",
+    "steps": "Read its Staff Engineer review checklist. Inspect changed code, trace callers and failure paths, and reproduce any claimed bug with a focused test."
+  },
+  {
+    "name": "garrytan/setup-browser-cookies",
+    "description": "Import cookies from your real browser into the headless session",
+    "example": "Test importing browser cookies into a separate headless session.",
+    "steps": "Read the cookie source, destination and security implications. Use a throwaway account, confirm exactly what is copied, test one read-only page, and revoke the session afterward."
+  }
+]
