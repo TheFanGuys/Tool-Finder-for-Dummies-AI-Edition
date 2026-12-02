@@ -167,9 +167,9 @@
     },
     {
       "name": "Leonardo AI",
-      "source": "https://leonardo.ai/",
-      "title": "Leonardo.Ai - Generative AI Platform for Images, Art & Video",
-      "method": "connected page reader"
+      "source": "https://app.leonardo.ai/",
+      "title": "Leonardo.Ai App - Generate AI Images, Videos & Designs",
+      "method": "connected page reader; replaced blank capture"
     },
     {
       "name": "remove.bg",
