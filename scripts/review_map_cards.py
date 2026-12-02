@@ -25,6 +25,17 @@ fiona[0].update(
  i='assets/map-projects/013-fiona-reviewed.webp'
 )
 assert (root / fiona[0]['i']).stat().st_size > 5000
+
+history = [item for item in rows if item.get('u') == 'https://github.com/aourednik/historical-basemaps']
+assert len(history) == 1
+history[0].update(
+ d='A collection of historical country and region boundaries in GeoJSON for making maps of different periods. Its maintainers call it a work in progress; boundaries can be disputed or uncertain.',
+ h='1. Open the repository and use index.json to choose a year and GeoJSON file. 2. Load that file in QGIS or a compatible map viewer. 3. Check the dataset notes and another historical source before presenting any boundary as certain.',
+ e='Compare two historical region layers and mark areas where the underlying boundary evidence is uncertain.',
+ p='A downloadable research dataset, not an AI app or a definitive historical atlas. The image is an illustrative research workspace, not a rendering of the repository data or an assertion about a specific border.',
+ i='assets/map-projects/070-historical-reviewed.webp'
+)
+assert (root / history[0]['i']).stat().st_size > 5000
 rows = [item for item in rows if item.get('u') != 'https://transit.shivrajsinh.in']
 path.write_text(json.dumps(rows, ensure_ascii=False, separators=(',', ':')) + '\n')
 manifest = root / 'audit/map-image-manifest.json'
@@ -37,6 +48,10 @@ fiona_manifest = [item for item in items if item.get('url') == 'https://github.c
 assert len(fiona_manifest) == 1
 fiona_manifest[0]['image'] = 'assets/map-projects/013-fiona-reviewed.webp'
 fiona_manifest[0]['note'] = 'Reviewed simulated shapefile-to-GeoJSON example, no invented demographic values.'
+history_manifest = [item for item in items if item.get('url') == 'https://github.com/aourednik/historical-basemaps']
+assert len(history_manifest) == 1
+history_manifest[0]['image'] = 'assets/map-projects/070-historical-reviewed.webp'
+history_manifest[0]['note'] = 'Illustrative historical-map research scene with uncertainty, not a factual border map.'
 items = [item for item in items if item.get('url') != 'https://transit.shivrajsinh.in']
 manifest.write_text(json.dumps(items, ensure_ascii=False, indent=2) + '\n')
 page = root / 'index.html'
@@ -44,6 +59,7 @@ s = page.read_text()
 s = s.replace('deep-library.json?v=mcp-starters-3', 'deep-library.json?v=map-zg3d-reviewed')
 s = s.replace('deep-library.json?v=map-zg3d-reviewed', 'deep-library.json?v=map-review-transit-removed')
 s = s.replace('deep-library.json?v=map-review-transit-removed', 'deep-library.json?v=map-fiona-reviewed')
+s = s.replace('deep-library.json?v=map-fiona-reviewed', 'deep-library.json?v=map-history-reviewed')
 page.write_text(s)
 (root / 'audit/map-card-review.md').write_text(
  '# Maps image quality review\n\n'
@@ -63,3 +79,6 @@ with (root / 'audit/map-card-review.md').open('a') as note:
 
 with (root / 'audit/map-card-review.md').open('a') as note:
  note.write('Fiona was checked against its repository README; its earlier art included invented median-income values and an unrelated place label. Replaced with a text-free simulated GIS format-conversion workspace and revised its beginner directions.\n')
+
+with (root / 'audit/map-card-review.md').open('a') as note:
+ note.write('Historical Basemaps: replaced the unverified Europe 1815 border map with an illustrative uncertainty-aware research scene. Updated instructions from the project README, which warns about disputed, overlapping and changing boundaries.\n')
