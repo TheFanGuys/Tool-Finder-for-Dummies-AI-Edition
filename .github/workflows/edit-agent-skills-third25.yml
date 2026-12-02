@@ -1,4 +1,4 @@
-name: Edit third Agent skills batch
+name: Edit third Agent skills batch and SwiftUI source
 on:
   push:
     branches: [main]
