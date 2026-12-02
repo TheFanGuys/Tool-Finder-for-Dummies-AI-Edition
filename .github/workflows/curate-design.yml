@@ -1,0 +1,33 @@
+name: Curate Design category
+on:
+  push:
+    branches: [main]
+    paths: [scripts/curate_design.py]
+permissions:
+  contents: write
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: browser-actions/setup-chrome@v1
+        id: chrome
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow playwright
+      - name: Curate and capture
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: |
+          python scripts/curate_design.py
+          python scripts/capture_design.py
+      - name: Publish Design cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html assets/design-pages audit/design-category.md audit/design-captures.json
+          git commit -m "Publish Design cards with real source-page screenshots"
+          git push origin HEAD:main
