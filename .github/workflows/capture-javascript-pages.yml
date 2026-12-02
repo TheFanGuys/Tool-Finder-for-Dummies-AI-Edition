@@ -1,0 +1,35 @@
+name: Capture real JavaScript pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/capture_javascript_pages.py
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: browser-actions/setup-chrome@v1
+        id: chrome
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow playwright
+      - name: Capture pages
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: python scripts/capture_javascript_pages.py
+      - name: Publish real page captures
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/javascript-projects deep-library.json index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Replace JavaScript illustrations with actual page captures"
+            git push origin HEAD:main
+          fi
