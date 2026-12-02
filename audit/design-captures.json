@@ -144,68 +144,97 @@
       "name": "Open Generative AI",
       "source": "https://github.com/Anil-matcha/Open-Generative-AI/blob/main/README.md",
       "title": "Open-Generative-AI/README.md at main \u00b7 Anil-matcha/Open-Generative-AI \u00b7 GitHub"
-    }
-  ],
-  "unavailable": [
+    },
     {
       "name": "Tripo AI",
-      "reason": "403 Just a moment..."
+      "source": "https://www.tripo3d.ai/",
+      "title": "Tripo AI 3D model Generator | Text & Images to 3D in Seconds",
+      "method": "connected page reader"
     },
     {
       "name": "Canva",
-      "reason": "403 Just a moment..."
+      "source": "https://www.canva.com/",
+      "title": "Canva: Visual Suite for Everyone",
+      "method": "connected page reader"
     },
     {
       "name": "Midjourney",
-      "reason": "403 Just a moment..."
+      "source": "https://www.midjourney.com/",
+      "title": "Midjourney",
+      "method": "connected page reader"
     },
     {
       "name": "Leonardo AI",
-      "reason": "403 Just a moment..."
+      "source": "https://leonardo.ai/",
+      "title": "Leonardo.Ai - Generative AI Platform for Images, Art & Video",
+      "method": "connected page reader"
     },
     {
       "name": "remove.bg",
-      "reason": "403 Just a moment..."
+      "source": "https://www.remove.bg/",
+      "title": "Background Remover: Remove image background for free | Canva",
+      "method": "connected page reader"
     },
     {
       "name": "Civitai",
-      "reason": "403 Just a moment..."
+      "source": "https://civitai.com/",
+      "title": "Civitai | Discover and Create AI Art",
+      "method": "connected page reader"
     },
     {
       "name": "Adobe Express",
-      "reason": "403 Access Denied"
+      "source": "https://www.adobe.com/express/",
+      "title": "Free Design, Photo, and Video Tool \u2013 The quick and easy app to create on-brand content | Adobe Express",
+      "method": "connected page reader"
     },
     {
       "name": "Blender",
-      "reason": "403 Just a moment..."
+      "source": "https://www.blender.org/",
+      "title": "Blender - The Free and Open Source 3D Creation Software \u2014 blender.org",
+      "method": "connected page reader"
     },
     {
       "name": "Figma Community",
-      "reason": "403 ERROR: The request could not be satisfied"
+      "source": "https://www.figma.com/community",
+      "title": "Figma Community | Explore Free Design Files, Plugins & More \u2013 Figma",
+      "method": "connected page reader"
     },
     {
       "name": "Unsplash",
-      "reason": "403 Something went wrong"
+      "source": "https://unsplash.com/",
+      "title": "Beautiful Free Images & Pictures | Unsplash",
+      "method": "connected page reader"
     },
     {
       "name": "Pexels",
-      "reason": "403 Just a moment..."
+      "source": "https://www.pexels.com/",
+      "title": "Free Stock Photos, Royalty Free Stock Images & Copyright Free Pictures \u00b7 Pexels",
+      "method": "connected page reader"
     },
     {
       "name": "Openverse",
-      "reason": "403 Just a moment..."
+      "source": "https://openverse.org/",
+      "title": "Openly Licensed Images, Audio and More | Openverse",
+      "method": "connected page reader"
     },
     {
       "name": "The Met Open Access",
-      "reason": "429 Vercel Security Checkpoint"
+      "source": "https://www.metmuseum.org/art/collection",
+      "title": "The Met Collection - The Metropolitan Museum of Art",
+      "method": "connected page reader"
     },
     {
       "name": "Meshy",
-      "reason": "403 Just a moment..."
+      "source": "https://www.meshy.ai/",
+      "title": "AI 3D Model Generator: Create 3D from Text & Images | Meshy",
+      "method": "connected page reader"
     },
     {
       "name": "Smithsonian Open Access",
-      "reason": "403 Just a moment..."
+      "source": "https://www.si.edu/openaccess",
+      "title": "Smithsonian Open Access | Smithsonian Institution",
+      "method": "connected page reader"
     }
-  ]
+  ],
+  "unavailable": []
 }
