@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Uncensored AI for your PC",
+    "url": "https://uncensored-ai-pc.pages.dev/",
+    "status": "captured",
+    "captureUrl": "https://uncensored-ai-pc.pages.dev/",
+    "title": "Uncensored AI for your PC: 20 local models and apps",
+    "image": "assets/local-ai-sources/uncensored-ai-for-your-pc.webp"
+  },
+  {
+    "name": "Ollama",
+    "url": "https://ollama.com/",
+    "status": "captured",
+    "captureUrl": "https://ollama.com/",
+    "title": "Ollama \u00b7 Run AI models locally and in the cloud",
+    "image": "assets/local-ai-sources/ollama.webp"
+  },
+  {
+    "name": "LM Studio",
+    "url": "https://lmstudio.ai/",
+    "status": "captured",
+    "captureUrl": "https://lmstudio.ai/",
+    "title": "LM Studio Bionic - Agent for Work and Code",
+    "image": "assets/local-ai-sources/lm-studio.webp"
+  },
+  {
+    "name": "Jan",
+    "url": "https://www.jan.ai/",
+    "status": "captured",
+    "captureUrl": "https://www.jan.ai/",
+    "title": "Jan - Open-Source ChatGPT Replacement",
+    "image": "assets/local-ai-sources/jan.webp"
+  },
+  {
+    "name": "GPT4All",
+    "url": "https://www.nomic.ai/gpt4all",
+    "status": "captured",
+    "captureUrl": "https://www.nomic.ai/gpt4all",
+    "title": "GPT4All - Private & Local AI Chatbot | Nomic",
+    "image": "assets/local-ai-sources/gpt4all.webp"
+  },
+  {
+    "name": "AnythingLLM",
+    "url": "https://anythingllm.com/",
+    "status": "captured",
+    "captureUrl": "https://anythingllm.com/",
+    "title": "AnythingLLM \u2014 On-device AI for productivity | Local & Private",
+    "image": "assets/local-ai-sources/anythingllm.webp"
+  },
+  {
+    "name": "Open WebUI",
+    "url": "https://github.com/open-webui/open-webui",
+    "status": "captured",
+    "captureUrl": "https://github.com/open-webui/open-webui",
+    "title": "GitHub - open-webui/open-webui: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) \u00b7 GitHub",
+    "image": "assets/local-ai-sources/open-webui.webp"
+  },
+  {
+    "name": "llama.cpp",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "status": "captured",
+    "captureUrl": "https://github.com/ggml-org/llama.cpp",
+    "title": "GitHub - ggml-org/llama.cpp: LLM inference in C/C++ \u00b7 GitHub",
+    "image": "assets/local-ai-sources/llama-cpp.webp"
+  },
+  {
+    "name": "KoboldCpp",
+    "url": "https://github.com/LostRuins/koboldcpp",
+    "status": "captured",
+    "captureUrl": "https://github.com/LostRuins/koboldcpp",
+    "title": "GitHub - LostRuins/koboldcpp: KoboldCpp - Run GGUF AI models locally with a KoboldAI UI. One File. Zero Install. \u00b7 GitHub",
+    "image": "assets/local-ai-sources/koboldcpp.webp"
+  },
+  {
+    "name": "LocalAI",
+    "url": "https://localai.io/",
+    "status": "captured",
+    "captureUrl": "https://localai.io/",
+    "title": "LocalAI: your own AI, on your own hardware",
+    "image": "assets/local-ai-sources/localai.webp"
+  },
+  {
+    "name": "Msty",
+    "url": "https://msty.ai/",
+    "status": "captured",
+    "captureUrl": "https://msty.ai/",
+    "title": "Msty \u2014 Private AI for real work",
+    "image": "assets/local-ai-sources/msty.webp"
+  },
+  {
+    "name": "Google AI Edge Gallery",
+    "url": "https://github.com/google-ai-edge/gallery",
+    "status": "captured",
+    "captureUrl": "https://github.com/google-ai-edge/gallery",
+    "title": "GitHub - google-ai-edge/gallery: A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally. \u00b7 GitHub",
+    "image": "assets/local-ai-sources/google-ai-edge-gallery.webp"
+  },
+  {
+    "name": "WebLLM",
+    "url": "https://github.com/mlc-ai/web-llm",
+    "status": "captured",
+    "captureUrl": "https://github.com/mlc-ai/web-llm",
+    "title": "GitHub - mlc-ai/web-llm: High-performance In-browser LLM Inference Engine \u00b7 GitHub",
+    "image": "assets/local-ai-sources/webllm.webp"
+  },
+  {
+    "name": "PocketPal AI",
+    "url": "https://pocketpal.dev/",
+    "status": "unavailable",
+    "reason": "HTTP 403; title Just a moment..."
+  }
+]
