@@ -1,0 +1,37 @@
+name: Finish reviewed IoT navigation
+on:
+  push:
+    paths:
+      - .github/workflows/finish-iot-navigation.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  finish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Apply category paths and review labels
+        run: |
+          python scripts/finish_iot_navigation.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          rows=json.loads(Path('deep-library.json').read_text())
+          iot=[r for r in rows if r.get('c')=='IoT']
+          assert len(iot)==len({r['i'] for r in iot})==6
+          for r in iot: assert Path(r['i']).is_file()
+          assert all(json.loads(Path('link-audit.json').read_text())[r['u']]['status']=='working' for r in iot)
+          PY
+      - name: Commit publication
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html link-audit.json scripts/finish_iot_navigation.py
+          git diff --cached --quiet || git commit -m 'Complete IoT category paths and checked links'
+          git push
