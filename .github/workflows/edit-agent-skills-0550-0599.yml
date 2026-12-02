@@ -1,0 +1,26 @@
+name: Edit Agent skills positions 550 through 599
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/edit-agent-skills-0550-0599.yml]
+permissions:
+  contents: write
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/edit_agent_skills_0550_0574.py
+      - run: python scripts/edit_agent_skills_0575_0599.py
+      - name: Commit editorial batch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deep-library.json audit/agent-skills-editorial-0550-0574.json audit/agent-skills-editorial-0575-0599.json
+          git commit -m "Edit Agent skills source-guided positions 550 through 599"
+          git push origin HEAD:main
