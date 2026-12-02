@@ -1,0 +1,409 @@
+{
+  "start": 250,
+  "endExclusive": 300,
+  "results": [
+    {
+      "index": 557,
+      "name": "getsentry/sentry-pr-code-review",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-pr-code-review",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 558,
+      "name": "getsentry/sentry-python-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-python-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 559,
+      "name": "getsentry/sentry-react-native-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-react-native-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 560,
+      "name": "getsentry/sentry-react-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-react-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 561,
+      "name": "getsentry/sentry-ruby-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-ruby-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 562,
+      "name": "getsentry/sentry-sdk-setup",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-sdk-setup",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 563,
+      "name": "getsentry/sentry-sdk-skill-creator",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-sdk-skill-creator",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 564,
+      "name": "getsentry/sentry-sdk-upgrade",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-sdk-upgrade",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 565,
+      "name": "getsentry/sentry-setup-ai-monitoring",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-setup-ai-monitoring",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 566,
+      "name": "getsentry/sentry-svelte-sdk",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-svelte-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 567,
+      "name": "getsentry/sentry-workflow",
+      "directoryUrl": "https://officialskills.sh/getsentry/skills/sentry-workflow",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 577,
+      "name": "google-gemini/gemini-api-dev",
+      "directoryUrl": "https://officialskills.sh/google-gemini/skills/gemini-api-dev",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/google-gemini/gemini-skills/blob/main/skills/gemini-api-dev/SKILL.md",
+      "image": "assets/agent-skill-sources/0573.webp",
+      "installCommand": null
+    },
+    {
+      "index": 578,
+      "name": "google-gemini/gemini-interactions-api",
+      "directoryUrl": "https://officialskills.sh/google-gemini/skills/gemini-interactions-api",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/google/skills/blob/main/skills/cloud/gemini-interactions-api/SKILL.md",
+      "image": "assets/agent-skill-sources/0574.webp",
+      "installCommand": null
+    },
+    {
+      "index": 579,
+      "name": "google-gemini/gemini-live-api-dev",
+      "directoryUrl": "https://officialskills.sh/google-gemini/skills/gemini-live-api-dev",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/google-gemini/gemini-skills/blob/main/skills/gemini-live-api-dev/SKILL.md",
+      "image": "assets/agent-skill-sources/0575.webp",
+      "installCommand": null
+    },
+    {
+      "index": 580,
+      "name": "google-gemini/vertex-ai-api-dev",
+      "directoryUrl": "https://officialskills.sh/google-gemini/skills/vertex-ai-api-dev",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 581,
+      "name": "google-labs-code/design-md",
+      "directoryUrl": "https://officialskills.sh/google-labs-code/skills/design-md",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; Page not found \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "index": 582,
+      "name": "google-labs-code/enhance-prompt",
+      "directoryUrl": "https://officialskills.sh/google-labs-code/skills/enhance-prompt",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; Page not found \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "index": 583,
+      "name": "google-labs-code/react-components",
+      "directoryUrl": "https://officialskills.sh/google-labs-code/skills/react-components",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; Page not found \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "index": 584,
+      "name": "google-labs-code/remotion",
+      "directoryUrl": "https://officialskills.sh/google-labs-code/skills/remotion",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; Page not found \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "index": 585,
+      "name": "google-labs-code/shadcn-ui",
+      "directoryUrl": "https://officialskills.sh/google-labs-code/skills/shadcn-ui",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; Page not found \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "index": 586,
+      "name": "google-labs-code/stitch-loop",
+      "directoryUrl": "https://officialskills.sh/google-labs-code/skills/stitch-loop",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; Page not found \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "index": 607,
+      "name": "googleworkspace/gws-admin-reports",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-admin-reports",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-admin-reports/SKILL.md",
+      "image": "assets/agent-skill-sources/0603.webp",
+      "installCommand": null
+    },
+    {
+      "index": 608,
+      "name": "googleworkspace/gws-calendar",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-calendar",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-calendar/SKILL.md",
+      "image": "assets/agent-skill-sources/0604.webp",
+      "installCommand": null
+    },
+    {
+      "index": 609,
+      "name": "googleworkspace/gws-chat",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-chat",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-chat/SKILL.md",
+      "image": "assets/agent-skill-sources/0605.webp",
+      "installCommand": null
+    },
+    {
+      "index": 610,
+      "name": "googleworkspace/gws-classroom",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-classroom",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-classroom/SKILL.md",
+      "image": "assets/agent-skill-sources/0606.webp",
+      "installCommand": null
+    },
+    {
+      "index": 611,
+      "name": "googleworkspace/gws-docs",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-docs",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-docs/SKILL.md",
+      "image": "assets/agent-skill-sources/0607.webp",
+      "installCommand": null
+    },
+    {
+      "index": 612,
+      "name": "googleworkspace/gws-drive",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-drive",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-drive/SKILL.md",
+      "image": "assets/agent-skill-sources/0608.webp",
+      "installCommand": null
+    },
+    {
+      "index": 613,
+      "name": "googleworkspace/gws-events",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-events",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 614,
+      "name": "googleworkspace/gws-forms",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-forms",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-forms/SKILL.md",
+      "image": "assets/agent-skill-sources/0610.webp",
+      "installCommand": null
+    },
+    {
+      "index": 615,
+      "name": "googleworkspace/gws-gmail",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-gmail",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-gmail/SKILL.md",
+      "image": "assets/agent-skill-sources/0611.webp",
+      "installCommand": null
+    },
+    {
+      "index": 616,
+      "name": "googleworkspace/gws-keep",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-keep",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-keep/SKILL.md",
+      "image": "assets/agent-skill-sources/0612.webp",
+      "installCommand": null
+    },
+    {
+      "index": 617,
+      "name": "googleworkspace/gws-modelarmor",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-modelarmor",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-modelarmor/SKILL.md",
+      "image": "assets/agent-skill-sources/0613.webp",
+      "installCommand": null
+    },
+    {
+      "index": 618,
+      "name": "googleworkspace/gws-people",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-people",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-people/SKILL.md",
+      "image": "assets/agent-skill-sources/0614.webp",
+      "installCommand": null
+    },
+    {
+      "index": 619,
+      "name": "googleworkspace/gws-shared",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-shared",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-shared/SKILL.md",
+      "image": "assets/agent-skill-sources/0615.webp",
+      "installCommand": null
+    },
+    {
+      "index": 620,
+      "name": "googleworkspace/gws-sheets",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-sheets",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-sheets/SKILL.md",
+      "image": "assets/agent-skill-sources/0616.webp",
+      "installCommand": null
+    },
+    {
+      "index": 621,
+      "name": "googleworkspace/gws-slides",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-slides",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-slides/SKILL.md",
+      "image": "assets/agent-skill-sources/0617.webp",
+      "installCommand": null
+    },
+    {
+      "index": 622,
+      "name": "googleworkspace/gws-tasks",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-tasks",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-tasks/SKILL.md",
+      "image": "assets/agent-skill-sources/0618.webp",
+      "installCommand": null
+    },
+    {
+      "index": 623,
+      "name": "googleworkspace/gws-workflow",
+      "directoryUrl": "https://officialskills.sh/googleworkspace/skills/gws-workflow",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-workflow/SKILL.md",
+      "image": "assets/agent-skill-sources/0619.webp",
+      "installCommand": null
+    },
+    {
+      "index": 627,
+      "name": "greensock/gsap-core",
+      "directoryUrl": "https://officialskills.sh/greensock/skills/gsap-core",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/greensock/gsap-skills/blob/main/skills/gsap-core/SKILL.md",
+      "image": "assets/agent-skill-sources/0623.webp",
+      "installCommand": null
+    },
+    {
+      "index": 628,
+      "name": "greensock/gsap-frameworks",
+      "directoryUrl": "https://officialskills.sh/greensock/skills/gsap-frameworks",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/greensock/gsap-skills/blob/main/skills/gsap-frameworks/SKILL.md",
+      "image": "assets/agent-skill-sources/0624.webp",
+      "installCommand": null
+    },
+    {
+      "index": 629,
+      "name": "greensock/gsap-performance",
+      "directoryUrl": "https://officialskills.sh/greensock/skills/gsap-performance",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/greensock/gsap-skills/blob/main/skills/gsap-performance/SKILL.md",
+      "image": "assets/agent-skill-sources/0625.webp",
+      "installCommand": null
+    },
+    {
+      "index": 630,
+      "name": "greensock/gsap-plugins",
+      "directoryUrl": "https://officialskills.sh/greensock/skills/gsap-plugins",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/greensock/gsap-skills/blob/main/skills/gsap-plugins/SKILL.md",
+      "image": "assets/agent-skill-sources/0626.webp",
+      "installCommand": null
+    },
+    {
+      "index": 631,
+      "name": "greensock/gsap-react",
+      "directoryUrl": "https://officialskills.sh/greensock/skills/gsap-react",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/greensock/gsap-skills/blob/main/skills/gsap-react/SKILL.md",
+      "image": "assets/agent-skill-sources/0627.webp",
+      "installCommand": null
+    },
+    {
+      "index": 632,
+      "name": "greensock/gsap-scrolltrigger",
+      "directoryUrl": "https://officialskills.sh/greensock/skills/gsap-scrolltrigger",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/greensock/gsap-skills/blob/main/skills/gsap-scrolltrigger/SKILL.md",
+      "image": "assets/agent-skill-sources/0628.webp",
+      "installCommand": null
+    },
+    {
+      "index": 633,
+      "name": "greensock/gsap-timeline",
+      "directoryUrl": "https://officialskills.sh/greensock/skills/gsap-timeline",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 634,
+      "name": "greensock/gsap-utils",
+      "directoryUrl": "https://officialskills.sh/greensock/skills/gsap-utils",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/greensock/gsap-skills/blob/main/skills/gsap-utils/SKILL.md",
+      "image": "assets/agent-skill-sources/0630.webp",
+      "installCommand": null
+    },
+    {
+      "index": 638,
+      "name": "hashicorp/azure-verified-modules",
+      "directoryUrl": "https://officialskills.sh/hashicorp/skills/azure-verified-modules",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 639,
+      "name": "hashicorp/new-terraform-provider",
+      "directoryUrl": "https://officialskills.sh/hashicorp/skills/new-terraform-provider",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 640,
+      "name": "hashicorp/provider-actions",
+      "directoryUrl": "https://officialskills.sh/hashicorp/skills/provider-actions",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 641,
+      "name": "hashicorp/provider-resources",
+      "directoryUrl": "https://officialskills.sh/hashicorp/skills/provider-resources",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    }
+  ],
+  "categoryComplete": false
+}
