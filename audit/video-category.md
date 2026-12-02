@@ -1,1 +1,7 @@
-# Video & audio category\n\nOriginal: 67 cards. Moved Grok to AI tools and Wispr Flow to Productivity. Removed Sora by OpenAI after the official discontinuation notice (web/app April 26, 2026; API September 24, 2026). Retained 64 with specific beginner actions and real source-page captures. Check video-captures.json for original capture URLs and visual review corrections.\n
+# Video & audio category
+
+Original: 67 cards. Grok moved to AI tools and Wispr Flow to Productivity; discontinued Sora removed. The 64 retained cards have specific beginner actions and real source-page captures.
+
+Adobe Firefly and DaVinci blank captures were replaced. Piper and LTX changed to their current official repositories and README captures. YouArt copy was updated to its current model service.
+
+See video-captures.json for capture sources and the Sora removal reason.

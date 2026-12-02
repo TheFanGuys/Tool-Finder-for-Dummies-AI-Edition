@@ -58,7 +58,8 @@
     {
       "name": "Adobe Firefly",
       "source": "https://firefly.adobe.com/",
-      "title": "Adobe Firefly"
+      "title": "Adobe Firefly: Your all-in-one AI creative studio",
+      "method": "connected page reader; replaced blank capture"
     },
     {
       "name": "Hailuo AI",
@@ -138,7 +139,8 @@
     {
       "name": "DaVinci Resolve",
       "source": "https://www.blackmagicdesign.com/products/davinciresolve",
-      "title": "DaVinci Resolve | Blackmagic Design"
+      "title": "DaVinci Resolve | Blackmagic Design",
+      "method": "connected page reader; replaced blank capture"
     },
     {
       "name": "Kdenlive",
@@ -191,9 +193,10 @@
       "title": "Riverside: HD Podcast & Video Software | Record, Edit, Publish"
     },
     {
-      "name": "LTX Video",
-      "source": "https://github.com/Lightricks/LTX-Video/blob/main/README.md",
-      "title": "LTX-Video/README.md at main \u00b7 Lightricks/LTX-Video \u00b7 GitHub"
+      "name": "LTX-2 / LTX-2.5 source",
+      "source": "https://github.com/Lightricks/LTX-2/blob/main/README.md",
+      "title": "LTX-2/README.md at main \u00b7 Lightricks/LTX-2 \u00b7 GitHub",
+      "method": "current project README"
     },
     {
       "name": "HunyuanVideo",
@@ -217,8 +220,9 @@
     },
     {
       "name": "Piper TTS",
-      "source": "https://github.com/rhasspy/piper",
-      "title": "GitHub - rhasspy/piper: A fast, local neural text to speech system \u00b7 GitHub"
+      "source": "https://github.com/OHF-Voice/piper1-gpl/blob/main/README.md",
+      "title": "piper1-gpl/README.md at main \u00b7 OHF-Voice/piper1-gpl \u00b7 GitHub",
+      "method": "current project README"
     },
     {
       "name": "MusicGen",
