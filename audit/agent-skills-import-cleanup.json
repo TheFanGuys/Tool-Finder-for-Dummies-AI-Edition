@@ -1,0 +1,79 @@
+{
+  "before": 1411,
+  "after": 1404,
+  "removed": [
+    {
+      "name": "Crawlbase",
+      "url": "https://crawlbase.com/?utm_source=awesome-agent-skills&utm_medium=sponsorship&utm_campaign=voltagent_2026q3&utm_content=readme_listing",
+      "reason": "Advertisement imported from a third-party list, not an agent skill"
+    },
+    {
+      "name": "SerpApi",
+      "url": "https://serpapi.com/awesome-agent-skills",
+      "reason": "Advertisement imported from a third-party list, not an agent skill"
+    },
+    {
+      "name": "TestMu AI (formerly LambdaTest)",
+      "url": "https://www.testmuai.com",
+      "reason": "Advertisement imported from a third-party list, not an agent skill"
+    }
+  ],
+  "moved": [
+    {
+      "name": "Agent Trust Hub",
+      "destination": "Dev tools, APIs & lists"
+    },
+    {
+      "name": "crawlbase/crawlbase-mcp",
+      "destination": "MCP servers"
+    },
+    {
+      "name": "busabase/busabase",
+      "destination": "AI agents"
+    },
+    {
+      "name": "career-ops-hq/career-ops",
+      "destination": "AI agents"
+    }
+  ],
+  "subcategories": {
+    "Community Skills": 443,
+    "Official Documentation": 5,
+    "Development & Code Tools": 20,
+    "Document Processing": 5,
+    "Individual Skills": 6,
+    "Getting Started": 1,
+    "Developer skills": 461,
+    "Design & Creative": 3,
+    "Publisher skill listings": 293,
+    "Skills Paths for Other AI Coding Assistants": 8,
+    "Creative & Media": 4,
+    "Communication & Writing": 3,
+    "Assistive Technology": 1,
+    "Collections & Libraries": 3,
+    "Business & Marketing": 1,
+    "Communication": 2,
+    "Community Resources": 2,
+    "Repositories & Examples": 1,
+    "Documentation": 2,
+    "Security & Systems": 4,
+    "Data & Analysis": 3,
+    "Development": 3,
+    "Collaboration & Project Management": 6,
+    "Written Tutorials": 2,
+    "Productivity & Organization": 5,
+    "Inspiration & Use Cases": 2,
+    "Python Skills": 40,
+    "Java Skills": 25,
+    ".NET Skills": 28,
+    "Rust Skills": 7,
+    "Core Skills": 9,
+    "3. Restart & Try It": 1,
+    "Articles & Blog Posts": 1,
+    "Skill Creation": 1,
+    "November 2025": 1,
+    "Security Notice": 1,
+    "Security Concerns": 1
+  },
+  "remaining_status": "Unreviewed individually; not complete"
+}
