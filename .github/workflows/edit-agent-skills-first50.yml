@@ -1,0 +1,25 @@
+name: Edit first 50 Agent skills cards
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/edit-agent-skills-first50.yml]
+permissions:
+  contents: write
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/edit_agent_skills_first50.py
+      - name: Commit editorial batch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deep-library.json audit/agent-skills-editorial-0000-0049.json
+          git commit -m "Edit first 50 Agent skills descriptions and steps"
+          git push origin HEAD:main
