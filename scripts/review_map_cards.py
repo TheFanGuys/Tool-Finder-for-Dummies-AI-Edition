@@ -14,6 +14,17 @@ r['e'] = 'Explore a sample 3D neighborhood model of Zagreb buildings.'
 r['p'] = 'An open dataset, not a ready-to-use AI app. Building models are marked LoD 2.2 and derived from imagery and LiDAR collected in different years. The card image is a simulated city model, not actual dataset output.'
 r['i'] = 'assets/map-projects/119-zg3d-reviewed.webp'
 assert (root / r['i']).stat().st_size > 5000
+
+fiona = [item for item in rows if item.get('u') == 'https://github.com/toblerity/fiona']
+assert len(fiona) == 1
+fiona[0].update(
+ d='Fiona is a Python library for reading and writing GIS data files such as Shapefiles, GeoPackages and GeoJSON. It handles file formats; geometry calculations need a separate library.',
+ h='1. Read Fiona’s official README and install it for your Python environment. 2. Open a small sample Shapefile with fiona.open() and inspect its features. 3. Write a copy as GeoJSON, reopen it, and compare the feature count and shapes.',
+ e='Convert a sample park boundary from a Shapefile to GeoJSON and check that the geometry is preserved.',
+ p='Code to install, not a ready-made website or AI model. Some GDAL drivers depend on your installation. The illustration is a simulated format-conversion example, with no real geographic or demographic data.',
+ i='assets/map-projects/013-fiona-reviewed.webp'
+)
+assert (root / fiona[0]['i']).stat().st_size > 5000
 rows = [item for item in rows if item.get('u') != 'https://transit.shivrajsinh.in']
 path.write_text(json.dumps(rows, ensure_ascii=False, separators=(',', ':')) + '\n')
 manifest = root / 'audit/map-image-manifest.json'
@@ -22,12 +33,17 @@ match = [item for item in items if item['url'] == r['u']]
 assert len(match) == 1
 match[0]['image'] = r['i']
 match[0]['note'] = 'Reviewed simulated 3D city-model example, no fictitious height labels. Not an actual dataset rendering.'
+fiona_manifest = [item for item in items if item.get('url') == 'https://github.com/toblerity/fiona']
+assert len(fiona_manifest) == 1
+fiona_manifest[0]['image'] = 'assets/map-projects/013-fiona-reviewed.webp'
+fiona_manifest[0]['note'] = 'Reviewed simulated shapefile-to-GeoJSON example, no invented demographic values.'
 items = [item for item in items if item.get('url') != 'https://transit.shivrajsinh.in']
 manifest.write_text(json.dumps(items, ensure_ascii=False, indent=2) + '\n')
 page = root / 'index.html'
 s = page.read_text()
 s = s.replace('deep-library.json?v=mcp-starters-3', 'deep-library.json?v=map-zg3d-reviewed')
 s = s.replace('deep-library.json?v=map-zg3d-reviewed', 'deep-library.json?v=map-review-transit-removed')
+s = s.replace('deep-library.json?v=map-review-transit-removed', 'deep-library.json?v=map-fiona-reviewed')
 page.write_text(s)
 (root / 'audit/map-card-review.md').write_text(
  '# Maps image quality review\n\n'
@@ -44,3 +60,6 @@ page.write_text(s)
 
 with (root / 'audit/map-card-review.md').open('a') as note:
  note.write('Stopwatch Transit was removed from Maps: its old URL redirects to a scheduled-timetable site at stopwatchtimetables.com. The destination does not provide the described GeoJSON route download and has no clear AI-tool role. Map entries remaining: 118.\n')
+
+with (root / 'audit/map-card-review.md').open('a') as note:
+ note.write('Fiona was checked against its repository README; its earlier art included invented median-income values and an unrelated place label. Replaced with a text-free simulated GIS format-conversion workspace and revised its beginner directions.\n')
