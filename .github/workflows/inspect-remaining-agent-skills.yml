@@ -1,0 +1,31 @@
+name: Read remaining Agent skills instructions
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/inspect-remaining-agent-skills.yml]
+permissions:
+  contents: write
+jobs:
+  source-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Inspect sources and checkpoint batches
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AGENT_EDITORIAL_SIZE: '50'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for start in $(seq 50 50 1150); do
+            AGENT_EDITORIAL_START="$start" python scripts/inspect_agent_skills_content.py
+            git add audit/agent-skills-editorial-source-*.json
+            git commit -m "Read Agent skills sources starting at $start"
+            git push origin HEAD:main
+          done
