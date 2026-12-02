@@ -1,0 +1,152 @@
+[
+  {
+    "name": "microsoft/azure-mgmt-mongodbatlas-dotnet",
+    "description": "MongoDB Atlas as ARM resources",
+    "example": "Inspect an Azure Marketplace MongoDB Atlas organization resource in a .NET administration tool.",
+    "steps": "Read the ARM organization scope and Azure.ResourceManager.MongoDBAtlas setup. List a test organization first; use Atlas APIs separately for clusters or databases."
+  },
+  {
+    "name": "microsoft/azure-mgmt-weightsandbiases-dotnet",
+    "description": "Weights & Biases deployment management",
+    "example": "Inspect a test Weights & Biases experiment tracking instance provisioned through Azure Marketplace.",
+    "steps": "Read the preview SDK installation and Azure identity requirements. List an instance and its SSO settings, then check pricing before provisioning."
+  },
+  {
+    "name": "microsoft/azure-microsoft-playwright-testing-ts",
+    "description": "Playwright tests at scale on Azure",
+    "example": "Run a small browser test suite against a preview site using Azure Playwright Testing.",
+    "steps": "Read the TypeScript service configuration. Connect a test workspace, run one Playwright test, inspect the report and verify workspace charges."
+  },
+  {
+    "name": "microsoft/azure-monitor-ingestion-java",
+    "description": "Custom log ingestion to Azure Monitor",
+    "example": "Send a sample custom application event to an Azure Monitor log table from Java.",
+    "steps": "Read data collection endpoint, rule and stream schema. Use a test table, submit a minimal record and query it back to verify mapping."
+  },
+  {
+    "name": "microsoft/azure-monitor-ingestion-py",
+    "description": "Custom log ingestion to Azure Monitor",
+    "example": "Ingest a sample Python agent trace into a custom Azure Monitor table.",
+    "steps": "Read the data collection rule and Logs Ingestion client. Send a redacted test record, query the table and check schema and ingestion errors."
+  },
+  {
+    "name": "microsoft/azure-monitor-opentelemetry-exporter-java",
+    "description": "OpenTelemetry export to Azure Monitor",
+    "example": "Export traces from a Java agent service to Application Insights.",
+    "steps": "Read exporter dependency and connection string setup. Emit a test span without secrets, inspect it in the portal and check sampling."
+  },
+  {
+    "name": "microsoft/azure-monitor-opentelemetry-exporter-py",
+    "description": "OpenTelemetry export to Application Insights",
+    "example": "Export Python agent spans and metrics to Application Insights.",
+    "steps": "Read exporter and OpenTelemetry provider setup. Emit a named test span, confirm correlation in the portal and redact sensitive attributes."
+  },
+  {
+    "name": "microsoft/azure-monitor-opentelemetry-py",
+    "description": "One-line Application Insights setup",
+    "example": "Add Application Insights telemetry to a Python API that calls an AI model.",
+    "steps": "Read the one-line configure_azure_monitor setup and sampling options. Make one test request, inspect the trace and remove prompt secrets from telemetry."
+  },
+  {
+    "name": "microsoft/azure-monitor-opentelemetry-ts",
+    "description": "Application Insights tracing and metrics",
+    "example": "Trace a TypeScript agent request through its model and tool calls.",
+    "steps": "Read Azure Monitor OpenTelemetry initialization and supported instrumentation. Send a test request, inspect spans and verify sensitive input is excluded."
+  },
+  {
+    "name": "microsoft/azure-monitor-query-java",
+    "description": "Query Azure Monitor logs and metrics",
+    "example": "Query error logs for a Java agent service during a failed request.",
+    "steps": "Read the LogsQueryClient and credential scope. Query a short interval in a test workspace, check the returned columns and handle partial results."
+  },
+  {
+    "name": "microsoft/azure-monitor-query-py",
+    "description": "Query Azure Monitor logs and metrics",
+    "example": "Fetch recent model-call latency metrics from Azure Monitor in Python.",
+    "steps": "Read LogsQueryClient and MetricsQueryClient examples. Use a bounded test time range, inspect units and missing data, and keep workspace IDs scoped."
+  },
+  {
+    "name": "microsoft/azure-postgres-ts",
+    "description": "PostgreSQL Flexible Server connection",
+    "example": "Connect a TypeScript AI application to an Azure PostgreSQL Flexible Server.",
+    "steps": "Read TLS, credential and connection-pooling setup. Connect to a test database, run a parameterized read query and verify role permissions."
+  },
+  {
+    "name": "microsoft/azure-resource-manager-cosmosdb-dotnet",
+    "description": "Cosmos DB resource provisioning",
+    "example": "Inspect throughput and region settings for a test Cosmos DB account serving an AI app.",
+    "steps": "Read the .NET ARM resource hierarchy and identity permissions. List account settings read-only and estimate cost before changing capacity."
+  },
+  {
+    "name": "microsoft/azure-resource-manager-durabletask-dotnet",
+    "description": "Durable Task Scheduler management",
+    "example": "Inspect a Durable Task Scheduler used for long-running agent jobs.",
+    "steps": "Read the ARM scheduler resource model. List a test scheduler and task hub, verify identity and region, then review pricing before creation."
+  },
+  {
+    "name": "microsoft/azure-resource-manager-mysql-dotnet",
+    "description": "MySQL Flexible Server management",
+    "example": "Inspect an Azure MySQL Flexible Server used by an app.",
+    "steps": "Read the .NET ARM server resource and subscription scope. List a disposable server, check SKU, backups and networking before any change."
+  },
+  {
+    "name": "microsoft/azure-resource-manager-playwright-dotnet",
+    "description": "Playwright Testing workspace management",
+    "example": "List an Azure Playwright Testing workspace from a .NET admin utility.",
+    "steps": "Read the ARM workspace resource model. Query a test workspace and its location, then use the separate test runner to execute browser tests."
+  },
+  {
+    "name": "microsoft/azure-resource-manager-postgresql-dotnet",
+    "description": "PostgreSQL Flexible Server management",
+    "example": "Review a test PostgreSQL Flexible Server configuration in .NET.",
+    "steps": "Read the ARM server and database hierarchy. Check compute, storage, backups and firewall settings read-only before provisioning."
+  },
+  {
+    "name": "microsoft/azure-resource-manager-redis-dotnet",
+    "description": "Azure Cache for Redis provisioning",
+    "example": "Inspect a Redis cache backing an AI app’s short-lived state.",
+    "steps": "Read the ARM cache resource and supported SKUs. Query a test instance, check region and network restrictions, and estimate charges before resizing."
+  },
+  {
+    "name": "microsoft/azure-resource-manager-sql-dotnet",
+    "description": "Azure SQL resource management",
+    "example": "List Azure SQL databases used by a test AI application.",
+    "steps": "Read the server/database ARM hierarchy. Inspect SKU, region and access settings with read-only scope before changing a resource."
+  },
+  {
+    "name": "microsoft/azure-search-documents-dotnet",
+    "description": "Full-text, vector, and hybrid search",
+    "example": "Search a small .NET document index using a vector query and keyword fallback.",
+    "steps": "Read SearchClient indexing and vector field setup. Index a few permitted documents, compare text and hybrid results and inspect semantic ranking costs."
+  },
+  {
+    "name": "microsoft/azure-search-documents-py",
+    "description": "Full-text, vector, and hybrid search",
+    "example": "Build a Python retrieval test over a few support documents.",
+    "steps": "Read index schema, vector dimensions and SearchClient query examples. Upload sample documents, run text and hybrid searches and inspect citations manually."
+  },
+  {
+    "name": "microsoft/azure-search-documents-ts",
+    "description": "Vector/hybrid search with semantic ranking",
+    "example": "Show hybrid search results in a TypeScript AI assistant.",
+    "steps": "Read index and vector query configuration. Index a small test set, compare lexical, vector and semantic results and verify source identifiers."
+  },
+  {
+    "name": "microsoft/azure-security-keyvault-keys-dotnet",
+    "description": "Cryptographic key management",
+    "example": "Inspect a test Key Vault signing key from a .NET backend.",
+    "steps": "Read KeyClient identity and key permissions. List key metadata and versions in a disposable vault; keep private material and tokens out of logs."
+  },
+  {
+    "name": "microsoft/azure-security-keyvault-keys-java",
+    "description": "Cryptographic key management",
+    "example": "Verify a Java service can sign with a test Key Vault key.",
+    "steps": "Read KeyClient and CryptographyClient roles. Use a disposable key, sign a small test payload and verify it without exporting private material."
+  },
+  {
+    "name": "microsoft/azure-security-keyvault-secrets-java",
+    "description": "Secret management for passwords and keys",
+    "example": "Load a test API credential into a Java server from Key Vault.",
+    "steps": "Read SecretClient and DefaultAzureCredential setup. Fetch a versioned test secret server-side, verify access and redact the value from logs."
+  }
+]
