@@ -1,0 +1,505 @@
+{
+  "start": 1100,
+  "endExclusive": 1150,
+  "results": [
+    {
+      "index": 1100,
+      "name": "prompt-security/clawsec",
+      "url": "https://github.com/prompt-security/clawsec",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/prompt-security/clawsec",
+      "title": "GitHub - prompt-security/clawsec: A complete security skill suite for OpenClaw, Hermes, PicoClaw and NanoClaw agents (and variants). Protect your SOUL.md (etc') with drift detection, live security recommendations, automated audits, and skill integrity verification. All from one installable suite. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1100.webp"
+    },
+    {
+      "index": 1101,
+      "name": "Protocol-zero-0/compound-memory",
+      "url": "https://github.com/Protocol-zero-0/compound-memory/tree/main/skills/compound-memory",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Protocol-zero-0/compound-memory/tree/main/skills/compound-memory",
+      "title": "compound-memory/skills/compound-memory at main \u00b7 Protocol-zero-0/compound-memory \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1101.webp"
+    },
+    {
+      "index": 1102,
+      "name": "PSPDFKit-labs/nutrient-agent-skill",
+      "url": "https://github.com/PSPDFKit-labs/nutrient-agent-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/PSPDFKit-labs/nutrient-agent-skill",
+      "title": "GitHub - PSPDFKit-labs/nutrient-agent-skill: Universal Agent Skill for document processing with Nutrient DWS API \u2014 works with Claude Code, Codex, Gemini CLI, Cursor, and 35+ more agents \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1102.webp"
+    },
+    {
+      "index": 1103,
+      "name": "publora/skills",
+      "url": "https://github.com/publora/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/publora/skills",
+      "title": "GitHub - publora/skills: Official Publora skills for AI agents: post and schedule to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram from Claude Code, Codex, Cursor or OpenClaw through the Publora MCP server. 9 SKILL.md, MIT. Install: npx skills add publora/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1103.webp"
+    },
+    {
+      "index": 1104,
+      "name": "pypict-claude-skill",
+      "url": "https://github.com/omkamal/pypict-claude-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/omkamal/pypict-claude-skill",
+      "title": "GitHub - omkamal/pypict-claude-skill: A claude skill that generate test cases using N-wise test cases using the pypict library \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1104.webp"
+    },
+    {
+      "index": 1105,
+      "name": "qdrant/skills",
+      "url": "https://github.com/qdrant/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/qdrant/skills",
+      "title": "GitHub - qdrant/skills: Agent skills for Qdrant vector search: scaling, performance optimization, search quality, monitoring, deployment, model migration, version upgrades, and SDK usage across Python, TypeScript, Rust, Go, .NET, Java \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1105.webp"
+    },
+    {
+      "index": 1106,
+      "name": "qingsongcui/contextcore",
+      "url": "https://github.com/qingsongcui/ContextCore",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/qingsongcui/ContextCore",
+      "title": "GitHub - qingsongcui/ContextCore: Senrelay \u00b7 \u7eed\u5883 \u2014 Local-first macOS multi-Agent conversation relay, source-linked persistent memory, and unified host configuration workbench. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1106.webp"
+    },
+    {
+      "index": 1107,
+      "name": "QingYunA/answer-me-with-html",
+      "url": "https://github.com/QingYunA/answer-me-with-html/tree/main/skills/answer-me-with-html",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/QingYunA/answer-me-with-html/tree/main/skills/answer-me-with-html",
+      "title": "answer-me-with-html/skills/answer-me-with-html at main \u00b7 QingYunA/answer-me-with-html \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1107.webp"
+    },
+    {
+      "index": 1108,
+      "name": "Qiuner/birdview",
+      "url": "https://github.com/Qiuner/birdview",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Qiuner/birdview",
+      "title": "GitHub - Qiuner/birdview: Stop letting AI code blind. Map the architecture before every change with Birdview. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1108.webp"
+    },
+    {
+      "index": 1109,
+      "name": "radres/call-me",
+      "url": "https://github.com/radres/call-me/tree/main/skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/radres/call-me/tree/main/skill",
+      "title": "call-me/skill at main \u00b7 radres/call-me \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1109.webp"
+    },
+    {
+      "index": 1110,
+      "name": "rainmanjam/poka-yoke",
+      "url": "https://github.com/rainmanjam/poka-yoke",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/rainmanjam/poka-yoke",
+      "title": "GitHub - rainmanjam/poka-yoke: Mistake-proofing for software. Shigeo Shingo's poka-yoke method as a Claude Code plugin: audit code for footguns, design APIs that resist misuse, install guardrails, turn incidents into devices. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1110.webp"
+    },
+    {
+      "index": 1111,
+      "name": "raintree-technology/hig-doctor",
+      "url": "https://github.com/raintree-technology/hig-doctor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/raintree-technology/hig-doctor",
+      "title": "GitHub - raintree-technology/hig-doctor: Apple HIG reference and cross-framework UI audit tooling for agents. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1111.webp"
+    },
+    {
+      "index": 1112,
+      "name": "RAKKUNN/vicem",
+      "url": "https://github.com/RAKKUNN/vicem",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/RAKKUNN/vicem",
+      "title": "GitHub - RAKKUNN/vicem: Zero-dependency AI agent context baton & diet suite. Hand off sessions between Claude Code, Codex, Gemini, and Cursor with 80% fewer tokens. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1112.webp"
+    },
+    {
+      "index": 1113,
+      "name": "rameerez/claude-code-startup-skills",
+      "url": "https://github.com/rameerez/claude-code-startup-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/rameerez/claude-code-startup-skills",
+      "title": "GitHub - rameerez/claude-code-startup-skills: Claude Code skills for building and running actual software startups, apps, SaaS, and businesses \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1113.webp"
+    },
+    {
+      "index": 1114,
+      "name": "ramzesenok/iOS-Accessibility-Audit-Skill",
+      "url": "https://github.com/ramzesenok/iOS-Accessibility-Audit-Skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/ramzesenok/iOS-Accessibility-Audit-Skill",
+      "title": "GitHub - ramzesenok/iOS-Accessibility-Audit-Skill: A Skill that will help agents audit your app or concrete features against accessibility norms \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1114.webp"
+    },
+    {
+      "index": 1115,
+      "name": "realkimbarrett/ad-angle-multiplier",
+      "url": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/operator-os/ad-angle-multiplier",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/operator-os/ad-angle-multiplier",
+      "title": "advertising-skills/skills/operator-os/ad-angle-multiplier at main \u00b7 realkimbarrett/advertising-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1115.webp"
+    },
+    {
+      "index": 1116,
+      "name": "realkimbarrett/avatar-extraction",
+      "url": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/foundations/avatar-extraction",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/foundations/avatar-extraction",
+      "title": "advertising-skills/skills/foundations/avatar-extraction at main \u00b7 realkimbarrett/advertising-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1116.webp"
+    },
+    {
+      "index": 1117,
+      "name": "realkimbarrett/conversion-path-builder",
+      "url": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/operator-os/conversion-path-builder",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/operator-os/conversion-path-builder",
+      "title": "advertising-skills/skills/operator-os/conversion-path-builder at main \u00b7 realkimbarrett/advertising-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1117.webp"
+    },
+    {
+      "index": 1118,
+      "name": "realkimbarrett/full-funnel-campaign-orchestrator",
+      "url": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/orchestrators/full-funnel-campaign-orchestrator",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/orchestrators/full-funnel-campaign-orchestrator",
+      "title": "advertising-skills/skills/orchestrators/full-funnel-campaign-orchestrator at main \u00b7 realkimbarrett/advertising-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1118.webp"
+    },
+    {
+      "index": 1119,
+      "name": "realkimbarrett/generic-language-killer",
+      "url": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/qa/generic-language-killer",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/qa/generic-language-killer",
+      "title": "advertising-skills/skills/qa/generic-language-killer at main \u00b7 realkimbarrett/advertising-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1119.webp"
+    },
+    {
+      "index": 1120,
+      "name": "realkimbarrett/headline-matrix",
+      "url": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/copy-chief/headline-matrix",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/copy-chief/headline-matrix",
+      "title": "advertising-skills/skills/copy-chief/headline-matrix at main \u00b7 realkimbarrett/advertising-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1120.webp"
+    },
+    {
+      "index": 1121,
+      "name": "realkimbarrett/mechanism-builder",
+      "url": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/copy-chief/mechanism-builder",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/copy-chief/mechanism-builder",
+      "title": "advertising-skills/skills/copy-chief/mechanism-builder at main \u00b7 realkimbarrett/advertising-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1121.webp"
+    },
+    {
+      "index": 1122,
+      "name": "realkimbarrett/objection-crusher",
+      "url": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/copy-chief/objection-crusher",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/copy-chief/objection-crusher",
+      "title": "advertising-skills/skills/copy-chief/objection-crusher at main \u00b7 realkimbarrett/advertising-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1122.webp"
+    },
+    {
+      "index": 1123,
+      "name": "realkimbarrett/offer-extraction",
+      "url": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/foundations/offer-extraction",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/foundations/offer-extraction",
+      "title": "advertising-skills/skills/foundations/offer-extraction at main \u00b7 realkimbarrett/advertising-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1123.webp"
+    },
+    {
+      "index": 1124,
+      "name": "realkimbarrett/performance-diagnosis",
+      "url": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/operator-os/performance-diagnosis",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/operator-os/performance-diagnosis",
+      "title": "advertising-skills/skills/operator-os/performance-diagnosis at main \u00b7 realkimbarrett/advertising-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1124.webp"
+    },
+    {
+      "index": 1125,
+      "name": "realkimbarrett/schwartz-awareness-mapper",
+      "url": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/copy-chief/schwartz-awareness-mapper",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/copy-chief/schwartz-awareness-mapper",
+      "title": "advertising-skills/skills/copy-chief/schwartz-awareness-mapper at main \u00b7 realkimbarrett/advertising-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1125.webp"
+    },
+    {
+      "index": 1126,
+      "name": "realkimbarrett/scroll-stopping-creative",
+      "url": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/operator-os/scroll-stopping-creative",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/realkimbarrett/advertising-skills/tree/main/skills/operator-os/scroll-stopping-creative",
+      "title": "advertising-skills/skills/operator-os/scroll-stopping-creative at main \u00b7 realkimbarrett/advertising-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1126.webp"
+    },
+    {
+      "index": 1127,
+      "name": "rebelytics/task-observer",
+      "url": "https://github.com/rebelytics/one-skill-to-rule-them-all",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/rebelytics/one-skill-to-rule-them-all",
+      "title": "GitHub - rebelytics/one-skill-to-rule-them-all: The meta-skill that improves your skills, including itself. Turns the corrections, judgement calls and repeated workflows of your sessions (autonomous or human-led) into small skill updates and new skill candidates, each with its evidence and reason. Nothing touches a skill until you approve it. Augmented Expertise in practice. CC BY 4.0. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1127.webp"
+    },
+    {
+      "index": 1128,
+      "name": "recursive-research",
+      "url": "https://github.com/Anjos2/recursive-research",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Anjos2/recursive-research",
+      "title": "GitHub - Anjos2/recursive-research: Claude Code skill for recursive research up to PhD level across any domain. Source tiering, WDM + Munger inversion for autonomous decisions, and disk checkpointing to survive context compaction. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1128.webp"
+    },
+    {
+      "index": 1129,
+      "name": "reddit-fetch",
+      "url": "https://github.com/ykdojo/claude-code-tips/tree/main/skills/reddit-fetch",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/ykdojo/claude-code-tips/tree/main/skills/reddit-fetch",
+      "title": "claude-code-tips/skills/reddit-fetch at main \u00b7 ykdojo/claude-code-tips \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1129.webp"
+    },
+    {
+      "index": 1130,
+      "name": "redhat/cve-skillpack",
+      "url": "https://catalog.redhat.com/en/ai/skills/detail/agentic-skill-pack-for-red-hat-customers",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://catalog.redhat.com/en/ai/skills/detail/agentic-skill-pack-for-red-hat-customers",
+      "title": "Agentic skill pack for Red Hat customers",
+      "image": "assets/agent-skill-sources/1130.webp"
+    },
+    {
+      "index": 1131,
+      "name": "redhat/openshift-skillpack",
+      "url": "https://catalog.redhat.com/en/ai/skills/detail/agentic-skill-pack-for-red-hat-openshift",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://catalog.redhat.com/en/ai/skills/detail/agentic-skill-pack-for-red-hat-openshift",
+      "title": "Agentic skill pack for Red Hat OpenShift",
+      "image": "assets/agent-skill-sources/1131.webp"
+    },
+    {
+      "index": 1132,
+      "name": "redhat/openshift-virtualization",
+      "url": "https://catalog.redhat.com/en/ai/skills/detail/agentic-skill-pack-for-red-hat-openshift-virtualization",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://catalog.redhat.com/en/ai/skills/detail/agentic-skill-pack-for-red-hat-openshift-virtualization",
+      "title": "Agentic skill pack for Red Hat OpenShift Virtualization",
+      "image": "assets/agent-skill-sources/1132.webp"
+    },
+    {
+      "index": 1133,
+      "name": "redhat/sre-skillpack",
+      "url": "https://catalog.redhat.com/en/ai/skills/detail/agentic-skill-pack-for-site-reliability-engineers",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://catalog.redhat.com/en/ai/skills/detail/agentic-skill-pack-for-site-reliability-engineers",
+      "title": "Agentic skill pack for Site Reliability Engineers",
+      "image": "assets/agent-skill-sources/1133.webp"
+    },
+    {
+      "index": 1134,
+      "name": "redis/redis-core",
+      "url": "https://github.com/redis/agent-skills/tree/main/skills/redis-core",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/redis/agent-skills/tree/main/skills/redis-core",
+      "title": "agent-skills/skills/redis-core at main \u00b7 redis/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1134.webp"
+    },
+    {
+      "index": 1135,
+      "name": "reliefeai/browser-relay",
+      "url": "https://github.com/reliefeai/browser-relay/tree/v1.4.1/skills/browser-relay",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/reliefeai/browser-relay/tree/v1.4.1/skills/browser-relay",
+      "title": "browser-relay/skills/browser-relay at v1.4.1 \u00b7 reliefeai/browser-relay \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1135.webp"
+    },
+    {
+      "index": 1136,
+      "name": "remotion-dev/remotion",
+      "url": "https://officialskills.sh/remotion-dev/skills/remotion",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/remotion-dev/skills/remotion",
+      "title": "Remotion/remotion \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1136.webp"
+    },
+    {
+      "index": 1137,
+      "name": "renezander030/capcut-edit",
+      "url": "https://github.com/renezander030/capcut-cli/tree/master/skills/capcut-edit",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/renezander030/capcut-cli/tree/master/skills/capcut-edit",
+      "title": "capcut-cli/skills/capcut-edit at master \u00b7 renezander030/capcut-cli \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1137.webp"
+    },
+    {
+      "index": 1138,
+      "name": "replicate/replicate",
+      "url": "https://officialskills.sh/replicate/skills/replicate",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/replicate/skills/replicate",
+      "title": "Replicate/replicate \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1138.webp"
+    },
+    {
+      "index": 1139,
+      "name": "ReScienceLab/opc-skills",
+      "url": "https://github.com/ReScienceLab/opc-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/ReScienceLab/opc-skills",
+      "title": "GitHub - ReScienceLab/opc-skills: Agent Skills for Solopreneurs \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1139.webp"
+    },
+    {
+      "index": 1140,
+      "name": "resend/agent-email-inbox",
+      "url": "https://github.com/resend/resend-skills/tree/main/skills/agent-email-inbox",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/resend/resend-skills/tree/main/skills/agent-email-inbox",
+      "title": "resend-skills/skills/agent-email-inbox at main \u00b7 resend/resend-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1140.webp"
+    },
+    {
+      "index": 1141,
+      "name": "resend/email-best-practices",
+      "url": "https://github.com/resend/resend-skills/tree/main/skills/email-best-practices",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/resend/resend-skills/tree/main/skills/email-best-practices",
+      "title": "resend-skills/skills/email-best-practices at main \u00b7 resend/resend-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1141.webp"
+    },
+    {
+      "index": 1142,
+      "name": "resend/react-email",
+      "url": "https://github.com/resend/resend-skills/tree/main/skills/react-email",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/resend/resend-skills/tree/main/skills/react-email",
+      "title": "resend-skills/skills/react-email at main \u00b7 resend/resend-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1142.webp"
+    },
+    {
+      "index": 1143,
+      "name": "resend/resend",
+      "url": "https://github.com/resend/resend-skills/tree/main/skills/resend",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/resend/resend-skills/tree/main/skills/resend",
+      "title": "resend-skills/skills/resend at main \u00b7 resend/resend-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1143.webp"
+    },
+    {
+      "index": 1144,
+      "name": "resend/resend-cli",
+      "url": "https://github.com/resend/resend-skills/tree/main/skills/resend-cli",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/resend/resend-skills/tree/main/skills/resend-cli",
+      "title": "resend-skills/skills/resend-cli at main \u00b7 resend/resend-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1144.webp"
+    },
+    {
+      "index": 1145,
+      "name": "review-implementing",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/review-implementing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/review-implementing",
+      "title": "claude-skills-marketplace/engineering-workflow-plugin/skills/review-implementing at main \u00b7 mhattingpete/claude-skills-marketplace \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1145.webp"
+    },
+    {
+      "index": 1146,
+      "name": "rhiever/evident-charts",
+      "url": "https://github.com/rhiever/evident-charts/tree/main/skills/evident-charts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/rhiever/evident-charts/tree/main/skills/evident-charts",
+      "title": "evident-charts/skills/evident-charts at main \u00b7 rhiever/evident-charts \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1146.webp"
+    },
+    {
+      "index": 1147,
+      "name": "rnthking/redya-xiaohongshu",
+      "url": "https://github.com/rnthking/redya-skills/tree/main/skill/redya-xiaohongshu",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/rnthking/redya-skills/tree/main/skill/redya-xiaohongshu",
+      "title": "redya-skills/skill/redya-xiaohongshu at main \u00b7 rnthking/redya-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1147.webp"
+    },
+    {
+      "index": 1148,
+      "name": "robzolkos/skill-rails-upgrade",
+      "url": "https://github.com/robzolkos/skill-rails-upgrade",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/robzolkos/skill-rails-upgrade",
+      "title": "GitHub - robzolkos/skill-rails-upgrade \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1148.webp"
+    },
+    {
+      "index": 1149,
+      "name": "root-cause-tracing",
+      "url": "https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "HTTP 404; title File not found \u00b7 GitHub"
+    }
+  ],
+  "categoryComplete": false
+}
