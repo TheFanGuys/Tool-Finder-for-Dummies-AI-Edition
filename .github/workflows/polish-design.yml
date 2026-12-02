@@ -1,0 +1,22 @@
+name: Polish Design category and source labels
+on:
+  push:
+    branches: [main]
+    paths: [scripts/polish_design_and_status.py]
+permissions:
+  contents: write
+jobs:
+  polish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - run: python scripts/polish_design_and_status.py
+      - name: Publish curation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html audit/design-captures.json audit/design-category.md assets/design-pages
+          git commit -m "Remove generic UI code and preserve verified source labels"
+          git push origin HEAD:main
