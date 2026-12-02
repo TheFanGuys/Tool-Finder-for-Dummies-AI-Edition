@@ -91,5 +91,12 @@ with sync_playwright() as playwright:
         audit.append(result)
         print(result['status'], name, result.get('reason', ''), flush=True)
     browser.close()
-INDEX.write_text(html[:match.start(2)] + json.dumps(rows, ensure_ascii=False, separators=(',', ':')) + html[match.end(2):])
+for card in cards:
+    if card.get('imagePending'):
+        card['accessNote'] = 'The official source was identified, but its automated page capture returned an access block. Screenshot unavailable; visit the original link directly.'
+        card['linkStatus'] = 'inconclusive'
+html = html[:match.start(2)] + json.dumps(rows, ensure_ascii=False, separators=(',', ':')) + html[match.end(2):]
+html = html.replace("if(r.imagePending){visual.classList.add('livePreview');", "if(r.imagePending&&r.category==='Data'){visual.classList.add('imagePending');visual.replaceChildren(el('span','pendingName',r.name),el('span','previewPendingLabel','Screenshot unavailable'));return visual}if(r.imagePending){visual.classList.add('livePreview');", 1)
+html = html.replace("r.category==='Video & audio'||r.category==='Build')&&!r.imagePending", "r.category==='Video & audio'||r.category==='Build'||r.category==='Motion'||r.category==='Data')&&!r.imagePending")
+INDEX.write_text(html)
 (ROOT/'audit'/'data-captures.json').write_text(json.dumps(audit, indent=2)+'\n')
