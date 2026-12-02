@@ -28,3 +28,7 @@ Status: **unfinished**. The user requires every retained link to have an accurat
 - December 2 next checkpoint: positions 400–449 published in `agent-skills-editorial-0400-0424.json` and `0425-0449.json`. Remote JSON now has 1,173 imported Agent skills: 443 with individual examples and steps, 730 still with template steps. Continue at position 450. The full category remains unfinished.
 
 - December 2 continuation: positions 450–649 published in eight 25-position source ranges, with three earlier duplicate source names absent. Exact remote JSON: 1,173 imported Agent skills, 640 with individual use cases and steps, 533 still template-based. Next position: 650. Source exceptions (including inaccessible pages) and the full-category image/link audit still require final review. Category unfinished.
+
+## 2026-12-02 checkpoint through position 699
+
+The Agent skills source-guided editorial pass reached positions 650–699. All 50 entries received distinct practical examples and first steps. ToolUniverse's repository and skills directory were checked through GitHub after a transient 404 in the source audit; it remains in the catalog. Repository JSON has 1,173 Agent skills entries, 690 with individualized examples/steps and 483 still carrying template guidance. Next batch starts at position 700. This is an editorial checkpoint, not category completion: official link checks, screenshots, descriptions, and rendered site review remain required across the category.
