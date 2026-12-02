@@ -1,6 +1,8 @@
-# Present category audit — December 1, 2026
+# Present category audit — December 1, 2026 (Arizona)
 
-Reviewed **all 16 featured Present entries**, with no duplicate URL across the featured and imported catalogs. All 16 original addresses answered an automated GET request. Google Slides answered with a Google sign-in page, which is expected for its editor; that check does not verify account access. The original LibreOffice Impress page redirected to the general home page, so the card now points to the official download page. Canva Whiteboards redirects to its official online-whiteboard page, so the card uses that address directly.
+All **16 Present cards** retain distinct plain-language descriptions, specific starter projects, and practical actions. The earlier 16 simulated project screens were replaced by **15 actual source-page captures**. Eleven are direct source pages; Gamma, Beautiful.ai, Google Slides, diagrams.net, and Pitch use related official product/help pages when the editor or original landing page returned a challenge or a blank capture (five related pages; ten direct pages). Their `accessNote` fields state the alternate capture URL. The Canva Whiteboards site returned an access challenge to the automated browser; its card displays **Screenshot unavailable** and keeps the original Visit website link. Details are recorded in `present-captures.json`.
+
+A contact sheet of the 15 captures was inspected; Pitch’s first mostly-gradient screenshot was replaced with its official create-a-presentation guide. The published Present filter shows all 16 cards, including Canva’s unavailable label and Pitch’s actual-page label. All 15 published image URLs returned HTTP 200.
 
 | Subcategory | Count | Resources |
 | --- | ---: | --- |
@@ -9,6 +11,4 @@ Reviewed **all 16 featured Present entries**, with no duplicate URL across the f
 | Whiteboards & diagrams | 4 | Excalidraw, tldraw, diagrams.net, Canva Whiteboards |
 | Portfolios | 1 | PortfolioTab |
 
-The whiteboards and diagrams stay in Present as tools for explaining and sharing a project visually; they have their own path rather than appearing as slide editors. The 16 descriptions distinguish hosted products, downloadable desktop software, code libraries, and agent instructions. Each entry has a specific project, actionable first steps, account or installation context, and a separate simulated project screen in `assets/present-projects/`. These are **illustrative concepts**, not screenshots or proof that the linked tool produced them. All SVG files parse successfully.
-
-HTTP response and an official destination do not establish that a paid plan includes exports, that a sign-in works, or that installed software runs on a particular device. No third-party production-site example was added without verification. The separate expanded library remains unaudited by this category pass.
+A website screenshot does not establish paid feature access or successful sign-in. The imported catalog remains outside this category pass.
