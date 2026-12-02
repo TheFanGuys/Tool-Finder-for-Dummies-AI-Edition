@@ -1,0 +1,22 @@
+name: Polish Research cards
+on:
+  push:
+    branches: [main]
+    paths: [scripts/polish_research.py]
+permissions:
+  contents: write
+jobs:
+  polish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - run: python scripts/polish_research.py
+      - name: Publish final card copy
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "Remove repeated Research text and mark source checks"
+          git push origin HEAD:main
