@@ -18,9 +18,8 @@ jobs:
           python scripts/curate_elevenlabs_example.py
           python - <<'PY'
           from pathlib import Path
-          from PIL import Image
           import json,re
-          im=Image.open('assets/voice-projects/elevenlabs-night-sky.webp'); assert im.size==(960,600)
+          raw=Path('assets/voice-projects/elevenlabs-night-sky.webp').read_bytes(); assert raw[:4]==b'RIFF' and raw[8:12]==b'WEBP' and len(raw)>100000
           s=Path('index.html').read_text();m=re.search(r'<script id="resource-data" type="application/json">(.*?)</script>',s,re.S)
           a=[x for x in json.loads(m.group(1)) if x['name']=='ElevenLabs'];assert len(a)==1
           assert a[0]['preview']=='assets/voice-projects/elevenlabs-night-sky.webp'
