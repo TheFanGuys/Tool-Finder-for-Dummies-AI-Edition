@@ -1,0 +1,96 @@
+[
+  {
+    "name": "Motion",
+    "url": "https://github.com/motiondivision/motion",
+    "status": "captured",
+    "captureUrl": "https://github.com/motiondivision/motion",
+    "title": "GitHub - motiondivision/motion: A modern animation library for React and JavaScript \u00b7 GitHub",
+    "image": "assets/motion-sources/motion.webp"
+  },
+  {
+    "name": "GSAP",
+    "url": "https://github.com/greensock/GSAP",
+    "status": "captured",
+    "captureUrl": "https://github.com/greensock/GSAP",
+    "title": "GitHub - greensock/GSAP: GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin. \u00b7 GitHub",
+    "image": "assets/motion-sources/gsap.webp"
+  },
+  {
+    "name": "Lenis",
+    "url": "https://github.com/darkroomengineering/lenis",
+    "status": "captured",
+    "captureUrl": "https://github.com/darkroomengineering/lenis",
+    "title": "GitHub - darkroomengineering/lenis: Smooth scroll as it should be \u00b7 GitHub",
+    "image": "assets/motion-sources/lenis.webp"
+  },
+  {
+    "name": "Anime.js",
+    "url": "https://github.com/juliangarnier/anime",
+    "status": "captured",
+    "captureUrl": "https://github.com/juliangarnier/anime",
+    "title": "GitHub - juliangarnier/anime: JavaScript animation engine \u00b7 GitHub",
+    "image": "assets/motion-sources/animejs.webp"
+  },
+  {
+    "name": "AutoAnimate",
+    "url": "https://github.com/formkit/auto-animate",
+    "status": "captured",
+    "captureUrl": "https://github.com/formkit/auto-animate",
+    "title": "GitHub - formkit/auto-animate: A zero-config, drop-in animation utility that adds smooth transitions to your web app. You can use it with React, Vue, or any other JavaScript application. \u00b7 GitHub",
+    "image": "assets/motion-sources/autoanimate.webp"
+  },
+  {
+    "name": "Lottie Web",
+    "url": "https://github.com/airbnb/lottie-web",
+    "status": "captured",
+    "captureUrl": "https://github.com/airbnb/lottie-web",
+    "title": "GitHub - airbnb/lottie-web: Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/ \u00b7 GitHub",
+    "image": "assets/motion-sources/lottie-web.webp"
+  },
+  {
+    "name": "Three.js",
+    "url": "https://github.com/mrdoob/three.js",
+    "status": "captured",
+    "captureUrl": "https://github.com/mrdoob/three.js",
+    "title": "GitHub - mrdoob/three.js: JavaScript 3D Library. \u00b7 GitHub",
+    "image": "assets/motion-sources/threejs.webp"
+  },
+  {
+    "name": "React Spring",
+    "url": "https://github.com/pmndrs/react-spring",
+    "status": "captured",
+    "captureUrl": "https://github.com/pmndrs/react-spring",
+    "title": "GitHub - pmndrs/react-spring: \u270c\ufe0f A spring physics based React animation library \u00b7 GitHub",
+    "image": "assets/motion-sources/react-spring.webp"
+  },
+  {
+    "name": "Theatre.js",
+    "url": "https://github.com/theatre-js/theatre",
+    "status": "captured",
+    "captureUrl": "https://github.com/theatre-js/theatre",
+    "title": "GitHub - theatre-js/theatre: Motion design editor for the web \u00b7 GitHub",
+    "image": "assets/motion-sources/theatrejs.webp"
+  },
+  {
+    "name": "tsParticles",
+    "url": "https://github.com/tsparticles/tsparticles",
+    "status": "captured",
+    "captureUrl": "https://github.com/tsparticles/tsparticles",
+    "title": "GitHub - tsparticles/tsparticles: tsParticles - Easily create highly customizable JavaScript particles effects, confetti explosions and fireworks animations and use them as animated backgrounds for your website. Ready to use components available for React.js, Vue.js (2.x and 3.x), Angular, Svelte, jQuery, Preact, Inferno, Solid, Riot and Web Components. \u00b7 GitHub",
+    "image": "assets/motion-sources/tsparticles.webp"
+  },
+  {
+    "name": "PixiJS",
+    "url": "https://github.com/pixijs/pixijs",
+    "status": "unavailable",
+    "reason": "Mostly blank screenshot"
+  },
+  {
+    "name": "PixelFX",
+    "url": "https://github.com/patch-gg/pixelfx",
+    "status": "captured",
+    "captureUrl": "https://github.com/patch-gg/pixelfx",
+    "title": "GitHub - patch-gg/pixelfx: 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own. \u00b7 GitHub",
+    "image": "assets/motion-sources/pixelfx.webp"
+  }
+]
