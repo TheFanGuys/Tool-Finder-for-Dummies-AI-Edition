@@ -119,56 +119,78 @@
       "name": "Awesome Vision World Model",
       "source": "https://github.com/AIWorldLab/Awesome-Vision-World-Model",
       "title": "GitHub - AIWorldLab/Awesome-Vision-World-Model: From Seeing to Knowing the World: A Survey of Vision World Models \u00b7 GitHub"
+    },
+    {
+      "name": "Genspark",
+      "source": "https://www.genspark.ai/",
+      "title": "Genspark - Your All-in-One AI Workspace",
+      "method": "connected page reader"
+    },
+    {
+      "name": "SciSpace",
+      "source": "https://typeset.io/",
+      "title": "SciSpace | AI for Scientific Research",
+      "method": "connected page reader"
+    },
+    {
+      "name": "Scholarcy",
+      "source": "https://www.scholarcy.com/",
+      "title": "Scholarcy - Knowledge made simple",
+      "method": "connected page reader"
+    },
+    {
+      "name": "Scite",
+      "source": "https://scite.ai/",
+      "title": "AI for Research | Scite",
+      "method": "connected page reader"
+    },
+    {
+      "name": "OpenAlex",
+      "source": "https://openalex.org/",
+      "title": "OpenAlex: The open catalog to the global research system",
+      "method": "connected page reader"
+    },
+    {
+      "name": "Europe PMC",
+      "source": "https://europepmc.org/",
+      "title": "Home - Europe PMC",
+      "method": "connected page reader"
+    },
+    {
+      "name": "PubMed",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "PubMed",
+      "method": "connected page reader"
+    },
+    {
+      "name": "STEP Bible",
+      "source": "https://www.stepbible.org/",
+      "title": "Gen 1 | ESV | STEP | In the  beginning, God created the heavens and the earth.",
+      "method": "connected page reader"
+    },
+    {
+      "name": "Bible Odyssey",
+      "source": "https://www.bibleodyssey.org/",
+      "title": "Home - Bible Odyssey",
+      "method": "connected page reader"
+    },
+    {
+      "name": "Wikidata Query Service",
+      "source": "https://query.wikidata.org/",
+      "title": "Wikidata Query Service (QLever)",
+      "method": "connected page reader"
+    },
+    {
+      "name": "LMArena",
+      "source": "https://lmarena.ai/",
+      "title": "Arena AI: The Official AI Ranking & LLM Leaderboard",
+      "method": "connected page reader"
     }
   ],
   "unavailable": [
     {
-      "name": "Genspark",
-      "reason": "403 Just a moment..."
-    },
-    {
-      "name": "SciSpace",
-      "reason": "403 ERROR: The request could not be satisfied"
-    },
-    {
-      "name": "Scholarcy",
-      "reason": "403 Just a moment..."
-    },
-    {
-      "name": "Scite",
-      "reason": "403 ERROR: The request could not be satisfied"
-    },
-    {
-      "name": "OpenAlex",
-      "reason": "403 OpenAlex \u2014 please use the API"
-    },
-    {
-      "name": "Europe PMC",
-      "reason": "403 Just a moment..."
-    },
-    {
-      "name": "PubMed",
-      "reason": "403 403"
-    },
-    {
       "name": "Project Gutenberg",
       "reason": "503 Temporarily Down for Maintenance"
-    },
-    {
-      "name": "STEP Bible",
-      "reason": "403 Just a moment..."
-    },
-    {
-      "name": "Bible Odyssey",
-      "reason": "403 Just a moment..."
-    },
-    {
-      "name": "Wikidata Query Service",
-      "reason": "429 Wikimedia Error"
-    },
-    {
-      "name": "LMArena",
-      "reason": "403 Just a moment..."
     }
   ]
-}
+}\n
