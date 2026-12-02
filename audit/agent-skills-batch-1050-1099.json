@@ -1,0 +1,507 @@
+{
+  "start": 1050,
+  "endExclusive": 1100,
+  "results": [
+    {
+      "index": 1050,
+      "name": "phuryn/gtm-motions",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/gtm-motions",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/gtm-motions",
+      "title": "pm-skills/pm-go-to-market/skills/gtm-motions at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1050.webp"
+    },
+    {
+      "index": 1051,
+      "name": "phuryn/gtm-strategy",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/gtm-strategy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/gtm-strategy",
+      "title": "pm-skills/pm-go-to-market/skills/gtm-strategy at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1051.webp"
+    },
+    {
+      "index": 1052,
+      "name": "phuryn/ideal-customer-profile",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/ideal-customer-profile",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-go-to-market/skills/ideal-customer-profile",
+      "title": "pm-skills/pm-go-to-market/skills/ideal-customer-profile at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1052.webp"
+    },
+    {
+      "index": 1053,
+      "name": "phuryn/identify-assumptions-existing",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/identify-assumptions-existing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/identify-assumptions-existing",
+      "title": "pm-skills/pm-product-discovery/skills/identify-assumptions-existing at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1053.webp"
+    },
+    {
+      "index": 1054,
+      "name": "phuryn/identify-assumptions-new",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/identify-assumptions-new",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/identify-assumptions-new",
+      "title": "pm-skills/pm-product-discovery/skills/identify-assumptions-new at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1054.webp"
+    },
+    {
+      "index": 1055,
+      "name": "phuryn/interview-script",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/interview-script",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/interview-script",
+      "title": "pm-skills/pm-product-discovery/skills/interview-script at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1055.webp"
+    },
+    {
+      "index": 1056,
+      "name": "phuryn/job-stories",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/job-stories",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/job-stories",
+      "title": "pm-skills/pm-execution/skills/job-stories at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1056.webp"
+    },
+    {
+      "index": 1057,
+      "name": "phuryn/lean-canvas",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/lean-canvas",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/lean-canvas",
+      "title": "pm-skills/pm-product-strategy/skills/lean-canvas at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1057.webp"
+    },
+    {
+      "index": 1058,
+      "name": "phuryn/market-segments",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-segments",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-segments",
+      "title": "pm-skills/pm-market-research/skills/market-segments at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1058.webp"
+    },
+    {
+      "index": 1059,
+      "name": "phuryn/market-sizing",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-sizing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/market-sizing",
+      "title": "pm-skills/pm-market-research/skills/market-sizing at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1059.webp"
+    },
+    {
+      "index": 1060,
+      "name": "phuryn/marketing-ideas",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/marketing-ideas",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/marketing-ideas",
+      "title": "pm-skills/pm-marketing-growth/skills/marketing-ideas at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1060.webp"
+    },
+    {
+      "index": 1061,
+      "name": "phuryn/metrics-dashboard",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/metrics-dashboard",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/metrics-dashboard",
+      "title": "pm-skills/pm-product-discovery/skills/metrics-dashboard at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1061.webp"
+    },
+    {
+      "index": 1062,
+      "name": "phuryn/monetization-strategy",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/monetization-strategy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/monetization-strategy",
+      "title": "pm-skills/pm-product-strategy/skills/monetization-strategy at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1062.webp"
+    },
+    {
+      "index": 1063,
+      "name": "phuryn/north-star-metric",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/north-star-metric",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/north-star-metric",
+      "title": "pm-skills/pm-marketing-growth/skills/north-star-metric at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1063.webp"
+    },
+    {
+      "index": 1064,
+      "name": "phuryn/opportunity-solution-tree",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/opportunity-solution-tree",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/opportunity-solution-tree",
+      "title": "pm-skills/pm-product-discovery/skills/opportunity-solution-tree at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1064.webp"
+    },
+    {
+      "index": 1065,
+      "name": "phuryn/outcome-roadmap",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/outcome-roadmap",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/outcome-roadmap",
+      "title": "pm-skills/pm-execution/skills/outcome-roadmap at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1065.webp"
+    },
+    {
+      "index": 1066,
+      "name": "phuryn/pestle-analysis",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/pestle-analysis",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/pestle-analysis",
+      "title": "pm-skills/pm-product-strategy/skills/pestle-analysis at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1066.webp"
+    },
+    {
+      "index": 1067,
+      "name": "phuryn/porters-five-forces",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/porters-five-forces",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/porters-five-forces",
+      "title": "pm-skills/pm-product-strategy/skills/porters-five-forces at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1067.webp"
+    },
+    {
+      "index": 1068,
+      "name": "phuryn/positioning-ideas",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/positioning-ideas",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/positioning-ideas",
+      "title": "pm-skills/pm-marketing-growth/skills/positioning-ideas at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1068.webp"
+    },
+    {
+      "index": 1069,
+      "name": "phuryn/pre-mortem",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/pre-mortem",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/pre-mortem",
+      "title": "pm-skills/pm-execution/skills/pre-mortem at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1069.webp"
+    },
+    {
+      "index": 1070,
+      "name": "phuryn/pricing-strategy",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/pricing-strategy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/pricing-strategy",
+      "title": "pm-skills/pm-product-strategy/skills/pricing-strategy at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1070.webp"
+    },
+    {
+      "index": 1071,
+      "name": "phuryn/prioritization-frameworks",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/prioritization-frameworks",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/prioritization-frameworks",
+      "title": "pm-skills/pm-execution/skills/prioritization-frameworks at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1071.webp"
+    },
+    {
+      "index": 1072,
+      "name": "phuryn/prioritize-assumptions",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/prioritize-assumptions",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/prioritize-assumptions",
+      "title": "pm-skills/pm-product-discovery/skills/prioritize-assumptions at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1072.webp"
+    },
+    {
+      "index": 1073,
+      "name": "phuryn/prioritize-features",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/prioritize-features",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/prioritize-features",
+      "title": "pm-skills/pm-product-discovery/skills/prioritize-features at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1073.webp"
+    },
+    {
+      "index": 1074,
+      "name": "phuryn/privacy-policy",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-toolkit/skills/privacy-policy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-toolkit/skills/privacy-policy",
+      "title": "pm-skills/pm-toolkit/skills/privacy-policy at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1074.webp"
+    },
+    {
+      "index": 1075,
+      "name": "phuryn/product-name",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/product-name",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/product-name",
+      "title": "pm-skills/pm-marketing-growth/skills/product-name at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1075.webp"
+    },
+    {
+      "index": 1076,
+      "name": "phuryn/product-strategy",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-strategy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-strategy",
+      "title": "pm-skills/pm-product-strategy/skills/product-strategy at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1076.webp"
+    },
+    {
+      "index": 1077,
+      "name": "phuryn/product-vision",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-vision",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/product-vision",
+      "title": "pm-skills/pm-product-strategy/skills/product-vision at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1077.webp"
+    },
+    {
+      "index": 1078,
+      "name": "phuryn/release-notes",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/release-notes",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/release-notes",
+      "title": "pm-skills/pm-execution/skills/release-notes at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1078.webp"
+    },
+    {
+      "index": 1079,
+      "name": "phuryn/retro",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/retro",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/retro",
+      "title": "pm-skills/pm-execution/skills/retro at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1079.webp"
+    },
+    {
+      "index": 1080,
+      "name": "phuryn/review-resume",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-toolkit/skills/review-resume",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-toolkit/skills/review-resume",
+      "title": "pm-skills/pm-toolkit/skills/review-resume at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1080.webp"
+    },
+    {
+      "index": 1081,
+      "name": "phuryn/sentiment-analysis",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/sentiment-analysis",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/sentiment-analysis",
+      "title": "pm-skills/pm-market-research/skills/sentiment-analysis at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1081.webp"
+    },
+    {
+      "index": 1082,
+      "name": "phuryn/sprint-plan",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/sprint-plan",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/sprint-plan",
+      "title": "pm-skills/pm-execution/skills/sprint-plan at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1082.webp"
+    },
+    {
+      "index": 1083,
+      "name": "phuryn/sql-queries",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/sql-queries",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/sql-queries",
+      "title": "pm-skills/pm-data-analytics/skills/sql-queries at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1083.webp"
+    },
+    {
+      "index": 1084,
+      "name": "phuryn/stakeholder-map",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/stakeholder-map",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/stakeholder-map",
+      "title": "pm-skills/pm-execution/skills/stakeholder-map at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1084.webp"
+    },
+    {
+      "index": 1085,
+      "name": "phuryn/startup-canvas",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/startup-canvas",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/startup-canvas",
+      "title": "pm-skills/pm-product-strategy/skills/startup-canvas at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1085.webp"
+    },
+    {
+      "index": 1086,
+      "name": "phuryn/summarize-interview",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/summarize-interview",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery/skills/summarize-interview",
+      "title": "pm-skills/pm-product-discovery/skills/summarize-interview at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1086.webp"
+    },
+    {
+      "index": 1087,
+      "name": "phuryn/summarize-meeting",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/summarize-meeting",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/summarize-meeting",
+      "title": "pm-skills/pm-execution/skills/summarize-meeting at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1087.webp"
+    },
+    {
+      "index": 1088,
+      "name": "phuryn/swot-analysis",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/swot-analysis",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/swot-analysis",
+      "title": "pm-skills/pm-product-strategy/skills/swot-analysis at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1088.webp"
+    },
+    {
+      "index": 1089,
+      "name": "phuryn/test-scenarios",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/test-scenarios",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/test-scenarios",
+      "title": "pm-skills/pm-execution/skills/test-scenarios at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1089.webp"
+    },
+    {
+      "index": 1090,
+      "name": "phuryn/user-personas",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/user-personas",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/user-personas",
+      "title": "pm-skills/pm-market-research/skills/user-personas at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1090.webp"
+    },
+    {
+      "index": 1091,
+      "name": "phuryn/user-segmentation",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/user-segmentation",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-market-research/skills/user-segmentation",
+      "title": "pm-skills/pm-market-research/skills/user-segmentation at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1091.webp"
+    },
+    {
+      "index": 1092,
+      "name": "phuryn/user-stories",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/user-stories",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/user-stories",
+      "title": "pm-skills/pm-execution/skills/user-stories at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1092.webp"
+    },
+    {
+      "index": 1093,
+      "name": "phuryn/value-prop-statements",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/value-prop-statements",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-marketing-growth/skills/value-prop-statements",
+      "title": "pm-skills/pm-marketing-growth/skills/value-prop-statements at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1093.webp"
+    },
+    {
+      "index": 1094,
+      "name": "phuryn/value-proposition",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/value-proposition",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-product-strategy/skills/value-proposition",
+      "title": "pm-skills/pm-product-strategy/skills/value-proposition at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1094.webp"
+    },
+    {
+      "index": 1095,
+      "name": "phuryn/wwas",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/wwas",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/wwas",
+      "title": "pm-skills/pm-execution/skills/wwas at main \u00b7 phuryn/pm-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1095.webp"
+    },
+    {
+      "index": 1096,
+      "name": "Pixelbin-Media-Generation",
+      "url": "https://github.com/anandpareek-hub/pixelbin-claude-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/anandpareek-hub/pixelbin-claude-skill",
+      "title": "GitHub - anandpareek-hub/pixelbin-claude-skill: Claude skill for production media pipelines \u2014 85+ AI APIs, 60+ URL transformations, CDN, DAM. Drop product photos in chat, get e-commerce-ready output. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1096.webp"
+    },
+    {
+      "index": 1097,
+      "name": "plasma-ai/fractal",
+      "url": "https://github.com/plasma-ai/fractal/tree/main/fractal/skills/fractal",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/plasma-ai/fractal/tree/main/fractal/skills/fractal",
+      "title": "fractal/fractal/skills/fractal at main \u00b7 plasma-ai/fractal \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1097.webp"
+    },
+    {
+      "index": 1098,
+      "name": "posteyai/skills",
+      "url": "https://github.com/posteyai/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/posteyai/skills",
+      "title": "GitHub - posteyai/skills: Postey MCP server and agent skills. Draft, schedule and publish social posts to nine platforms from any AI agent. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1098.webp"
+    },
+    {
+      "index": 1099,
+      "name": "prisma/skills",
+      "url": "https://github.com/prisma/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/prisma/skills",
+      "title": "GitHub - prisma/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1099.webp"
+    }
+  ],
+  "categoryComplete": false
+}
