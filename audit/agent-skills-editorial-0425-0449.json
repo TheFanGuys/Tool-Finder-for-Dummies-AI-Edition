@@ -1,0 +1,152 @@
+[
+  {
+    "name": "GAURAV-1313/codecall",
+    "description": "Quizzes you on agent-written code, traces flows, runs debugging drills",
+    "example": "Check whether you understand code an AI agent wrote.",
+    "steps": "Read quiz and debugging-drill modes. Give it a small test patch, answer a data-flow question, then trace the actual code to verify the explanation."
+  },
+  {
+    "name": "GiaSip/giasip-research",
+    "description": "Source-linked research reports with explicit unresolved checks",
+    "example": "Produce a short source-linked report on a narrow public question.",
+    "steps": "Read its citation and unresolved-check requirements. Open the original sources, compare dates and claims, and leave uncertain points explicitly marked."
+  },
+  {
+    "name": "garrytan/setup-deploy",
+    "description": "Deploy Configurator: one-time setup for /land-and-deploy",
+    "example": "Configure a test deployment target for a reviewed PR.",
+    "steps": "Read the one-time setup and environment requirements. Use a disposable project, inspect secrets and destination, run a preview deployment, and verify health checks."
+  },
+  {
+    "name": "garrytan/ship",
+    "description": "Release Engineer: sync main, run tests, audit coverage, push, open PR",
+    "example": "Prepare a small change for review without merging it.",
+    "steps": "Read its branch sync, test and coverage gates. Run on a disposable repository, inspect the diff and opened PR, and confirm CI results before asking for merge."
+  },
+  {
+    "name": "garrytan/unfreeze",
+    "description": "Unlock: remove the /freeze boundary",
+    "example": "Remove a temporary file edit lock after a debugging task.",
+    "steps": "Read the lock state and release instructions. In a test project, verify the current boundary, unfreeze it, and confirm normal edits are restored."
+  },
+  {
+    "name": "get-shit-done",
+    "description": "Lightweight meta-prompting, context engineering, and spec-driven development system for Claude Code by TÂCHES",
+    "example": "Turn a vague coding request into a focused plan and checkpoints.",
+    "steps": "Read its context and spec workflow. Use a disposable feature, define acceptance criteria and a small first slice, then review each completed checkpoint against the repository."
+  },
+  {
+    "name": "gfargo/tui-design-skill",
+    "description": "Design and review clean, professional terminal UIs and CLIs",
+    "example": "Make a terminal menu readable and keyboard friendly.",
+    "steps": "Read TUI layout and interaction rules. Build a sample three-choice screen, test narrow terminal widths and keyboard movement, and inspect contrast and help text."
+  },
+  {
+    "name": "git-pushing",
+    "description": "Automate git operations and repository interactions.",
+    "example": "Push a test branch after checking the exact files and target.",
+    "steps": "Read its Git operation and branch safeguards. Inspect status and diff, commit only intended files, push a disposable branch, and verify the remote commit."
+  },
+  {
+    "name": "gitroomhq/postiz-agent",
+    "description": "Schedule social media posts across 28+ platforms programmatically",
+    "example": "Schedule a draft social post through Postiz in a test account.",
+    "steps": "Read connection and supported-platform requirements. Select one account, review content and schedule in the preview, and verify the queued item before live publishing."
+  },
+  {
+    "name": "gokapso/automate-whatsapp",
+    "description": "Build WhatsApp automations with workflows and agents",
+    "example": "Prototype a WhatsApp reply workflow for a test number.",
+    "steps": "Read webhook and agent workflow setup. Use an isolated test account, send a sample message, inspect the proposed response and delivery logs, and review consent before automation."
+  },
+  {
+    "name": "gokapso/integrate-whatsapp",
+    "description": "Connect WhatsApp, set up webhooks, and send messages",
+    "example": "Connect a test WhatsApp number and receive one webhook event.",
+    "steps": "Read account and webhook verification steps. Register a disposable endpoint, send a test message, inspect signature and payload, and review send permissions."
+  },
+  {
+    "name": "gokapso/observe-whatsapp",
+    "description": "Debug WhatsApp delivery issues and run health checks",
+    "example": "Diagnose a test WhatsApp message that did not arrive.",
+    "steps": "Read health-check and delivery-status tools. Trace one message ID through webhook and provider logs, check timestamps, and confirm the actual failure reason."
+  },
+  {
+    "name": "gomarble-ai/marketing-agent",
+    "description": "Analyze and manage Meta and Google Ads via GoMarble MCP",
+    "example": "Inspect sample Meta and Google Ads performance through an AI agent.",
+    "steps": "Read GoMarble MCP scopes. Start with a read-only test account, request one dated campaign report, recalculate totals, and review any proposed budget changes separately."
+  },
+  {
+    "name": "gongdear/cline-pilot",
+    "description": "Delegate coding tasks to Cline CLI with context management",
+    "example": "Give Cline CLI a bounded coding task with the right files.",
+    "steps": "Read delegation and context management setup. Use a disposable repo, specify one file and acceptance test, then inspect Cline’s commands, diff and result."
+  },
+  {
+    "name": "google-gemini/gemini-api-dev",
+    "description": "Best practices for developing Gemini-powered apps using the Gemini API",
+    "example": "Make a minimal Gemini API request in a sample app.",
+    "steps": "Read current model and SDK guidance. Use a test key and non-sensitive prompt, inspect response and token usage, and compare code with the official API example."
+  },
+  {
+    "name": "google-gemini/gemini-interactions-api",
+    "description": "Building apps with the Gemini Interactions API for text, chat, streaming, and image generation",
+    "example": "Prototype a short multi-turn Gemini interaction.",
+    "steps": "Read request and response lifecycle for the Interactions API. Use a disposable app, send two test turns, inspect state and streaming behavior, and handle errors."
+  },
+  {
+    "name": "google-gemini/gemini-live-api-dev",
+    "description": "Building real-time bidirectional streaming apps with the Gemini Live API",
+    "example": "Build a test real-time voice exchange with Gemini Live.",
+    "steps": "Read bidirectional stream and audio format requirements. Use a short non-sensitive recording, verify latency and turn boundaries, and inspect connection cleanup."
+  },
+  {
+    "name": "google-workspace-skills",
+    "description": "Suite of Google Workspace integrations: Gmail, Calendar, Chat, Docs, Sheets, Slides, and Drive with cross-platform OAuth. *By @sanjay3290",
+    "example": "Choose one Google Workspace integration for a test task.",
+    "steps": "Open the suite catalog and locate a specific Gmail, Calendar or Docs skill. Read its access scopes, try a read-only request on test data, and review any write permission separately."
+  },
+  {
+    "name": "google/cloud/agent-platform-skill-registry",
+    "description": "Interact with the Gemini Enterprise Agent Platform Skill Registry to create and search for available skills.",
+    "example": "Find one existing skill in a test Agent Platform registry.",
+    "steps": "Read registry search and creation commands. Use a test project, search by a narrow term, inspect skill metadata and permissions, and avoid creating a duplicate."
+  },
+  {
+    "name": "google/cloud/alloydb-basics",
+    "description": "Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB model context protocol (MCP) tools for automated database operations.",
+    "example": "Inspect a test AlloyDB cluster before planning a change.",
+    "steps": "Read cluster, instance and backup commands. Confirm project and region, request read-only status, and review backup and cost implications before mutation."
+  },
+  {
+    "name": "google/cloud/bigquery-basics",
+    "description": "Manages datasets, tables, and jobs in BigQuery, and integrates with BigQuery ML and Gemini for advanced data analytics and AI-driven insights.",
+    "example": "Run a small read-only BigQuery query against a public dataset.",
+    "steps": "Read dataset and job selection. Set a test project and query limit, inspect schema and bytes processed, then verify the resulting aggregate."
+  },
+  {
+    "name": "google/cloud/cloud-run-basics",
+    "description": "Manages Cloud Run services, jobs, and worker pools.",
+    "example": "Review a test Cloud Run service configuration.",
+    "steps": "Read service and job operations. Confirm project, region and revision, inspect environment and access settings, then deploy only to a disposable service."
+  },
+  {
+    "name": "google/cloud/cloud-sql-basics",
+    "description": "This file generates or explains Cloud SQL resources.",
+    "example": "Inspect a test Cloud SQL instance and its backup state.",
+    "steps": "Read resource and connection guidance. Confirm project and instance, query status and backup configuration, then review any proposed change and cost."
+  },
+  {
+    "name": "google/cloud/firebase-basics",
+    "description": "Use this skill whenever you are working on a project that uses Firebase products or services, especially for mobile or web apps.",
+    "example": "Choose the right Firebase guidance for a test app.",
+    "steps": "Read the project detection and topic-routing rules. Inspect existing Firebase config, select a focused auth, hosting or database skill, and test in an emulator."
+  },
+  {
+    "name": "google/cloud/gemini-agents-api",
+    "description": "Manages custom Agent resources on Gemini Enterprise Agent Platform.",
+    "example": "Inspect a custom agent resource on a test Gemini Enterprise Agent Platform.",
+    "steps": "Read Agent resource and authentication operations. Confirm project and resource ID, perform a read-only lookup, and review tools and permissions before updating it."
+  }
+]
