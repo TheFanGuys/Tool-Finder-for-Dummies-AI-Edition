@@ -64,3 +64,5 @@ for r in original:
 remaining=[r for r in rows if r['category']=='Research'];assert len(remaining)==len(steps)==36
 html=html[:m.start(2)]+json.dumps(rows,ensure_ascii=False,separators=(',',':'))+html[m.end(2):];p.write_text(html)
 (root/'audit/research-category.md').write_text('# Research category\n\nOriginal: 74 cards. Retained 36 research sources and AI research tools; moved 38 general assistants, writing tools, note-taking apps, courses, and developer evaluation tools to their functional categories. Each retained card has a specific first action and example use. Capture results are logged separately.\n')
+
+# Re-run after restoring readable catalog.
