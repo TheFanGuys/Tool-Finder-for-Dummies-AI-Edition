@@ -1,0 +1,174 @@
+{
+  "actualPageCaptures": [
+    {
+      "name": "Perplexity",
+      "source": "https://www.perplexity.ai/",
+      "title": "Perplexity"
+    },
+    {
+      "name": "NotebookLM",
+      "source": "https://notebooklm.google.com/",
+      "title": "Gemini Notebook"
+    },
+    {
+      "name": "Elicit",
+      "source": "https://elicit.com/",
+      "title": "Elicit: AI for research & decision-making"
+    },
+    {
+      "name": "Zotero",
+      "source": "https://www.zotero.org/",
+      "title": "Zotero | Your personal research assistant"
+    },
+    {
+      "name": "Consensus",
+      "source": "https://consensus.app/",
+      "title": "Consensus: AI for Research"
+    },
+    {
+      "name": "Humata",
+      "source": "https://www.humata.ai/",
+      "title": "Humata: AI meets your knowledge base"
+    },
+    {
+      "name": "Hugging Face Trending Papers",
+      "source": "https://huggingface.co/papers/trending",
+      "title": "Trending Papers - Hugging Face"
+    },
+    {
+      "name": "Semantic Scholar",
+      "source": "https://www.semanticscholar.org/",
+      "title": "Semantic Scholar | AI-Powered Research Tool"
+    },
+    {
+      "name": "Crossref",
+      "source": "https://search.crossref.org/",
+      "title": "Crossref Metadata Search"
+    },
+    {
+      "name": "CORE",
+      "source": "https://core.ac.uk/",
+      "title": "The world\u2019s largest collection of open access research papers"
+    },
+    {
+      "name": "Unpaywall",
+      "source": "https://unpaywall.org/",
+      "title": "Unpaywall: An open database of 20 million free scholarly articles"
+    },
+    {
+      "name": "ResearchRabbit",
+      "source": "https://www.researchrabbit.ai/",
+      "title": "ResearchRabbit: AI Tool for Smarter, Faster Literature Reviews"
+    },
+    {
+      "name": "Connected Papers",
+      "source": "https://www.connectedpapers.com/",
+      "title": "Connected Papers | Find and explore academic papers"
+    },
+    {
+      "name": "Litmaps",
+      "source": "https://www.litmaps.com/",
+      "title": "Litmaps | Your Literature Review Assistant"
+    },
+    {
+      "name": "Dimensions",
+      "source": "https://www.dimensions.ai/",
+      "title": "Dimensions AI | The most advanced scientific research database"
+    },
+    {
+      "name": "Internet Archive",
+      "source": "https://archive.org/",
+      "title": "Internet Archive: Digital Library of Free & Borrowable Texts, Movies, Music & Wayback Machine"
+    },
+    {
+      "name": "Google Books",
+      "source": "https://books.google.com/",
+      "title": "Google Books: Find, Preview, and Read Books Online."
+    },
+    {
+      "name": "Perseus Digital Library",
+      "source": "https://www.perseus.tufts.edu/hopper/",
+      "title": "Perseus Digital Library"
+    },
+    {
+      "name": "Sefaria",
+      "source": "https://www.sefaria.org/",
+      "title": "Sefaria: a Living Library of Jewish Texts Online"
+    },
+    {
+      "name": "Google Dataset Search",
+      "source": "https://datasetsearch.research.google.com/",
+      "title": "Dataset Search"
+    },
+    {
+      "name": "Stanford HELM",
+      "source": "https://crfm.stanford.edu/helm/",
+      "title": "Holistic Evaluation of Language Models (HELM)"
+    },
+    {
+      "name": "Artificial Analysis",
+      "source": "https://artificialanalysis.ai/",
+      "title": "AI Model & API Providers Analysis | Artificial Analysis"
+    },
+    {
+      "name": "Awesome Memory for Agents",
+      "source": "https://github.com/TsinghuaC3I/Awesome-Memory-for-Agents",
+      "title": "GitHub - TsinghuaC3I/Awesome-Memory-for-Agents: A Collection of Papers about Memory for Language Agents \u00b7 GitHub"
+    },
+    {
+      "name": "Awesome Vision World Model",
+      "source": "https://github.com/AIWorldLab/Awesome-Vision-World-Model",
+      "title": "GitHub - AIWorldLab/Awesome-Vision-World-Model: From Seeing to Knowing the World: A Survey of Vision World Models \u00b7 GitHub"
+    }
+  ],
+  "unavailable": [
+    {
+      "name": "Genspark",
+      "reason": "403 Just a moment..."
+    },
+    {
+      "name": "SciSpace",
+      "reason": "403 ERROR: The request could not be satisfied"
+    },
+    {
+      "name": "Scholarcy",
+      "reason": "403 Just a moment..."
+    },
+    {
+      "name": "Scite",
+      "reason": "403 ERROR: The request could not be satisfied"
+    },
+    {
+      "name": "OpenAlex",
+      "reason": "403 OpenAlex \u2014 please use the API"
+    },
+    {
+      "name": "Europe PMC",
+      "reason": "403 Just a moment..."
+    },
+    {
+      "name": "PubMed",
+      "reason": "403 403"
+    },
+    {
+      "name": "Project Gutenberg",
+      "reason": "503 Temporarily Down for Maintenance"
+    },
+    {
+      "name": "STEP Bible",
+      "reason": "403 Just a moment..."
+    },
+    {
+      "name": "Bible Odyssey",
+      "reason": "403 Just a moment..."
+    },
+    {
+      "name": "Wikidata Query Service",
+      "reason": "429 Wikimedia Error"
+    },
+    {
+      "name": "LMArena",
+      "reason": "403 Just a moment..."
+    }
+  ]
+}
