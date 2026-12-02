@@ -1,0 +1,507 @@
+{
+  "start": 50,
+  "endExclusive": 100,
+  "results": [
+    {
+      "index": 50,
+      "name": "aaron-he-zhu/aaron-marketing-skills",
+      "url": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+      "title": "GitHub - aaron-he-zhu/aaron-marketing-skills: 120 marketing skills as an AI marketing staff \u2014 plugin, portable skills, or an 8-bot team across 7 disciplines (narrative, SEO/GEO, social, email, paid, influencer, launch) on one contract, with 8 auditor gates: TALE \u00b7 CORE-EEAT \u00b7 CITE \u00b7 ECHO \u00b7 SEND \u00b7 ROAS \u00b7 STAR \u00b7 RAMP. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0050.webp"
+    },
+    {
+      "index": 51,
+      "name": "abdiraimov-otabek/dashboard-design-skill",
+      "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+      "title": "GitHub - abdiraimov-otabek/dashboard-design-skill: A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127 shipped dashboards. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0051.webp"
+    },
+    {
+      "index": 52,
+      "name": "Aboudjem/humanizer-skill",
+      "url": "https://github.com/Aboudjem/humanizer-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Aboudjem/humanizer-skill",
+      "title": "GitHub - Aboudjem/humanizer-skill: See why a draft sounds like AI and rewrite it in one of five voices: 55 named patterns, a 0 to 100 score, a fact check. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0052.webp"
+    },
+    {
+      "index": 53,
+      "name": "AbubakrChan/product-launch-motion",
+      "url": "https://github.com/AbubakrChan/product-launch-motion",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/AbubakrChan/product-launch-motion",
+      "title": "GitHub - AbubakrChan/product-launch-motion: Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a cursor that drives every change, beat-synced SFX, 60 fps motion blur. v2: use with Claude Opus 5.5. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0053.webp"
+    },
+    {
+      "index": 54,
+      "name": "AceDataCloud/fish-audio",
+      "url": "https://github.com/AceDataCloud/Skills/tree/main/skills/fish-audio",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/AceDataCloud/Skills/tree/main/skills/fish-audio",
+      "title": "Skills/skills/fish-audio at main \u00b7 AceDataCloud/Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0054.webp"
+    },
+    {
+      "index": 55,
+      "name": "addyosmani/accessibility",
+      "url": "https://officialskills.sh/addyosmani/skills/accessibility",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/addyosmani/skills/accessibility",
+      "title": "Addy Osmani/accessibility \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0055.webp"
+    },
+    {
+      "index": 56,
+      "name": "addyosmani/best-practices",
+      "url": "https://officialskills.sh/addyosmani/skills/best-practices",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/addyosmani/skills/best-practices",
+      "title": "Addy Osmani/best-practices \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0056.webp"
+    },
+    {
+      "index": 57,
+      "name": "addyosmani/core-web-vitals",
+      "url": "https://officialskills.sh/addyosmani/skills/core-web-vitals",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/addyosmani/skills/core-web-vitals",
+      "title": "Addy Osmani/core-web-vitals \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0057.webp"
+    },
+    {
+      "index": 58,
+      "name": "addyosmani/performance",
+      "url": "https://officialskills.sh/addyosmani/skills/performance",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/addyosmani/skills/performance",
+      "title": "Addy Osmani/performance \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0058.webp"
+    },
+    {
+      "index": 59,
+      "name": "addyosmani/seo",
+      "url": "https://officialskills.sh/addyosmani/skills/seo",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/addyosmani/skills/seo",
+      "title": "Addy Osmani/seo \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0059.webp"
+    },
+    {
+      "index": 60,
+      "name": "addyosmani/web-quality-audit",
+      "url": "https://officialskills.sh/addyosmani/skills/web-quality-audit",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/addyosmani/skills/web-quality-audit",
+      "title": "Addy Osmani/web-quality-audit \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0060.webp"
+    },
+    {
+      "index": 61,
+      "name": "adkit/ads-skills",
+      "url": "https://github.com/adkit/ads-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/adkit/ads-skills",
+      "title": "GitHub - adkit/ads-skills: Claude skills to run ads: advertising & marketing strategy, campaign structure, targeting, creative, and budgets for Google Ads, Meta Ads, TikTok & more. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0061.webp"
+    },
+    {
+      "index": 62,
+      "name": "agiwhitelist/auteur",
+      "url": "https://github.com/agiwhitelist/auteur",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/agiwhitelist/auteur",
+      "title": "GitHub - agiwhitelist/auteur: The Claude Code skill that directs a website like a film. Commit-sheet, generated assets, build, and an executable anti-slop linter that gates every ship. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0062.webp"
+    },
+    {
+      "index": 63,
+      "name": "AgriciDaniel/claude-seo",
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/AgriciDaniel/claude-seo",
+      "title": "GitHub - AgriciDaniel/claude-seo: Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0063.webp"
+    },
+    {
+      "index": 64,
+      "name": "AIDevGTM/gtm-cofounder",
+      "url": "https://github.com/AIDevGTM/gtm-cofounder",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/AIDevGTM/gtm-cofounder",
+      "title": "GitHub - AIDevGTM/gtm-cofounder: #1 Product of The Day @ Product Hunt. The GTM co-founder you don't have. Open-source GTM Agent Skills for developer tools and AI products, for founders, GTM hires, and founding AEs: positioning, first users, launch, pricing. Sharpened by Frankl & Czakon. MIT. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0064.webp"
+    },
+    {
+      "index": 65,
+      "name": "akii-technologies-ltd/schema-markup",
+      "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup",
+      "title": "akii-seo-ai-search-optimizer/skills/schema-markup at main \u00b7 akii-technologies-ltd/akii-seo-ai-search-optimizer \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0065.webp"
+    },
+    {
+      "index": 66,
+      "name": "aklofas/kicad-happy",
+      "url": "https://github.com/aklofas/kicad-happy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/aklofas/kicad-happy",
+      "title": "GitHub - aklofas/kicad-happy: AI coding agent skills for KiCad electronics design. Works with Claude Code and OpenAI Codex. Analyze schematics, review PCB layouts, EMC pre-compliance, SPICE simulation, download datasheets, source components, and prep boards for fabrication. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0066.webp"
+    },
+    {
+      "index": 67,
+      "name": "alexgaoth/find-reverse-engineered",
+      "url": "https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/alexgaoth/awesome-reverse-engineered/tree/main/plugin/skills/find-reverse-engineered",
+      "title": "awesome-reverse-engineered/plugin/skills/find-reverse-engineered at main \u00b7 alexgaoth/awesome-reverse-engineered \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0067.webp"
+    },
+    {
+      "index": 68,
+      "name": "algorithmic-art",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+      "title": "skills/skills/algorithmic-art at main \u00b7 anthropics/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0068.webp"
+    },
+    {
+      "index": 69,
+      "name": "alinaqi/maggy",
+      "url": "https://github.com/alinaqi/maggy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/alinaqi/maggy",
+      "title": "GitHub - alinaqi/maggy: What started as an opinionated Claude Code setup kit is now an autonomous AI engineering command center \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0069.webp"
+    },
+    {
+      "index": 70,
+      "name": "Alisa0808/vibe-creating-skill",
+      "url": "https://github.com/Alisa0808/vibe-creating-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Alisa0808/vibe-creating-skill",
+      "title": "GitHub - Alisa0808/vibe-creating-skill: Open-source, bilingual AI video-prompt skill \u2014 rewrite ideas into model-ready text-to-video prompts. A portable Agent Skill (Claude Code, Codex, OpenClaw, Hermes); generate via Atlas Cloud \u2014 Seedance 2.0, Kling, Veo, Hailuo, Wan, Vidu, Gemini Omni, Grok Imagine. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0070.webp"
+    },
+    {
+      "index": 71,
+      "name": "allxsmith/bestax",
+      "url": "https://github.com/allxsmith/bestax/tree/main/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/allxsmith/bestax/tree/main/skills",
+      "title": "bestax/skills at main \u00b7 allxsmith/bestax \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0071.webp"
+    },
+    {
+      "index": 72,
+      "name": "amirkiarafiei/subagent-cli-skills",
+      "url": "https://github.com/amirkiarafiei/subagent-cli-skills/tree/main/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/amirkiarafiei/subagent-cli-skills/tree/main/skills",
+      "title": "subagent-cli-skills/skills at main \u00b7 amirkiarafiei/subagent-cli-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0072.webp"
+    },
+    {
+      "index": 73,
+      "name": "anasfik/FlutterGuard",
+      "url": "https://github.com/anasfik/FlutterGuard/tree/main/skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/anasfik/FlutterGuard/tree/main/skill",
+      "title": "FlutterGuard/skill at main \u00b7 anasfik/FlutterGuard \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0073.webp"
+    },
+    {
+      "index": 74,
+      "name": "angular/angular-developer",
+      "url": "https://github.com/angular/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/angular/skills",
+      "title": "GitHub - angular/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0074.webp"
+    },
+    {
+      "index": 75,
+      "name": "anthropics/algorithmic-art",
+      "url": "https://officialskills.sh/anthropics/skills/algorithmic-art",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/algorithmic-art",
+      "title": "Anthropic/algorithmic-art \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0075.webp"
+    },
+    {
+      "index": 76,
+      "name": "anthropics/brand-guidelines",
+      "url": "https://officialskills.sh/anthropics/skills/brand-guidelines",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/brand-guidelines",
+      "title": "Anthropic/brand-guidelines \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0076.webp"
+    },
+    {
+      "index": 77,
+      "name": "anthropics/canvas-design",
+      "url": "https://officialskills.sh/anthropics/skills/canvas-design",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/canvas-design",
+      "title": "Anthropic/canvas-design \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0077.webp"
+    },
+    {
+      "index": 78,
+      "name": "anthropics/doc-coauthoring",
+      "url": "https://officialskills.sh/anthropics/skills/doc-coauthoring",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/doc-coauthoring",
+      "title": "Anthropic/doc-coauthoring \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0078.webp"
+    },
+    {
+      "index": 79,
+      "name": "anthropics/docx",
+      "url": "https://officialskills.sh/anthropics/skills/docx",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/docx",
+      "title": "Anthropic/docx \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0079.webp"
+    },
+    {
+      "index": 80,
+      "name": "anthropics/frontend-design",
+      "url": "https://officialskills.sh/anthropics/skills/frontend-design",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/frontend-design",
+      "title": "Anthropic/frontend-design \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0080.webp"
+    },
+    {
+      "index": 81,
+      "name": "anthropics/internal-comms",
+      "url": "https://officialskills.sh/anthropics/skills/internal-comms",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/internal-comms",
+      "title": "Anthropic/internal-comms \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0081.webp"
+    },
+    {
+      "index": 82,
+      "name": "anthropics/mcp-builder",
+      "url": "https://officialskills.sh/anthropics/skills/mcp-builder",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/mcp-builder",
+      "title": "Anthropic/mcp-builder \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0082.webp"
+    },
+    {
+      "index": 83,
+      "name": "anthropics/pdf",
+      "url": "https://officialskills.sh/anthropics/skills/pdf",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/pdf",
+      "title": "Anthropic/pdf \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0083.webp"
+    },
+    {
+      "index": 84,
+      "name": "anthropics/pptx",
+      "url": "https://officialskills.sh/anthropics/skills/pptx",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/pptx",
+      "title": "Anthropic/pptx \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0084.webp"
+    },
+    {
+      "index": 85,
+      "name": "anthropics/skill-creator",
+      "url": "https://officialskills.sh/anthropics/skills/skill-creator",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/skill-creator",
+      "title": "Anthropic/skill-creator \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0085.webp"
+    },
+    {
+      "index": 86,
+      "name": "anthropics/slack-gif-creator",
+      "url": "https://officialskills.sh/anthropics/skills/slack-gif-creator",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/slack-gif-creator",
+      "title": "Anthropic/slack-gif-creator \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0086.webp"
+    },
+    {
+      "index": 87,
+      "name": "anthropics/template",
+      "url": "https://officialskills.sh/anthropics/skills/template",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/template",
+      "title": "Anthropic/template \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0087.webp"
+    },
+    {
+      "index": 88,
+      "name": "anthropics/theme-factory",
+      "url": "https://officialskills.sh/anthropics/skills/theme-factory",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/theme-factory",
+      "title": "Anthropic/theme-factory \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0088.webp"
+    },
+    {
+      "index": 89,
+      "name": "anthropics/web-artifacts-builder",
+      "url": "https://officialskills.sh/anthropics/skills/web-artifacts-builder",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/web-artifacts-builder",
+      "title": "Anthropic/web-artifacts-builder \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0089.webp"
+    },
+    {
+      "index": 90,
+      "name": "anthropics/webapp-testing",
+      "url": "https://officialskills.sh/anthropics/skills/webapp-testing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/webapp-testing",
+      "title": "Anthropic/webapp-testing \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0090.webp"
+    },
+    {
+      "index": 91,
+      "name": "anthropics/xlsx",
+      "url": "https://officialskills.sh/anthropics/skills/xlsx",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/anthropics/skills/xlsx",
+      "title": "Anthropic/xlsx \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0091.webp"
+    },
+    {
+      "index": 92,
+      "name": "Antigravity Skills",
+      "url": "https://antigravity.google/docs/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://antigravity.google/docs/skills",
+      "title": "Agent skills | Google Antigravity Docs",
+      "image": "assets/agent-skill-sources/0092.webp"
+    },
+    {
+      "index": 93,
+      "name": "antvis/ava",
+      "url": "https://github.com/antvis/AVA/tree/ai/skills/ava",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/antvis/AVA/tree/ai/skills/ava",
+      "title": "AVA/skills/ava at ai \u00b7 antvis/AVA \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0093.webp"
+    },
+    {
+      "index": 94,
+      "name": "anydesign",
+      "url": "https://github.com/uxKero/anydesign",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/uxKero/anydesign",
+      "title": "GitHub - uxKero/anydesign: Claude skill that analyzes images, websites, and Figma files and generates a structured design.md with token system, component inventory, and reconstruction notes. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0094.webp"
+    },
+    {
+      "index": 95,
+      "name": "anysearch-ai/anysearch",
+      "url": "https://github.com/anysearch-ai/anysearch-skill/blob/main/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/anysearch-ai/anysearch-skill/blob/main/SKILL.md",
+      "title": "anysearch-skill/SKILL.md at main \u00b7 anysearch-ai/anysearch-skill \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0095.webp"
+    },
+    {
+      "index": 96,
+      "name": "apitube/news-api-skills",
+      "url": "https://github.com/apitube/news-api-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/apitube/news-api-skills",
+      "title": "GitHub - apitube/news-api-skills: Official APITube News API skill for AI coding agents \u2014 search worldwide news, sentiment, entities and 135 filters from Claude Code, Cursor, Codex, Copilot and Gemini CLI. Every parameter verified against the live API. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0096.webp"
+    },
+    {
+      "index": 97,
+      "name": "apollographql/apollo-client",
+      "url": "https://officialskills.sh/apollographql/skills/apollo-client",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/apollographql/skills/apollo-client",
+      "title": "Apollo GraphQL/apollo-client \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0097.webp"
+    },
+    {
+      "index": 98,
+      "name": "apollographql/apollo-connectors",
+      "url": "https://officialskills.sh/apollographql/skills/apollo-connectors",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/apollographql/skills/apollo-connectors",
+      "title": "Apollo GraphQL/apollo-connectors \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0098.webp"
+    },
+    {
+      "index": 99,
+      "name": "apollographql/apollo-federation",
+      "url": "https://officialskills.sh/apollographql/skills/apollo-federation",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/apollographql/skills/apollo-federation",
+      "title": "Apollo GraphQL/apollo-federation \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0099.webp"
+    }
+  ],
+  "categoryComplete": false
+}
