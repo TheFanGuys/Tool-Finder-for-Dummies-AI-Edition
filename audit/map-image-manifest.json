@@ -416,8 +416,8 @@
   {
     "name": "historical-basemaps",
     "url": "https://github.com/aourednik/historical-basemaps",
-    "image": "assets/map-projects/070-7a4952dd45.webp",
-    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
+    "image": "assets/map-projects/070-historical-reviewed.webp",
+    "note": "Illustrative historical-map research scene with uncertainty, not a factual border map."
   },
   {
     "name": "img2geojson",
