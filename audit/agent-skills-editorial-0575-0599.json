@@ -1,0 +1,152 @@
+[
+  {
+    "name": "microsoft/agent-framework-azure-ai-py",
+    "description": "Agent Framework for Azure AI Foundry",
+    "example": "Host a small Python agent in an Azure AI test project.",
+    "steps": "Read hosted-agent architecture and identity. Create a disposable agent with one read-only tool, inspect traces and permissions, and remove the test resource."
+  },
+  {
+    "name": "microsoft/azure-ai-anomalydetector-java",
+    "description": "Anomaly detection applications",
+    "example": "Find an outlier in a sample Java time-series application.",
+    "steps": "Read Maven package and endpoint setup. Send a tiny known series, compare flagged points with the input, and inspect confidence and errors."
+  },
+  {
+    "name": "microsoft/azure-ai-contentsafety-java",
+    "description": "Content moderation and safety",
+    "example": "Screen a sample text message in Java before display.",
+    "steps": "Read Java SDK installation and category thresholds. Use non-sensitive test phrases, inspect severity scores and false positives, and avoid blocking solely on one sample."
+  },
+  {
+    "name": "microsoft/azure-ai-contentsafety-py",
+    "description": "Harmful content detection",
+    "example": "Check a sample image with a Python content-safety client.",
+    "steps": "Install the documented azure-ai-contentsafety package in a test environment. Send a rights-cleared image, inspect categories and severity, and test an edge case."
+  },
+  {
+    "name": "microsoft/azure-ai-contentsafety-ts",
+    "description": "Content safety for text and images",
+    "example": "Add a content check to a TypeScript test API.",
+    "steps": "Read the REST SDK and identity packages. Send a non-sensitive sample text, handle the returned categories, and verify failure behavior before enabling moderation."
+  },
+  {
+    "name": "microsoft/azure-ai-contentunderstanding-py",
+    "description": "Multimodal content extraction",
+    "example": "Extract structured fields from a sample document and image.",
+    "steps": "Read Python SDK installation and analyzer setup. Use a fictional file, inspect field confidence and source spans, and compare values with the original."
+  },
+  {
+    "name": "microsoft/azure-ai-document-intelligence-dotnet",
+    "description": "Document text, table, and data extraction",
+    "example": "Read a table from a sample invoice in a .NET app.",
+    "steps": "Read Azure.AI.DocumentIntelligence version and model options. Analyze a fictional PDF, inspect row and cell bounds, and compare totals to the source."
+  },
+  {
+    "name": "microsoft/azure-ai-document-intelligence-ts",
+    "description": "Document text and table extraction",
+    "example": "Extract text and layout from a test PDF in TypeScript.",
+    "steps": "Read the REST SDK install and authentication. Submit a small fictional document, wait for the operation, and inspect page and table coordinates."
+  },
+  {
+    "name": "microsoft/azure-ai-formrecognizer-java",
+    "description": "Document analysis and form extraction",
+    "example": "Extract key-value pairs from a sample form in Java.",
+    "steps": "Verify the current Java Document Intelligence package as the guide says. Run a fictional form, inspect returned fields and confidence, and compare with the original image."
+  },
+  {
+    "name": "microsoft/azure-ai-ml-py",
+    "description": "Azure ML workspace and job management",
+    "example": "Submit a small Python training job to an Azure ML test workspace.",
+    "steps": "Install azure-ai-ml and inspect workspace and compute costs. Use a tiny public dataset, run one job, verify metrics and clean up compute."
+  },
+  {
+    "name": "microsoft/azure-ai-openai-dotnet",
+    "description": "GPT-4, embeddings, DALL-E, and Whisper client",
+    "example": "Call an Azure-hosted text model from a .NET test app.",
+    "steps": "Read Azure.AI.OpenAI package and endpoint setup. Send a non-sensitive prompt, inspect model deployment and usage, and handle timeouts and errors."
+  },
+  {
+    "name": "microsoft/azure-ai-projects-dotnet",
+    "description": "AI Foundry project management SDK",
+    "example": "List agents in a test AI Foundry project from .NET.",
+    "steps": "Read Azure.AI.Projects authentication and versioned-agent support. Use read-only project access, inspect IDs and tool settings, and avoid updating a live agent."
+  },
+  {
+    "name": "microsoft/azure-ai-projects-java",
+    "description": "AI Foundry project management",
+    "example": "Retrieve project metadata in a Java AI Foundry app.",
+    "steps": "Read Maven package and credential setup. Connect to a disposable project, list a resource, and verify region and permissions."
+  },
+  {
+    "name": "microsoft/azure-ai-projects-py",
+    "description": "AI Foundry project client and agents",
+    "example": "Create a small test agent through the Python Foundry SDK.",
+    "steps": "Install azure-ai-projects and azure-identity. Use a disposable project, give the agent no write tools, inspect its response and trace, and remove it afterward."
+  },
+  {
+    "name": "microsoft/azure-ai-projects-ts",
+    "description": "AI Foundry project client and agents",
+    "example": "List a test Foundry project’s connections in TypeScript.",
+    "steps": "Install @azure/ai-projects and @azure/identity. Authenticate with limited scope, inspect returned connection names, and check error handling without exposing credentials."
+  },
+  {
+    "name": "microsoft/azure-ai-textanalytics-py",
+    "description": "NLP: sentiment, entities, key phrases",
+    "example": "Find key phrases in a short sample customer comment.",
+    "steps": "Install azure-ai-textanalytics and configure a test endpoint. Send fictional text, inspect language and phrase results, and compare them with the original."
+  },
+  {
+    "name": "microsoft/azure-ai-transcription-py",
+    "description": "Speech-to-text transcription",
+    "example": "Transcribe a short rights-cleared audio clip in Python.",
+    "steps": "Install azure-ai-transcription and read audio format requirements. Send a test recording, compare words and timestamps with the audio, and inspect privacy settings."
+  },
+  {
+    "name": "microsoft/azure-ai-translation-document-py",
+    "description": "Batch document translation",
+    "example": "Translate a short sample DOCX while preserving its layout.",
+    "steps": "Install azure-ai-translation-document and configure test storage. Translate a rights-cleared document, compare terms and tables with the original, and inspect the output."
+  },
+  {
+    "name": "microsoft/azure-ai-translation-text-py",
+    "description": "Real-time text translation",
+    "example": "Translate a few interface strings from English to Spanish in Python.",
+    "steps": "Install azure-ai-translation-text. Send a small test list, inspect language detection and placeholders, and have a fluent speaker review important copy."
+  },
+  {
+    "name": "microsoft/azure-ai-translation-ts",
+    "description": "Text and document translation",
+    "example": "Translate a test paragraph in a TypeScript web service.",
+    "steps": "Read text versus document package options. Use a server-side test key, send a short non-sensitive input, check response language and error behavior."
+  },
+  {
+    "name": "microsoft/azure-ai-vision-imageanalysis-java",
+    "description": "Image captioning, OCR, and object detection",
+    "example": "Detect objects in a sample product photo using Java.",
+    "steps": "Read Maven dependency and model features. Analyze a rights-cleared image, inspect bounding boxes and captions, and compare results to the picture."
+  },
+  {
+    "name": "microsoft/azure-ai-vision-imageanalysis-py",
+    "description": "Image captions, tags, OCR, objects",
+    "example": "Read printed text from a test image in Python.",
+    "steps": "Install azure-ai-vision-imageanalysis. Submit a rights-cleared image, compare OCR text and location with the original, and handle low-confidence output."
+  },
+  {
+    "name": "microsoft/azure-ai-voicelive-dotnet",
+    "description": "Real-time bidirectional voice AI",
+    "example": "Prototype a short bidirectional voice exchange in .NET.",
+    "steps": "Read VoiceLive package and audio session requirements. Use a non-sensitive test phrase, inspect turn-taking and latency, and close the connection cleanly."
+  },
+  {
+    "name": "microsoft/azure-ai-voicelive-java",
+    "description": "Real-time bidirectional voice AI",
+    "example": "Stream a short voice input and response in a Java test client.",
+    "steps": "Read Java SDK dependency and streaming configuration. Try a disposable session, check audio format and interruptions, and inspect usage."
+  },
+  {
+    "name": "microsoft/azure-ai-voicelive-py",
+    "description": "Real-time bidirectional voice AI",
+    "example": "Test real-time spoken interaction from a Python client.",
+    "steps": "Install azure-ai-voicelive with aiohttp and identity packages. Use a short sample recording, inspect event order and latency, and release the session."
+  }
+]
