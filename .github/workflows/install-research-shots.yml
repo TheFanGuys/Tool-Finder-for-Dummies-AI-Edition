@@ -1,0 +1,27 @@
+name: Install verified Research source screenshots
+on:
+  push:
+    branches: [main]
+    paths: [scripts/install_research_shots.py]
+permissions:
+  contents: write
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - run: python scripts/install_research_shots.py
+      - run: python scripts/finalize_research.py
+      - name: Publish reviewed Research pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html audit/research-captures.json assets/research-pages
+          git commit -m "Finish Research cards with verified source screenshots and distinct descriptions"
+          git push origin HEAD:main
