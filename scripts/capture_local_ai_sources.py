@@ -15,7 +15,11 @@ with sync_playwright() as playwright:
  page=browser.new_page(viewport={'width':1280,'height':900},device_scale_factor=1)
  for r in cards:
   name,url=r['name'],r['url'];result={'name':name,'url':url}
-  if prior.get(name,{}).get('status')=='captured':audit.append(prior[name]);continue
+  if prior.get(name,{}).get('status')=='captured' and name!='Uncensored AI for your PC':audit.append(prior[name]);continue
+  if name=='Uncensored AI for your PC':
+   r.update(preview='',imagePending=True,linkStatus='inconclusive',accessNote='The page is a local-model guide, but its captured view was obscured by a sign-in overlay. Screenshot unavailable; visit the original link.')
+   audit.append({'name':name,'url':url,'status':'unavailable','reason':'Captured page obscured by sign-in overlay; omitted weak screenshot'})
+   continue
   target=root/'assets/local-ai-sources'/(re.sub('[^a-z0-9]+','-',name.lower()).strip('-')+'.webp');target.parent.mkdir(parents=True,exist_ok=True)
   try:
    capture_url='https://github.com/a-ghorbani/pocketpal-ai' if name=='PocketPal AI' else url
