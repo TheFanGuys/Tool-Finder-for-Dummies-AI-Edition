@@ -239,8 +239,11 @@
   {
     "name": "Copernicus Browser",
     "url": "https://browser.dataspace.copernicus.eu/",
-    "status": "unavailable",
-    "reason": "Mostly blank screenshot"
+    "status": "captured",
+    "captureUrl": "https://documentation.dataspace.copernicus.eu/Applications/Browser.html",
+    "title": "About the Browser \u2013 Documentation",
+    "image": "assets/data-sources/copernicus-browser.webp",
+    "relatedPage": true
   },
   {
     "name": "Public APIs",
