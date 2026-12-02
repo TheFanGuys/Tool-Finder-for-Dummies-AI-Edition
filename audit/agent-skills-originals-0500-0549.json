@@ -1,0 +1,435 @@
+{
+  "start": 500,
+  "endExclusive": 550,
+  "results": [
+    {
+      "index": 989,
+      "name": "openai/figma-implement-design",
+      "directoryUrl": "https://officialskills.sh/openai/skills/figma-implement-design",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/figma-implement-design",
+      "image": "assets/agent-skill-sources/0985.webp",
+      "installCommand": null
+    },
+    {
+      "index": 990,
+      "name": "openai/figma-use",
+      "directoryUrl": "https://officialskills.sh/openai/skills/figma-use",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/figma-use",
+      "image": "assets/agent-skill-sources/0986.webp",
+      "installCommand": null
+    },
+    {
+      "index": 991,
+      "name": "openai/gh-address-comments",
+      "directoryUrl": "https://officialskills.sh/openai/skills/gh-address-comments",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/blob/main/skills/.curated/gh-address-comments/SKILL.md",
+      "image": "assets/agent-skill-sources/0987.webp",
+      "installCommand": null
+    },
+    {
+      "index": 992,
+      "name": "openai/gh-fix-ci",
+      "directoryUrl": "https://officialskills.sh/openai/skills/gh-fix-ci",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/blob/main/skills/.curated/gh-fix-ci/SKILL.md",
+      "image": "assets/agent-skill-sources/0988.webp",
+      "installCommand": null
+    },
+    {
+      "index": 993,
+      "name": "openai/imagegen",
+      "directoryUrl": "https://officialskills.sh/openai/skills/imagegen",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 994,
+      "name": "openai/jupyter-notebook",
+      "directoryUrl": "https://officialskills.sh/openai/skills/jupyter-notebook",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/blob/main/skills/.curated/jupyter-notebook/SKILL.md",
+      "image": "assets/agent-skill-sources/0990.webp",
+      "installCommand": null
+    },
+    {
+      "index": 995,
+      "name": "openai/linear",
+      "directoryUrl": "https://officialskills.sh/openai/skills/linear",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/blob/main/skills/.curated/linear/SKILL.md",
+      "image": "assets/agent-skill-sources/0991.webp",
+      "installCommand": null
+    },
+    {
+      "index": 996,
+      "name": "openai/netlify-deploy",
+      "directoryUrl": "https://officialskills.sh/openai/skills/netlify-deploy",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/netlify-deploy",
+      "image": "assets/agent-skill-sources/0992.webp",
+      "installCommand": null
+    },
+    {
+      "index": 997,
+      "name": "openai/notion-knowledge-capture",
+      "directoryUrl": "https://officialskills.sh/openai/skills/notion-knowledge-capture",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/blob/main/skills/.curated/notion-knowledge-capture/SKILL.md",
+      "image": "assets/agent-skill-sources/0993.webp",
+      "installCommand": null
+    },
+    {
+      "index": 998,
+      "name": "openai/notion-meeting-intelligence",
+      "directoryUrl": "https://officialskills.sh/openai/skills/notion-meeting-intelligence",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 999,
+      "name": "openai/notion-research-documentation",
+      "directoryUrl": "https://officialskills.sh/openai/skills/notion-research-documentation",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation",
+      "image": "assets/agent-skill-sources/0995.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1000,
+      "name": "openai/notion-spec-to-implementation",
+      "directoryUrl": "https://officialskills.sh/openai/skills/notion-spec-to-implementation",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation",
+      "image": "assets/agent-skill-sources/0996.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1001,
+      "name": "openai/openai-docs",
+      "directoryUrl": "https://officialskills.sh/openai/skills/openai-docs",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/openai-docs",
+      "image": "assets/agent-skill-sources/0997.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1002,
+      "name": "openai/pdf",
+      "directoryUrl": "https://officialskills.sh/openai/skills/pdf",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/pdf",
+      "image": "assets/agent-skill-sources/0998.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1003,
+      "name": "openai/playwright",
+      "directoryUrl": "https://officialskills.sh/openai/skills/playwright",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/blob/main/skills/.curated/playwright/SKILL.md",
+      "image": "assets/agent-skill-sources/0999.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1004,
+      "name": "openai/playwright-interactive",
+      "directoryUrl": "https://officialskills.sh/openai/skills/playwright-interactive",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/playwright-interactive",
+      "image": "assets/agent-skill-sources/1000.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1005,
+      "name": "openai/render-deploy",
+      "directoryUrl": "https://officialskills.sh/openai/skills/render-deploy",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/render-deploy",
+      "image": "assets/agent-skill-sources/1001.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1006,
+      "name": "openai/screenshot",
+      "directoryUrl": "https://officialskills.sh/openai/skills/screenshot",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/screenshot",
+      "image": "assets/agent-skill-sources/1002.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1007,
+      "name": "openai/security-best-practices",
+      "directoryUrl": "https://officialskills.sh/openai/skills/security-best-practices",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/blob/main/skills/.curated/security-best-practices/SKILL.md",
+      "image": "assets/agent-skill-sources/1003.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1008,
+      "name": "openai/security-ownership-map",
+      "directoryUrl": "https://officialskills.sh/openai/skills/security-ownership-map",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/security-ownership-map",
+      "image": "assets/agent-skill-sources/1004.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1009,
+      "name": "openai/security-threat-model",
+      "directoryUrl": "https://officialskills.sh/openai/skills/security-threat-model",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/blob/main/skills/.curated/security-threat-model/SKILL.md",
+      "image": "assets/agent-skill-sources/1005.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1010,
+      "name": "openai/sentry",
+      "directoryUrl": "https://officialskills.sh/openai/skills/sentry",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/blob/main/skills/.curated/sentry/SKILL.md",
+      "image": "assets/agent-skill-sources/1006.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1011,
+      "name": "openai/slides",
+      "directoryUrl": "https://officialskills.sh/openai/skills/slides",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 1012,
+      "name": "openai/sora",
+      "directoryUrl": "https://officialskills.sh/openai/skills/sora",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 1013,
+      "name": "openai/speech",
+      "directoryUrl": "https://officialskills.sh/openai/skills/speech",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/speech",
+      "image": "assets/agent-skill-sources/1009.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1014,
+      "name": "openai/spreadsheet",
+      "directoryUrl": "https://officialskills.sh/openai/skills/spreadsheet",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 1015,
+      "name": "openai/transcribe",
+      "directoryUrl": "https://officialskills.sh/openai/skills/transcribe",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/transcribe",
+      "image": "assets/agent-skill-sources/1011.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1016,
+      "name": "openai/vercel-deploy",
+      "directoryUrl": "https://officialskills.sh/openai/skills/vercel-deploy",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/vercel-deploy",
+      "image": "assets/agent-skill-sources/1012.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1017,
+      "name": "openai/winui-app",
+      "directoryUrl": "https://officialskills.sh/openai/skills/winui-app",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/blob/main/skills/.curated/winui-app/SKILL.md",
+      "image": "assets/agent-skill-sources/1013.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1018,
+      "name": "openai/yeet",
+      "directoryUrl": "https://officialskills.sh/openai/skills/yeet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/yeet",
+      "image": "assets/agent-skill-sources/1014.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1140,
+      "name": "remotion-dev/remotion",
+      "directoryUrl": "https://officialskills.sh/remotion-dev/skills/remotion",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 1142,
+      "name": "replicate/replicate",
+      "directoryUrl": "https://officialskills.sh/replicate/skills/replicate",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; Page not found \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "index": 1162,
+      "name": "sanity-io/content-experimentation-best-practices",
+      "directoryUrl": "https://officialskills.sh/sanity-io/skills/content-experimentation-best-practices",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/sanity-io/agent-toolkit/blob/main/skills/content-experimentation-best-practices/SKILL.md",
+      "image": "assets/agent-skill-sources/1158.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1163,
+      "name": "sanity-io/content-modeling-best-practices",
+      "directoryUrl": "https://officialskills.sh/sanity-io/skills/content-modeling-best-practices",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/sanity-io/agent-toolkit/tree/main/skills/content-modeling-best-practices",
+      "image": "assets/agent-skill-sources/1159.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1164,
+      "name": "sanity-io/sanity-best-practices",
+      "directoryUrl": "https://officialskills.sh/sanity-io/skills/sanity-best-practices",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/sanity-io/agent-toolkit/blob/main/skills/sanity-best-practices/SKILL.md",
+      "image": "assets/agent-skill-sources/1160.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1165,
+      "name": "sanity-io/seo-aeo-best-practices",
+      "directoryUrl": "https://officialskills.sh/sanity-io/skills/seo-aeo-best-practices",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/sanity-io/agent-toolkit/blob/main/skills/seo-aeo-best-practices/SKILL.md",
+      "image": "assets/agent-skill-sources/1161.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1174,
+      "name": "serpapi/agent-usability-test",
+      "directoryUrl": "https://officialskills.sh/serpapi/skills/agent-usability-test",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/serpapi/skills/blob/master/skills/agent-usability-test/SKILL.md",
+      "image": "assets/agent-skill-sources/1170.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1177,
+      "name": "serpapi/serpapi-web-search",
+      "directoryUrl": "https://officialskills.sh/serpapi/skills/serpapi-web-search",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/serpapi/skills/blob/master/skills/serpapi-web-search/SKILL.md",
+      "image": "assets/agent-skill-sources/1173.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1203,
+      "name": "stripe/stripe-best-practices",
+      "directoryUrl": "https://officialskills.sh/stripe/skills/stripe-best-practices",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/stripe/ai/blob/main/skills/stripe-best-practices/SKILL.md",
+      "image": "assets/agent-skill-sources/1199.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1204,
+      "name": "stripe/upgrade-stripe",
+      "directoryUrl": "https://officialskills.sh/stripe/skills/upgrade-stripe",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 1207,
+      "name": "supabase/postgres-best-practices",
+      "directoryUrl": "https://officialskills.sh/supabase/skills/postgres-best-practices",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 1279,
+      "name": "tinybirdco/tinybird-best-practices",
+      "directoryUrl": "https://officialskills.sh/tinybirdco/skills/tinybird-best-practices",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/tinybirdco/tinybird-agent-skills/tree/main/skills/tinybird-best-practices",
+      "image": "assets/agent-skill-sources/1275.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1280,
+      "name": "tinybirdco/tinybird-cli-guidelines",
+      "directoryUrl": "https://officialskills.sh/tinybirdco/skills/tinybird-cli-guidelines",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/tinybirdco/tinybird-agent-skills/blob/main/skills/tinybird-cli-guidelines/SKILL.md",
+      "image": "assets/agent-skill-sources/1276.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1281,
+      "name": "tinybirdco/tinybird-python-sdk-guidelines",
+      "directoryUrl": "https://officialskills.sh/tinybirdco/skills/tinybird-python-sdk-guidelines",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/tinybirdco/tinybird-agent-skills/tree/main/skills/tinybird-python-sdk-guidelines",
+      "image": "assets/agent-skill-sources/1277.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1282,
+      "name": "tinybirdco/tinybird-typescript-sdk-guidelines",
+      "directoryUrl": "https://officialskills.sh/tinybirdco/skills/tinybird-typescript-sdk-guidelines",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/tinybirdco/tinybird-agent-skills/tree/main/skills/tinybird-typescript-sdk-guidelines",
+      "image": "assets/agent-skill-sources/1278.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1284,
+      "name": "trailofbits/ask-questions-if-underspecified",
+      "directoryUrl": "https://officialskills.sh/trailofbits/skills/ask-questions-if-underspecified",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 1285,
+      "name": "trailofbits/audit-context-building",
+      "directoryUrl": "https://officialskills.sh/trailofbits/skills/audit-context-building",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/trailofbits/skills/tree/main/plugins/audit-context-building",
+      "image": "assets/agent-skill-sources/1281.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1286,
+      "name": "trailofbits/building-secure-contracts",
+      "directoryUrl": "https://officialskills.sh/trailofbits/skills/building-secure-contracts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/trailofbits/skills/tree/main/plugins/building-secure-contracts",
+      "image": "assets/agent-skill-sources/1282.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1287,
+      "name": "trailofbits/burpsuite-project-parser",
+      "directoryUrl": "https://officialskills.sh/trailofbits/skills/burpsuite-project-parser",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/trailofbits/skills/tree/main/plugins/burpsuite-project-parser",
+      "image": "assets/agent-skill-sources/1283.webp",
+      "installCommand": null
+    },
+    {
+      "index": 1288,
+      "name": "trailofbits/claude-in-chrome-troubleshooting",
+      "directoryUrl": "https://officialskills.sh/trailofbits/skills/claude-in-chrome-troubleshooting",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    }
+  ],
+  "categoryComplete": false
+}
