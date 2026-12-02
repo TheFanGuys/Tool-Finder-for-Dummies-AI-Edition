@@ -1,0 +1,152 @@
+[
+  {
+    "name": "microsoft/azure-eventhub-ts",
+    "description": "High-throughput event streaming",
+    "example": "Send a few sample device events from a TypeScript service.",
+    "steps": "Read Event Hubs producer and batch limits. Use a test hub, verify partition and received payloads, and inspect errors and checkpointing."
+  },
+  {
+    "name": "microsoft/azure-identity-dotnet",
+    "description": "Microsoft Entra ID authentication",
+    "example": "Use a managed identity to call a test Azure service from .NET.",
+    "steps": "Read credential chain and token scope. Use a disposable app, inspect the selected identity, and verify least-privilege access without logging tokens."
+  },
+  {
+    "name": "microsoft/azure-identity-java",
+    "description": "Microsoft Entra ID authentication",
+    "example": "Authenticate a Java test app with Microsoft Entra ID.",
+    "steps": "Read Java credential options. Choose a development or workload identity, request a token for one scope, and check expiry and failure behavior."
+  },
+  {
+    "name": "microsoft/azure-identity-py",
+    "description": "Microsoft Entra ID authentication",
+    "example": "Connect a Python test script to an Azure resource without a hard-coded secret.",
+    "steps": "Read DefaultAzureCredential and environment order. Inspect which identity is selected, test one read-only request, and keep tokens out of output."
+  },
+  {
+    "name": "microsoft/azure-identity-rust",
+    "description": "Microsoft Entra ID authentication",
+    "example": "Acquire a scoped Azure token from a Rust test client.",
+    "steps": "Read supported Rust credentials and async setup. Use a disposable resource, verify token audience and errors, and avoid printing the token."
+  },
+  {
+    "name": "microsoft/azure-identity-ts",
+    "description": "Microsoft Entra ID authentication",
+    "example": "Use a TypeScript server identity for a test Azure API call.",
+    "steps": "Read @azure/identity credential chain. Confirm the selected account and tenant, request minimum scope, and handle unavailable credentials."
+  },
+  {
+    "name": "microsoft/azure-keyvault-certificates-rust",
+    "description": "Key Vault certificate management",
+    "example": "List a test Key Vault certificate version from Rust.",
+    "steps": "Read certificate client and identity requirements. Use read-only access to a disposable vault, inspect expiry and version, and avoid exporting private material."
+  },
+  {
+    "name": "microsoft/azure-keyvault-keys-rust",
+    "description": "Key Vault cryptographic key management",
+    "example": "Inspect metadata for a test cryptographic key in Rust.",
+    "steps": "Read key client and access policies. Query a disposable key version, check algorithm and expiry, and do not expose key material."
+  },
+  {
+    "name": "microsoft/azure-keyvault-keys-ts",
+    "description": "Cryptographic key management",
+    "example": "Rotate a test key after checking its current version.",
+    "steps": "Read key-management and permission rules. Use a disposable vault, list versions first, review dependent apps, then test rotation and rollback."
+  },
+  {
+    "name": "microsoft/azure-keyvault-py",
+    "description": "Secrets, keys, and certificate management",
+    "example": "Retrieve a non-sensitive test secret from Python Key Vault.",
+    "steps": "Read secret, key and certificate client differences. Use least-privilege test access, verify version and expiry, and redact values from logs."
+  },
+  {
+    "name": "microsoft/azure-keyvault-secrets-rust",
+    "description": "Key Vault secret storage",
+    "example": "Read metadata for a Rust app’s test secret.",
+    "steps": "Read SecretClient and credential setup. Use a disposable vault, inspect name and version, and avoid printing the actual secret."
+  },
+  {
+    "name": "microsoft/azure-keyvault-secrets-ts",
+    "description": "Secret storage and retrieval",
+    "example": "Read one versioned test secret in a TypeScript backend.",
+    "steps": "Read secret client and identity setup. Confirm vault and secret name, fetch with limited scope, and verify no value reaches client-side code."
+  },
+  {
+    "name": "microsoft/azure-maps-search-dotnet",
+    "description": "Geocoding, routing, and weather services",
+    "example": "Geocode a sample public address from a .NET app.",
+    "steps": "Read Azure Maps search and credential setup. Query a non-sensitive location, inspect coordinates and confidence, and compare the result on a map."
+  },
+  {
+    "name": "microsoft/azure-messaging-webpubsub-java",
+    "description": "Real-time WebSocket messaging",
+    "example": "Broadcast a sample update to two WebSocket clients in Java.",
+    "steps": "Read service and client token setup. Use a disposable hub, send one test message, verify recipients, and inspect disconnect handling."
+  },
+  {
+    "name": "microsoft/azure-messaging-webpubsubservice-py",
+    "description": "Real-time WebSocket messaging",
+    "example": "Send a test notification to a Web PubSub group from Python.",
+    "steps": "Read group and service client methods. Use a disposable hub, add two test clients, send a short payload, and confirm delivery and access."
+  },
+  {
+    "name": "microsoft/azure-mgmt-apicenter-dotnet",
+    "description": "API inventory and governance",
+    "example": "List a test API inventory through .NET.",
+    "steps": "Read Azure API Center management scopes. Query one disposable project, inspect API versions and owners, and review governance data before edits."
+  },
+  {
+    "name": "microsoft/azure-mgmt-apicenter-py",
+    "description": "API inventory and governance",
+    "example": "Find an outdated API entry in a Python inventory script.",
+    "steps": "Read management client and resource IDs. Use a test API Center, list versions read-only, and confirm metadata against actual service docs."
+  },
+  {
+    "name": "microsoft/azure-mgmt-apimanagement-dotnet",
+    "description": "API Management provisioning via ARM",
+    "example": "Inspect a test API Management service from .NET.",
+    "steps": "Read ARM management model and subscription scope. List APIs and policies in a disposable service, and review target resource ID before mutation."
+  },
+  {
+    "name": "microsoft/azure-mgmt-apimanagement-py",
+    "description": "API Management service administration",
+    "example": "List API Management operations from a Python test script.",
+    "steps": "Read service administration and credential setup. Use read-only scope, inspect operation and revision IDs, and avoid changing live policies."
+  },
+  {
+    "name": "microsoft/azure-mgmt-applicationinsights-dotnet",
+    "description": "Application Insights resource management",
+    "example": "Inspect Application Insights settings for a test service.",
+    "steps": "Read management resource and telemetry configuration. Query a disposable component, check sampling and retention, and review cost before changes."
+  },
+  {
+    "name": "microsoft/azure-mgmt-arizeaiobservabilityeval-dotnet",
+    "description": "Arize AI observability management",
+    "example": "Explore an Arize AI observability resource in a test Azure subscription.",
+    "steps": "Read the management SDK resource shape and prerequisite provider. Use read-only access, inspect deployment and region, and confirm costs before provisioning."
+  },
+  {
+    "name": "microsoft/azure-mgmt-botservice-dotnet",
+    "description": "Bot Service provisioning via ARM",
+    "example": "Inspect a test Azure Bot Service channel from .NET.",
+    "steps": "Read ARM provisioning and channel settings. Query a disposable bot, verify endpoint and identity, and review access before enabling a public channel."
+  },
+  {
+    "name": "microsoft/azure-mgmt-botservice-py",
+    "description": "Bot Service resource management",
+    "example": "List a test bot’s Azure resource configuration with Python.",
+    "steps": "Read Bot Service management operations. Confirm subscription and bot name, inspect channel and endpoint read-only, and check authentication before changes."
+  },
+  {
+    "name": "microsoft/azure-mgmt-fabric-dotnet",
+    "description": "Microsoft Fabric capacity management",
+    "example": "Check capacity state for a test Microsoft Fabric resource in .NET.",
+    "steps": "Read Fabric management model and permissions. Query a disposable capacity, inspect SKU and region, and estimate charges before resizing."
+  },
+  {
+    "name": "microsoft/azure-mgmt-fabric-py",
+    "description": "Microsoft Fabric capacity management",
+    "example": "List Fabric capacities in a test subscription from Python.",
+    "steps": "Read management client and resource IDs. Use read-only access, verify SKU and state, and review cost before any create or delete."
+  }
+]

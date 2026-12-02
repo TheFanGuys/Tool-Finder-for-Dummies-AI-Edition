@@ -1,0 +1,152 @@
+[
+  {
+    "name": "microsoft/azure-ai-voicelive-ts",
+    "description": "Real-time bidirectional voice AI",
+    "example": "Build a short real-time voice exchange in a TypeScript test app.",
+    "steps": "Read the VoiceLive TypeScript audio and connection setup. Stream a non-sensitive sample, inspect turn boundaries and latency, and close the session."
+  },
+  {
+    "name": "microsoft/azure-appconfiguration-java",
+    "description": "Centralized app configuration management",
+    "example": "Read a test feature setting in a Java service.",
+    "steps": "Read Maven and endpoint setup. Use a disposable configuration store, fetch a known key, inspect labels and refresh behavior, and avoid embedding credentials."
+  },
+  {
+    "name": "microsoft/azure-appconfiguration-py",
+    "description": "Feature flags and dynamic settings",
+    "example": "Toggle a test feature flag in a Python app.",
+    "steps": "Read the Python package and refresh guidance. Point at a disposable store, compare behavior with flag on and off, and check fallback when configuration is unavailable."
+  },
+  {
+    "name": "microsoft/azure-appconfiguration-ts",
+    "description": "App config, feature flags, dynamic refresh",
+    "example": "Refresh a test setting in a TypeScript web service.",
+    "steps": "Read the JavaScript client and feature flag examples. Change a non-sensitive key in a test store, verify dynamic refresh, and handle missing values."
+  },
+  {
+    "name": "microsoft/azure-communication-callautomation-java",
+    "description": "Call automation with IVR and AI",
+    "example": "Prototype a phone menu in a Java test service.",
+    "steps": "Read Call Automation event and IVR setup. Use test numbers, inspect webhook events and speech prompts, and verify consent and routing before live calls."
+  },
+  {
+    "name": "microsoft/azure-communication-callingserver-java",
+    "description": "Legacy Java SDK for Azure Communication Services call management, now deprecated in favor of azure-communication-callautomation.",
+    "example": "Identify whether an old Java calling integration needs migration.",
+    "steps": "Read the deprecation note and supported successor. Inspect a sample dependency and calls, compare replacement APIs, and avoid adding the legacy SDK to a new app."
+  },
+  {
+    "name": "microsoft/azure-communication-chat-java",
+    "description": "Real-time chat with threads and receipts",
+    "example": "Create a test chat thread and read a receipt in Java.",
+    "steps": "Read thread, participant and token requirements. Use disposable users, send a sample message, verify delivery status, and inspect access boundaries."
+  },
+  {
+    "name": "microsoft/azure-communication-common-java",
+    "description": "Communication Services common utilities",
+    "example": "Share a test credential and identifier between Java Communication Services clients.",
+    "steps": "Read common utilities and token types. Construct a disposable client, inspect expiry and scope, and keep secrets out of logs."
+  },
+  {
+    "name": "microsoft/azure-communication-sms-java",
+    "description": "SMS sending and delivery reports",
+    "example": "Send one consented test SMS from a Java app.",
+    "steps": "Read phone-number and delivery-report setup. Use a number you control, preview the message and cost, send once, and inspect the delivery event."
+  },
+  {
+    "name": "microsoft/azure-compute-batch-java",
+    "description": "Large-scale parallel and HPC batch jobs",
+    "example": "Run several small independent calculations as a Java batch job.",
+    "steps": "Read pool and task configuration. Use a disposable account and tiny dataset, inspect estimated compute cost, verify outputs, and delete the pool."
+  },
+  {
+    "name": "microsoft/azure-containerregistry-py",
+    "description": "Container image and registry management",
+    "example": "List a test container image tag from Python.",
+    "steps": "Read registry authentication and client setup. Use read-only scope, inspect repository and digest, and confirm the exact target before a delete or push."
+  },
+  {
+    "name": "microsoft/azure-cosmos-db-py",
+    "description": "Cosmos DB with Python/FastAPI patterns",
+    "example": "Store a sample record from a Python FastAPI route.",
+    "steps": "Read container, partition key and request-unit guidance. Use a disposable database, create and read one item, inspect error handling and cost."
+  },
+  {
+    "name": "microsoft/azure-cosmos-java",
+    "description": "Cosmos DB NoSQL with global distribution",
+    "example": "Query a sample globally distributed Cosmos DB container in Java.",
+    "steps": "Read Java SDK and consistency settings. Use a test account, create a small partitioned dataset, inspect query RU and region behavior."
+  },
+  {
+    "name": "microsoft/azure-cosmos-py",
+    "description": "Cosmos DB NoSQL client library",
+    "example": "Read a sample document from Cosmos DB NoSQL in Python.",
+    "steps": "Read client and partition key examples. Use a disposable item, fetch by ID and partition, then verify missing-item and rate-limit behavior."
+  },
+  {
+    "name": "microsoft/azure-cosmos-rust",
+    "description": "Rust client library for Azure Cosmos DB's NoSQL API.",
+    "example": "Query a test Cosmos DB item from Rust.",
+    "steps": "Read Rust client and auth prerequisites. Use a disposable container, request one item with its partition key, inspect serialization and errors."
+  },
+  {
+    "name": "microsoft/azure-cosmos-ts",
+    "description": "Cosmos DB NoSQL CRUD and queries",
+    "example": "Create and retrieve a test document in a TypeScript service.",
+    "steps": "Read Cosmos DB TypeScript CRUD and partition examples. Use a disposable database, compare returned ID and fields, and check RU consumption."
+  },
+  {
+    "name": "microsoft/azure-data-tables-java",
+    "description": "NoSQL key-value table storage",
+    "example": "Store a small key-value record in Java Table Storage.",
+    "steps": "Read entity partition and row key rules. Use a disposable table, insert and retrieve one record, and verify update and missing-key behavior."
+  },
+  {
+    "name": "microsoft/azure-data-tables-py",
+    "description": "NoSQL key-value table storage",
+    "example": "Query a few test entities in Python Table Storage.",
+    "steps": "Read Python client and filter syntax. Use a disposable partition, request a narrow range, inspect property types, and clean up sample data."
+  },
+  {
+    "name": "microsoft/azure-eventgrid-dotnet",
+    "description": "Event Grid topic and domain publishing",
+    "example": "Publish one test event from a .NET app to an Event Grid topic.",
+    "steps": "Read topic authentication and event schema. Use a disposable subscriber, send a sample payload, and verify delivery and retry behavior."
+  },
+  {
+    "name": "microsoft/azure-eventgrid-java",
+    "description": "Event-driven pub/sub messaging",
+    "example": "Route a sample Java event to a test handler.",
+    "steps": "Read Event Grid publisher and subscription setup. Send a fictional event, inspect the handler request and delivery attempts, and check duplicate handling."
+  },
+  {
+    "name": "microsoft/azure-eventgrid-py",
+    "description": "Event-driven pub/sub routing",
+    "example": "Publish a sample order event from Python.",
+    "steps": "Read event schema and credential setup. Use a disposable topic and endpoint, send one non-sensitive event, and verify it is received once or deduplicated."
+  },
+  {
+    "name": "microsoft/azure-eventhub-dotnet",
+    "description": "High-throughput event streaming",
+    "example": "Read a short stream of sensor events in .NET.",
+    "steps": "Read Event Hubs producer, consumer group and checkpoint examples. Use a test hub, send a few records, verify order and partition IDs, and clean up."
+  },
+  {
+    "name": "microsoft/azure-eventhub-java",
+    "description": "Real-time high-throughput streaming",
+    "example": "Process a few telemetry events from Java.",
+    "steps": "Read batch publishing and partition guidance. Use a disposable hub, inspect offsets and checkpoint behavior, and confirm no events are silently skipped."
+  },
+  {
+    "name": "microsoft/azure-eventhub-py",
+    "description": "High-throughput event streaming",
+    "example": "Stream sample fan sensor readings into Python.",
+    "steps": "Read async producer and consumer examples. Use a test hub, send a small batch, compare received payloads and timestamps, and check retry behavior."
+  },
+  {
+    "name": "microsoft/azure-eventhub-rust",
+    "description": "Event Hubs streaming client",
+    "example": "Consume a test Event Hubs partition from Rust.",
+    "steps": "Read Rust client and identity setup. Use a disposable stream, inspect offsets and deserialization, and verify reconnect behavior."
+  }
+]
