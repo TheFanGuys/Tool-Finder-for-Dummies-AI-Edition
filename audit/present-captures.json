@@ -93,9 +93,10 @@
     "name": "Pitch",
     "url": "https://pitch.com/",
     "status": "captured",
-    "captureUrl": "https://pitch.com/",
-    "title": "The AI presentation workspace",
-    "image": "assets/present-sources/pitch.webp"
+    "captureUrl": "https://help.pitch.com/en/articles/14844265-create-a-new-presentation",
+    "title": "Create a new presentation | Pitch | Help Center",
+    "image": "assets/present-sources/pitch.webp",
+    "relatedPage": true
   },
   {
     "name": "Google Slides",
