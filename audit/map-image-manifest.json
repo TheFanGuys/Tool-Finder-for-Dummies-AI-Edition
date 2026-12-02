@@ -74,8 +74,8 @@
   {
     "name": "fiona",
     "url": "https://github.com/toblerity/fiona",
-    "image": "assets/map-projects/013-ad6209dd54.webp",
-    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
+    "image": "assets/map-projects/013-fiona-reviewed.webp",
+    "note": "Reviewed simulated shapefile-to-GeoJSON example, no invented demographic values."
   },
   {
     "name": "france-geojson",
