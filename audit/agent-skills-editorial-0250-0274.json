@@ -1,0 +1,152 @@
+[
+  {
+    "name": "CSS-Electronics/cansub-reverse-engineering",
+    "description": "Reverse engineer CAN bus signals into DBC files",
+    "example": "Decode a short recorded vehicle CAN-bus signal into a test DBC definition.",
+    "steps": "Read hardware and recording prerequisites. Use a permitted sample log, isolate a changing signal, compare it with a known measurement, and inspect the generated DBC mapping."
+  },
+  {
+    "name": "CSV Data Summarizer",
+    "description": "Automatically analyzes CSV files and generates comprehensive insights with visualizations without requiring user prompts. *By @coffeefuelbump",
+    "example": "Summarize a small CSV of sample service calls.",
+    "steps": "Read its input and output requirements. Provide a non-sensitive CSV, compare reported totals and missing values with the original rows, and inspect any chart labels."
+  },
+  {
+    "name": "Cursor Skills",
+    "description": "Extend AI agents with specialized capabilities using Agent Skills, an open standard for packaging reusable knowledge and scripts.",
+    "example": "Add a narrow Agent Skill to Cursor for a repeatable code review.",
+    "steps": "Read Cursor’s current skills format and directory placement. Install a test skill in a disposable project, invoke it once, and inspect which files it used."
+  },
+  {
+    "name": "crawlbase/storage-delete",
+    "description": "Delete a single stored page from Crawlbase Cloud Storage by rid",
+    "example": "Delete one known disposable page from Crawlbase test storage.",
+    "steps": "Read the required rid and token scope. Confirm the test document ID, request its deletion, then list storage to verify it is gone."
+  },
+  {
+    "name": "crawlbase/storage-get",
+    "description": "Retrieve a stored page from Crawlbase Cloud Storage as JSON, HTML, or Markdown",
+    "example": "Inspect one saved public page from Crawlbase storage.",
+    "steps": "Read the storage-get response formats. Retrieve a known test rid as JSON, compare its URL and timestamp with the original crawl, and keep auto-delete disabled."
+  },
+  {
+    "name": "crawlbase/storage-list",
+    "description": "List stored rids with scroll-based pagination, up to 1000 per call",
+    "example": "Review IDs of pages saved by a test Crawlbase token.",
+    "steps": "Read the scroll pagination and 1,000-record limit. List the first test page, follow a cursor only as needed, and compare IDs with the collection count."
+  },
+  {
+    "name": "csthink/dashmotion",
+    "description": "Animated technical diagrams from plain English or Mermaid, self-contained HTML/SVG",
+    "example": "Turn a small Mermaid system diagram into an animated explainer.",
+    "steps": "Read self-host and input format instructions. Supply a three-node diagram, preview the animation, and check labels and timing before export."
+  },
+  {
+    "name": "cyperx84/claude-skills-mental-models",
+    "description": "Drop your own mental models in as files; 21 included",
+    "example": "Compare two decision-making models for a sample project choice.",
+    "steps": "Read the included model files and how to add your own. Choose a relevant model, give a low-stakes decision, and inspect assumptions rather than treating the result as a verdict."
+  },
+  {
+    "name": "cypress-io/cypress-author",
+    "description": "Creates, updates, and fixes Cypress E2E and component tests.",
+    "example": "Generate one Cypress test for a sample login form.",
+    "steps": "Read its authoring and repair rules. Point it at a disposable app, review generated selectors and assertions, run Cypress, and fix any flaky wait."
+  },
+  {
+    "name": "cypress-io/cypress-docs",
+    "description": "Search and extract Cypress information from official documentation.",
+    "example": "Find current Cypress guidance for intercepting a network request.",
+    "steps": "Read its official documentation search workflow. Ask a focused question, open the returned Cypress page, and confirm the example matches your installed version."
+  },
+  {
+    "name": "cypress-io/cypress-explain",
+    "description": "Explains Cypress E2E and component tests, and answers questions about Cypress use and behavior.",
+    "example": "Understand why a Cypress test clicks a specific element.",
+    "steps": "Read the explanation skill and provide a short test file. Compare its plain-language account with actual selectors, fixtures and assertions before changing code."
+  },
+  {
+    "name": "czlonkowski/n8n-code-javascript",
+    "description": "JavaScript in n8n Code nodes with data access patterns",
+    "example": "Transform two fields in an n8n Code node using JavaScript.",
+    "steps": "Read its item-input and output-shape patterns. Try a sample workflow with two items, run the node, and verify that both outputs retain the required JSON structure."
+  },
+  {
+    "name": "czlonkowski/n8n-code-python",
+    "description": "Python coding in n8n Code nodes with limitations",
+    "example": "Normalize text in a sample n8n Python Code node.",
+    "steps": "Read n8n Python runtime limitations and item access patterns. Test with a small input, inspect output items, and avoid assuming unsupported Python packages exist."
+  },
+  {
+    "name": "czlonkowski/n8n-expression-syntax",
+    "description": "n8n expression syntax with {{}} and $json/$node variables",
+    "example": "Insert a previous node’s field into an n8n email subject.",
+    "steps": "Read the $json and $node expression examples. Use test input, preview the expression result, and handle a missing field before enabling the workflow."
+  },
+  {
+    "name": "czlonkowski/n8n-mcp-tools-expert",
+    "description": "MCP tools guide with tool selection and node formats",
+    "example": "Choose the right n8n MCP tool for checking a test workflow.",
+    "steps": "Read tool-selection and node-format rules. Ask for a read-only lookup first, inspect the returned node schema, then draft a change separately."
+  },
+  {
+    "name": "czlonkowski/n8n-node-configuration",
+    "description": "Node configuration with dependency rules and AI connections",
+    "example": "Set up an HTTP node with valid credentials and downstream fields.",
+    "steps": "Read dependency and AI-connection rules. Configure a disposable node, run it with test data, and inspect error and success outputs before connecting other nodes."
+  },
+  {
+    "name": "czlonkowski/n8n-validation-expert",
+    "description": "Fix n8n validation errors with error catalog",
+    "example": "Explain and repair a validation error in a sample n8n workflow.",
+    "steps": "Read its error catalog. Run validation, locate the exact node and field, change one setting, and rerun validation and the workflow."
+  },
+  {
+    "name": "czlonkowski/n8n-workflow-patterns",
+    "description": "Workflow patterns for webhook, HTTP, database, and AI tasks",
+    "example": "Build a test webhook that writes one record to a database.",
+    "steps": "Read the webhook and database pattern. Use a disposable endpoint, send sample JSON, inspect retry and failure behavior, and verify the saved row."
+  },
+  {
+    "name": "d1vai/d1v",
+    "description": "Deploy web projects with verified previews and confirmed production releases",
+    "example": "Preview a test web project before deploying it.",
+    "steps": "Read its preview and production-confirmation rules. Deploy to a disposable environment, open the preview, and inspect logs and destination before any production action."
+  },
+  {
+    "name": "dankofly/perfectify",
+    "description": "Self-improving control kernel (DAGx AGI Kernel): hard approval stops for irreversible actions, evidence-gated completion, and a self-learning playbook with drift governance. Behaviorally evaluated; wo",
+    "example": "Use explicit approval gates in a test agent task graph.",
+    "steps": "Read the DAG and approval-state instructions. Set up a harmless two-step task, confirm it pauses at the gate, and inspect the record before allowing the second step."
+  },
+  {
+    "name": "dannwaneri/spec-writer",
+    "description": "Turns vague requests into spec, plan, and tasks",
+    "example": "Turn a vague feature idea into a short implementation spec.",
+    "steps": "Read its spec, plan and task output formats. Supply a goal and constraints, inspect missing assumptions, then review the task list against the actual repository."
+  },
+  {
+    "name": "danoszz/penthera",
+    "description": "Offline rule-based security checks for repos, dependencies and agent configs",
+    "example": "Run offline security rules over a disposable code repository.",
+    "steps": "Read the supported checks and install requirements. Scan a test project, inspect a reported dependency or secret issue in the original files, and rerun after a confirmed fix."
+  },
+  {
+    "name": "datadog-labs/dd-apm",
+    "description": "Query Datadog APM data directly from your editor",
+    "example": "Inspect a slow request trace in a test Datadog APM service.",
+    "steps": "Read pup CLI authentication and APM query inputs. Use a read-only test account, filter to one service and time range, and compare the trace with application logs."
+  },
+  {
+    "name": "datadog-labs/dd-docs",
+    "description": "Look up Datadog documentation via the LLM-optimized docs index",
+    "example": "Find Datadog’s current setup documentation for one feature.",
+    "steps": "Read the LLM-optimized index use. Search a precise product term, open the official page, and verify that the instructions match your account and agent version."
+  },
+  {
+    "name": "datadog-labs/dd-logs",
+    "description": "Search, filter, and archive Datadog logs through pup CLI",
+    "example": "Find a known test error in Datadog logs.",
+    "steps": "Read pup CLI filters and archive operations. Start with a read-only time-bounded query, inspect timestamps and service tags, and do not archive logs as part of a search."
+  }
+]
