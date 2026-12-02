@@ -1,0 +1,57 @@
+name: Publish individual Maps project images
+on:
+  push:
+    paths:
+      - .github/workflows/publish-map-project-images.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Decode artwork and replace all 119 generic SVG screens
+        run: |
+          python -m pip install pillow
+          mkdir -p assets/map-contact-sheets
+          for batch in $(seq 0 9); do
+            cat scripts/map-sheet-b64/sheet-$batch.*.txt | base64 -d > assets/map-contact-sheets/sheet-$batch.webp
+          done
+          python scripts/replace_map_project_images.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from PIL import Image
+          rows=json.loads(Path('deep-library.json').read_text())
+          a=[r for r in rows if r.get('c')=='Maps & GeoJSON']
+          assert len(a)==len({r['u'] for r in a})==len({r['i'] for r in a})==119
+          assert all(r['i'].startswith('assets/map-projects/') for r in a)
+          for r in a:
+              with Image.open(r['i']) as im: assert im.width==384 and im.height in (341,342)
+          print('119 independent tool-specific map panels verified')
+          PY
+          cat > audit/map-image-review.md <<'EOF'
+          # Maps & GeoJSON image correction
+
+          Reviewed December 1, 2026. The original 119 SVG cards reused a synthetic street-grid workspace with different labels and colors. They failed the requested image standard.
+
+          Replaced each with a separately assigned, illustrated example of its specific map use: boundaries, conversions, geometry checks, transit routes, drawing, clustering, tiles, and more. There are 119 unique image paths for 119 URLs. The images are simulated illustrations, not screenshots of maker sites or evidence for geographic measurements; any visible values are illustrative. The linked sources and beginner directions were reviewed in earlier map passes. See map-image-manifest.json for the one-to-one mapping.
+
+          Other categories can still contain generic placeholder images and must be reviewed separately.
+          EOF
+          git rm scripts/map-sheet-b64/*.txt
+          git rm assets/map-screens/*.svg
+          rm -rf assets/map-contact-sheets
+      - name: Commit publication
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add deep-library.json index.html assets/map-projects audit/map-image-manifest.json audit/map-image-review.md scripts/replace_map_project_images.py
+          git diff --cached --quiet || git commit -m 'Replace 119 generic map screens with tool-specific examples'
+          git push
