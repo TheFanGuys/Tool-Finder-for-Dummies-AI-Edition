@@ -1,0 +1,146 @@
+[
+  {
+    "name": "HUANGCHIHHUNGLeo/claude-real-video",
+    "description": "Scene-aware keyframes plus transcripts so any LLM watches videos",
+    "example": "Extract keyframes and a transcript from a short sample video.",
+    "steps": "Read scene detection and model-input requirements. Process a rights-cleared clip, compare selected frames and words with the original, and inspect timing."
+  },
+  {
+    "name": "How to Create Your First Claude Skill",
+    "description": "Step-by-step tutorial with examples",
+    "example": "Write a first skill that checks one kind of document.",
+    "steps": "Follow the tutorial’s folder and SKILL.md example. Use a narrow trigger, test with two sample requests, and revise instructions that activate incorrectly."
+  },
+  {
+    "name": "How to Use Skills in Claude Code",
+    "description": "Installation, project scoping, and testing guide",
+    "example": "Install one project-scoped skill for a disposable repository.",
+    "steps": "Read installation and scope options. Place the skill in the test project, invoke it with a matching task, and check which instructions and files were loaded."
+  },
+  {
+    "name": "Hyacehila/humanizer-zh-next",
+    "description": "Chinese writing editor with academic and grant proposal modes",
+    "example": "Revise a Chinese grant paragraph for clarity without changing its claims.",
+    "steps": "Read academic and proposal mode differences. Test on a copy, compare every factual statement with the original, and have a fluent reader review tone."
+  },
+  {
+    "name": "Illyism/seo-skills",
+    "description": "17 SEO skills for audits, titles, content, and GEO",
+    "example": "Choose a title or technical audit skill for a draft site.",
+    "steps": "Read the 17-skill catalog and select one task. Inspect the proposed metadata against actual page content, and verify search-related claims with current sources."
+  },
+  {
+    "name": "Innei/ryugi",
+    "description": "Interactive artboards, design docs and reviews for coding agents",
+    "example": "Create a design artboard and review it alongside code changes.",
+    "steps": "Read artboard and review setup. Use a disposable screen, inspect generated design notes, and compare rendered UI with the proposal."
+  },
+  {
+    "name": "JasonColapietro/suede-creator-skills",
+    "description": "Design, UI polish, code review grading, AI evals, SEO audits.",
+    "example": "Review a sample UI for polish using one focused skill.",
+    "steps": "Read the design and code-review skill choices. Run a test page through one rubric, inspect evidence for each grade, and verify visual changes."
+  },
+  {
+    "name": "JayPokale/chisle",
+    "description": "Cuts agent tokens: terse prose, lean code, trimmed tool output",
+    "example": "Reduce irrelevant text in an agent’s test tool output.",
+    "steps": "Read terse prose and output-trimming rules. Try a small code task, compare useful details retained versus tokens saved, and keep errors and evidence visible."
+  },
+  {
+    "name": "honeydew-ai/honeydew-ai-coding-agents-plugins",
+    "description": "11 skills for the Honeydew semantic layer over Snowflake, Databricks, and BigQuery: model exploration, entity/relation/attribute/metric/context/domain creation, validation, query, filtering, and works",
+    "example": "Ask a coding agent to build a metric from a test Honeydew semantic model.",
+    "steps": "Read the skill catalog and Snowflake or Databricks prerequisites. Choose one narrow modeling task, inspect generated SQL and access scopes, and compare results with source tables."
+  },
+  {
+    "name": "hqhq1025/skill-optimizer",
+    "description": "Diagnose and optimize Agent Skills (SKILL.md) with real session data and research-backed static analysis. Works with Claude Code, Codex, and any Agent Skills-compatible agent",
+    "example": "Find why a custom skill rarely triggers in real sessions.",
+    "steps": "Read session-data diagnosis and rewrite steps. Run it on a disposable skill with recorded test prompts, inspect proposed changes, and repeat the same evaluation."
+  },
+  {
+    "name": "huggingface/hf-cli",
+    "description": "HF CLI tool for Hub operations",
+    "example": "Download a public model card or dataset file with the Hugging Face CLI.",
+    "steps": "Read login, repository and file commands. Use a small public resource, verify license and checksum where provided, and inspect local download size."
+  },
+  {
+    "name": "huggingface/huggingface-gradio",
+    "description": "Build Gradio apps and deploy to HF Spaces",
+    "example": "Build a tiny Gradio demo for a sample text model.",
+    "steps": "Read app and Spaces deployment instructions. Run locally with test inputs, check error and loading states, then review public access before publishing."
+  },
+  {
+    "name": "huifer/WellAlly-health",
+    "description": "A health assistant skill for medical information analysis, symptom tracking, and wellness guidance.",
+    "example": "Organize a sample symptom log into questions for a clinician.",
+    "steps": "Read data handling and health-scope guidance. Use fictional details, check source references, and do not treat an assistant response as a diagnosis or treatment plan."
+  },
+  {
+    "name": "hussi9/skill-router",
+    "description": "Routes each Claude Code prompt to the right installed skill",
+    "example": "Check whether Claude Code selects the right skill for a test prompt.",
+    "steps": "Read routing configuration and installed-skill discovery. Create two distinct sample prompts, inspect chosen skills, and correct ambiguous triggers."
+  },
+  {
+    "name": "hyper-elements/email-testing",
+    "description": "Preview and check any HTML email in Outlook and Gmail",
+    "example": "Preview a sample HTML email in Outlook and Gmail layouts.",
+    "steps": "Read rendering and test-send setup. Use a disposable template, inspect mobile and desktop screenshots, and verify links and alt text before sending."
+  },
+  {
+    "name": "hyper-elements/hyper-elements",
+    "description": "Write emails, pages, PDFs and images as React components",
+    "example": "Build a small transactional email as a React component.",
+    "steps": "Read component rendering and export options. Use fictional order data, preview HTML and text versions, and check layout in an email client."
+  },
+  {
+    "name": "hyperb1iss/unifly",
+    "description": "Inspect and manage Ubiquiti UniFi networks through the unifly CLI",
+    "example": "Inspect the health of a test UniFi network through a CLI.",
+    "steps": "Read connection and device scope. Use read-only access first, list a known device, compare reported state with the controller, and review commands before changing settings."
+  },
+  {
+    "name": "ibelick/ui-skills",
+    "description": "Opinionated, evolving constraints to guide agents when building interfaces",
+    "example": "Apply a focused interface quality rule to a sample web form.",
+    "steps": "Read the evolving constraint list. Choose one rule, implement a test page, and inspect contrast, spacing and keyboard behavior on phone and desktop."
+  },
+  {
+    "name": "ilyautov/humanizer-ru",
+    "description": "Removes 64 AI-writing markers from Russian text, with scanner",
+    "example": "Scan a Russian paragraph for stiff AI-writing patterns.",
+    "steps": "Read the 64-pattern scanner and revision modes. Run it on a copy, compare meaning and facts line by line, and get fluent-language review."
+  },
+  {
+    "name": "ilyautov/small-business-ru",
+    "description": "34 skills for Russian small business: taxes, deadlines, counterparty checks",
+    "example": "Explore a Russian small-business deadline checklist for a fictional company.",
+    "steps": "Open the source when accessible, select the specific tax or counterparty skill, and verify current law and dates with an authoritative Russian source before use."
+  },
+  {
+    "name": "indranilbanerjee/digital-marketing-pro",
+    "description": "150-skill engagement methodology — 12-Part Strategy Flow, 25 specialist agents, EU AI Act Article 50 ready (C2PA signing), 6-platform AEO/GEO incl. Google AI Mode",
+    "example": "Build a small campaign brief from one specialist marketing skill.",
+    "steps": "Read the 12-part strategy flow and skill catalog. Choose a single audience and channel, inspect assumptions and evidence, then test a draft before spending."
+  },
+  {
+    "name": "infrasity-labs/dev-gtm-claude-skills",
+    "description": "GTM-focused skill collection for developer go-to-market workflows including launch planning, positioning, and outbound sequences.",
+    "example": "Plan one developer-focused product announcement.",
+    "steps": "Read the GTM skill list and choose a launch or positioning skill. Supply actual API use cases, review technical claims, and test messaging with a developer."
+  },
+  {
+    "name": "izzzzzi/assh",
+    "description": "SSH over persistent tmux sessions with paginated remote output",
+    "example": "Run a read-only command on a test server through a persistent SSH session.",
+    "steps": "Read tmux session and paginated output rules. Connect to a disposable host, inspect the target and command, then verify output without granting broad shell access."
+  },
+  {
+    "name": "jgsystemsconsulting/jgs-se-knowledge-packs",
+    "description": "74 licence-vetted systems-engineering reference packs for coding agents",
+    "example": "Find a systems-engineering reference for a sample requirements task.",
+    "steps": "Read license and pack index. Choose one pack, inspect original source and reuse terms, and check cited standards before applying it."
+  }
+]

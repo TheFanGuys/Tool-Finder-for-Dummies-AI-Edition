@@ -1,0 +1,152 @@
+[
+  {
+    "name": "JimmySadek/video-fetcher-to-markdown",
+    "description": "Create Obsidian-ready Markdown notes from YouTube videos",
+    "example": "Turn a short public tutorial into linked Obsidian notes.",
+    "steps": "Read video and transcription requirements. Process one rights-cleared URL, compare the outline and timestamps to the video, and keep the source link."
+  },
+  {
+    "name": "KalarisLabs/research-agent-skills",
+    "description": "280+ skills for literature review, analysis, and paper writing",
+    "example": "Choose a literature-review skill for a narrow science topic.",
+    "steps": "Read the 280-skill catalog and one exact SKILL.md. Gather a few primary papers, verify citations and dates, and check calculations before writing conclusions."
+  },
+  {
+    "name": "Kayforkind/reimagine-it",
+    "description": "Redesign HTML pages using only their existing content",
+    "example": "Redesign a cluttered HTML page without adding invented content.",
+    "steps": "Read input and output constraints. Supply a disposable page, compare every heading and action before and after, and test navigation on a phone."
+  },
+  {
+    "name": "Kevin7Qi/codex-collab",
+    "description": "Collaborate with Codex from Claude Code",
+    "example": "Ask Codex for a second opinion from a Claude Code test session.",
+    "steps": "Read CLI integration and task passing. Use a small review-only prompt, compare both agents’ findings with code and tests, and avoid circular agreement as evidence."
+  },
+  {
+    "name": "KhazP/vibe-coding-prompt-template",
+    "description": "Plan MVPs into PRD, tech design, and AGENTS.md",
+    "example": "Turn a rough MVP idea into a PRD and repository instructions.",
+    "steps": "Read its template stages. State users and constraints, review generated technical choices and AGENTS.md, and test one small implementation task."
+  },
+  {
+    "name": "Koloyaaa/foreign-academic-translator",
+    "description": "Translate foreign academic handouts into Chinese with subject glossaries",
+    "example": "Translate a short academic handout into Chinese with consistent terms.",
+    "steps": "Read glossary and document format support. Supply a rights-cleared sample, compare technical terms and references to the original, and inspect exported layout."
+  },
+  {
+    "name": "KyungHwanKim-devs/kubegap",
+    "description": "Read-only Kubernetes operations gap audit with Markdown report",
+    "example": "Identify a missing operational check in a test Kubernetes cluster.",
+    "steps": "Read read-only scope and report sections. Run against a disposable cluster, inspect the Markdown evidence, and verify each gap before changing configuration."
+  },
+  {
+    "name": "LambdaTest/agent-skills",
+    "description": "TestMu AI (Formerly LambdaTest) Skills is a curated collection of Agent Skills that teach AI coding assistants how to write production-grade test automation.",
+    "example": "Select one TestMu AI skill for cross-browser testing.",
+    "steps": "Read the curated skill list and account requirements. Run a disposable web page through one narrow browser check, inspect screenshots and logs, and reproduce failures."
+  },
+  {
+    "name": "jules",
+    "description": "Delegate coding tasks to Google Jules AI agent for async bug fixes, documentation, tests, and feature implementation on GitHub repos. *By @sanjay3290",
+    "example": "Delegate a small test bug fix to Google Jules.",
+    "steps": "Read repository access and async task setup. Choose a disposable issue with acceptance criteria, inspect the resulting branch and tests, and review before merging."
+  },
+  {
+    "name": "k-kolomeitsev/data-structure-protocol",
+    "description": "Graph-based long-term memory skill for AI (LLM) coding agents — faster context, fewer tokens, safer refactors",
+    "example": "Store a small project decision in an agent’s graph memory.",
+    "steps": "Read node and relationship format. Add a non-sensitive decision with its source, retrieve it in a later task, and inspect stale or conflicting links."
+  },
+  {
+    "name": "kaizen",
+    "description": "Applies continuous improvement methodology with multiple analytical approaches, based on Japanese Kaizen philosophy and Lean methodology.",
+    "example": "Improve one repetitive step in a sample workflow.",
+    "steps": "Read the continuous-improvement cycle. Measure the current process, propose one small change, test it, and compare results before standardizing."
+  },
+  {
+    "name": "karero/croftweaver",
+    "description": "Builds small-business websites, then keeps improving their SEO and GEO",
+    "example": "Prototype a service website and audit its search copy.",
+    "steps": "Read site generation and ongoing SEO workflow. Use fictional business details, preview responsive pages, verify claims, and inspect what automated updates may change."
+  },
+  {
+    "name": "kcy4334-lgtm/translate-book-arxiv",
+    "description": "Translate arXiv papers into print-ready editions from their LaTeX source",
+    "example": "Translate a short arXiv paper excerpt from its LaTeX source.",
+    "steps": "Read source retrieval and print layout requirements. Use a paper whose license permits the use, compare equations and citations with the original, and inspect rendered pages."
+  },
+  {
+    "name": "kensaurus/skills",
+    "description": "Ready-made playbooks your coding agent auto-triggers",
+    "example": "Find a playbook that triggers on a small coding task.",
+    "steps": "Read the skill index and activation rules. Choose one skill, run a disposable example, and inspect when it activates and what files it changes."
+  },
+  {
+    "name": "kgraph57/strategy-consulting-visualization",
+    "description": "McKinsey-style charts and consulting slide decks",
+    "example": "Make an editable market comparison chart from a small dataset.",
+    "steps": "Read chart and slide output rules. Provide sourced values, inspect labels, units and scale, and open exported slides to check layout."
+  },
+  {
+    "name": "khendzel/skills-janitor",
+    "description": "Token audit, usage tracking, and swipe-to-delete skill pruning.",
+    "example": "Find unused skills in a test agent setup.",
+    "steps": "Read token audit and usage tracking. Export a list and counts, preview suggested removals, and delete only after confirming a skill is not needed."
+  },
+  {
+    "name": "kinlace/parent-recap",
+    "description": "Evening email brief of Finnish school, daycare and club messages",
+    "example": "Summarize fictional school messages into a short evening brief.",
+    "steps": "Read email source and privacy requirements. Test with sample messages, verify dates and action items, and inspect recipients before enabling a real digest."
+  },
+  {
+    "name": "kinprove/genealogy-research-recipes",
+    "description": "Fact-checked recipes for DNA evidence and genealogy record searches",
+    "example": "Trace a sample family relationship using two independent records.",
+    "steps": "Read DNA and document evidence recipes. Record source citations and conflicting dates, and do not merge identities based on a name match alone."
+  },
+  {
+    "name": "kklimuk/docx-cli",
+    "description": "Work on .docx files at ~1/2 cost of other skills.",
+    "example": "Edit a short Word document through a command-line workflow.",
+    "steps": "Read DOCX CLI install and supported edits. Use a disposable file, change one heading, render or open the result, and check layout and tracked changes."
+  },
+  {
+    "name": "kochetkov-ma/brewpage-publish",
+    "description": "Publish pages, files or folder sites to shareable brewpage.app links",
+    "example": "Publish a disposable HTML page to a shareable preview link.",
+    "steps": "Read supported file and folder inputs. Upload a non-sensitive sample, open the returned URL, inspect access settings, and remove it after testing if possible."
+  },
+  {
+    "name": "komal-SkyNET/claude-skill-homeassistant",
+    "description": "Supercharge and manage Home Assistant workflows",
+    "example": "Inspect a Home Assistant automation with a coding assistant.",
+    "steps": "Read connection and action permissions. Use a test entity or read-only state, draft a simple automation, and verify triggers before enabling device control."
+  },
+  {
+    "name": "krisyangdev/motionboard",
+    "description": "Make product launch films from 38 Apple/Linear-style shot recipes.",
+    "example": "Storyboard a 10-second product launch clip using a shot recipe.",
+    "steps": "Read the shot catalog and rendering requirements. Choose one visual direction, make a sample, and inspect timing, legibility and rights before export."
+  },
+  {
+    "name": "kulchankas/paranoid",
+    "description": "Pentests your running app: find, prove, patch, re-verify",
+    "example": "Test a disposable app for a reproducible security bug.",
+    "steps": "Read scope and pentest stages. Use an app you are authorized to test, reproduce a finding, inspect the patch, and rerun verification."
+  },
+  {
+    "name": "kyy-logs/code-review-gate-skill",
+    "description": "Evidence-backed static code review with a JSON-derived merge gate",
+    "example": "Check a test PR against a documented code-review gate.",
+    "steps": "Read the JSON finding schema and merge criteria. Run static review, reproduce serious findings, and verify the gate outcome against the actual diff."
+  },
+  {
+    "name": "laolaoshiren/zh-code-reviewer",
+    "description": "Chinese-output code review skill with structured findings and fix suggestions",
+    "example": "Get a structured Chinese-language review of a small code patch.",
+    "steps": "Read the finding and fix format. Supply a disposable diff, trace any reported bug in the source, and run tests before accepting suggestions."
+  }
+]
