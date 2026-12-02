@@ -123,6 +123,12 @@ checked=json.loads(CHECKED.read_text())
 for name,details in REVIEW.items():
     checked[details[0]]={'status':'reviewed','checked_at':'2026-12-01','method':'Official provider documentation or repository reviewed'}
 CHECKED.write_text(json.dumps(checked,ensure_ascii=False,indent=2)+'\n')
+page=ROOT/'index.html'
+html=page.read_text()
+old="fetch('./audit/mcp-official-checked.json')"
+new="fetch('./audit/mcp-official-checked.json?v=official-batch-2')"
+assert old in html or new in html
+page.write_text(html.replace(old,new))
 plan=ROOT/'CONTINUATION-PLAN.md'
 text=plan.read_text()
 note='\n- December 1, 2026: Second official MCP batch reviewed 11 more provider entries (Box through Dash0), for 19 bespoke official-provider example images total. Updated Box and Dart from older local/community setup to hosted provider guidance, Convex to its current official developer guide, and recorded provider-page reviews in `audit/mcp-official-checked.json`. MCP remains 5,430 imported rows, 5,325 visible after existing broken-link filters. The other entries remain provisional until individually reviewed. See `audit/mcp-official-batch-2.md`.\n'
