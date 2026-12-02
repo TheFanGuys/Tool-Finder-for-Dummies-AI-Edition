@@ -1,0 +1,505 @@
+{
+  "start": 300,
+  "endExclusive": 350,
+  "results": [
+    {
+      "index": 300,
+      "name": "czlonkowski/n8n-expression-syntax",
+      "url": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-expression-syntax",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-expression-syntax",
+      "title": "n8n-skills/skills/n8n-expression-syntax at main \u00b7 czlonkowski/n8n-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0300.webp"
+    },
+    {
+      "index": 301,
+      "name": "czlonkowski/n8n-mcp-tools-expert",
+      "url": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-mcp-tools-expert",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-mcp-tools-expert",
+      "title": "n8n-skills/skills/n8n-mcp-tools-expert at main \u00b7 czlonkowski/n8n-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0301.webp"
+    },
+    {
+      "index": 302,
+      "name": "czlonkowski/n8n-node-configuration",
+      "url": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-node-configuration",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-node-configuration",
+      "title": "n8n-skills/skills/n8n-node-configuration at main \u00b7 czlonkowski/n8n-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0302.webp"
+    },
+    {
+      "index": 303,
+      "name": "czlonkowski/n8n-validation-expert",
+      "url": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-validation-expert",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-validation-expert",
+      "title": "n8n-skills/skills/n8n-validation-expert at main \u00b7 czlonkowski/n8n-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0303.webp"
+    },
+    {
+      "index": 304,
+      "name": "czlonkowski/n8n-workflow-patterns",
+      "url": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-workflow-patterns",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-workflow-patterns",
+      "title": "n8n-skills/skills/n8n-workflow-patterns at main \u00b7 czlonkowski/n8n-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0304.webp"
+    },
+    {
+      "index": 305,
+      "name": "d1vai/d1v",
+      "url": "https://github.com/d1vai/d1v-cli/blob/main/skills/d1v/SKILL.md",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "HTTP 503; title Unicorn! \u00b7 GitHub"
+    },
+    {
+      "index": 306,
+      "name": "dankofly/perfectify",
+      "url": "https://github.com/dankofly/perfectify",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/dankofly/perfectify",
+      "title": "GitHub - dankofly/perfectify: Self-improving control kernel for AI coding agents (DAGx AGI Kernel): hard approval stops for irreversible actions, evidence-gated completion, self-learning playbook with drift governance. Behaviorally evaluated, harness-portable Agent Skill. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0306.webp"
+    },
+    {
+      "index": 307,
+      "name": "dannwaneri/spec-writer",
+      "url": "https://github.com/dannwaneri/spec-writer",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/dannwaneri/spec-writer",
+      "title": "GitHub - dannwaneri/spec-writer: Turns a vague feature request into a structured spec, technical plan, and task breakdown for AI coding agents \u2014 generates first, flags assumptions inline. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0307.webp"
+    },
+    {
+      "index": 308,
+      "name": "danoszz/penthera",
+      "url": "https://github.com/danoszz/penthera/tree/main/skills/penthera",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/danoszz/penthera/tree/main/skills/penthera",
+      "title": "penthera/skills/penthera at main \u00b7 danoszz/penthera \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0308.webp"
+    },
+    {
+      "index": 309,
+      "name": "datadog-labs/dd-apm",
+      "url": "https://officialskills.sh/datadog-labs/skills/dd-apm",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/datadog-labs/skills/dd-apm",
+      "title": "Datadog Labs/dd-apm \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0309.webp"
+    },
+    {
+      "index": 310,
+      "name": "datadog-labs/dd-docs",
+      "url": "https://officialskills.sh/datadog-labs/skills/dd-docs",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/datadog-labs/skills/dd-docs",
+      "title": "Datadog Labs/dd-docs \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0310.webp"
+    },
+    {
+      "index": 311,
+      "name": "datadog-labs/dd-llmo-eval-bootstrap",
+      "url": "https://officialskills.sh/datadog-labs/skills/dd-llmo-eval-bootstrap",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/datadog-labs/skills/dd-llmo-eval-bootstrap",
+      "title": "Datadog Labs/dd-llmo-eval-bootstrap \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0311.webp"
+    },
+    {
+      "index": 312,
+      "name": "datadog-labs/dd-llmo-eval-trace-rca",
+      "url": "https://officialskills.sh/datadog-labs/skills/dd-llmo-eval-trace-rca",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/datadog-labs/skills/dd-llmo-eval-trace-rca",
+      "title": "Datadog Labs/dd-llmo-eval-trace-rca \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0312.webp"
+    },
+    {
+      "index": 313,
+      "name": "datadog-labs/dd-llmo-experiment-analyzer",
+      "url": "https://officialskills.sh/datadog-labs/skills/dd-llmo-experiment-analyzer",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/datadog-labs/skills/dd-llmo-experiment-analyzer",
+      "title": "Datadog Labs/dd-llmo-experiment-analyzer \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0313.webp"
+    },
+    {
+      "index": 314,
+      "name": "datadog-labs/dd-logs",
+      "url": "https://officialskills.sh/datadog-labs/skills/dd-logs",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/datadog-labs/skills/dd-logs",
+      "title": "Datadog Labs/dd-logs \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0314.webp"
+    },
+    {
+      "index": 315,
+      "name": "datadog-labs/dd-monitors",
+      "url": "https://officialskills.sh/datadog-labs/skills/dd-monitors",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/datadog-labs/skills/dd-monitors",
+      "title": "Datadog Labs/dd-monitors \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0315.webp"
+    },
+    {
+      "index": 316,
+      "name": "datadog-labs/dd-pup",
+      "url": "https://officialskills.sh/datadog-labs/skills/dd-pup",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/datadog-labs/skills/dd-pup",
+      "title": "Datadog Labs/dd-pup \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0316.webp"
+    },
+    {
+      "index": 317,
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "title": "GitHub - DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0317.webp"
+    },
+    {
+      "index": 318,
+      "name": "deanpeters/acquisition-channel-advisor",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/acquisition-channel-advisor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/acquisition-channel-advisor",
+      "title": "Product-Manager-Skills/skills/acquisition-channel-advisor at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0318.webp"
+    },
+    {
+      "index": 319,
+      "name": "deanpeters/ai-shaped-readiness-advisor",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/ai-shaped-readiness-advisor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/ai-shaped-readiness-advisor",
+      "title": "Product-Manager-Skills/skills/ai-shaped-readiness-advisor at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0319.webp"
+    },
+    {
+      "index": 320,
+      "name": "deanpeters/altitude-horizon-framework",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/altitude-horizon-framework",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/altitude-horizon-framework",
+      "title": "Product-Manager-Skills/skills/altitude-horizon-framework at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0320.webp"
+    },
+    {
+      "index": 321,
+      "name": "deanpeters/business-health-diagnostic",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/business-health-diagnostic",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/business-health-diagnostic",
+      "title": "Product-Manager-Skills/skills/business-health-diagnostic at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0321.webp"
+    },
+    {
+      "index": 322,
+      "name": "deanpeters/company-research",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/company-research",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/company-research",
+      "title": "Product-Manager-Skills/skills/company-research at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0322.webp"
+    },
+    {
+      "index": 323,
+      "name": "deanpeters/context-engineering-advisor",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/context-engineering-advisor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/context-engineering-advisor",
+      "title": "Product-Manager-Skills/skills/context-engineering-advisor at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0323.webp"
+    },
+    {
+      "index": 324,
+      "name": "deanpeters/customer-journey-map",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/customer-journey-map",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/customer-journey-map",
+      "title": "Product-Manager-Skills/skills/customer-journey-map at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0324.webp"
+    },
+    {
+      "index": 325,
+      "name": "deanpeters/customer-journey-mapping-workshop",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/customer-journey-mapping-workshop",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/customer-journey-mapping-workshop",
+      "title": "Product-Manager-Skills/skills/customer-journey-mapping-workshop at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0325.webp"
+    },
+    {
+      "index": 326,
+      "name": "deanpeters/director-readiness-advisor",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/director-readiness-advisor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/director-readiness-advisor",
+      "title": "Product-Manager-Skills/skills/director-readiness-advisor at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0326.webp"
+    },
+    {
+      "index": 327,
+      "name": "deanpeters/discovery-interview-prep",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/discovery-interview-prep",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/discovery-interview-prep",
+      "title": "Product-Manager-Skills/skills/discovery-interview-prep at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0327.webp"
+    },
+    {
+      "index": 328,
+      "name": "deanpeters/discovery-process",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/discovery-process",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/discovery-process",
+      "title": "Product-Manager-Skills/skills/discovery-process at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0328.webp"
+    },
+    {
+      "index": 329,
+      "name": "deanpeters/eol-message",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/eol-message",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/eol-message",
+      "title": "Product-Manager-Skills/skills/eol-message at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0329.webp"
+    },
+    {
+      "index": 330,
+      "name": "deanpeters/epic-breakdown-advisor",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/epic-breakdown-advisor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/epic-breakdown-advisor",
+      "title": "Product-Manager-Skills/skills/epic-breakdown-advisor at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0330.webp"
+    },
+    {
+      "index": 331,
+      "name": "deanpeters/epic-hypothesis",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/epic-hypothesis",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/epic-hypothesis",
+      "title": "Product-Manager-Skills/skills/epic-hypothesis at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0331.webp"
+    },
+    {
+      "index": 332,
+      "name": "deanpeters/executive-onboarding-playbook",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/executive-onboarding-playbook",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/executive-onboarding-playbook",
+      "title": "Product-Manager-Skills/skills/executive-onboarding-playbook at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0332.webp"
+    },
+    {
+      "index": 333,
+      "name": "deanpeters/feature-investment-advisor",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/feature-investment-advisor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/feature-investment-advisor",
+      "title": "Product-Manager-Skills/skills/feature-investment-advisor at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0333.webp"
+    },
+    {
+      "index": 334,
+      "name": "deanpeters/finance-based-pricing-advisor",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/finance-based-pricing-advisor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/finance-based-pricing-advisor",
+      "title": "Product-Manager-Skills/skills/finance-based-pricing-advisor at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0334.webp"
+    },
+    {
+      "index": 335,
+      "name": "deanpeters/finance-metrics-quickref",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/finance-metrics-quickref",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/finance-metrics-quickref",
+      "title": "Product-Manager-Skills/skills/finance-metrics-quickref at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0335.webp"
+    },
+    {
+      "index": 336,
+      "name": "deanpeters/jobs-to-be-done",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/jobs-to-be-done",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/jobs-to-be-done",
+      "title": "Product-Manager-Skills/skills/jobs-to-be-done at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0336.webp"
+    },
+    {
+      "index": 337,
+      "name": "deanpeters/lean-ux-canvas",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/lean-ux-canvas",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/lean-ux-canvas",
+      "title": "Product-Manager-Skills/skills/lean-ux-canvas at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0337.webp"
+    },
+    {
+      "index": 338,
+      "name": "deanpeters/opportunity-solution-tree",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/opportunity-solution-tree",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/opportunity-solution-tree",
+      "title": "Product-Manager-Skills/skills/opportunity-solution-tree at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0338.webp"
+    },
+    {
+      "index": 339,
+      "name": "deanpeters/pestel-analysis",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/pestel-analysis",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/pestel-analysis",
+      "title": "Product-Manager-Skills/skills/pestel-analysis at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0339.webp"
+    },
+    {
+      "index": 340,
+      "name": "deanpeters/pol-probe",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/pol-probe",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/pol-probe",
+      "title": "Product-Manager-Skills/skills/pol-probe at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0340.webp"
+    },
+    {
+      "index": 341,
+      "name": "deanpeters/pol-probe-advisor",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/pol-probe-advisor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/pol-probe-advisor",
+      "title": "Product-Manager-Skills/skills/pol-probe-advisor at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0341.webp"
+    },
+    {
+      "index": 342,
+      "name": "deanpeters/positioning-statement",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/positioning-statement",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/positioning-statement",
+      "title": "Product-Manager-Skills/skills/positioning-statement at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0342.webp"
+    },
+    {
+      "index": 343,
+      "name": "deanpeters/positioning-workshop",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/positioning-workshop",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/positioning-workshop",
+      "title": "Product-Manager-Skills/skills/positioning-workshop at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0343.webp"
+    },
+    {
+      "index": 344,
+      "name": "deanpeters/prd-development",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/prd-development",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/prd-development",
+      "title": "Product-Manager-Skills/skills/prd-development at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0344.webp"
+    },
+    {
+      "index": 345,
+      "name": "deanpeters/press-release",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/press-release",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/press-release",
+      "title": "Product-Manager-Skills/skills/press-release at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0345.webp"
+    },
+    {
+      "index": 346,
+      "name": "deanpeters/prioritization-advisor",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/prioritization-advisor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/prioritization-advisor",
+      "title": "Product-Manager-Skills/skills/prioritization-advisor at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0346.webp"
+    },
+    {
+      "index": 347,
+      "name": "deanpeters/problem-framing-canvas",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/problem-framing-canvas",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/problem-framing-canvas",
+      "title": "Product-Manager-Skills/skills/problem-framing-canvas at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0347.webp"
+    },
+    {
+      "index": 348,
+      "name": "deanpeters/problem-statement",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/problem-statement",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/problem-statement",
+      "title": "Product-Manager-Skills/skills/problem-statement at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0348.webp"
+    },
+    {
+      "index": 349,
+      "name": "deanpeters/product-strategy-session",
+      "url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/product-strategy-session",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/product-strategy-session",
+      "title": "Product-Manager-Skills/skills/product-strategy-session at main \u00b7 deanpeters/Product-Manager-Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0349.webp"
+    }
+  ],
+  "categoryComplete": false
+}
