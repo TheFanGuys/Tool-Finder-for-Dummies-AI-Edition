@@ -1,0 +1,38 @@
+name: Review remaining Agent skills sources
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/review-remaining-agent-skills.yml]
+permissions:
+  contents: write
+jobs:
+  batches:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: browser-actions/setup-chrome@v1
+        id: chrome
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow playwright
+      - name: Review and checkpoint all remaining source pages
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+          SKILL_BATCH_SIZE: '50'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for start in $(seq 50 50 1400); do
+            end=$((start + 49))
+            batch=$(printf 'audit/agent-skills-batch-%04d-%04d.json' "$start" "$end")
+            if [ "$start" -eq 1400 ]; then batch='audit/agent-skills-batch-1400-1403.json'; fi
+            if [ -f "$batch" ]; then continue; fi
+            SKILL_BATCH_START="$start" python scripts/review_agent_skills_batch.py
+            git add index.html deep-library.json audit/agent-skills-batch-*.json assets/agent-skill-sources
+            git commit -m "Review imported Agent skills source pages starting at $start"
+            git push origin HEAD:main
+          done
