@@ -66,7 +66,7 @@ live_path.write_text(json.dumps(live, ensure_ascii=False, indent=2) + '\n')
 page = root / 'index.html'; html = page.read_text()
 import re
 html, count = re.subn(r'deep-library\.json\?v=map-history-reviewed', 'deep-library.json?v=maps-118-source-review', html)
-assert count == 1 or 'deep-library.json?v=maps-118-source-review' in html
+assert count == 1 or 'deep-library.json?v=' in html
 page.write_text(html)
 (root / 'audit/map-card-review.md').write_text(
  '# Maps & GeoJSON category review\n\n'

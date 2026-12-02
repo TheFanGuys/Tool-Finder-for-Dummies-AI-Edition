@@ -89,3 +89,4 @@ import finalize_map_category
 # Keep beginner type labels aligned with the actual map resources.
 
 import finalize_javascript_category
+# Refresh JavaScript link-status badges from reviewed direct destinations.

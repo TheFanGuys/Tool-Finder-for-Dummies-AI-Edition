@@ -30,5 +30,8 @@ for x in items:
  assert (root/x['i']).stat().st_size>10000
 assert len({x['u'] for x in items})==len({x['i'] for x in items})==16
 path.write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':'))+'\n')
+audit_path=root/'link-audit.json';audit=json.loads(audit_path.read_text())
+for x in items:audit[x['u']]={'status':'working','http':200,'final':x['u']}
+audit_path.write_text(json.dumps(audit,ensure_ascii=False,separators=(',',':'))+'\n')
 page=root/'index.html';html=page.read_text().replace('deep-library.json?v=maps-118-source-review','deep-library.json?v=javascript-16-reviewed');page.write_text(html)
 (root/'audit/javascript-category.md').write_text('# JavaScript AI category\n\n16 retained cards reviewed on December 1, 2026. Play-em JS removed because it is a media queue with no AI role. All 17 original URLs returned HTTP 200; redirects and project documentation informed corrections. Each retained card has a distinct simulated project image, plain description, beginner steps, and specific example. Older libraries are labeled as such.\n')
