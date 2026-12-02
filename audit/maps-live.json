@@ -1,5 +1,5 @@
 {
-  "https://github.com/TimMcCauley/nintynine-boundaries": {
+  "https://github.com/homingpigeom/nintynine-boundaries": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/homingpigeom/nintynine-boundaries",
@@ -23,7 +23,7 @@
     "final": "https://github.com/placemark/check-geojson",
     "checked_at": "2026-12-01T15:26:35.743789+00:00"
   },
-  "https://github.com/berlinermorgenpost/cogran": {
+  "https://github.com/funkeinteraktiv/cogran": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/funkeinteraktiv/cogran",
@@ -47,7 +47,7 @@
     "final": "https://github.com/dpmcmlxxvi/de9im",
     "checked_at": "2026-12-01T15:26:35.804998+00:00"
   },
-  "http://dropchop.io/": {
+  "https://dropchop.io/": {
     "status": "responded",
     "http": 200,
     "final": "https://dropchop.io/",
@@ -65,7 +65,7 @@
     "final": "https://github.com/vancebw/eudr-geojson-fixtures",
     "checked_at": "2026-12-01T15:26:35.721535+00:00"
   },
-  "https://github.com/featureserver/featureserver": {
+  "https://github.com/koopjs/FeatureServer": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/koopjs/FeatureServer",
@@ -131,6 +131,13 @@
     "final": "https://github.com/mapbox/geojson-coords",
     "checked_at": "2026-12-01T15:26:36.989209+00:00"
   },
+  "https://github.com/mapbox/geojson-extent": {
+    "status": "responded",
+    "http": 200,
+    "final": "https://github.com/mapbox/geojson-extent",
+    "checked_at": "2026-12-01",
+    "method": "Official project page checked after npm package metadata review"
+  },
   "https://github.com/tmcw/geojson-flatten": {
     "status": "responded",
     "http": 200,
@@ -161,13 +168,13 @@
     "final": "https://github.com/opendatalab-de/geojson-jackson",
     "checked_at": "2026-12-01T15:26:36.572150+00:00"
   },
-  "https://github.com/tmcw/geojson-join": {
+  "https://github.com/node-geojson/geojson-join": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/node-geojson/geojson-join",
     "checked_at": "2026-12-01T15:26:36.740288+00:00"
   },
-  "https://github.com/maxogden/geojson-js-utils": {
+  "https://github.com/max-mapper/geojson-js-utils": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/max-mapper/geojson-js-utils",
@@ -203,6 +210,13 @@
     "final": "https://github.com/mapbox/geojson-normalize",
     "checked_at": "2026-12-01T15:26:37.940839+00:00"
   },
+  "https://github.com/node-geojson/geojson-pick": {
+    "status": "responded",
+    "http": 200,
+    "final": "https://github.com/node-geojson/geojson-pick",
+    "checked_at": "2026-12-01",
+    "method": "Official project page checked after npm package metadata review"
+  },
   "https://github.com/andrewharvey/geojson-polygon-labels": {
     "status": "responded",
     "http": 200,
@@ -233,7 +247,7 @@
     "final": "https://github.com/ancore/geojson-serializer",
     "checked_at": "2026-12-01T15:26:37.276046+00:00"
   },
-  "https://github.com/ben-n93/geojson-shave": {
+  "https://github.com/ben-nour/geojson-shave": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/ben-nour/geojson-shave",
@@ -257,19 +271,26 @@
     "final": "https://github.com/derhuerst/geojson-to-svg-cli",
     "checked_at": "2026-12-01T15:26:37.861137+00:00"
   },
+  "https://gitlab.com/mjbecze/GeoJSON-Validation": {
+    "status": "responded",
+    "http": 200,
+    "final": "https://gitlab.com/mjbecze/GeoJSON-Validation",
+    "checked_at": "2026-12-01",
+    "method": "Official project page checked after npm package metadata review"
+  },
   "https://github.com/mapbox/geojson-vt": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/mapbox/geojson-vt",
     "checked_at": "2026-12-01T15:26:38.179024+00:00"
   },
-  "http://geojson.org/": {
+  "https://geojson.org/": {
     "status": "responded",
     "http": 200,
     "final": "https://geojson.org/",
     "checked_at": "2026-12-01T15:26:37.595626+00:00"
   },
-  "http://geojson.tools/": {
+  "https://geojson.tools/": {
     "status": "responded",
     "http": 200,
     "final": "https://geojson.tools/",
@@ -281,7 +302,7 @@
     "final": "http://geojson.xyz/",
     "checked_at": "2026-12-01T15:26:37.606225+00:00"
   },
-  "https://github.com/tmcw/geojson2dsv": {
+  "https://github.com/node-geojson/geojson2dsv": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/node-geojson/geojson2dsv",
@@ -292,6 +313,13 @@
     "http": 200,
     "final": "https://github.com/brycejohnston/geojson2image",
     "checked_at": "2026-12-01T15:26:38.391862+00:00"
+  },
+  "https://github.com/stevage/geojson2ndjson": {
+    "status": "responded",
+    "http": 200,
+    "final": "https://github.com/stevage/geojson2ndjson",
+    "checked_at": "2026-12-01",
+    "method": "Official project page checked after npm package metadata review"
   },
   "https://github.com/Rub21/geojson2osm": {
     "status": "responded",
@@ -305,7 +333,7 @@
     "final": "https://github.com/DenisCarriere/geojson2osm-es6/",
     "checked_at": "2026-12-01T15:26:38.243799+00:00"
   },
-  "https://github.com/maxogden/geojson2rtree": {
+  "https://github.com/max-mapper/geojson2rtree": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/max-mapper/geojson2rtree",
@@ -335,7 +363,7 @@
     "final": "https://github.com/mapbox/geojsonio-extension",
     "checked_at": "2026-12-01T15:26:38.760682+00:00"
   },
-  "http://geojsonlint.com/": {
+  "https://geojsonlint.com/": {
     "status": "responded",
     "http": 200,
     "final": "https://geojsonlint.com/",
@@ -359,7 +387,7 @@
     "final": "https://github.com/geomet/geomet",
     "checked_at": "2026-12-01T15:26:38.803800+00:00"
   },
-  "https://github.com/koopjs/geoxform": {
+  "https://github.com/GeoXForm/GeoXForm": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/GeoXForm/GeoXForm",
@@ -383,7 +411,7 @@
     "final": "https://github.com/anandthakker/gjv",
     "checked_at": "2026-12-01T15:26:39.204649+00:00"
   },
-  "https://github.com/tmcw/gtfs2geojson": {
+  "https://github.com/node-geojson/gtfs2geojson": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/node-geojson/gtfs2geojson",
@@ -449,19 +477,19 @@
     "final": "https://github.com/mapbox/minjur",
     "checked_at": "2026-12-01T15:26:39.642847+00:00"
   },
-  "http://www.macwright.org/2015/03/23/geojson-second-bite.html": {
+  "https://macwright.com/2015/03/23/geojson-second-bite.html": {
     "status": "responded",
     "http": 200,
     "final": "https://macwright.com/2015/03/23/geojson-second-bite.html",
     "checked_at": "2026-12-01T15:26:39.824961+00:00"
   },
-  "http://www.gdal.org/ogr2ogr.html": {
+  "https://gdal.org/en/stable/programs/ogr2ogr.html": {
     "status": "responded",
     "http": 200,
     "final": "https://gdal.org/en/stable/programs/ogr2ogr.html",
     "checked_at": "2026-12-01T15:26:39.844325+00:00"
   },
-  "https://github.com/tmcw/openflights-geojson": {
+  "https://github.com/node-geojson/openflights-geojson": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/node-geojson/openflights-geojson",
@@ -479,7 +507,7 @@
     "final": "https://github.com/rclark/osm2geojson",
     "checked_at": "2026-12-01T15:26:40.034394+00:00"
   },
-  "https://github.com/aspectumapp/osm2geojson": {
+  "https://github.com/rapkin/osm2geojson": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/rapkin/osm2geojson",
@@ -503,7 +531,7 @@
     "final": "https://zverik.github.io/point_ed/",
     "checked_at": "2026-12-01T15:26:39.586524+00:00"
   },
-  "https://github.com/frewsxcv/python-geojson": {
+  "https://github.com/jazzband/geojson": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/jazzband/geojson",
@@ -515,7 +543,7 @@
     "final": "https://github.com/perliedman/query-overpass",
     "checked_at": "2026-12-01T15:26:40.439152+00:00"
   },
-  "https://tools.ietf.org/html/rfc7946": {
+  "https://www.rfc-editor.org/info/rfc7946/": {
     "status": "responded",
     "http": 200,
     "final": "https://www.rfc-editor.org/info/rfc7946/",
@@ -533,25 +561,26 @@
     "final": "https://github.com/rgeo/rgeo-geojson",
     "checked_at": "2026-12-01T15:26:40.485885+00:00"
   },
-  "https://github.com/georust/rust-geojson": {
+  "https://github.com/georust/geojson": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/georust/geojson",
     "checked_at": "2026-12-01T15:26:40.911545+00:00"
   },
-  "https://github.com/maxogden/simplify-geojson": {
+  "https://github.com/mbostock/shapefile": {
+    "status": "responded",
+    "http": 200,
+    "final": "https://github.com/mbostock/shapefile",
+    "checked_at": "2026-12-01",
+    "method": "Official project page checked after npm package metadata review"
+  },
+  "https://github.com/max-mapper/simplify-geojson": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/max-mapper/simplify-geojson",
     "checked_at": "2026-12-01T15:26:40.728932+00:00"
   },
-  "https://transit.shivrajsinh.in": {
-    "status": "responded",
-    "http": 200,
-    "final": "https://stopwatchtimetables.com/",
-    "checked_at": "2026-12-01T15:26:41.723586+00:00"
-  },
-  "https://github.com/tmcw/strava-geojson": {
+  "https://github.com/node-geojson/strava-geojson": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/node-geojson/strava-geojson",
@@ -581,7 +610,7 @@
     "final": "https://github.com/straup/tgn-geojson",
     "checked_at": "2026-12-01T15:26:42.499791+00:00"
   },
-  "https://github.com/tmcw/togeojson": {
+  "https://github.com/placemark/togeojson": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/placemark/togeojson",
@@ -617,7 +646,7 @@
     "final": "https://github.com/dartclub/turf_dart",
     "checked_at": "2026-12-01T15:26:41.786471+00:00"
   },
-  "http://umap.openstreetmap.fr/en/": {
+  "https://umap.openstreetmap.fr/en/": {
     "status": "responded",
     "http": 200,
     "final": "https://umap.openstreetmap.fr/en/",
@@ -641,7 +670,7 @@
     "final": "https://github.com/developmentseed/vt-geojson",
     "checked_at": "2026-12-01T15:26:41.987183+00:00"
   },
-  "https://drewweth.github.io/geodebugger": {
+  "https://drewweth.com/geodebugger/": {
     "status": "responded",
     "http": 200,
     "final": "https://drewweth.com/geodebugger/",
@@ -653,7 +682,7 @@
     "final": "https://github.com/mapbox/wellknown",
     "checked_at": "2026-12-01T15:26:41.771934+00:00"
   },
-  "https://github.com/straup/whereonearth-airport": {
+  "https://github.com/woeplanet-data/whereonearth-airport": {
     "status": "responded",
     "http": 200,
     "final": "https://github.com/woeplanet-data/whereonearth-airport",
@@ -665,10 +694,10 @@
     "final": "https://github.com/straup/whereonearth-building/",
     "checked_at": "2026-12-01T15:26:42.004166+00:00"
   },
-  "https://github.com/dmfenton/winnow": {
+  "https://github.com/koopjs/koop/tree/master/packages/winnow": {
     "status": "responded",
     "http": 200,
-    "final": "https://github.com/koopjs/winnow",
+    "final": "https://github.com/koopjs/koop/tree/master/packages/winnow",
     "checked_at": "2026-12-01T15:26:42.371205+00:00"
   },
   "https://github.com/topojson/world-atlas": {
@@ -682,40 +711,5 @@
     "http": 200,
     "final": "https://data.zagreb.hr/dataset/zg3d-2022-3d-model-gz",
     "checked_at": "2026-12-01T15:26:42.048810+00:00"
-  },
-  "https://github.com/mapbox/geojson-extent": {
-    "status": "responded",
-    "http": 200,
-    "final": "https://github.com/mapbox/geojson-extent",
-    "checked_at": "2026-12-01",
-    "method": "Official project page checked after npm package metadata review"
-  },
-  "https://github.com/node-geojson/geojson-pick": {
-    "status": "responded",
-    "http": 200,
-    "final": "https://github.com/node-geojson/geojson-pick",
-    "checked_at": "2026-12-01",
-    "method": "Official project page checked after npm package metadata review"
-  },
-  "https://gitlab.com/mjbecze/GeoJSON-Validation": {
-    "status": "responded",
-    "http": 200,
-    "final": "https://gitlab.com/mjbecze/GeoJSON-Validation",
-    "checked_at": "2026-12-01",
-    "method": "Official project page checked after npm package metadata review"
-  },
-  "https://github.com/stevage/geojson2ndjson": {
-    "status": "responded",
-    "http": 200,
-    "final": "https://github.com/stevage/geojson2ndjson",
-    "checked_at": "2026-12-01",
-    "method": "Official project page checked after npm package metadata review"
-  },
-  "https://github.com/mbostock/shapefile": {
-    "status": "responded",
-    "http": 200,
-    "final": "https://github.com/mbostock/shapefile",
-    "checked_at": "2026-12-01",
-    "method": "Official project page checked after npm package metadata review"
   }
 }
