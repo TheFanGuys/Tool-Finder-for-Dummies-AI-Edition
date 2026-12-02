@@ -1,0 +1,507 @@
+{
+  "start": 150,
+  "endExclusive": 200,
+  "results": [
+    {
+      "index": 150,
+      "name": "binance/crypto-market-rank",
+      "url": "https://officialskills.sh/binance/skills/crypto-market-rank",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/binance/skills/crypto-market-rank",
+      "title": "Binance/crypto-market-rank \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0150.webp"
+    },
+    {
+      "index": 151,
+      "name": "binance/meme-rush",
+      "url": "https://officialskills.sh/binance/skills/meme-rush",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/binance/skills/meme-rush",
+      "title": "Binance/meme-rush \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0151.webp"
+    },
+    {
+      "index": 152,
+      "name": "binance/query-address-info",
+      "url": "https://officialskills.sh/binance/skills/query-address-info",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/binance/skills/query-address-info",
+      "title": "Binance/query-address-info \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0152.webp"
+    },
+    {
+      "index": 153,
+      "name": "binance/query-token-audit",
+      "url": "https://officialskills.sh/binance/skills/query-token-audit",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/binance/skills/query-token-audit",
+      "title": "Binance/query-token-audit \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0153.webp"
+    },
+    {
+      "index": 154,
+      "name": "binance/query-token-info",
+      "url": "https://officialskills.sh/binance/skills/query-token-info",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/binance/skills/query-token-info",
+      "title": "Binance/query-token-info \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0154.webp"
+    },
+    {
+      "index": 155,
+      "name": "binance/spot",
+      "url": "https://officialskills.sh/binance/skills/spot",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/binance/skills/spot",
+      "title": "Binance/spot \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0155.webp"
+    },
+    {
+      "index": 156,
+      "name": "binance/trading-signal",
+      "url": "https://officialskills.sh/binance/skills/trading-signal",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/binance/skills/trading-signal",
+      "title": "Binance/trading-signal \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0156.webp"
+    },
+    {
+      "index": 157,
+      "name": "BingoWon/apple-dev-docs",
+      "url": "https://github.com/BingoWon/apple-rag-mcp/tree/main/skills/apple-dev-docs",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/BingoWon/apple-rag-mcp/tree/main/skills/apple-dev-docs",
+      "title": "apple-rag-mcp/skills/apple-dev-docs at main \u00b7 BingoWon/apple-rag-mcp \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0157.webp"
+    },
+    {
+      "index": 158,
+      "name": "bitwize-music-studio/claude-ai-music-skills",
+      "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+      "title": "GitHub - bitwize-music-studio/claude-ai-music-skills: Human + AI music production workflow for Suno - skills, templates, and tools \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0158.webp"
+    },
+    {
+      "index": 159,
+      "name": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/blader/humanizer",
+      "title": "GitHub - blader/humanizer: Agent skill that removes signs of AI-generated writing from text \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0159.webp"
+    },
+    {
+      "index": 160,
+      "name": "Blog post about its development",
+      "url": "https://blog.fsck.com/2025/10/23/naming-claude-plugins/",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://blog.fsck.com/2025/10/23/naming-claude-plugins/",
+      "title": "A new plugin for \"in development\" superpowers \u2014 Massively Parallel Procrastination",
+      "image": "assets/agent-skill-sources/0160.webp"
+    },
+    {
+      "index": 161,
+      "name": "Blog: Superpowers",
+      "url": "https://blog.fsck.com/2025/10/09/superpowers/",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://blog.fsck.com/2025/10/09/superpowers/",
+      "title": "Superpowers: How I'm using coding agents in October 2025 \u2014 Massively Parallel Procrastination",
+      "image": "assets/agent-skill-sources/0161.webp"
+    },
+    {
+      "index": 162,
+      "name": "bloom-directory/bloom",
+      "url": "https://github.com/bloom-directory/bloom/tree/master/plugins/bloom/skills/bloom",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/bloom-directory/bloom/tree/master/plugins/bloom/skills/bloom",
+      "title": "bloom/plugins/bloom/skills/bloom at master \u00b7 bloom-directory/bloom \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0162.webp"
+    },
+    {
+      "index": 163,
+      "name": "Bomx/distribb-skill",
+      "url": "https://github.com/Bomx/distribb-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Bomx/distribb-skill",
+      "title": "GitHub - Bomx/distribb-skill: Distribb CLI, Claude, Codex, Hermes, OpenClaw skill for AI-powered SEO. Write content with your own AI, publish through Distribb's backlink network. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0163.webp"
+    },
+    {
+      "index": 164,
+      "name": "brainstorming",
+      "url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
+      "title": "superpowers/skills/brainstorming at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0164.webp"
+    },
+    {
+      "index": 165,
+      "name": "Brand Build Skills",
+      "url": "https://github.com/rampstackco/claude-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/rampstackco/claude-skills",
+      "title": "GitHub - rampstackco/claude-skills: Stack-agnostic Claude Skills covering the full website lifecycle: brand, design, content, SEO, dev, ops, growth, and research. Build, ship, audit, optimize. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0165.webp"
+    },
+    {
+      "index": 166,
+      "name": "brand-guidelines",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+      "title": "skills/skills/brand-guidelines at main \u00b7 anthropics/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0166.webp"
+    },
+    {
+      "index": 167,
+      "name": "brave/answers",
+      "url": "https://officialskills.sh/brave/skills/answers",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/brave/skills/answers",
+      "title": "Brave/answers \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0167.webp"
+    },
+    {
+      "index": 168,
+      "name": "brave/bx",
+      "url": "https://officialskills.sh/brave/skills/bx",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/brave/skills/bx",
+      "title": "Brave/bx \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0168.webp"
+    },
+    {
+      "index": 169,
+      "name": "brave/images-search",
+      "url": "https://officialskills.sh/brave/skills/images-search",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/brave/skills/images-search",
+      "title": "Brave/images-search \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0169.webp"
+    },
+    {
+      "index": 170,
+      "name": "brave/llm-context",
+      "url": "https://officialskills.sh/brave/skills/llm-context",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/brave/skills/llm-context",
+      "title": "Brave/llm-context \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0170.webp"
+    },
+    {
+      "index": 171,
+      "name": "brave/local-descriptions",
+      "url": "https://officialskills.sh/brave/skills/local-descriptions",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/brave/skills/local-descriptions",
+      "title": "Brave/local-descriptions \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0171.webp"
+    },
+    {
+      "index": 172,
+      "name": "brave/local-pois",
+      "url": "https://officialskills.sh/brave/skills/local-pois",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/brave/skills/local-pois",
+      "title": "Brave/local-pois \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0172.webp"
+    },
+    {
+      "index": 173,
+      "name": "brave/news-search",
+      "url": "https://officialskills.sh/brave/skills/news-search",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/brave/skills/news-search",
+      "title": "Brave/news-search \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0173.webp"
+    },
+    {
+      "index": 174,
+      "name": "brave/spellcheck",
+      "url": "https://officialskills.sh/brave/skills/spellcheck",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/brave/skills/spellcheck",
+      "title": "Brave/spellcheck \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0174.webp"
+    },
+    {
+      "index": 175,
+      "name": "brave/suggest",
+      "url": "https://officialskills.sh/brave/skills/suggest",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/brave/skills/suggest",
+      "title": "Brave/suggest \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0175.webp"
+    },
+    {
+      "index": 176,
+      "name": "brave/videos-search",
+      "url": "https://officialskills.sh/brave/skills/videos-search",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/brave/skills/videos-search",
+      "title": "Brave/videos-search \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0176.webp"
+    },
+    {
+      "index": 177,
+      "name": "brave/web-search",
+      "url": "https://officialskills.sh/brave/skills/web-search",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/brave/skills/web-search",
+      "title": "Brave/web-search \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0177.webp"
+    },
+    {
+      "index": 178,
+      "name": "BrianRWagner/ai-marketing-claude-code-skills",
+      "url": "https://github.com/BrianRWagner/ai-marketing-claude-code-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/BrianRWagner/ai-marketing-skills",
+      "title": "GitHub - BrianRWagner/ai-marketing-skills: 20 free marketing skills that AI actually executes. Built for Claude Code; also works with Codex, ChatGPT, Cursor and Grok. MIT licensed. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0178.webp"
+    },
+    {
+      "index": 179,
+      "name": "Browse NVIDIA's official Agent Skills catalog",
+      "url": "https://github.com/NVIDIA/skills/tree/main/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/NVIDIA/skills/tree/main/skills",
+      "title": "skills/skills at main \u00b7 NVIDIA/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0179.webp"
+    },
+    {
+      "index": 180,
+      "name": "browser-act/browser-act",
+      "url": "https://github.com/browser-act/skills/tree/main/browser-act",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/browser-act/skills/tree/main/browser-act",
+      "title": "skills/browser-act at main \u00b7 browser-act/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0180.webp"
+    },
+    {
+      "index": 181,
+      "name": "browserbase/browser",
+      "url": "https://officialskills.sh/browserbase/skills/browser",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/browserbase/skills/browser",
+      "title": "Browserbase/browser \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0181.webp"
+    },
+    {
+      "index": 182,
+      "name": "browserbase/browserbase-cli",
+      "url": "https://officialskills.sh/browserbase/skills/browserbase-cli",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/browserbase/skills/browserbase-cli",
+      "title": "Browserbase/browserbase-cli \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0182.webp"
+    },
+    {
+      "index": 183,
+      "name": "browserbase/cookie-sync",
+      "url": "https://officialskills.sh/browserbase/skills/cookie-sync",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/browserbase/skills/cookie-sync",
+      "title": "Browserbase/cookie-sync \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0183.webp"
+    },
+    {
+      "index": 184,
+      "name": "browserbase/fetch",
+      "url": "https://officialskills.sh/browserbase/skills/fetch",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/browserbase/skills/fetch",
+      "title": "Browserbase/fetch \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0184.webp"
+    },
+    {
+      "index": 185,
+      "name": "browserbase/functions",
+      "url": "https://officialskills.sh/browserbase/skills/functions",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/browserbase/skills/functions",
+      "title": "Browserbase/functions \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0185.webp"
+    },
+    {
+      "index": 186,
+      "name": "browserbase/search",
+      "url": "https://officialskills.sh/browserbase/skills/search",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/browserbase/skills/search",
+      "title": "Browserbase/search \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0186.webp"
+    },
+    {
+      "index": 187,
+      "name": "browserbase/ui-test",
+      "url": "https://officialskills.sh/browserbase/skills/ui-test",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/browserbase/skills/ui-test",
+      "title": "Browserbase/ui-test \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0187.webp"
+    },
+    {
+      "index": 188,
+      "name": "buddy/buddy",
+      "url": "https://github.com/buddy/buddy-plugin/tree/main/skills/buddy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/buddy/buddy-plugin/tree/main/skills/buddy",
+      "title": "buddy-plugin/skills/buddy at main \u00b7 buddy/buddy-plugin \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0188.webp"
+    },
+    {
+      "index": 189,
+      "name": "building-blog",
+      "url": "https://github.com/BuildShipGrowRepeat/nextjs-sanity-blog-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/BuildShipGrowRepeat/nextjs-sanity-blog-skill",
+      "title": "GitHub - BuildShipGrowRepeat/nextjs-sanity-blog-skill: Opinionated Claude Code skill for adding an SEO-first, translate-ready blog to a Next.js + Sanity site. 40-question intake, one-page plan, batteries-included spec, AI hero images via Nano Banana Pro. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0189.webp"
+    },
+    {
+      "index": 190,
+      "name": "callstackincubator/github",
+      "url": "https://officialskills.sh/callstackincubator/skills/github",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/callstackincubator/skills/github",
+      "title": "Callstack/github \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0190.webp"
+    },
+    {
+      "index": 191,
+      "name": "callstackincubator/react-native-best-practices",
+      "url": "https://officialskills.sh/callstackincubator/skills/react-native-best-practices",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/callstackincubator/skills/react-native-best-practices",
+      "title": "Callstack/react-native-best-practices \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0191.webp"
+    },
+    {
+      "index": 192,
+      "name": "callstackincubator/upgrading-react-native",
+      "url": "https://officialskills.sh/callstackincubator/skills/upgrading-react-native",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/callstackincubator/skills/upgrading-react-native",
+      "title": "Callstack/upgrading-react-native \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0192.webp"
+    },
+    {
+      "index": 193,
+      "name": "canvas-design",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+      "title": "skills/skills/canvas-design at main \u00b7 anthropics/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0193.webp"
+    },
+    {
+      "index": 194,
+      "name": "Cap-go/capgo-skills",
+      "url": "https://github.com/Cap-go/capgo-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Cap-go/capgo-skills",
+      "title": "GitHub - Cap-go/capgo-skills: Skills for AI coding agents working with Capacitor (formerly capacitor-skills) \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0194.webp"
+    },
+    {
+      "index": 195,
+      "name": "cbrock84/headcount",
+      "url": "https://github.com/cbrock84/headcount",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/cbrock84/headcount",
+      "title": "GitHub - cbrock84/headcount: An agent organization structured as a company \u2014 15+ departments, 125+ skills, each independently installable, citing the standards and regulators that settle the question. Runs in Claude Code and ChatGPT. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0195.webp"
+    },
+    {
+      "index": 196,
+      "name": "celo-org/celopedia",
+      "url": "https://github.com/celo-org/celopedia-skills/tree/main/skills/celopedia-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/celo-org/celopedia-skills/tree/main/skills/celopedia-skill",
+      "title": "celopedia-skills/skills/celopedia-skill at main \u00b7 celo-org/celopedia-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0196.webp"
+    },
+    {
+      "index": 197,
+      "name": "ChatCut-Inc/create-motion-graphics",
+      "url": "https://github.com/ChatCut-Inc/agent-plugin/tree/main/codex/skills/create-motion-graphics",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/ChatCut-Inc/agent-plugin/tree/main/codex/skills/create-motion-graphics",
+      "title": "agent-plugin/codex/skills/create-motion-graphics at main \u00b7 ChatCut-Inc/agent-plugin \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0197.webp"
+    },
+    {
+      "index": 198,
+      "name": "ChatCut-Inc/talking-head-guide",
+      "url": "https://github.com/ChatCut-Inc/agent-plugin/tree/main/codex/skills/talking-head-guide",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/ChatCut-Inc/agent-plugin/tree/main/codex/skills/talking-head-guide",
+      "title": "agent-plugin/codex/skills/talking-head-guide at main \u00b7 ChatCut-Inc/agent-plugin \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0198.webp"
+    },
+    {
+      "index": 199,
+      "name": "checkout-page/ecommerce-skills",
+      "url": "https://github.com/checkout-page/ecommerce-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/checkout-page/ecommerce-skills",
+      "title": "GitHub - checkout-page/ecommerce-skills: 19 agent skills for pricing, discounts, promotions, checkout UX, and conversion in online stores. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0199.webp"
+    }
+  ],
+  "categoryComplete": false
+}
