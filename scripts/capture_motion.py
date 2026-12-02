@@ -15,17 +15,22 @@ rows = json.loads(match.group(2))
 cards = [row for row in rows if row.get('category') == 'Motion']
 assert len(cards) == 12
 results = []
+prior = {record['name']: record for record in json.loads((root / 'audit' / 'motion-captures.json').read_text())} if (root / 'audit' / 'motion-captures.json').exists() else {}
 with sync_playwright() as playwright:
     browser = playwright.chromium.launch(headless=True, executable_path=os.environ.get('CHROME_PATH'), args=['--no-sandbox'])
     page = browser.new_page(viewport={'width': 1280, 'height': 900}, device_scale_factor=1)
     for row in cards:
-        source = row['url']
+        if row['name'] != 'PixiJS' and row.get('preview', '').startswith('assets/motion-sources/'):
+            results.append(prior.get(row['name'], {'name': row['name'], 'url': row['url'], 'status': 'captured', 'captureUrl': row['url'], 'image': row['preview']}))
+            continue
+        source = 'https://pixijs.com/' if row['name'] == 'PixiJS' else row['url']
         record = {'name': row['name'], 'url': source}
         try:
             response = page.goto(source, wait_until='domcontentloaded', timeout=30000)
             page.wait_for_timeout(1100)
             title = page.title()
-            if not response or response.status != 200 or 'github.com' not in page.url or not page.locator('article, #readme, [data-testid="repository-container-header"]').count():
+            expected_host = 'pixijs.com' if row['name'] == 'PixiJS' else 'github.com'
+            if not response or response.status != 200 or expected_host not in page.url or (row['name'] != 'PixiJS' and not page.locator('article, #readme, [data-testid="repository-container-header"]').count()):
                 raise ValueError(f'Unexpected response {response.status if response else "none"}: {title}')
             readme = page.locator('article, #readme').first
             if readme.count():
@@ -44,7 +49,7 @@ with sync_playwright() as playwright:
             temporary.unlink()
             row['preview'] = str(target.relative_to(root))
             row['linkStatus'] = 'reviewed'
-            row['accessNote'] = 'Actual screenshot of the linked source repository; check its current README for setup and license.'
+            row['accessNote'] = 'Actual screenshot of the official project site.' if row['name'] == 'PixiJS' else 'Actual screenshot of the linked source repository; check its current README for setup and license.'
             row.pop('imagePending', None)
             record.update(status='captured', captureUrl=page.url, title=title, image=row['preview'])
         except Exception as error:
