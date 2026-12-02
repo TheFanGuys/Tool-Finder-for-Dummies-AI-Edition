@@ -1,0 +1,307 @@
+{
+  "results": [
+    {
+      "name": "notiondevs/Notion Skills for Claude",
+      "url": "https://www.notion.so/notiondevs/Notion-Skills-for-Claude-28da4445d27180c7af1df7d8615723d0",
+      "status": "unavailable",
+      "reason": "Insufficient page content"
+    },
+    {
+      "name": "appeeky/aso-skills",
+      "url": "https://github.com/appeeky/aso-skills",
+      "status": "captured",
+      "sourceUrl": "https://github.com/appeeky/aso-skills",
+      "image": "assets/agent-skill-sources/retry-0113.webp"
+    },
+    {
+      "name": "better-auth/twoFactor",
+      "url": "https://officialskills.sh/better-auth/skills/twoFactor",
+      "status": "captured",
+      "sourceUrl": "https://github.com/better-auth/skills/blob/main/better-auth/twoFactor/SKILL.md",
+      "image": "assets/agent-skill-sources/0148.webp"
+    },
+    {
+      "name": "brave/web-search",
+      "url": "https://officialskills.sh/brave/skills/web-search",
+      "status": "captured",
+      "sourceUrl": "https://github.com/brave/brave-search-skills/blob/main/skills/web-search/SKILL.md",
+      "image": "assets/agent-skill-sources/0177.webp"
+    },
+    {
+      "name": "Claude Community",
+      "url": "https://community.anthropic.com",
+      "status": "unavailable",
+      "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://community.anthropic.com/\nCall log:\n  - navigating to \"https://community.anthropic.com/\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "name": "clickhouse/chdb-datastore",
+      "url": "https://officialskills.sh/clickhouse/skills/chdb-datastore",
+      "status": "captured",
+      "sourceUrl": "https://github.com/clickhouse/agent-skills/blob/main/skills/chdb-datastore/SKILL.md",
+      "image": "assets/agent-skill-sources/0212.webp"
+    },
+    {
+      "name": "clickhouse/clickhouse-architecture-advisor",
+      "url": "https://officialskills.sh/clickhouse/skills/clickhouse-architecture-advisor",
+      "status": "captured",
+      "sourceUrl": "https://github.com/clickhouse/agent-skills/blob/main/skills/clickhouse-architecture-advisor/SKILL.md",
+      "image": "assets/agent-skill-sources/0214.webp"
+    },
+    {
+      "name": "computer-forensics",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/computer-forensics",
+      "status": "unavailable",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "crawlbase/crawl-markdown",
+      "url": "https://officialskills.sh/crawlbase/skills/crawl-markdown",
+      "status": "captured",
+      "sourceUrl": "https://github.com/crawlbase/crawlbase-codex-plugin/blob/main/skills/crawl-markdown/SKILL.md",
+      "image": "assets/agent-skill-sources/0280.webp"
+    },
+    {
+      "name": "crawlbase/storage-delete",
+      "url": "https://officialskills.sh/crawlbase/skills/storage-delete",
+      "status": "captured",
+      "sourceUrl": "https://github.com/crawlbase/crawlbase-codex-plugin/blob/main/skills/storage-delete/SKILL.md",
+      "image": "assets/agent-skill-sources/0287.webp"
+    },
+    {
+      "name": "d1vai/d1v",
+      "url": "https://github.com/d1vai/d1v-cli/blob/main/skills/d1v/SKILL.md",
+      "status": "captured",
+      "sourceUrl": "https://github.com/d1vai/d1v-cli/blob/main/skills/d1v/SKILL.md",
+      "image": "assets/agent-skill-sources/retry-0275.webp"
+    },
+    {
+      "name": "degausai/wonda",
+      "url": "https://github.com/degausai/wonda",
+      "status": "unavailable",
+      "reason": "HTTP 404; Page not found \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "name": "file-deletion",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/file-deletion",
+      "status": "unavailable",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "frmoretto/clarity-gate",
+      "url": "https://github.com/frmoretto/clarity-gate",
+      "status": "captured",
+      "sourceUrl": "https://github.com/frmoretto/clarity-gate",
+      "image": "assets/agent-skill-sources/retry-0399.webp"
+    },
+    {
+      "name": "frontend-design",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design",
+      "status": "captured",
+      "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "image": "assets/agent-skill-sources/retry-0400.webp"
+    },
+    {
+      "name": "garrytan/ship",
+      "url": "https://officialskills.sh/garrytan/skills/ship",
+      "status": "captured",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/ship/SKILL.md",
+      "image": "assets/agent-skill-sources/0532.webp"
+    },
+    {
+      "name": "googleworkspace/gws-events",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-events",
+      "status": "captured",
+      "sourceUrl": "https://github.com/googleworkspace/cli/blob/main/skills/gws-events/SKILL.md",
+      "image": "assets/agent-skill-sources/0609.webp"
+    },
+    {
+      "name": "greatcto",
+      "url": "https://github.com/avelikiy/great_cto",
+      "status": "unavailable",
+      "reason": "HTTP 404; Page not found \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "name": "greensock/gsap-timeline",
+      "url": "https://officialskills.sh/greensock/skills/gsap-timeline",
+      "status": "captured",
+      "sourceUrl": "https://github.com/greensock/gsap-skills/blob/main/skills/gsap-timeline/SKILL.md",
+      "image": "assets/agent-skill-sources/0629.webp"
+    },
+    {
+      "name": "metadata-extraction",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/metadata-extraction",
+      "status": "unavailable",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "microsoft/azure-ai-ml-py",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-ml-py",
+      "status": "captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-ml-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0756.webp"
+    },
+    {
+      "name": "microsoft/azure-identity-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-identity-java",
+      "status": "captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-identity-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0799.webp"
+    },
+    {
+      "name": "microsoft/azure-mgmt-arizeaiobservabilityeval-dotnet",
+      "url": "https://officialskills.sh/microsoft/skills/azure-mgmt-arizeaiobservabilityeval-dotnet",
+      "status": "captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-arizeaiobservabilityeval-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0817.webp"
+    },
+    {
+      "name": "microsoft/azure-security-keyvault-keys-dotnet",
+      "url": "https://officialskills.sh/microsoft/skills/azure-security-keyvault-keys-dotnet",
+      "status": "unavailable",
+      "reason": "HTTP 503; Unicorn! \u00b7 GitHub"
+    },
+    {
+      "name": "MiniMax-AI/android-native-dev",
+      "url": "https://officialskills.sh/MiniMax-AI/skills/android-native-dev",
+      "status": "captured",
+      "sourceUrl": "https://github.com/MiniMax-AI/skills/blob/main/skills/android-native-dev/SKILL.md",
+      "image": "assets/agent-skill-sources/0880.webp"
+    },
+    {
+      "name": "MiniMax-AI/frontend-dev",
+      "url": "https://officialskills.sh/MiniMax-AI/skills/frontend-dev",
+      "status": "captured",
+      "sourceUrl": "https://github.com/MiniMax-AI/skills/blob/main/skills/frontend-dev/SKILL.md",
+      "image": "assets/agent-skill-sources/0882.webp"
+    },
+    {
+      "name": "MiniMax-AI/minimax-docx",
+      "url": "https://officialskills.sh/MiniMax-AI/skills/minimax-docx",
+      "status": "captured",
+      "sourceUrl": "https://github.com/MiniMax-AI/skills/blob/main/skills/minimax-docx/SKILL.md",
+      "image": "assets/agent-skill-sources/0886.webp"
+    },
+    {
+      "name": "nagameTW/formosa-humanizer",
+      "url": "https://github.com/nagameTW/formosa-humanizer",
+      "status": "captured",
+      "sourceUrl": "https://github.com/nagameTW/formosa-humanizer",
+      "image": "assets/agent-skill-sources/retry-0750.webp"
+    },
+    {
+      "name": "NoizAI/skills",
+      "url": "https://github.com/NoizAI/skills",
+      "status": "captured",
+      "sourceUrl": "https://github.com/NoizAI/skills",
+      "image": "assets/agent-skill-sources/retry-0773.webp"
+    },
+    {
+      "name": "obra/receiving-code-review",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/receiving-code-review/SKILL.md",
+      "status": "captured",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/main/skills/receiving-code-review/SKILL.md",
+      "image": "assets/agent-skill-sources/retry-0781.webp"
+    },
+    {
+      "name": "op7418/NanoBanana-PPT-Skills",
+      "url": "https://github.com/op7418/NanoBanana-PPT-Skills",
+      "status": "captured",
+      "sourceUrl": "https://github.com/op7418/NanoBanana-PPT-Skills",
+      "image": "assets/agent-skill-sources/retry-0798.webp"
+    },
+    {
+      "name": "openai/notion-meeting-intelligence",
+      "url": "https://officialskills.sh/openai/skills/notion-meeting-intelligence",
+      "status": "captured",
+      "sourceUrl": "https://github.com/openai/skills/blob/main/skills/.curated/notion-meeting-intelligence/SKILL.md",
+      "image": "assets/agent-skill-sources/0994.webp"
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "status": "captured",
+      "sourceUrl": "https://github.com/Panniantong/Agent-Reach",
+      "image": "assets/agent-skill-sources/retry-0846.webp"
+    },
+    {
+      "name": "root-cause-tracing",
+      "url": "https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing",
+      "status": "unavailable",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "ruslanlap/cavemenko",
+      "url": "https://github.com/ruslanlap/cavemenko/tree/main/skills/cavemenko",
+      "status": "unavailable",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "Skills Marketplace",
+      "url": "https://claude.ai/marketplace",
+      "status": "unavailable",
+      "reason": "HTTP 403; Just a moment..."
+    },
+    {
+      "name": "software-architecture",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/ddd/skills/software-architecture",
+      "status": "unavailable",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "tapestry",
+      "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapestry",
+      "status": "unavailable",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "teableio/teable-assistant-ops",
+      "url": "https://github.com/teableio/agent-skills/tree/main/skills/teable-assistant-ops",
+      "status": "unavailable",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "threat-hunting-with-sigma-rules",
+      "url": "https://github.com/jthack/threat-hunting-with-sigma-rules-skill",
+      "status": "unavailable",
+      "reason": "HTTP 404; Page not found \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "name": "trailofbits/culture-index",
+      "url": "https://officialskills.sh/trailofbits/skills/culture-index",
+      "status": "unavailable",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "trailofbits/insecure-defaults",
+      "url": "https://officialskills.sh/trailofbits/skills/insecure-defaults",
+      "status": "unavailable",
+      "reason": "HTTP 503; Unicorn! \u00b7 GitHub"
+    },
+    {
+      "name": "trailofbits/semgrep-rule-variant-creator",
+      "url": "https://officialskills.sh/trailofbits/skills/semgrep-rule-variant-creator",
+      "status": "unavailable",
+      "reason": "HTTP 503; Unicorn! \u00b7 GitHub"
+    },
+    {
+      "name": "unbrowse-ai/unbrowse",
+      "url": "https://github.com/unbrowse-ai/unbrowse/tree/main/skill",
+      "status": "unavailable",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "Weaponizing Claude Code Skills",
+      "url": "https://medium.com/@yossifqassim/weaponizing-claude-code-skills-from-5-5-to-remote-shell-a14af2d109c9",
+      "status": "unavailable",
+      "reason": "HTTP 403; Just a moment..."
+    },
+    {
+      "name": "yuwen-cool/yuwen-publish-precheck",
+      "url": "https://github.com/yuwen-cool/yuwen-publish-precheck",
+      "status": "captured",
+      "sourceUrl": "https://github.com/yuwen-cool/yuwen-publish-precheck",
+      "image": "assets/agent-skill-sources/retry-1196.webp"
+    }
+  ],
+  "categoryComplete": false
+}
