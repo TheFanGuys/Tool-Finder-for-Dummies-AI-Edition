@@ -43,7 +43,7 @@ alternates = {
     'UNHCR Refugee Data Finder': 'https://refugeedata.unhcr.org/en/data-finder/',
     'NASA Earthdata': 'https://search.earthdata.nasa.gov/',
     'USGS EarthExplorer': 'https://www.usgs.gov/centers/eros/data-access',
-    'Copernicus Browser': 'https://dataspace.copernicus.eu/browser/',
+    'Copernicus Browser': 'https://documentation.dataspace.copernicus.eu/Applications/Browser.html',
 }
 with sync_playwright() as playwright:
     browser = playwright.chromium.launch(headless=True, executable_path=os.environ.get('CHROME_PATH'), args=['--no-sandbox'])
