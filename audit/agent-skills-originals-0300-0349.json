@@ -1,0 +1,409 @@
+{
+  "start": 300,
+  "endExclusive": 350,
+  "results": [
+    {
+      "index": 642,
+      "name": "hashicorp/provider-test-patterns",
+      "directoryUrl": "https://officialskills.sh/hashicorp/skills/provider-test-patterns",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 643,
+      "name": "hashicorp/refactor-module",
+      "directoryUrl": "https://officialskills.sh/hashicorp/skills/refactor-module",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 644,
+      "name": "hashicorp/run-acceptance-tests",
+      "directoryUrl": "https://officialskills.sh/hashicorp/skills/run-acceptance-tests",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 645,
+      "name": "hashicorp/terraform-search-import",
+      "directoryUrl": "https://officialskills.sh/hashicorp/skills/terraform-search-import",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 646,
+      "name": "hashicorp/terraform-stacks",
+      "directoryUrl": "https://officialskills.sh/hashicorp/skills/terraform-stacks",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 647,
+      "name": "hashicorp/terraform-style-guide",
+      "directoryUrl": "https://officialskills.sh/hashicorp/skills/terraform-style-guide",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 648,
+      "name": "hashicorp/terraform-test",
+      "directoryUrl": "https://officialskills.sh/hashicorp/skills/terraform-test",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 663,
+      "name": "huggingface/hf-cli",
+      "directoryUrl": "https://officialskills.sh/huggingface/skills/hf-cli",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/huggingface/skills/blob/main/skills/hf-cli/SKILL.md",
+      "image": "assets/agent-skill-sources/0659.webp",
+      "installCommand": null
+    },
+    {
+      "index": 664,
+      "name": "huggingface/hugging-face-dataset-viewer",
+      "directoryUrl": "https://officialskills.sh/huggingface/skills/hugging-face-dataset-viewer",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 665,
+      "name": "huggingface/hugging-face-datasets",
+      "directoryUrl": "https://officialskills.sh/huggingface/skills/hugging-face-datasets",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 666,
+      "name": "huggingface/hugging-face-evaluation",
+      "directoryUrl": "https://officialskills.sh/huggingface/skills/hugging-face-evaluation",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 667,
+      "name": "huggingface/hugging-face-jobs",
+      "directoryUrl": "https://officialskills.sh/huggingface/skills/hugging-face-jobs",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 668,
+      "name": "huggingface/hugging-face-model-trainer",
+      "directoryUrl": "https://officialskills.sh/huggingface/skills/hugging-face-model-trainer",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 669,
+      "name": "huggingface/hugging-face-paper-pages",
+      "directoryUrl": "https://officialskills.sh/huggingface/skills/hugging-face-paper-pages",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 670,
+      "name": "huggingface/hugging-face-paper-publisher",
+      "directoryUrl": "https://officialskills.sh/huggingface/skills/hugging-face-paper-publisher",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 671,
+      "name": "huggingface/hugging-face-tool-builder",
+      "directoryUrl": "https://officialskills.sh/huggingface/skills/hugging-face-tool-builder",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 672,
+      "name": "huggingface/hugging-face-trackio",
+      "directoryUrl": "https://officialskills.sh/huggingface/skills/hugging-face-trackio",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 673,
+      "name": "huggingface/hugging-face-vision-trainer",
+      "directoryUrl": "https://officialskills.sh/huggingface/skills/hugging-face-vision-trainer",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 674,
+      "name": "huggingface/huggingface-gradio",
+      "directoryUrl": "https://officialskills.sh/huggingface/skills/huggingface-gradio",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/huggingface/skills/blob/main/skills/huggingface-gradio/SKILL.md",
+      "image": "assets/agent-skill-sources/0670.webp",
+      "installCommand": null
+    },
+    {
+      "index": 675,
+      "name": "huggingface/transformers.js",
+      "directoryUrl": "https://officialskills.sh/huggingface/skills/transformers.js",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 729,
+      "name": "makenotion/knowledge-capture",
+      "directoryUrl": "https://officialskills.sh/makenotion/skills/knowledge-capture",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 730,
+      "name": "makenotion/meeting-intelligence",
+      "directoryUrl": "https://officialskills.sh/makenotion/skills/meeting-intelligence",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 731,
+      "name": "makenotion/research-documentation",
+      "directoryUrl": "https://officialskills.sh/makenotion/skills/research-documentation",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 732,
+      "name": "makenotion/spec-to-implementation",
+      "directoryUrl": "https://officialskills.sh/makenotion/skills/spec-to-implementation",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 750,
+      "name": "microsoft/agent-framework-azure-ai-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/agent-framework-azure-ai-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/agent-framework-azure-ai-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0746.webp",
+      "installCommand": null
+    },
+    {
+      "index": 751,
+      "name": "microsoft/agents-v2-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/agents-v2-py",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 752,
+      "name": "microsoft/azure-ai-anomalydetector-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-anomalydetector-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-anomalydetector-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0748.webp",
+      "installCommand": null
+    },
+    {
+      "index": 753,
+      "name": "microsoft/azure-ai-contentsafety-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-contentsafety-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-contentsafety-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0749.webp",
+      "installCommand": null
+    },
+    {
+      "index": 754,
+      "name": "microsoft/azure-ai-contentsafety-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-contentsafety-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-contentsafety-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0750.webp",
+      "installCommand": null
+    },
+    {
+      "index": 755,
+      "name": "microsoft/azure-ai-contentsafety-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-contentsafety-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-contentsafety-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0751.webp",
+      "installCommand": null
+    },
+    {
+      "index": 756,
+      "name": "microsoft/azure-ai-contentunderstanding-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-contentunderstanding-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-contentunderstanding-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0752.webp",
+      "installCommand": null
+    },
+    {
+      "index": 757,
+      "name": "microsoft/azure-ai-document-intelligence-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-document-intelligence-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-document-intelligence-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0753.webp",
+      "installCommand": null
+    },
+    {
+      "index": 758,
+      "name": "microsoft/azure-ai-document-intelligence-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-document-intelligence-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-document-intelligence-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0754.webp",
+      "installCommand": null
+    },
+    {
+      "index": 759,
+      "name": "microsoft/azure-ai-formrecognizer-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-formrecognizer-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-formrecognizer-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0755.webp",
+      "installCommand": null
+    },
+    {
+      "index": 760,
+      "name": "microsoft/azure-ai-ml-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-ml-py",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 761,
+      "name": "microsoft/azure-ai-openai-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-openai-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-openai-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0757.webp",
+      "installCommand": null
+    },
+    {
+      "index": 762,
+      "name": "microsoft/azure-ai-projects-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-projects-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-projects-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0758.webp",
+      "installCommand": null
+    },
+    {
+      "index": 763,
+      "name": "microsoft/azure-ai-projects-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-projects-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-projects-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0759.webp",
+      "installCommand": null
+    },
+    {
+      "index": 764,
+      "name": "microsoft/azure-ai-projects-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-projects-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-projects-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0760.webp",
+      "installCommand": null
+    },
+    {
+      "index": 765,
+      "name": "microsoft/azure-ai-projects-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-projects-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-projects-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0761.webp",
+      "installCommand": null
+    },
+    {
+      "index": 766,
+      "name": "microsoft/azure-ai-textanalytics-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-textanalytics-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-textanalytics-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0762.webp",
+      "installCommand": null
+    },
+    {
+      "index": 767,
+      "name": "microsoft/azure-ai-transcription-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-transcription-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-transcription-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0763.webp",
+      "installCommand": null
+    },
+    {
+      "index": 768,
+      "name": "microsoft/azure-ai-translation-document-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-translation-document-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-translation-document-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0764.webp",
+      "installCommand": null
+    },
+    {
+      "index": 769,
+      "name": "microsoft/azure-ai-translation-text-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-translation-text-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-translation-text-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0765.webp",
+      "installCommand": null
+    },
+    {
+      "index": 770,
+      "name": "microsoft/azure-ai-translation-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-translation-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-translation-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0766.webp",
+      "installCommand": null
+    },
+    {
+      "index": 771,
+      "name": "microsoft/azure-ai-vision-imageanalysis-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-vision-imageanalysis-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-vision-imageanalysis-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0767.webp",
+      "installCommand": null
+    },
+    {
+      "index": 772,
+      "name": "microsoft/azure-ai-vision-imageanalysis-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-vision-imageanalysis-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-vision-imageanalysis-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0768.webp",
+      "installCommand": null
+    },
+    {
+      "index": 773,
+      "name": "microsoft/azure-ai-voicelive-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-voicelive-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-ai-voicelive-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0769.webp",
+      "installCommand": null
+    },
+    {
+      "index": 774,
+      "name": "microsoft/azure-ai-voicelive-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-voicelive-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-ai-voicelive-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0770.webp",
+      "installCommand": null
+    },
+    {
+      "index": 775,
+      "name": "microsoft/azure-ai-voicelive-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-voicelive-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-ai-voicelive-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0771.webp",
+      "installCommand": null
+    }
+  ],
+  "categoryComplete": false
+}
