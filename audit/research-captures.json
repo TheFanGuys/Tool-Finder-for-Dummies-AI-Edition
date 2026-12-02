@@ -82,8 +82,9 @@
     },
     {
       "name": "Google Books",
-      "source": "https://books.google.com/",
-      "title": "Google Books: Find, Preview, and Read Books Online."
+      "source": "https://books.google.com/books",
+      "title": "Google Books: Find, Preview, and Read Books Online.",
+      "method": "connected page reader"
     },
     {
       "name": "Perseus Digital Library",
