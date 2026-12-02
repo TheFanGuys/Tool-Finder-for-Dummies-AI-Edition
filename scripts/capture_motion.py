@@ -37,7 +37,7 @@ with sync_playwright() as playwright:
                 readme.scroll_into_view_if_needed(timeout=5000)
                 page.evaluate('window.scrollBy(0, -95)')
                 page.wait_for_timeout(450)
-        target = root / 'assets' / 'motion-sources' / (('pixijs' if row['name'] == 'PixiJS' else Path(row['preview']).stem) + '.webp')
+            target = root / 'assets' / 'motion-sources' / (('pixijs' if row['name'] == 'PixiJS' else Path(row['preview']).stem) + '.webp')
             target.parent.mkdir(parents=True, exist_ok=True)
             temporary = target.with_suffix('.png')
             page.screenshot(path=str(temporary), animations='disabled')
