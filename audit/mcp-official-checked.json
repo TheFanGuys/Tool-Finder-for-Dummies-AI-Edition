@@ -143,5 +143,20 @@
     "status": "reviewed",
     "checked_at": "2026-12-01",
     "method": "Official provider page or repository reviewed"
+  },
+  "https://github.com/github/github-mcp-server": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official repository and README reviewed"
+  },
+  "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official repository and README reviewed"
+  },
+  "https://github.com/modelcontextprotocol/servers/tree/main/src/git": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official repository and README reviewed"
   }
 }
