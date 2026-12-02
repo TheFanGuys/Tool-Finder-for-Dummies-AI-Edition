@@ -1,0 +1,507 @@
+{
+  "start": 250,
+  "endExclusive": 300,
+  "results": [
+    {
+      "index": 250,
+      "name": "coreyhaines31/analytics",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics",
+      "title": "marketingskills/skills/analytics at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0250.webp"
+    },
+    {
+      "index": 251,
+      "name": "coreyhaines31/churn-prevention",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/churn-prevention",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/churn-prevention",
+      "title": "marketingskills/skills/churn-prevention at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0251.webp"
+    },
+    {
+      "index": 252,
+      "name": "coreyhaines31/cold-email",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email",
+      "title": "marketingskills/skills/cold-email at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0252.webp"
+    },
+    {
+      "index": 253,
+      "name": "coreyhaines31/competitors",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitors",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitors",
+      "title": "marketingskills/skills/competitors at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0253.webp"
+    },
+    {
+      "index": 254,
+      "name": "coreyhaines31/content-strategy",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy",
+      "title": "marketingskills/skills/content-strategy at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0254.webp"
+    },
+    {
+      "index": 255,
+      "name": "coreyhaines31/copy-editing",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/copy-editing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/copy-editing",
+      "title": "marketingskills/skills/copy-editing at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0255.webp"
+    },
+    {
+      "index": 256,
+      "name": "coreyhaines31/copywriting",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting",
+      "title": "marketingskills/skills/copywriting at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0256.webp"
+    },
+    {
+      "index": 257,
+      "name": "coreyhaines31/cro",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro",
+      "title": "marketingskills/skills/cro at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0257.webp"
+    },
+    {
+      "index": 258,
+      "name": "coreyhaines31/emails",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/emails",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/emails",
+      "title": "marketingskills/skills/emails at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0258.webp"
+    },
+    {
+      "index": 259,
+      "name": "coreyhaines31/free-tools",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/free-tools",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/free-tools",
+      "title": "marketingskills/skills/free-tools at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0259.webp"
+    },
+    {
+      "index": 260,
+      "name": "coreyhaines31/launch",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/launch",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/launch",
+      "title": "marketingskills/skills/launch at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0260.webp"
+    },
+    {
+      "index": 261,
+      "name": "coreyhaines31/marketing-ideas",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-ideas",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-ideas",
+      "title": "marketingskills/skills/marketing-ideas at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0261.webp"
+    },
+    {
+      "index": 262,
+      "name": "coreyhaines31/marketing-psychology",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology",
+      "title": "marketingskills/skills/marketing-psychology at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0262.webp"
+    },
+    {
+      "index": 263,
+      "name": "coreyhaines31/onboarding",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/onboarding",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/onboarding",
+      "title": "marketingskills/skills/onboarding at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0263.webp"
+    },
+    {
+      "index": 264,
+      "name": "coreyhaines31/paywalls",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/paywalls",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/paywalls",
+      "title": "marketingskills/skills/paywalls at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0264.webp"
+    },
+    {
+      "index": 265,
+      "name": "coreyhaines31/popups",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/popups",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/popups",
+      "title": "marketingskills/skills/popups at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0265.webp"
+    },
+    {
+      "index": 266,
+      "name": "coreyhaines31/pricing",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing",
+      "title": "marketingskills/skills/pricing at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0266.webp"
+    },
+    {
+      "index": 267,
+      "name": "coreyhaines31/product-marketing",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/product-marketing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/product-marketing",
+      "title": "marketingskills/skills/product-marketing at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0267.webp"
+    },
+    {
+      "index": 268,
+      "name": "coreyhaines31/programmatic-seo",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/programmatic-seo",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/programmatic-seo",
+      "title": "marketingskills/skills/programmatic-seo at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0268.webp"
+    },
+    {
+      "index": 269,
+      "name": "coreyhaines31/referrals",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/referrals",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/referrals",
+      "title": "marketingskills/skills/referrals at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0269.webp"
+    },
+    {
+      "index": 270,
+      "name": "coreyhaines31/revops",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/revops",
+      "title": "marketingskills/skills/revops at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0270.webp"
+    },
+    {
+      "index": 271,
+      "name": "coreyhaines31/sales-enablement",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/sales-enablement",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/sales-enablement",
+      "title": "marketingskills/skills/sales-enablement at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0271.webp"
+    },
+    {
+      "index": 272,
+      "name": "coreyhaines31/schema",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema",
+      "title": "marketingskills/skills/schema at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0272.webp"
+    },
+    {
+      "index": 273,
+      "name": "coreyhaines31/seo-audit",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit",
+      "title": "marketingskills/skills/seo-audit at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0273.webp"
+    },
+    {
+      "index": 274,
+      "name": "coreyhaines31/signup",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/signup",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/signup",
+      "title": "marketingskills/skills/signup at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0274.webp"
+    },
+    {
+      "index": 275,
+      "name": "coreyhaines31/site-architecture",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/site-architecture",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/site-architecture",
+      "title": "marketingskills/skills/site-architecture at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0275.webp"
+    },
+    {
+      "index": 276,
+      "name": "coreyhaines31/social",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/social",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/social",
+      "title": "marketingskills/skills/social at main \u00b7 coreyhaines31/marketingskills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0276.webp"
+    },
+    {
+      "index": 277,
+      "name": "CosmoBlk/email-marketing-bible",
+      "url": "https://github.com/CosmoBlk/email-marketing-bible",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/CosmoBlk/email-marketing-bible",
+      "title": "GitHub - CosmoBlk/email-marketing-bible: Email marketing skill for AI agents, by George Hartley (founded SmartrMail). Plans, writes, audits and sends email with hard send-safety gates. Works in Claude, ChatGPT, Codex and Cursor. Free, MIT, vendor-neutral. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0277.webp"
+    },
+    {
+      "index": 278,
+      "name": "coupler-io/skills",
+      "url": "https://github.com/coupler-io/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coupler-io/skills",
+      "title": "GitHub - coupler-io/skills: AI agent skills for marketing, sales, finance, ecommerce, PPC, and reporting analysis with live Coupler.io data. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0278.webp"
+    },
+    {
+      "index": 279,
+      "name": "crawlbase/crawl-html",
+      "url": "https://officialskills.sh/crawlbase/skills/crawl-html",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/crawlbase/skills/crawl-html",
+      "title": "Crawlbase/crawl-html \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0279.webp"
+    },
+    {
+      "index": 280,
+      "name": "crawlbase/crawl-markdown",
+      "url": "https://officialskills.sh/crawlbase/skills/crawl-markdown",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/crawlbase/skills/crawl-markdown",
+      "title": "Crawlbase/crawl-markdown \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0280.webp"
+    },
+    {
+      "index": 281,
+      "name": "crawlbase/crawl-screenshot",
+      "url": "https://officialskills.sh/crawlbase/skills/crawl-screenshot",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/crawlbase/skills/crawl-screenshot",
+      "title": "Crawlbase/crawl-screenshot \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0281.webp"
+    },
+    {
+      "index": 282,
+      "name": "crawlbase/langchain-crawlbase",
+      "url": "https://github.com/crawlbase/langchain-crawlbase",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/crawlbase/langchain-crawlbase",
+      "title": "GitHub - crawlbase/langchain-crawlbase: LangChain document loader, tool, and retriever backed by the Crawlbase Crawling API. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0282.webp"
+    },
+    {
+      "index": 283,
+      "name": "crawlbase/n8n-nodes-crawlbase",
+      "url": "https://github.com/crawlbase/n8n-nodes-crawlbase",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/crawlbase/n8n-nodes-crawlbase",
+      "title": "GitHub - crawlbase/n8n-nodes-crawlbase \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0283.webp"
+    },
+    {
+      "index": 284,
+      "name": "crawlbase/storage-bulk-delete",
+      "url": "https://officialskills.sh/crawlbase/skills/storage-bulk-delete",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/crawlbase/skills/storage-bulk-delete",
+      "title": "Crawlbase/storage-bulk-delete \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0284.webp"
+    },
+    {
+      "index": 285,
+      "name": "crawlbase/storage-bulk-get",
+      "url": "https://officialskills.sh/crawlbase/skills/storage-bulk-get",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/crawlbase/skills/storage-bulk-get",
+      "title": "Crawlbase/storage-bulk-get \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0285.webp"
+    },
+    {
+      "index": 286,
+      "name": "crawlbase/storage-count",
+      "url": "https://officialskills.sh/crawlbase/skills/storage-count",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/crawlbase/skills/storage-count",
+      "title": "Crawlbase/storage-count \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0286.webp"
+    },
+    {
+      "index": 287,
+      "name": "crawlbase/storage-delete",
+      "url": "https://officialskills.sh/crawlbase/skills/storage-delete",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/crawlbase/skills/storage-delete",
+      "title": "Crawlbase/storage-delete \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0287.webp"
+    },
+    {
+      "index": 288,
+      "name": "crawlbase/storage-get",
+      "url": "https://officialskills.sh/crawlbase/skills/storage-get",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/crawlbase/skills/storage-get",
+      "title": "Crawlbase/storage-get \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0288.webp"
+    },
+    {
+      "index": 289,
+      "name": "crawlbase/storage-list",
+      "url": "https://officialskills.sh/crawlbase/skills/storage-list",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/crawlbase/skills/storage-list",
+      "title": "Crawlbase/storage-list \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0289.webp"
+    },
+    {
+      "index": 290,
+      "name": "CSS-Electronics/cansub-reverse-engineering",
+      "url": "https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/tree/master/.claude/skills/cansub-reverse-engineering",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/tree/master/.claude/skills/cansub-reverse-engineering",
+      "title": "can-bus-reverse-engineering-skills/.claude/skills/cansub-reverse-engineering at master \u00b7 CSS-Electronics/can-bus-reverse-engineering-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0290.webp"
+    },
+    {
+      "index": 291,
+      "name": "csthink/dashmotion",
+      "url": "https://github.com/csthink/dashmotion/tree/main/skills/dashmotion",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/csthink/dashmotion/tree/main/skills/dashmotion",
+      "title": "dashmotion/skills/dashmotion at main \u00b7 csthink/dashmotion \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0291.webp"
+    },
+    {
+      "index": 292,
+      "name": "CSV Data Summarizer",
+      "url": "https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill",
+      "title": "GitHub - coffeefuelbump/csv-data-summarizer-claude-skill: A Claude Skill that automatically analyzes uploaded CSV files \u2014 generating summary statistics, detecting missing data, and creating quick visualizations using Python and pandas. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0292.webp"
+    },
+    {
+      "index": 293,
+      "name": "Cursor Skills",
+      "url": "https://cursor.com/docs/context/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://docs.grok.com/build/agents-window/skills",
+      "title": "Agent skills | SpaceXSI Docs",
+      "image": "assets/agent-skill-sources/0293.webp"
+    },
+    {
+      "index": 294,
+      "name": "cyperx84/claude-skills-mental-models",
+      "url": "https://github.com/cyperx84/claude-skills-mental-models",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/cyperx84/claude-skills-mental-models",
+      "title": "GitHub - cyperx84/claude-skills-mental-models: Mental models as files an agent reads \u2014 bring your own, or start with 21 sourced ones. An Open Knowledge Format bundle + Claude Code skill. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0294.webp"
+    },
+    {
+      "index": 295,
+      "name": "cypress-io/cypress-author",
+      "url": "https://github.com/cypress-io/ai-toolkit/tree/main/skills/cypress-author",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/cypress-io/ai-toolkit/tree/main/skills/cypress-author",
+      "title": "ai-toolkit/skills/cypress-author at main \u00b7 cypress-io/ai-toolkit \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0295.webp"
+    },
+    {
+      "index": 296,
+      "name": "cypress-io/cypress-docs",
+      "url": "https://github.com/cypress-io/ai-toolkit/tree/main/skills/cypress-docs",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/cypress-io/ai-toolkit/tree/main/skills/cypress-docs",
+      "title": "ai-toolkit/skills/cypress-docs at main \u00b7 cypress-io/ai-toolkit \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0296.webp"
+    },
+    {
+      "index": 297,
+      "name": "cypress-io/cypress-explain",
+      "url": "https://github.com/cypress-io/ai-toolkit/tree/main/skills/cypress-explain",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/cypress-io/ai-toolkit/tree/main/skills/cypress-explain",
+      "title": "ai-toolkit/skills/cypress-explain at main \u00b7 cypress-io/ai-toolkit \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0297.webp"
+    },
+    {
+      "index": 298,
+      "name": "czlonkowski/n8n-code-javascript",
+      "url": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-code-javascript",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-code-javascript",
+      "title": "n8n-skills/skills/n8n-code-javascript at main \u00b7 czlonkowski/n8n-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0298.webp"
+    },
+    {
+      "index": 299,
+      "name": "czlonkowski/n8n-code-python",
+      "url": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-code-python",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-code-python",
+      "title": "n8n-skills/skills/n8n-code-python at main \u00b7 czlonkowski/n8n-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0299.webp"
+    }
+  ],
+  "categoryComplete": false
+}
