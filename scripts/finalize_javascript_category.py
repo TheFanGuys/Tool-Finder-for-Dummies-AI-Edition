@@ -26,7 +26,7 @@ items=[x for x in rows if x.get('c')=='JavaScript'];assert len(items)==len(info)
 for x in items:
  u,d,h,e,img=info[x['n']]
  if u:x['u']=u
- x.update(d=d,h=h,e=e,p='A code library or developer project for an AI-related JavaScript workflow. The image is a distinct simulated first project, not a screenshot or a claim about model accuracy.',i='assets/javascript-projects/'+img+'.webp')
+ x.update(d=d,h=h,e=e,p='A code library or developer project for an AI-related JavaScript workflow. The preview is a real capture of the project page or README at review time; inspect current documentation for behavior.',i='assets/javascript-projects/'+img+'.webp')
  assert (root/x['i']).stat().st_size>10000
 assert len({x['u'] for x in items})==len({x['i'] for x in items})==16
 path.write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':'))+'\n')
