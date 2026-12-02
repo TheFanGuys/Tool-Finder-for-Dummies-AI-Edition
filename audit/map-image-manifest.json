@@ -2,715 +2,715 @@
   {
     "name": "99boundaries",
     "url": "https://github.com/TimMcCauley/nintynine-boundaries",
-    "image": "assets/map-screens/001-280517d4bc71.svg",
-    "scenario": "Harbor boundary study"
+    "image": "assets/map-projects/001-280517d4bc.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "antimeridian",
     "url": "https://github.com/gadomski/antimeridian",
-    "image": "assets/map-screens/002-a1612f57a0de.svg",
-    "scenario": "Date-line island repair"
+    "image": "assets/map-projects/002-a1612f57a0.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "betterknown",
     "url": "https://github.com/placemark/betterknown",
-    "image": "assets/map-screens/003-30e3391ecb9d.svg",
-    "scenario": "WKT parcel conversion"
+    "image": "assets/map-projects/003-30e3391ecb.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "check-geojson",
     "url": "https://github.com/placemark/check-geojson",
-    "image": "assets/map-screens/004-afdf693d7d0a.svg",
-    "scenario": "Neighborhood geometry check"
+    "image": "assets/map-projects/004-afdf693d7d.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "CoGran",
     "url": "https://github.com/berlinermorgenpost/cogran",
-    "image": "assets/map-screens/005-383591127873.svg",
-    "scenario": "Census district totals"
+    "image": "assets/map-projects/005-3835911278.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "country-levels",
     "url": "https://github.com/hyperknot/country-levels-export",
-    "image": "assets/map-screens/006-0b4464895d47.svg",
-    "scenario": "World administrative levels"
+    "image": "assets/map-projects/006-0b4464895d.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "csv2geojson",
     "url": "https://github.com/mapbox/csv2geojson",
-    "image": "assets/map-screens/007-2086e350af6e.svg",
-    "scenario": "Store locations from CSV"
+    "image": "assets/map-projects/007-2086e350af.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "de9im",
     "url": "https://github.com/dpmcmlxxvi/de9im",
-    "image": "assets/map-screens/008-b1e457d9be24.svg",
-    "scenario": "Which parks overlap?"
+    "image": "assets/map-projects/008-b1e457d9be.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "dropchop",
     "url": "http://dropchop.io/",
-    "image": "assets/map-screens/009-b8faa5a55543.svg",
-    "scenario": "Clip a coastal district"
+    "image": "assets/map-projects/009-b8faa5a555.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "esri2open",
     "url": "https://github.com/project-open-data/esri2open",
-    "image": "assets/map-screens/010-3c8bde1f0f48.svg",
-    "scenario": "Open an Esri map file"
+    "image": "assets/map-projects/010-3c8bde1f0f.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "eudr-geojson-fixtures",
     "url": "https://github.com/vancebw/eudr-geojson-fixtures",
-    "image": "assets/map-screens/011-b30db92ab370.svg",
-    "scenario": "Farm plot compliance test"
+    "image": "assets/map-projects/011-b30db92ab3.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "featureserver",
     "url": "https://github.com/featureserver/featureserver",
-    "image": "assets/map-screens/012-710fc2dad2f4.svg",
-    "scenario": "Public parcels API"
+    "image": "assets/map-projects/012-710fc2dad2.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "fiona",
     "url": "https://github.com/toblerity/fiona",
-    "image": "assets/map-screens/013-ad6209dd542e.svg",
-    "scenario": "Shapefile import in Python"
+    "image": "assets/map-projects/013-ad6209dd54.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "france-geojson",
     "url": "https://github.com/gregoiredavid/france-geojson",
-    "image": "assets/map-screens/014-d353eb9510f1.svg",
-    "scenario": "French departments atlas"
+    "image": "assets/map-projects/014-d353eb9510.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geo-maps",
     "url": "https://github.com/simonepri/geo-maps",
-    "image": "assets/map-screens/015-a54c30b81d13.svg",
-    "scenario": "World map collection"
+    "image": "assets/map-projects/015-a54c30b81d.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geoassigner",
     "url": "https://github.com/stadt-karlsruhe/geo_assigner",
-    "image": "assets/map-screens/016-0f7d77956b39.svg",
-    "scenario": "Assign points to districts"
+    "image": "assets/map-projects/016-0f7d77956b.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geobuf",
     "url": "https://github.com/mapbox/geobuf",
-    "image": "assets/map-screens/017-ce084c94388c.svg",
-    "scenario": "Compact transit routes"
+    "image": "assets/map-projects/017-ce084c9438.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "GeoJSON editor",
     "url": "https://tomscholz.github.io/geojson-editor/",
-    "image": "assets/map-screens/018-aca143a4f85f.svg",
-    "scenario": "Draw a walking zone"
+    "image": "assets/map-projects/018-aca143a4f8.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson formatter",
     "url": "https://formatjsononline.com/geojson-formatter",
-    "image": "assets/map-screens/019-abf07110abb8.svg",
-    "scenario": "Readable map coordinates"
+    "image": "assets/map-projects/019-abf07110ab.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson minify",
     "url": "https://open-innovations.github.io/geojson-minify/",
-    "image": "assets/map-screens/020-62092ddcb526.svg",
-    "scenario": "Smaller web map payload"
+    "image": "assets/map-projects/020-62092ddcb5.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "GeoJSON Viewer & Validator",
     "url": "https://9revolution9.com/tools/geo/geojson-viewer",
-    "image": "assets/map-screens/021-b4e8a6600c6d.svg",
-    "scenario": "Boundary and bounding box"
+    "image": "assets/map-projects/021-b4e8a6600c.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-coords",
     "url": "https://github.com/mapbox/geojson-coords",
-    "image": "assets/map-screens/022-23c2b1982733.svg",
-    "scenario": "Extract route coordinates"
+    "image": "assets/map-projects/022-23c2b19827.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-extent",
     "url": "https://github.com/mapbox/geojson-extent",
-    "image": "assets/map-screens/023-b232acdec6bd.svg",
-    "scenario": "Find map coverage"
+    "image": "assets/map-projects/023-b3d8c53966.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-flatten",
     "url": "https://github.com/tmcw/geojson-flatten",
-    "image": "assets/map-screens/024-9b1b36d31a1d.svg",
-    "scenario": "Split island groups"
+    "image": "assets/map-projects/024-9b1b36d31a.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-id-streaming",
     "url": "https://github.com/andrewharvey/geojson-id-streaming",
-    "image": "assets/map-screens/025-400769795c6e.svg",
-    "scenario": "Unique feature IDs"
+    "image": "assets/map-projects/025-400769795c.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-indoor-tools",
     "url": "https://github.com/armanjr/geojson-indoor-tools",
-    "image": "assets/map-screens/026-568c5d4a6759.svg",
-    "scenario": "Museum floor plan"
+    "image": "assets/map-projects/026-568c5d4a67.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-invalid-geometry",
     "url": "https://github.com/chrieke/geojson-invalid-geometry",
-    "image": "assets/map-screens/027-e43fc34b4545.svg",
-    "scenario": "Find self-crossing shape"
+    "image": "assets/map-projects/027-e43fc34b45.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-jackson",
     "url": "https://github.com/opendatalab-de/geojson-jackson",
-    "image": "assets/map-screens/028-bb7716a17440.svg",
-    "scenario": "Java map API response"
+    "image": "assets/map-projects/028-bb7716a174.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-join",
     "url": "https://github.com/tmcw/geojson-join",
-    "image": "assets/map-screens/029-261b2e9e2ef1.svg",
-    "scenario": "Add census data to areas"
+    "image": "assets/map-projects/029-261b2e9e2e.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-js-utils",
     "url": "https://github.com/maxogden/geojson-js-utils",
-    "image": "assets/map-screens/030-079174872153.svg",
-    "scenario": "Map geometry helper"
+    "image": "assets/map-projects/030-0791748721.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-mapnikify",
     "url": "https://github.com/mapbox/geojson-mapnikify",
-    "image": "assets/map-screens/031-82a4ca5a0e23.svg",
-    "scenario": "Prepare renderer geometry"
+    "image": "assets/map-projects/031-82a4ca5a0e.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-merge",
     "url": "https://github.com/mapbox/geojson-merge",
-    "image": "assets/map-screens/032-fc110f7f1796.svg",
-    "scenario": "Combine neighborhood files"
+    "image": "assets/map-projects/032-fc110f7f17.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-mesh",
     "url": "https://github.com/andrewharvey/geojson-mesh",
-    "image": "assets/map-screens/033-1719626efdfe.svg",
-    "scenario": "Shared county borders"
+    "image": "assets/map-projects/033-1719626efd.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-multiply",
     "url": "https://github.com/haoliangyu/geojson-multiply",
-    "image": "assets/map-screens/034-f88e7b42eed9.svg",
-    "scenario": "Multi-part map features"
+    "image": "assets/map-projects/034-f88e7b42ee.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-normalize",
     "url": "https://github.com/mapbox/geojson-normalize",
-    "image": "assets/map-screens/035-b472f4360f62.svg",
-    "scenario": "Normalize map features"
+    "image": "assets/map-projects/035-b472f4360f.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-pick",
     "url": "https://github.com/node-geojson/geojson-pick",
-    "image": "assets/map-screens/036-82ce8656bc5d.svg",
-    "scenario": "Keep selected properties"
+    "image": "assets/map-projects/036-7d9a621e10.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-polygon-labels",
     "url": "https://github.com/andrewharvey/geojson-polygon-labels",
-    "image": "assets/map-screens/037-59f1ed351411.svg",
-    "scenario": "Place area labels"
+    "image": "assets/map-projects/037-59f1ed3514.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-pydantic",
     "url": "https://github.com/developmentseed/geojson-pydantic",
-    "image": "assets/map-screens/038-91a300d44100.svg",
-    "scenario": "Validate Python map model"
+    "image": "assets/map-projects/038-91a300d441.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-random",
     "url": "https://github.com/tmcw/geojson-random",
-    "image": "assets/map-screens/039-3ef333eb3544.svg",
-    "scenario": "Generate test locations"
+    "image": "assets/map-projects/039-3ef333eb35.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-rewind",
     "url": "https://github.com/mapbox/geojson-rewind",
-    "image": "assets/map-screens/040-7134fd5cf607.svg",
-    "scenario": "Repair boundary direction"
+    "image": "assets/map-projects/040-7134fd5cf6.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-serializer",
     "url": "https://github.com/ancore/geojson-serializer",
-    "image": "assets/map-screens/041-fed9728356e4.svg",
-    "scenario": "Java feature export"
+    "image": "assets/map-projects/041-fed9728356.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-shave",
     "url": "https://github.com/ben-n93/geojson-shave",
-    "image": "assets/map-screens/042-72d9883b8ecc.svg",
-    "scenario": "Slim a city map"
+    "image": "assets/map-projects/042-72d9883b8e.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-summary",
     "url": "https://github.com/mapbox/geojson-summary",
-    "image": "assets/map-screens/043-8fe52394bda7.svg",
-    "scenario": "Summarize a map file"
+    "image": "assets/map-projects/043-8fe52394bd.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-svgify",
     "url": "https://github.com/juliuste/geojson-svgify",
-    "image": "assets/map-screens/044-8a9ed5484e45.svg",
-    "scenario": "Make a printable vector map"
+    "image": "assets/map-projects/044-8a9ed5484e.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-to-svg-cli",
     "url": "https://github.com/derhuerst/geojson-to-svg-cli",
-    "image": "assets/map-screens/045-be105834db11.svg",
-    "scenario": "Export SVG from GeoJSON"
+    "image": "assets/map-projects/045-be105834db.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-validation",
     "url": "https://gitlab.com/mjbecze/GeoJSON-Validation",
-    "image": "assets/map-screens/046-5aa14a672de7.svg",
-    "scenario": "Inspect geometry errors"
+    "image": "assets/map-projects/046-a5d1c012cd.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson-vt",
     "url": "https://github.com/mapbox/geojson-vt",
-    "image": "assets/map-screens/047-36e05b02e64f.svg",
-    "scenario": "Create zoomable map tiles"
+    "image": "assets/map-projects/047-36e05b02e6.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "GeoJSON.org",
     "url": "http://geojson.org/",
-    "image": "assets/map-screens/048-78551c3f7985.svg",
-    "scenario": "Learn map-file structure"
+    "image": "assets/map-projects/048-78551c3f79.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson.tools",
     "url": "http://geojson.tools/",
-    "image": "assets/map-screens/049-fda286c6f38f.svg",
-    "scenario": "Draw a town boundary"
+    "image": "assets/map-projects/049-fda286c6f3.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson.xyz",
     "url": "http://geojson.xyz/",
-    "image": "assets/map-screens/050-e15629c26391.svg",
-    "scenario": "Natural Earth coastlines"
+    "image": "assets/map-projects/050-e15629c263.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson2dsv",
     "url": "https://github.com/tmcw/geojson2dsv",
-    "image": "assets/map-screens/051-9d1d1ecdd5d1.svg",
-    "scenario": "Locations into a table"
+    "image": "assets/map-projects/051-9d1d1ecdd5.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson2image",
     "url": "https://github.com/brycejohnston/geojson2image",
-    "image": "assets/map-screens/052-14988062cea1.svg",
-    "scenario": "Render a map image"
+    "image": "assets/map-projects/052-14988062ce.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson2ndjson",
     "url": "https://github.com/stevage/geojson2ndjson",
-    "image": "assets/map-screens/053-395021fe2e3a.svg",
-    "scenario": "Stream map records"
+    "image": "assets/map-projects/053-ac17779089.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson2osm",
     "url": "https://github.com/Rub21/geojson2osm",
-    "image": "assets/map-screens/054-06af2f030a22.svg",
-    "scenario": "Export street edits to OSM"
+    "image": "assets/map-projects/054-06af2f030a.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson2osm-es6",
     "url": "https://github.com/DenisCarriere/geojson2osm-es6/",
-    "image": "assets/map-screens/055-ebf3dc685a6e.svg",
-    "scenario": "Convert boundary for OSM"
+    "image": "assets/map-projects/055-ebf3dc685a.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson2rtree",
     "url": "https://github.com/maxogden/geojson2rtree",
-    "image": "assets/map-screens/056-8799f0637ead.svg",
-    "scenario": "Fast location search"
+    "image": "assets/map-projects/056-8799f0637e.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojson2svg",
     "url": "https://github.com/gagan-bansal/geojson2svg",
-    "image": "assets/map-screens/057-ab5569af3882.svg",
-    "scenario": "Draw a vector district"
+    "image": "assets/map-projects/057-ab5569af38.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojsonhint",
     "url": "https://github.com/mapbox/geojsonhint",
-    "image": "assets/map-screens/058-53699c94944c.svg",
-    "scenario": "Fix coordinate warning"
+    "image": "assets/map-projects/058-53699c9494.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojsonio-cli",
     "url": "https://github.com/mapbox/geojsonio-cli",
-    "image": "assets/map-screens/059-2ac66c1cfa03.svg",
-    "scenario": "Send a route to a map"
+    "image": "assets/map-projects/059-2ac66c1cfa.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojsonio-extension",
     "url": "https://github.com/mapbox/geojsonio-extension",
-    "image": "assets/map-screens/060-0a566243df92.svg",
-    "scenario": "Edit a map from GitHub"
+    "image": "assets/map-projects/060-0a566243df.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojsonlint",
     "url": "http://geojsonlint.com/",
-    "image": "assets/map-screens/061-6b27e150b16d.svg",
-    "scenario": "Check map file online"
+    "image": "assets/map-projects/061-6b27e150b1.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojsontools",
     "url": "https://github.com/micolous/geojsontools",
-    "image": "assets/map-screens/062-077ad0a12f39.svg",
-    "scenario": "Transform features in Python"
+    "image": "assets/map-projects/062-077ad0a12f.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geojsontoosm",
     "url": "https://github.com/tyrasd/geojsontoosm",
-    "image": "assets/map-screens/063-d90c0fcc116a.svg",
-    "scenario": "Prepare OpenStreetMap edit"
+    "image": "assets/map-projects/063-d90c0fcc11.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geomet",
     "url": "https://github.com/geomet/geomet",
-    "image": "assets/map-screens/064-f12373a63f89.svg",
-    "scenario": "WKT and GeoJSON exchange"
+    "image": "assets/map-projects/064-f12373a63f.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "geoxform",
     "url": "https://github.com/koopjs/geoxform",
-    "image": "assets/map-screens/065-d3aded7a787e.svg",
-    "scenario": "Transform big map stream"
+    "image": "assets/map-projects/065-d3aded7a78.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "gimme OSM",
     "url": "http://ustroetz.github.io/gimmeOSM/",
-    "image": "assets/map-screens/066-cce38bebe467.svg",
-    "scenario": "Download selected streets"
+    "image": "assets/map-projects/066-cce38bebe4.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "gjf",
     "url": "https://github.com/yazeed44/gjf",
-    "image": "assets/map-screens/067-0b2443534e1f.svg",
-    "scenario": "Repair broken boundary"
+    "image": "assets/map-projects/067-0b2443534e.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "gjv",
     "url": "https://github.com/anandthakker/gjv",
-    "image": "assets/map-screens/068-8f82030302fd.svg",
-    "scenario": "Inspect a map on desktop"
+    "image": "assets/map-projects/068-8f82030302.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "gtfs2geojson",
     "url": "https://github.com/tmcw/gtfs2geojson",
-    "image": "assets/map-screens/069-58020ed8fe38.svg",
-    "scenario": "Transit stops and routes"
+    "image": "assets/map-projects/069-58020ed8fe.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "historical-basemaps",
     "url": "https://github.com/aourednik/historical-basemaps",
-    "image": "assets/map-screens/070-7a4952dd4502.svg",
-    "scenario": "Historical borders by year"
+    "image": "assets/map-projects/070-7a4952dd45.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "img2geojson",
     "url": "https://caseymm.github.io/img2geojson/",
-    "image": "assets/map-screens/071-41fa9e93fac9.svg",
-    "scenario": "Trace a scanned town map"
+    "image": "assets/map-projects/071-41fa9e93fa.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "Jest-GeoJSON",
     "url": "https://github.com/M-Scott-Lassiter/jest-geojson",
-    "image": "assets/map-screens/072-0e301eca71ea.svg",
-    "scenario": "Test expected map shape"
+    "image": "assets/map-projects/072-0e301eca71.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "koop",
     "url": "https://koopjs.github.io",
-    "image": "assets/map-screens/073-f499985989e2.svg",
-    "scenario": "Connect GIS data sources"
+    "image": "assets/map-projects/073-f499985989.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "mapbox-java",
     "url": "https://github.com/mapbox/mapbox-java",
-    "image": "assets/map-screens/074-2ac6191045fb.svg",
-    "scenario": "Java map feature model"
+    "image": "assets/map-projects/074-2ac6191045.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "MapDraw",
     "url": "https://www.mapdraw.net/",
-    "image": "assets/map-screens/075-8fce538eefc8.svg",
-    "scenario": "Sketch a park map"
+    "image": "assets/map-projects/075-8fce538eef.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "Mapforge",
     "url": "https://mapforge.org",
-    "image": "assets/map-screens/076-19b04bc6f6dc.svg",
-    "scenario": "Edit a neighborhood map"
+    "image": "assets/map-projects/076-19b04bc6f6.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "mapstarter",
     "url": "https://github.com/veltman/mapstarter",
-    "image": "assets/map-screens/077-d6731e2ee74e.svg",
-    "scenario": "Starter map design export"
+    "image": "assets/map-projects/077-d6731e2ee7.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "Interline OSM Extracts",
     "url": "https://app.interline.io/osm_extracts/interactive_view",
-    "image": "assets/map-screens/078-de1d680674f6.svg",
-    "scenario": "Download city street data"
+    "image": "assets/map-projects/078-de1d680674.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "minjur",
     "url": "https://github.com/mapbox/minjur",
-    "image": "assets/map-screens/079-6ca5cc3eb553.svg",
-    "scenario": "Convert OSM streets"
+    "image": "assets/map-projects/079-6ca5cc3eb5.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "More than you ever wanted to know about GeoJSON",
     "url": "http://www.macwright.org/2015/03/23/geojson-second-bite.html",
-    "image": "assets/map-screens/080-b7efe70f3547.svg",
-    "scenario": "Understand map geometry"
+    "image": "assets/map-projects/080-b7efe70f35.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "ogr2ogr",
     "url": "http://www.gdal.org/ogr2ogr.html",
-    "image": "assets/map-screens/081-0faf9ada5db0.svg",
-    "scenario": "Convert shapefile to GeoJSON"
+    "image": "assets/map-projects/081-0faf9ada5d.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "openflights-geojson",
     "url": "https://github.com/tmcw/openflights-geojson",
-    "image": "assets/map-screens/082-3ed7216321a3.svg",
-    "scenario": "Airport routes atlas"
+    "image": "assets/map-projects/082-3ed7216321.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "osm-and-geojson",
     "url": "https://github.com/aaronlidman/osm-and-geojson",
-    "image": "assets/map-screens/083-54ef036ba4ce.svg",
-    "scenario": "Move OSM data to a map"
+    "image": "assets/map-projects/083-54ef036ba4.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "osm2geojson",
     "url": "https://github.com/rclark/osm2geojson",
-    "image": "assets/map-screens/084-724ffa181c2d.svg",
-    "scenario": "osm2geojson sample map"
+    "image": "assets/map-projects/084-724ffa181c.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "osm2geojson",
     "url": "https://github.com/aspectumapp/osm2geojson",
-    "image": "assets/map-screens/085-cade6ed9cbdc.svg",
-    "scenario": "osm2geojson sample map"
+    "image": "assets/map-projects/085-cade6ed9cb.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "osmtogeojson",
     "url": "https://github.com/tyrasd/osmtogeojson",
-    "image": "assets/map-screens/086-76016ecd0767.svg",
-    "scenario": "Render OSM features"
+    "image": "assets/map-projects/086-76016ecd07.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "play.placemark.io",
     "url": "https://play.placemark.io/",
-    "image": "assets/map-screens/087-32239cce6183.svg",
-    "scenario": "Collaborative field map"
+    "image": "assets/map-projects/087-32239cce61.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "pointed",
     "url": "https://zverik.github.io/point_ed/",
-    "image": "assets/map-screens/088-f3388e7028a3.svg",
-    "scenario": "Collect field survey points"
+    "image": "assets/map-projects/088-f3388e7028.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "python-geojson",
     "url": "https://github.com/frewsxcv/python-geojson",
-    "image": "assets/map-screens/089-de7b20b15280.svg",
-    "scenario": "Python map feature export"
+    "image": "assets/map-projects/089-de7b20b152.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "query-overpass",
     "url": "https://github.com/perliedman/query-overpass",
-    "image": "assets/map-screens/090-79f8a7e432de.svg",
-    "scenario": "Query nearby amenities"
+    "image": "assets/map-projects/090-79f8a7e432.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "RFC 7946 – The GeoJSON Format",
     "url": "https://tools.ietf.org/html/rfc7946",
-    "image": "assets/map-screens/091-f04e2d98e207.svg",
-    "scenario": "GeoJSON specification guide"
+    "image": "assets/map-projects/091-f04e2d98e2.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "rfc7946-to-d3",
     "url": "https://github.com/tyrasd/rfc7946-to-d3",
-    "image": "assets/map-screens/092-6e443dd18174.svg",
-    "scenario": "Fix polygon winding"
+    "image": "assets/map-projects/092-6e443dd181.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "rgeo-geojson",
     "url": "https://github.com/rgeo/rgeo-geojson",
-    "image": "assets/map-screens/093-8cf7ffb914a1.svg",
-    "scenario": "Ruby geometry export"
+    "image": "assets/map-projects/093-8cf7ffb914.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "rust-geojson",
     "url": "https://github.com/georust/rust-geojson",
-    "image": "assets/map-screens/094-ca6bc7f6159b.svg",
-    "scenario": "Rust map data parser"
+    "image": "assets/map-projects/094-ca6bc7f615.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "shp2json",
     "url": "https://github.com/mbostock/shapefile",
-    "image": "assets/map-screens/095-b03a67bca3b1.svg",
-    "scenario": "Unzip a shapefile map"
+    "image": "assets/map-projects/095-108a7f8c9e.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "simplify-geojson",
     "url": "https://github.com/maxogden/simplify-geojson",
-    "image": "assets/map-screens/096-c3a43a1e9ac3.svg",
-    "scenario": "Simplify a winding coastline"
+    "image": "assets/map-projects/096-c3a43a1e9a.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "Stopwatch Transit",
     "url": "https://transit.shivrajsinh.in",
-    "image": "assets/map-screens/097-944b4181d31c.svg",
-    "scenario": "Transit arrivals map"
+    "image": "assets/map-projects/097-944b4181d3.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "strava-geojson",
     "url": "https://github.com/tmcw/strava-geojson",
-    "image": "assets/map-screens/098-fc7297362693.svg",
-    "scenario": "Rides and runs on a map"
+    "image": "assets/map-projects/098-fc72973626.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "strava-to-geojsonio",
     "url": "https://github.com/taketime/strava-to-geojsonio",
-    "image": "assets/map-screens/099-3821869e738e.svg",
-    "scenario": "Share a cycling route"
+    "image": "assets/map-projects/099-3821869e73.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "supercluster",
     "url": "https://github.com/mapbox/supercluster",
-    "image": "assets/map-screens/100-501f28e5aab4.svg",
-    "scenario": "Cluster thousands of points"
+    "image": "assets/map-projects/100-501f28e5aa.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "svg-to-geojson",
     "url": "https://github.com/mapbox/svg-to-geojson",
-    "image": "assets/map-screens/101-19a1f3cc8698.svg",
-    "scenario": "Trace a drawing onto a map"
+    "image": "assets/map-projects/101-19a1f3cc86.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "tgn-geojson",
     "url": "https://github.com/straup/tgn-geojson",
-    "image": "assets/map-screens/102-214db7dd3eaa.svg",
-    "scenario": "Historic place-name map"
+    "image": "assets/map-projects/102-214db7dd3e.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "togeojson",
     "url": "https://github.com/tmcw/togeojson",
-    "image": "assets/map-screens/103-da3d6f88c872.svg",
-    "scenario": "Convert a GPX hike"
+    "image": "assets/map-projects/103-da3d6f88c8.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "tokml",
     "url": "https://github.com/mapbox/tokml",
-    "image": "assets/map-screens/104-546ebc15741c.svg",
-    "scenario": "Open features in Google Earth"
+    "image": "assets/map-projects/104-546ebc1574.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "topojson",
     "url": "https://github.com/topojson/topojson",
-    "image": "assets/map-screens/105-87b3f0ad6584.svg",
-    "scenario": "Shared-border world atlas"
+    "image": "assets/map-projects/105-87b3f0ad65.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "topojson for Python",
     "url": "https://github.com/mattijn/topojson",
-    "image": "assets/map-screens/106-bee5f8079b47.svg",
-    "scenario": "Python boundary topology"
+    "image": "assets/map-projects/106-bee5f8079b.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "turf",
     "url": "https://github.com/Turfjs/turf",
-    "image": "assets/map-screens/107-68baff2aa948.svg",
-    "scenario": "Measure a walking radius"
+    "image": "assets/map-projects/107-68baff2aa9.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "turfdart",
     "url": "https://github.com/dartclub/turf_dart",
-    "image": "assets/map-screens/108-e540e130a25f.svg",
-    "scenario": "Mobile map distance tool"
+    "image": "assets/map-projects/108-e540e130a2.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "umap",
     "url": "http://umap.openstreetmap.fr/en/",
-    "image": "assets/map-screens/109-51687a942007.svg",
-    "scenario": "Share a neighborhood map"
+    "image": "assets/map-projects/109-51687a9420.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "us-atlas",
     "url": "https://github.com/topojson/us-atlas",
-    "image": "assets/map-screens/110-043f369e225d.svg",
-    "scenario": "US state boundaries"
+    "image": "assets/map-projects/110-043f369e22.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "Vector Tile Lab",
     "url": "https://github.com/spider-hand/vector-tile-lab",
-    "image": "assets/map-screens/111-dc2721bf1eff.svg",
-    "scenario": "Tune street map tiles"
+    "image": "assets/map-projects/111-dc2721bf1e.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "vt-geojson",
     "url": "https://github.com/developmentseed/vt-geojson",
-    "image": "assets/map-screens/112-a0d67ca086d5.svg",
-    "scenario": "Inspect vector tile data"
+    "image": "assets/map-projects/112-a0d67ca086.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "Web GIS",
     "url": "https://drewweth.github.io/geodebugger",
-    "image": "assets/map-screens/113-6a58921429f8.svg",
-    "scenario": "Explore GIS layers"
+    "image": "assets/map-projects/113-6a58921429.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "wellknown",
     "url": "https://github.com/mapbox/wellknown",
-    "image": "assets/map-screens/114-4bfdea82de8f.svg",
-    "scenario": "WKT geometry import"
+    "image": "assets/map-projects/114-4bfdea82de.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "whereonearth-airport",
     "url": "https://github.com/straup/whereonearth-airport",
-    "image": "assets/map-screens/115-bae4870e9cf2.svg",
-    "scenario": "Airport boundary map"
+    "image": "assets/map-projects/115-bae4870e9c.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "whereonearth-building",
     "url": "https://github.com/straup/whereonearth-building/",
-    "image": "assets/map-screens/116-2fa8c9f40adc.svg",
-    "scenario": "Building footprints map"
+    "image": "assets/map-projects/116-2fa8c9f40a.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "winnow",
     "url": "https://github.com/dmfenton/winnow",
-    "image": "assets/map-screens/117-e4d67771c861.svg",
-    "scenario": "Query nearby properties"
+    "image": "assets/map-projects/117-e4d67771c8.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "world-atlas",
     "url": "https://github.com/topojson/world-atlas",
-    "image": "assets/map-screens/118-a21b13acefe6.svg",
-    "scenario": "Simplified world boundaries"
+    "image": "assets/map-projects/118-a21b13acef.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   },
   {
     "name": "zg3d",
     "url": "https://data.zagreb.hr/dataset/zg3d-2022-3d-model-gz",
-    "image": "assets/map-screens/119-c57f20bf705e.svg",
-    "scenario": "Zagreb 3D buildings"
+    "image": "assets/map-projects/119-c57f20bf70.webp",
+    "note": "Generated illustration of a sample use; not a screenshot or a verified map."
   }
 ]
