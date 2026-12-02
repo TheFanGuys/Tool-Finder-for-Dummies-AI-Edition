@@ -1,0 +1,503 @@
+{
+  "start": 1200,
+  "endExclusive": 1250,
+  "results": [
+    {
+      "index": 1200,
+      "name": "stripe/upgrade-stripe",
+      "url": "https://officialskills.sh/stripe/skills/upgrade-stripe",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/stripe/skills/upgrade-stripe",
+      "title": "Stripe/upgrade-stripe \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1200.webp"
+    },
+    {
+      "index": 1201,
+      "name": "subagent-driven-development",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sadd/skills/subagent-driven-development",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sadd/skills/subagent-driven-development",
+      "title": "context-engineering-kit/plugins/sadd/skills/subagent-driven-development at master \u00b7 NeoLabHQ/context-engineering-kit \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1201.webp"
+    },
+    {
+      "index": 1202,
+      "name": "sujunmin/agy-ppt",
+      "url": "https://github.com/sujunmin/agy-ppt",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/sujunmin/agy-ppt",
+      "title": "GitHub - sujunmin/agy-ppt: Turn reports into PowerPoint decks without the AI-slop look. An agent skill purpose-built for the Antigravity + Kiro + Codex pipeline \u2014 GPT-image renders dense Traditional Chinese slide text far better than Gemini. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1202.webp"
+    },
+    {
+      "index": 1203,
+      "name": "supabase/postgres-best-practices",
+      "url": "https://officialskills.sh/supabase/skills/postgres-best-practices",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/supabase/skills/postgres-best-practices",
+      "title": "Supabase/postgres-best-practices \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1203.webp"
+    },
+    {
+      "index": 1204,
+      "name": "SupercmoHQ/superCMO-skills",
+      "url": "https://github.com/SupercmoHQ/superCMO-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/SupercmoHQ/superCMO-skills",
+      "title": "GitHub - SupercmoHQ/superCMO-skills: Open-source skills that empower any AI agent (Claude, Cursor, Hermes, etc.) to generate end-to-end marketing campaigns - UGC videos, ad videos, product photography and more. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1204.webp"
+    },
+    {
+      "index": 1205,
+      "name": "supercorp-ai/supercov",
+      "url": "https://github.com/supercorp-ai/supercov/tree/main/plugins/supercov/skills/supercov",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/supercorp-ai/supercov/tree/main/plugins/supercov/skills/supercov",
+      "title": "supercov/plugins/supercov/skills/supercov at main \u00b7 supercorp-ai/supercov \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1205.webp"
+    },
+    {
+      "index": 1206,
+      "name": "superdesigndev/superdesign-skill",
+      "url": "https://github.com/superdesigndev/superdesign-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/superdesigndev/superdesign-skill",
+      "title": "GitHub - superdesigndev/superdesign-skill: The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1206.webp"
+    },
+    {
+      "index": 1207,
+      "name": "superpowers-skills",
+      "url": "https://github.com/obra/superpowers-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers-skills",
+      "title": "GitHub - obra/superpowers-skills: Community-editable skills for Claude Code's superpowers plugin \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1207.webp"
+    },
+    {
+      "index": 1208,
+      "name": "swaylq/humanize-chinese",
+      "url": "https://github.com/swaylq/humanize-chinese",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/swaylq/humanize-chinese",
+      "title": "GitHub - swaylq/humanize-chinese: \u4e2d\u6587 AI \u6587\u672c\u53bb\u75d5\u8ff9 + Claude \u6c34\u5370\u68c0\u67e5 \u2014 \u516d\u6bb5\u5f0f\u6539\u5199\uff1b\u96f6\u5bbd\u5b57\u7b26\u3001\u540c\u5f62\u5b57\u6e05\u5e72\u51c0\uff0cSynthID \u91c7\u6837\u6c34\u5370\u53ea\u91cf\u6b8b\u7559\u3001\u4e0d\u58f0\u79f0\u80fd\u5220\u3002\u7eaf Python \u672c\u5730\u8dd1\uff0c\u96f6 LLM \u96f6 API Key\u3002Chinese AI-text humanizer & Claude / SynthID watermark inspector, fully offline, zero-dependency. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1208.webp"
+    },
+    {
+      "index": 1209,
+      "name": "swiftlysingh/excalidraw-cli",
+      "url": "https://github.com/swiftlysingh/excalidraw-cli/tree/main/skills/excalidraw-cli",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/swiftlysingh/excalidraw-cli/tree/main/skills/excalidraw-cli",
+      "title": "excalidraw-cli/skills/excalidraw-cli at main \u00b7 swiftlysingh/excalidraw-cli \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1209.webp"
+    },
+    {
+      "index": 1210,
+      "name": "swiftui-design-skill",
+      "url": "https://github.com/wholiver/swiftui-design-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/wholiver/swiftui-design-skill",
+      "title": "GitHub - Wholiver/swiftui-design-skill: SwiftUI Front-End Design Skills \u2014 Six Ironclad Rules Against AI Sloppiness, Design Direction Consulting, Brand Asset Guidelines, and Five-Dimensional Review. Supports all AI agent platforms, including Claude Code, Cursor, Codex, and OpenCode. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1210.webp"
+    },
+    {
+      "index": 1211,
+      "name": "Synk Skill Security Scanner",
+      "url": "https://github.com/snyk/agent-scan",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/snyk/agent-scan",
+      "title": "GitHub - snyk/agent-scan: Security scanner for AI agents, MCP servers and agent skills. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1211.webp"
+    },
+    {
+      "index": 1212,
+      "name": "szarkans/multi",
+      "url": "https://github.com/szarkans/multi",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/szarkans/multi",
+      "title": "GitHub - szarkans/multi: Use [Multi]ple AI agents for code-review, verifying and questions \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1212.webp"
+    },
+    {
+      "index": 1213,
+      "name": "takechanman1228/claude-ecom",
+      "url": "https://github.com/takechanman1228/claude-ecom",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/takechanman1228/claude-ecom",
+      "title": "GitHub - takechanman1228/claude-ecom: Claude Code skill that turns order or sales CSV data into business reviews, with KPI decomposition, prioritized findings, and next actions powered by a Python backend. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1213.webp"
+    },
+    {
+      "index": 1214,
+      "name": "talkstream/ru-text",
+      "url": "https://github.com/talkstream/ru-text",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/talkstream/ru-text",
+      "title": "GitHub - talkstream/ru-text: Russian text quality for AI agents \u2014 neuroslop cleanup, typography, information style, editorial standards, UX writing, business correspondence. Scores text 0\u201310. 2,000+ linguistic atoms. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1214.webp"
+    },
+    {
+      "index": 1215,
+      "name": "tapestry",
+      "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapestry",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "HTTP 404; title File not found \u00b7 GitHub"
+    },
+    {
+      "index": 1216,
+      "name": "teableio/teable-assistant-ops",
+      "url": "https://github.com/teableio/agent-skills/tree/main/skills/teable-assistant-ops",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "HTTP 404; title File not found \u00b7 GitHub"
+    },
+    {
+      "index": 1217,
+      "name": "Tencent/aig-agent-redteam",
+      "url": "https://github.com/Tencent/AI-Infra-Guard/tree/main/skills/aig-agent-redteam",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Tencent/AI-Infra-Guard/tree/main/skills/aig-agent-redteam",
+      "title": "AI-Infra-Guard/skills/aig-agent-redteam at main \u00b7 Tencent/AI-Infra-Guard \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1217.webp"
+    },
+    {
+      "index": 1218,
+      "name": "test-driven-development",
+      "url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+      "title": "superpowers/skills/test-driven-development at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1218.webp"
+    },
+    {
+      "index": 1219,
+      "name": "test-fixing",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/test-fixing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/test-fixing",
+      "title": "claude-skills-marketplace/engineering-workflow-plugin/skills/test-fixing at main \u00b7 mhattingpete/claude-skills-marketplace \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1219.webp"
+    },
+    {
+      "index": 1220,
+      "name": "testdino-hq/playwright-skill",
+      "url": "https://github.com/testdino-hq/playwright-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/testdino-hq/playwright-skill",
+      "title": "GitHub - testdino-hq/playwright-skill: TestDino Playwright Skill: AI-powered guides for Playwright best practices, made by testdino.com. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1220.webp"
+    },
+    {
+      "index": 1221,
+      "name": "testmu-ai/api-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/api-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/api-skill",
+      "title": "agent-skills/api-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1221.webp"
+    },
+    {
+      "index": 1222,
+      "name": "testmu-ai/appium-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/appium-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/appium-skill",
+      "title": "agent-skills/appium-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1222.webp"
+    },
+    {
+      "index": 1223,
+      "name": "testmu-ai/behat-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/behat-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/behat-skill",
+      "title": "agent-skills/behat-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1223.webp"
+    },
+    {
+      "index": 1224,
+      "name": "testmu-ai/behave-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/behave-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/behave-skill",
+      "title": "agent-skills/behave-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1224.webp"
+    },
+    {
+      "index": 1225,
+      "name": "testmu-ai/capybara-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/capybara-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/capybara-skill",
+      "title": "agent-skills/capybara-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1225.webp"
+    },
+    {
+      "index": 1226,
+      "name": "testmu-ai/cicd-pipeline-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/cicd-pipeline-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/cicd-pipeline-skill",
+      "title": "agent-skills/cicd-pipeline-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1226.webp"
+    },
+    {
+      "index": 1227,
+      "name": "testmu-ai/codeception-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/codeception-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/codeception-skill",
+      "title": "agent-skills/codeception-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1227.webp"
+    },
+    {
+      "index": 1228,
+      "name": "testmu-ai/cucumber-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/cucumber-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/cucumber-skill",
+      "title": "agent-skills/cucumber-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1228.webp"
+    },
+    {
+      "index": 1229,
+      "name": "testmu-ai/cypress-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/cypress-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/cypress-skill",
+      "title": "agent-skills/cypress-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1229.webp"
+    },
+    {
+      "index": 1230,
+      "name": "testmu-ai/detox-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/detox-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/detox-skill",
+      "title": "agent-skills/detox-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1230.webp"
+    },
+    {
+      "index": 1231,
+      "name": "testmu-ai/espresso-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/espresso-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/espresso-skill",
+      "title": "agent-skills/espresso-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1231.webp"
+    },
+    {
+      "index": 1232,
+      "name": "testmu-ai/flutter-testing-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/flutter-testing-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/flutter-testing-skill",
+      "title": "agent-skills/flutter-testing-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1232.webp"
+    },
+    {
+      "index": 1233,
+      "name": "testmu-ai/gauge-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/gauge-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/gauge-skill",
+      "title": "agent-skills/gauge-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1233.webp"
+    },
+    {
+      "index": 1234,
+      "name": "testmu-ai/geb-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/geb-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/geb-skill",
+      "title": "agent-skills/geb-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1234.webp"
+    },
+    {
+      "index": 1235,
+      "name": "testmu-ai/hyperexecute-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/hyperexecute-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/hyperexecute-skill",
+      "title": "agent-skills/hyperexecute-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1235.webp"
+    },
+    {
+      "index": 1236,
+      "name": "testmu-ai/jasmine-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/jasmine-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/jasmine-skill",
+      "title": "agent-skills/jasmine-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1236.webp"
+    },
+    {
+      "index": 1237,
+      "name": "testmu-ai/jest-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/jest-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/jest-skill",
+      "title": "agent-skills/jest-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1237.webp"
+    },
+    {
+      "index": 1238,
+      "name": "testmu-ai/junit-5-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/junit-5-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/junit-5-skill",
+      "title": "agent-skills/junit-5-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1238.webp"
+    },
+    {
+      "index": 1239,
+      "name": "testmu-ai/kanecli-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/kanecli-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/kanecli-skill",
+      "title": "agent-skills/kanecli-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1239.webp"
+    },
+    {
+      "index": 1240,
+      "name": "testmu-ai/karma-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/karma-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/karma-skill",
+      "title": "agent-skills/karma-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1240.webp"
+    },
+    {
+      "index": 1241,
+      "name": "testmu-ai/laravel-dusk-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/laravel-dusk-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/laravel-dusk-skill",
+      "title": "agent-skills/laravel-dusk-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1241.webp"
+    },
+    {
+      "index": 1242,
+      "name": "testmu-ai/lettuce-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/lettuce-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/lettuce-skill",
+      "title": "agent-skills/lettuce-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1242.webp"
+    },
+    {
+      "index": 1243,
+      "name": "testmu-ai/mocha-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/mocha-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/mocha-skill",
+      "title": "agent-skills/mocha-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1243.webp"
+    },
+    {
+      "index": 1244,
+      "name": "testmu-ai/mstest-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/mstest-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/mstest-skill",
+      "title": "agent-skills/mstest-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1244.webp"
+    },
+    {
+      "index": 1245,
+      "name": "testmu-ai/nemojs-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/nemojs-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/nemojs-skill",
+      "title": "agent-skills/nemojs-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1245.webp"
+    },
+    {
+      "index": 1246,
+      "name": "testmu-ai/nightwatchjs-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/nightwatchjs-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/nightwatchjs-skill",
+      "title": "agent-skills/nightwatchjs-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1246.webp"
+    },
+    {
+      "index": 1247,
+      "name": "testmu-ai/nunit-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/nunit-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/nunit-skill",
+      "title": "agent-skills/nunit-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1247.webp"
+    },
+    {
+      "index": 1248,
+      "name": "testmu-ai/phpunit-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/phpunit-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/phpunit-skill",
+      "title": "agent-skills/phpunit-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1248.webp"
+    },
+    {
+      "index": 1249,
+      "name": "testmu-ai/playwright-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/playwright-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills/tree/main/playwright-skill",
+      "title": "agent-skills/playwright-skill at main \u00b7 LambdaTest/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1249.webp"
+    }
+  ],
+  "categoryComplete": false
+}
