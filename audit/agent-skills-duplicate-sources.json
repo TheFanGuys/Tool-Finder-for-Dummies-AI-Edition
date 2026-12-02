@@ -1,0 +1,124 @@
+{
+  "removed": [
+    {
+      "name": "anthropics/web-artifacts-builder",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/web-artifacts-builder/SKILL.md",
+      "kept": "artifacts-builder",
+      "keptUrl": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+      "canonicalSource": "https://github.com/anthropics/skills/blob/main/skills/web-artifacts-builder/skill.md"
+    },
+    {
+      "name": "anthropics/docx",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md",
+      "kept": "docx",
+      "keptUrl": "https://github.com/anthropics/skills/tree/main/skills/docx",
+      "canonicalSource": "https://github.com/anthropics/skills/blob/main/skills/docx/skill.md"
+    },
+    {
+      "name": "anthropics/pdf",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
+      "kept": "pdf",
+      "keptUrl": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+      "canonicalSource": "https://github.com/anthropics/skills/blob/main/skills/pdf/skill.md"
+    },
+    {
+      "name": "anthropics/xlsx",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md",
+      "kept": "xlsx",
+      "keptUrl": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+      "canonicalSource": "https://github.com/anthropics/skills/blob/main/skills/xlsx/skill.md"
+    },
+    {
+      "name": "anthropics/algorithmic-art",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md",
+      "kept": "algorithmic-art",
+      "keptUrl": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+      "canonicalSource": "https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/skill.md"
+    },
+    {
+      "name": "brand-guidelines",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+      "kept": "anthropics/brand-guidelines",
+      "keptUrl": "https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/SKILL.md",
+      "canonicalSource": "https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/skill.md"
+    },
+    {
+      "name": "canvas-design",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+      "kept": "anthropics/canvas-design",
+      "keptUrl": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
+      "canonicalSource": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/skill.md"
+    },
+    {
+      "name": "internal-comms",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+      "kept": "anthropics/internal-comms",
+      "keptUrl": "https://github.com/anthropics/skills/blob/main/skills/internal-comms/SKILL.md",
+      "canonicalSource": "https://github.com/anthropics/skills/blob/main/skills/internal-comms/skill.md"
+    },
+    {
+      "name": "mcp-builder",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+      "kept": "anthropics/mcp-builder",
+      "keptUrl": "https://github.com/anthropics/skills/blob/main/skills/mcp-builder/SKILL.md",
+      "canonicalSource": "https://github.com/anthropics/skills/blob/main/skills/mcp-builder/skill.md"
+    },
+    {
+      "name": "skill-creator",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+      "kept": "anthropics/skill-creator",
+      "keptUrl": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
+      "canonicalSource": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/skill.md"
+    },
+    {
+      "name": "slack-gif-creator",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
+      "kept": "anthropics/slack-gif-creator",
+      "keptUrl": "https://github.com/anthropics/skills/blob/main/skills/slack-gif-creator/SKILL.md",
+      "canonicalSource": "https://github.com/anthropics/skills/blob/main/skills/slack-gif-creator/skill.md"
+    },
+    {
+      "name": "webapp-testing",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "kept": "anthropics/webapp-testing",
+      "keptUrl": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md",
+      "canonicalSource": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/skill.md"
+    },
+    {
+      "name": "obra/brainstorming",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md",
+      "kept": "brainstorming",
+      "keptUrl": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
+      "canonicalSource": "https://github.com/obra/superpowers/blob/main/skills/brainstorming/skill.md"
+    },
+    {
+      "name": "obra/finishing-a-development-branch",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md",
+      "kept": "finishing-a-development-branch",
+      "keptUrl": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch",
+      "canonicalSource": "https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/skill.md"
+    },
+    {
+      "name": "phuryn/retro",
+      "url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/retro",
+      "kept": "garrytan/retro",
+      "keptUrl": "https://github.com/phuryn/pm-skills/blob/main/pm-execution/skills/retro/SKILL.md",
+      "canonicalSource": "https://github.com/phuryn/pm-skills/blob/main/pm-execution/skills/retro/skill.md"
+    },
+    {
+      "name": "google/cloud/gemini-interactions-api",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/gemini-interactions-api",
+      "kept": "google-gemini/gemini-interactions-api",
+      "keptUrl": "https://github.com/google/skills/blob/main/skills/cloud/gemini-interactions-api/SKILL.md",
+      "canonicalSource": "https://github.com/google/skills/blob/main/skills/cloud/gemini-interactions-api/skill.md"
+    },
+    {
+      "name": "test-driven-development",
+      "url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+      "kept": "obra/test-driven-development",
+      "keptUrl": "https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md",
+      "canonicalSource": "https://github.com/obra/superpowers/blob/main/skills/test-driven-development/skill.md"
+    }
+  ],
+  "count": 17
+}
