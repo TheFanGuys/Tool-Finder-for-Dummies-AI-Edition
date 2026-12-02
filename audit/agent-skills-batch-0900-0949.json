@@ -1,0 +1,503 @@
+{
+  "start": 900,
+  "endExclusive": 950,
+  "results": [
+    {
+      "index": 900,
+      "name": "mongodb/mongodb-query-optimizer",
+      "url": "https://officialskills.sh/mongodb/skills/mongodb-query-optimizer",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/mongodb/skills/mongodb-query-optimizer",
+      "title": "MongoDB/mongodb-query-optimizer \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0900.webp"
+    },
+    {
+      "index": 901,
+      "name": "mongodb/mongodb-schema-design",
+      "url": "https://officialskills.sh/mongodb/skills/mongodb-schema-design",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/mongodb/skills/mongodb-schema-design",
+      "title": "MongoDB/mongodb-schema-design \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0901.webp"
+    },
+    {
+      "index": 902,
+      "name": "mongodb/mongodb-search-and-ai",
+      "url": "https://officialskills.sh/mongodb/skills/mongodb-search-and-ai",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/mongodb/skills/mongodb-search-and-ai",
+      "title": "MongoDB/mongodb-search-and-ai \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0902.webp"
+    },
+    {
+      "index": 903,
+      "name": "more-io/apple-bridges",
+      "url": "https://github.com/more-io/claude-apple-bridges",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/more-io/claude-apple-bridges",
+      "title": "GitHub - more-io/claude-apple-bridges: Swift CLI bridges giving Claude Code native access to Apple Reminders, Calendar, Contacts, Notes, Mail and tmux \u2014 includes Claude Code skill with full command reference \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0903.webp"
+    },
+    {
+      "index": 904,
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything",
+      "title": "rea/.agents/skills/reverse-engineer-anything at main \u00b7 morluto/rea \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0904.webp"
+    },
+    {
+      "index": 905,
+      "name": "move-code-quality-skill",
+      "url": "https://github.com/1NickPappas/move-code-quality-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/1NickPappas/move-code-quality-skill",
+      "title": "GitHub - 1NickPappas/move-code-quality-skill: Claude Code skill for analyzing Move packages against the official Move Book Code Quality Checklist \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0905.webp"
+    },
+    {
+      "index": 906,
+      "name": "moxno/privacyscrubber-guard",
+      "url": "https://github.com/moxno/privacyscrubber-mcp/tree/main/skills/privacyscrubber-guard",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/moxno/privacyscrubber-mcp/tree/main/skills/privacyscrubber-guard",
+      "title": "privacyscrubber-mcp/skills/privacyscrubber-guard at main \u00b7 moxno/privacyscrubber-mcp \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0906.webp"
+    },
+    {
+      "index": 907,
+      "name": "MSG91/m91-skill",
+      "url": "https://github.com/MSG91/m91-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/MSG91/m91-skill",
+      "title": "GitHub - MSG91/m91-skill \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0907.webp"
+    },
+    {
+      "index": 908,
+      "name": "mukul975/Anthropic-Cybersecurity-Skills",
+      "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+      "title": "GitHub - mukul975/Anthropic-Cybersecurity-Skills: 817 structured cybersecurity skills for AI agents \u00b7 Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) \u00b7 agentskills.io standard \u00b7 Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms \u00b7 29 security domains \u00b7 Apache 2.0 \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0908.webp"
+    },
+    {
+      "index": 909,
+      "name": "muratcankoylan/context-compression",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-compression",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-compression",
+      "title": "Agent-Skills-for-Context-Engineering/skills/context-compression at main \u00b7 muratcankoylan/Agent-Skills-for-Context-Engineering \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0909.webp"
+    },
+    {
+      "index": 910,
+      "name": "muratcankoylan/context-degradation",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-degradation",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-degradation",
+      "title": "Agent-Skills-for-Context-Engineering/skills/context-degradation at main \u00b7 muratcankoylan/Agent-Skills-for-Context-Engineering \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0910.webp"
+    },
+    {
+      "index": 911,
+      "name": "muratcankoylan/context-fundamentals",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-fundamentals",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-fundamentals",
+      "title": "Agent-Skills-for-Context-Engineering/skills/context-fundamentals at main \u00b7 muratcankoylan/Agent-Skills-for-Context-Engineering \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0911.webp"
+    },
+    {
+      "index": 912,
+      "name": "muratcankoylan/context-optimization",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-optimization",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-optimization",
+      "title": "Agent-Skills-for-Context-Engineering/skills/context-optimization at main \u00b7 muratcankoylan/Agent-Skills-for-Context-Engineering \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0912.webp"
+    },
+    {
+      "index": 913,
+      "name": "muratcankoylan/evaluation",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/evaluation",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/evaluation",
+      "title": "Agent-Skills-for-Context-Engineering/skills/evaluation at main \u00b7 muratcankoylan/Agent-Skills-for-Context-Engineering \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0913.webp"
+    },
+    {
+      "index": 914,
+      "name": "muratcankoylan/memory-systems",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/memory-systems",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/memory-systems",
+      "title": "Agent-Skills-for-Context-Engineering/skills/memory-systems at main \u00b7 muratcankoylan/Agent-Skills-for-Context-Engineering \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0914.webp"
+    },
+    {
+      "index": 915,
+      "name": "muratcankoylan/multi-agent-patterns",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/multi-agent-patterns",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/multi-agent-patterns",
+      "title": "Agent-Skills-for-Context-Engineering/skills/multi-agent-patterns at main \u00b7 muratcankoylan/Agent-Skills-for-Context-Engineering \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0915.webp"
+    },
+    {
+      "index": 916,
+      "name": "muratcankoylan/tool-design",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/tool-design",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/tool-design",
+      "title": "Agent-Skills-for-Context-Engineering/skills/tool-design at main \u00b7 muratcankoylan/Agent-Skills-for-Context-Engineering \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0916.webp"
+    },
+    {
+      "index": 917,
+      "name": "muthuishere/hand-drawn-diagrams",
+      "url": "https://github.com/muthuishere/hand-drawn-diagrams",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/muthuishere/hand-drawn-diagrams",
+      "title": "GitHub - muthuishere/hand-drawn-diagrams: Hand-drawn diagram skill for Claude Code and Codex. Generates monochrome architecture, workflow, and UX blueprint diagrams as PNGs. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0917.webp"
+    },
+    {
+      "index": 918,
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/mvanhorn/last30days-skill",
+      "title": "GitHub - mvanhorn/last30days-skill: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0918.webp"
+    },
+    {
+      "index": 919,
+      "name": "n8n-skills",
+      "url": "https://github.com/haunchen/n8n-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/haunchen/n8n-skills",
+      "title": "GitHub - haunchen/n8n-skills: Designed specifically for AI assistants, the n8n Workflow Automation Skills Suite. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0919.webp"
+    },
+    {
+      "index": 920,
+      "name": "nagameTW/formosa-humanizer",
+      "url": "https://github.com/nagameTW/formosa-humanizer",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "Mostly blank screenshot"
+    },
+    {
+      "index": 921,
+      "name": "Nanako0129/sepia",
+      "url": "https://github.com/Nanako0129/sepia",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Nanako0129/sepia",
+      "title": "GitHub - Nanako0129/sepia: De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136). \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0921.webp"
+    },
+    {
+      "index": 922,
+      "name": "Neeeophytee/finding-unknowns-skills",
+      "url": "https://github.com/Neeeophytee/finding-unknowns-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Neeeophytee/finding-unknowns-skills",
+      "title": "GitHub - Neeeophytee/finding-unknowns-skills: 14 installable skills for Claude Code, OpenAI Codex, and Hermes: find unknowns, clarify requirements, manage context, test assumptions, and verify bug fixes with regression evidence. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0922.webp"
+    },
+    {
+      "index": 923,
+      "name": "NeoLabHQ/ddd",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/ddd",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/ddd",
+      "title": "context-engineering-kit/plugins/ddd at master \u00b7 NeoLabHQ/context-engineering-kit \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0923.webp"
+    },
+    {
+      "index": 924,
+      "name": "NeoLabHQ/kaizen",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/kaizen",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/kaizen",
+      "title": "context-engineering-kit/plugins/kaizen at master \u00b7 NeoLabHQ/context-engineering-kit \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0924.webp"
+    },
+    {
+      "index": 925,
+      "name": "NeoLabHQ/reflexion",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/reflexion",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/reflexion",
+      "title": "context-engineering-kit/plugins/reflexion at master \u00b7 NeoLabHQ/context-engineering-kit \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0925.webp"
+    },
+    {
+      "index": 926,
+      "name": "NeoLabHQ/review",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/review",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/review",
+      "title": "context-engineering-kit/plugins/review at master \u00b7 NeoLabHQ/context-engineering-kit \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0926.webp"
+    },
+    {
+      "index": 927,
+      "name": "NeoLabHQ/sadd",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sadd",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sadd",
+      "title": "context-engineering-kit/plugins/sadd at master \u00b7 NeoLabHQ/context-engineering-kit \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0927.webp"
+    },
+    {
+      "index": 928,
+      "name": "NeoLabHQ/sdd",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sdd",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sdd",
+      "title": "context-engineering-kit/plugins/sdd at master \u00b7 NeoLabHQ/context-engineering-kit \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0928.webp"
+    },
+    {
+      "index": 929,
+      "name": "NeoLabHQ/write-concisely",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/docs/skills/write-concisely",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/docs/skills/write-concisely",
+      "title": "context-engineering-kit/plugins/docs/skills/write-concisely at master \u00b7 NeoLabHQ/context-engineering-kit \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0929.webp"
+    },
+    {
+      "index": 930,
+      "name": "neondatabase/claimable-postgres",
+      "url": "https://officialskills.sh/neondatabase/skills/claimable-postgres",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/neondatabase/skills/claimable-postgres",
+      "title": "Neon/claimable-postgres \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0930.webp"
+    },
+    {
+      "index": 931,
+      "name": "neondatabase/neon-postgres",
+      "url": "https://officialskills.sh/neondatabase/skills/neon-postgres",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/neondatabase/skills/neon-postgres",
+      "title": "Neon/neon-postgres \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0931.webp"
+    },
+    {
+      "index": 932,
+      "name": "neondatabase/neon-postgres-egress-optimizer",
+      "url": "https://officialskills.sh/neondatabase/skills/neon-postgres-egress-optimizer",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/neondatabase/skills/neon-postgres-egress-optimizer",
+      "title": "Neon/neon-postgres-egress-optimizer \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0932.webp"
+    },
+    {
+      "index": 933,
+      "name": "netlify/netlify-ai-gateway",
+      "url": "https://officialskills.sh/netlify/skills/netlify-ai-gateway",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/netlify/skills/netlify-ai-gateway",
+      "title": "Netlify/netlify-ai-gateway \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0933.webp"
+    },
+    {
+      "index": 934,
+      "name": "netlify/netlify-blobs",
+      "url": "https://officialskills.sh/netlify/skills/netlify-blobs",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/netlify/skills/netlify-blobs",
+      "title": "Netlify/netlify-blobs \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0934.webp"
+    },
+    {
+      "index": 935,
+      "name": "netlify/netlify-caching",
+      "url": "https://officialskills.sh/netlify/skills/netlify-caching",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/netlify/skills/netlify-caching",
+      "title": "Netlify/netlify-caching \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0935.webp"
+    },
+    {
+      "index": 936,
+      "name": "netlify/netlify-cli-and-deploy",
+      "url": "https://officialskills.sh/netlify/skills/netlify-cli-and-deploy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/netlify/skills/netlify-cli-and-deploy",
+      "title": "Netlify/netlify-cli-and-deploy \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0936.webp"
+    },
+    {
+      "index": 937,
+      "name": "netlify/netlify-config",
+      "url": "https://officialskills.sh/netlify/skills/netlify-config",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/netlify/skills/netlify-config",
+      "title": "Netlify/netlify-config \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0937.webp"
+    },
+    {
+      "index": 938,
+      "name": "netlify/netlify-db",
+      "url": "https://officialskills.sh/netlify/skills/netlify-db",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/netlify/skills/netlify-db",
+      "title": "Netlify/netlify-db \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0938.webp"
+    },
+    {
+      "index": 939,
+      "name": "netlify/netlify-deploy",
+      "url": "https://officialskills.sh/netlify/skills/netlify-deploy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/netlify/skills/netlify-deploy",
+      "title": "Netlify/netlify-deploy \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0939.webp"
+    },
+    {
+      "index": 940,
+      "name": "netlify/netlify-edge-functions",
+      "url": "https://officialskills.sh/netlify/skills/netlify-edge-functions",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/netlify/skills/netlify-edge-functions",
+      "title": "Netlify/netlify-edge-functions \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0940.webp"
+    },
+    {
+      "index": 941,
+      "name": "netlify/netlify-forms",
+      "url": "https://officialskills.sh/netlify/skills/netlify-forms",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/netlify/skills/netlify-forms",
+      "title": "Netlify/netlify-forms \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0941.webp"
+    },
+    {
+      "index": 942,
+      "name": "netlify/netlify-frameworks",
+      "url": "https://officialskills.sh/netlify/skills/netlify-frameworks",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/netlify/skills/netlify-frameworks",
+      "title": "Netlify/netlify-frameworks \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0942.webp"
+    },
+    {
+      "index": 943,
+      "name": "netlify/netlify-functions",
+      "url": "https://officialskills.sh/netlify/skills/netlify-functions",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/netlify/skills/netlify-functions",
+      "title": "Netlify/netlify-functions \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0943.webp"
+    },
+    {
+      "index": 944,
+      "name": "netlify/netlify-image-cdn",
+      "url": "https://officialskills.sh/netlify/skills/netlify-image-cdn",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/netlify/skills/netlify-image-cdn",
+      "title": "Netlify/netlify-image-cdn \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0944.webp"
+    },
+    {
+      "index": 945,
+      "name": "nexscope-ai/eCommerce-Skills",
+      "url": "https://github.com/nexscope-ai/eCommerce-Skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/nexscope-ai/eCommerce-Skills",
+      "title": "GitHub - nexscope-ai/eCommerce-Skills: E-commerce skills for AI agents \u2014 product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0945.webp"
+    },
+    {
+      "index": 946,
+      "name": "nodemaven/skills",
+      "url": "https://github.com/nodemaven/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/nodemaven/skills",
+      "title": "GitHub - nodemaven/skills: NodeMaven plugin for Claude Code: residential proxy setup, SDKs, account API, Google SERP scraping, proxy benchmarking and troubleshooting skills, plus the NodeMaven MCP server. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0946.webp"
+    },
+    {
+      "index": 947,
+      "name": "NoizAI/skills",
+      "url": "https://github.com/NoizAI/skills",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 948,
+      "name": "NotMyself/claude-win11-speckit-update-skill",
+      "url": "https://github.com/NotMyself/claude-win11-speckit-update-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/NotMyself/claude-win11-speckit-update-skill",
+      "title": "GitHub - NotMyself/claude-win11-speckit-update-skill: A Claude Code Skill that manages GitHub SpecKit updates. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0948.webp"
+    },
+    {
+      "index": 949,
+      "name": "nowork-studio/notfair-plugin",
+      "url": "https://github.com/nowork-studio/notfair-plugin",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/nowork-studio/notfair-plugin",
+      "title": "GitHub - nowork-studio/notfair-plugin: Open-source SEO, GEO, and marketing skills for AI agents. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0949.webp"
+    }
+  ],
+  "categoryComplete": false
+}
