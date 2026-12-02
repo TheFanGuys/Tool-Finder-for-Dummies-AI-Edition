@@ -1,0 +1,453 @@
+{
+  "start": 350,
+  "endExclusive": 400,
+  "results": [
+    {
+      "index": 776,
+      "name": "microsoft/azure-ai-voicelive-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-ai-voicelive-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-ai-voicelive-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0772.webp",
+      "installCommand": null
+    },
+    {
+      "index": 777,
+      "name": "microsoft/azure-appconfiguration-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-appconfiguration-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-appconfiguration-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0773.webp",
+      "installCommand": null
+    },
+    {
+      "index": 778,
+      "name": "microsoft/azure-appconfiguration-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-appconfiguration-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-appconfiguration-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0774.webp",
+      "installCommand": null
+    },
+    {
+      "index": 779,
+      "name": "microsoft/azure-appconfiguration-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-appconfiguration-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-appconfiguration-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0775.webp",
+      "installCommand": null
+    },
+    {
+      "index": 780,
+      "name": "microsoft/azure-communication-callautomation-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-communication-callautomation-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-communication-callautomation-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0776.webp",
+      "installCommand": null
+    },
+    {
+      "index": 781,
+      "name": "microsoft/azure-communication-callingserver-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-communication-callingserver-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-communication-callingserver-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0777.webp",
+      "installCommand": null
+    },
+    {
+      "index": 782,
+      "name": "microsoft/azure-communication-chat-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-communication-chat-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-communication-chat-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0778.webp",
+      "installCommand": null
+    },
+    {
+      "index": 783,
+      "name": "microsoft/azure-communication-common-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-communication-common-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-communication-common-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0779.webp",
+      "installCommand": null
+    },
+    {
+      "index": 784,
+      "name": "microsoft/azure-communication-sms-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-communication-sms-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-communication-sms-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0780.webp",
+      "installCommand": null
+    },
+    {
+      "index": 785,
+      "name": "microsoft/azure-compute-batch-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-compute-batch-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-compute-batch-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0781.webp",
+      "installCommand": null
+    },
+    {
+      "index": 786,
+      "name": "microsoft/azure-containerregistry-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-containerregistry-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-containerregistry-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0782.webp",
+      "installCommand": null
+    },
+    {
+      "index": 787,
+      "name": "microsoft/azure-cosmos-db-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-cosmos-db-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-cosmos-db-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0783.webp",
+      "installCommand": null
+    },
+    {
+      "index": 788,
+      "name": "microsoft/azure-cosmos-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-cosmos-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-cosmos-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0784.webp",
+      "installCommand": null
+    },
+    {
+      "index": 789,
+      "name": "microsoft/azure-cosmos-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-cosmos-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-cosmos-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0785.webp",
+      "installCommand": null
+    },
+    {
+      "index": 790,
+      "name": "microsoft/azure-cosmos-rust",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-cosmos-rust",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-cosmos-rust/SKILL.md",
+      "image": "assets/agent-skill-sources/0786.webp",
+      "installCommand": null
+    },
+    {
+      "index": 791,
+      "name": "microsoft/azure-cosmos-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-cosmos-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/azure-cosmos-ts",
+      "image": "assets/agent-skill-sources/0787.webp",
+      "installCommand": null
+    },
+    {
+      "index": 792,
+      "name": "microsoft/azure-data-tables-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-data-tables-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-java/skills/azure-data-tables-java",
+      "image": "assets/agent-skill-sources/0788.webp",
+      "installCommand": null
+    },
+    {
+      "index": 793,
+      "name": "microsoft/azure-data-tables-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-data-tables-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-python/skills/azure-data-tables-py",
+      "image": "assets/agent-skill-sources/0789.webp",
+      "installCommand": null
+    },
+    {
+      "index": 794,
+      "name": "microsoft/azure-eventgrid-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-eventgrid-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-eventgrid-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0790.webp",
+      "installCommand": null
+    },
+    {
+      "index": 795,
+      "name": "microsoft/azure-eventgrid-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-eventgrid-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-java/skills/azure-eventgrid-java/SKILL.md",
+      "image": "assets/agent-skill-sources/0791.webp",
+      "installCommand": null
+    },
+    {
+      "index": 796,
+      "name": "microsoft/azure-eventgrid-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-eventgrid-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-eventgrid-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0792.webp",
+      "installCommand": null
+    },
+    {
+      "index": 797,
+      "name": "microsoft/azure-eventhub-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-eventhub-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-eventhub-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0793.webp",
+      "installCommand": null
+    },
+    {
+      "index": 798,
+      "name": "microsoft/azure-eventhub-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-eventhub-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-java/skills/azure-eventhub-java",
+      "image": "assets/agent-skill-sources/0794.webp",
+      "installCommand": null
+    },
+    {
+      "index": 799,
+      "name": "microsoft/azure-eventhub-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-eventhub-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-python/skills/azure-eventhub-py",
+      "image": "assets/agent-skill-sources/0795.webp",
+      "installCommand": null
+    },
+    {
+      "index": 800,
+      "name": "microsoft/azure-eventhub-rust",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-eventhub-rust",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-eventhub-rust/SKILL.md",
+      "image": "assets/agent-skill-sources/0796.webp",
+      "installCommand": null
+    },
+    {
+      "index": 801,
+      "name": "microsoft/azure-eventhub-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-eventhub-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-eventhub-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0797.webp",
+      "installCommand": null
+    },
+    {
+      "index": 802,
+      "name": "microsoft/azure-identity-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-identity-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-identity-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0798.webp",
+      "installCommand": null
+    },
+    {
+      "index": 803,
+      "name": "microsoft/azure-identity-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-identity-java",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 804,
+      "name": "microsoft/azure-identity-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-identity-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-identity-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0800.webp",
+      "installCommand": null
+    },
+    {
+      "index": 805,
+      "name": "microsoft/azure-identity-rust",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-identity-rust",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-identity-rust/SKILL.md",
+      "image": "assets/agent-skill-sources/0801.webp",
+      "installCommand": null
+    },
+    {
+      "index": 806,
+      "name": "microsoft/azure-identity-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-identity-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-identity-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0802.webp",
+      "installCommand": null
+    },
+    {
+      "index": 807,
+      "name": "microsoft/azure-keyvault-certificates-rust",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-keyvault-certificates-rust",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-keyvault-certificates-rust/SKILL.md",
+      "image": "assets/agent-skill-sources/0803.webp",
+      "installCommand": null
+    },
+    {
+      "index": 808,
+      "name": "microsoft/azure-keyvault-keys-rust",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-keyvault-keys-rust",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-keyvault-keys-rust/SKILL.md",
+      "image": "assets/agent-skill-sources/0804.webp",
+      "installCommand": null
+    },
+    {
+      "index": 809,
+      "name": "microsoft/azure-keyvault-keys-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-keyvault-keys-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-keyvault-keys-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0805.webp",
+      "installCommand": null
+    },
+    {
+      "index": 810,
+      "name": "microsoft/azure-keyvault-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-keyvault-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-keyvault-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0806.webp",
+      "installCommand": null
+    },
+    {
+      "index": 811,
+      "name": "microsoft/azure-keyvault-secrets-rust",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-keyvault-secrets-rust",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-rust/skills/azure-keyvault-secrets-rust/SKILL.md",
+      "image": "assets/agent-skill-sources/0807.webp",
+      "installCommand": null
+    },
+    {
+      "index": 812,
+      "name": "microsoft/azure-keyvault-secrets-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-keyvault-secrets-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-typescript/skills/azure-keyvault-secrets-ts/SKILL.md",
+      "image": "assets/agent-skill-sources/0808.webp",
+      "installCommand": null
+    },
+    {
+      "index": 813,
+      "name": "microsoft/azure-maps-search-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-maps-search-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-maps-search-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0809.webp",
+      "installCommand": null
+    },
+    {
+      "index": 814,
+      "name": "microsoft/azure-messaging-webpubsub-java",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-messaging-webpubsub-java",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-java/skills/azure-messaging-webpubsub-java",
+      "image": "assets/agent-skill-sources/0810.webp",
+      "installCommand": null
+    },
+    {
+      "index": 815,
+      "name": "microsoft/azure-messaging-webpubsubservice-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-messaging-webpubsubservice-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-messaging-webpubsubservice-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0811.webp",
+      "installCommand": null
+    },
+    {
+      "index": 816,
+      "name": "microsoft/azure-mgmt-apicenter-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-mgmt-apicenter-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-apicenter-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0812.webp",
+      "installCommand": null
+    },
+    {
+      "index": 817,
+      "name": "microsoft/azure-mgmt-apicenter-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-mgmt-apicenter-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-mgmt-apicenter-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0813.webp",
+      "installCommand": null
+    },
+    {
+      "index": 818,
+      "name": "microsoft/azure-mgmt-apimanagement-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-mgmt-apimanagement-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-apimanagement-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0814.webp",
+      "installCommand": null
+    },
+    {
+      "index": 819,
+      "name": "microsoft/azure-mgmt-apimanagement-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-mgmt-apimanagement-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-python/skills/azure-mgmt-apimanagement-py",
+      "image": "assets/agent-skill-sources/0815.webp",
+      "installCommand": null
+    },
+    {
+      "index": 820,
+      "name": "microsoft/azure-mgmt-applicationinsights-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-mgmt-applicationinsights-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-applicationinsights-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0816.webp",
+      "installCommand": null
+    },
+    {
+      "index": 821,
+      "name": "microsoft/azure-mgmt-arizeaiobservabilityeval-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-mgmt-arizeaiobservabilityeval-dotnet",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 822,
+      "name": "microsoft/azure-mgmt-botservice-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-mgmt-botservice-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-botservice-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0818.webp",
+      "installCommand": null
+    },
+    {
+      "index": 823,
+      "name": "microsoft/azure-mgmt-botservice-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-mgmt-botservice-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-python/skills/azure-mgmt-botservice-py",
+      "image": "assets/agent-skill-sources/0819.webp",
+      "installCommand": null
+    },
+    {
+      "index": 824,
+      "name": "microsoft/azure-mgmt-fabric-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-mgmt-fabric-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/azure-mgmt-fabric-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0820.webp",
+      "installCommand": null
+    },
+    {
+      "index": 825,
+      "name": "microsoft/azure-mgmt-fabric-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/azure-mgmt-fabric-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/azure-mgmt-fabric-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0821.webp",
+      "installCommand": null
+    }
+  ],
+  "categoryComplete": false
+}
