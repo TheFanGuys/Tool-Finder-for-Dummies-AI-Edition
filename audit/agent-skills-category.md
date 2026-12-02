@@ -1,0 +1,14 @@
+# Agent skills category audit — December 1, 2026 (Arizona)
+
+Status: **unfinished**. The user requires every retained link to have an accurate individual explanation, use case, beginner steps, a genuine source preview or a clearly marked unavailable reason, and a live check.
+
+- The import started with 1,411 cards. Three sponsor ads and four misplaced tools were removed or moved in the initial cleanup, leaving 1,404 imported Agent skills.
+- All 1,404 source URLs were attempted with headless Chrome. The first pass captured 1,378 pages and marked 26 preview failures. See `agent-skills-batch-*.json`.
+- 587 imported entries came from officialskills.sh, a community directory. The original-source pass captured 378 actual skill files and found 188 original GitHub paths returning 404, 20 transient scroll errors, and one listing without a source link. See `agent-skills-originals-*.json`.
+- 199 confirmed missing original paths were removed with an exact list in `agent-skills-removed-broken-sources.json`.
+- A no-scroll retry recovered 26 of 46 candidates. The remaining 15 dead/inaccessible entries were removed in `agent-skills-final-link-cleanup.json`. The directory listing without a linked original source was retained for investigation.
+- Current imported count: **1,190**, with **1,188 unique image paths** and **two visibly unavailable previews** (Claude Skills Marketplace automated challenge; Medium article automated challenge). Four cards still link to the community directory; three original GitHub pages returned intermittent 503 and MiniMax-AI/cli had no original link exposed by the directory.
+- There are also seven featured Agent skills cards in the HTML. These still include simulated previews and repeated text; they need the same per-link review.
+- The live GitHub Pages filter showed **1,212 resources**, including the imported set, featured cards, and other core cards. All 1,212 rendered after repeated “Show more”; 1,208 unique image URLs; no already loaded image had zero natural width at the check. This UI count differs from imported count because core entries are included and duplicates are merged.
+- **Editorial work remains on every imported beginner instruction**: all 1,190 still begin with the same “Open … read its example and permissions” template. Many on-card use cases are recycled. Source capture is evidence of page availability, not proof that descriptions, installation steps, AI relevance, or source ownership were individually checked. Source pages from the same GitHub repository also look similar in a small card despite their unique SKILL.md text.
+- Recheck the four directory-only links, investigate duplicate featured image URLs, review each imported description and instructions against the exact source, repair or remove 503 exceptions, and verify final page rendering. Do not mark this category complete or move to the next category until these are done.
