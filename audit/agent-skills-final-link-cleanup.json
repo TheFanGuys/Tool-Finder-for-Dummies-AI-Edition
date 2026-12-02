@@ -1,0 +1,80 @@
+{
+  "removed": [
+    {
+      "name": "notiondevs/Notion Skills for Claude",
+      "url": "https://www.notion.so/notiondevs/Notion-Skills-for-Claude-28da4445d27180c7af1df7d8615723d0",
+      "reason": "Source page has no accessible content after retry"
+    },
+    {
+      "name": "Claude Community",
+      "url": "https://community.anthropic.com",
+      "reason": "Outdated community URL; not an individual skill"
+    },
+    {
+      "name": "computer-forensics",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/computer-forensics",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "degausai/wonda",
+      "url": "https://github.com/degausai/wonda",
+      "reason": "HTTP 404; Page not found \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "name": "file-deletion",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/file-deletion",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "greatcto",
+      "url": "https://github.com/avelikiy/great_cto",
+      "reason": "HTTP 404; Page not found \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "name": "metadata-extraction",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/metadata-extraction",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "root-cause-tracing",
+      "url": "https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "ruslanlap/cavemenko",
+      "url": "https://github.com/ruslanlap/cavemenko/tree/main/skills/cavemenko",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "software-architecture",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/ddd/skills/software-architecture",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "tapestry",
+      "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapestry",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "teableio/teable-assistant-ops",
+      "url": "https://github.com/teableio/agent-skills/tree/main/skills/teable-assistant-ops",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "threat-hunting-with-sigma-rules",
+      "url": "https://github.com/jthack/threat-hunting-with-sigma-rules-skill",
+      "reason": "HTTP 404; Page not found \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "name": "trailofbits/culture-index",
+      "url": "https://officialskills.sh/trailofbits/skills/culture-index",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "name": "unbrowse-ai/unbrowse",
+      "url": "https://github.com/unbrowse-ai/unbrowse/tree/main/skill",
+      "reason": "HTTP 404; File not found \u00b7 GitHub"
+    }
+  ],
+  "count": 15
+}
