@@ -1,0 +1,431 @@
+{
+  "start": 50,
+  "endExclusive": 100,
+  "results": [
+    {
+      "index": 146,
+      "name": "better-auth/best-practices",
+      "directoryUrl": "https://officialskills.sh/better-auth/skills/best-practices",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/better-auth/skills/blob/main/better-auth/best-practices/SKILL.md",
+      "image": "assets/agent-skill-sources/0142.webp",
+      "installCommand": null
+    },
+    {
+      "index": 147,
+      "name": "better-auth/create-auth",
+      "directoryUrl": "https://officialskills.sh/better-auth/skills/create-auth",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/better-auth/skills/blob/main/better-auth/create-auth/SKILL.md",
+      "image": "assets/agent-skill-sources/0143.webp",
+      "installCommand": null
+    },
+    {
+      "index": 148,
+      "name": "better-auth/emailAndPassword",
+      "directoryUrl": "https://officialskills.sh/better-auth/skills/emailAndPassword",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/better-auth/skills/tree/main/better-auth/emailAndPassword",
+      "image": "assets/agent-skill-sources/0144.webp",
+      "installCommand": null
+    },
+    {
+      "index": 149,
+      "name": "better-auth/explain-error",
+      "directoryUrl": "https://officialskills.sh/better-auth/skills/explain-error",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 150,
+      "name": "better-auth/organization",
+      "directoryUrl": "https://officialskills.sh/better-auth/skills/organization",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/better-auth/skills/blob/main/better-auth/organization/SKILL.md",
+      "image": "assets/agent-skill-sources/0146.webp",
+      "installCommand": null
+    },
+    {
+      "index": 151,
+      "name": "better-auth/providers",
+      "directoryUrl": "https://officialskills.sh/better-auth/skills/providers",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 152,
+      "name": "better-auth/twoFactor",
+      "directoryUrl": "https://officialskills.sh/better-auth/skills/twoFactor",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 154,
+      "name": "binance/crypto-market-rank",
+      "directoryUrl": "https://officialskills.sh/binance/skills/crypto-market-rank",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/binance/binance-skills-hub/blob/main/skills/binance-web3/crypto-market-rank/SKILL.md",
+      "image": "assets/agent-skill-sources/0150.webp",
+      "installCommand": null
+    },
+    {
+      "index": 155,
+      "name": "binance/meme-rush",
+      "directoryUrl": "https://officialskills.sh/binance/skills/meme-rush",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/binance/binance-skills-hub/blob/main/skills/binance-web3/meme-rush/SKILL.md",
+      "image": "assets/agent-skill-sources/0151.webp",
+      "installCommand": null
+    },
+    {
+      "index": 156,
+      "name": "binance/query-address-info",
+      "directoryUrl": "https://officialskills.sh/binance/skills/query-address-info",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/binance/binance-skills-hub/blob/main/skills/binance-web3/query-address-info/SKILL.md",
+      "image": "assets/agent-skill-sources/0152.webp",
+      "installCommand": null
+    },
+    {
+      "index": 157,
+      "name": "binance/query-token-audit",
+      "directoryUrl": "https://officialskills.sh/binance/skills/query-token-audit",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/binance/binance-skills-hub/blob/main/skills/binance-web3/query-token-audit/SKILL.md",
+      "image": "assets/agent-skill-sources/0153.webp",
+      "installCommand": null
+    },
+    {
+      "index": 158,
+      "name": "binance/query-token-info",
+      "directoryUrl": "https://officialskills.sh/binance/skills/query-token-info",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/binance/binance-skills-hub/blob/main/skills/binance-web3/query-token-info/SKILL.md",
+      "image": "assets/agent-skill-sources/0154.webp",
+      "installCommand": null
+    },
+    {
+      "index": 159,
+      "name": "binance/spot",
+      "directoryUrl": "https://officialskills.sh/binance/skills/spot",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 160,
+      "name": "binance/trading-signal",
+      "directoryUrl": "https://officialskills.sh/binance/skills/trading-signal",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/binance/binance-skills-hub/blob/main/skills/binance-web3/trading-signal/SKILL.md",
+      "image": "assets/agent-skill-sources/0156.webp",
+      "installCommand": null
+    },
+    {
+      "index": 171,
+      "name": "brave/answers",
+      "directoryUrl": "https://officialskills.sh/brave/skills/answers",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/brave/brave-search-skills/blob/main/skills/answers/SKILL.md",
+      "image": "assets/agent-skill-sources/0167.webp",
+      "installCommand": null
+    },
+    {
+      "index": 172,
+      "name": "brave/bx",
+      "directoryUrl": "https://officialskills.sh/brave/skills/bx",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/brave/brave-search-skills/blob/main/skills/bx/SKILL.md",
+      "image": "assets/agent-skill-sources/0168.webp",
+      "installCommand": null
+    },
+    {
+      "index": 173,
+      "name": "brave/images-search",
+      "directoryUrl": "https://officialskills.sh/brave/skills/images-search",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/brave/brave-search-skills/blob/main/skills/images-search/SKILL.md",
+      "image": "assets/agent-skill-sources/0169.webp",
+      "installCommand": null
+    },
+    {
+      "index": 174,
+      "name": "brave/llm-context",
+      "directoryUrl": "https://officialskills.sh/brave/skills/llm-context",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/brave/brave-search-skills/blob/main/skills/llm-context/SKILL.md",
+      "image": "assets/agent-skill-sources/0170.webp",
+      "installCommand": null
+    },
+    {
+      "index": 175,
+      "name": "brave/local-descriptions",
+      "directoryUrl": "https://officialskills.sh/brave/skills/local-descriptions",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/brave/brave-search-skills/blob/main/skills/local-descriptions/SKILL.md",
+      "image": "assets/agent-skill-sources/0171.webp",
+      "installCommand": null
+    },
+    {
+      "index": 176,
+      "name": "brave/local-pois",
+      "directoryUrl": "https://officialskills.sh/brave/skills/local-pois",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/brave/brave-search-skills/blob/main/skills/local-pois/SKILL.md",
+      "image": "assets/agent-skill-sources/0172.webp",
+      "installCommand": null
+    },
+    {
+      "index": 177,
+      "name": "brave/news-search",
+      "directoryUrl": "https://officialskills.sh/brave/skills/news-search",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/brave/brave-search-skills/blob/main/skills/news-search/SKILL.md",
+      "image": "assets/agent-skill-sources/0173.webp",
+      "installCommand": null
+    },
+    {
+      "index": 178,
+      "name": "brave/spellcheck",
+      "directoryUrl": "https://officialskills.sh/brave/skills/spellcheck",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/brave/brave-search-skills/blob/main/skills/spellcheck/SKILL.md",
+      "image": "assets/agent-skill-sources/0174.webp",
+      "installCommand": null
+    },
+    {
+      "index": 179,
+      "name": "brave/suggest",
+      "directoryUrl": "https://officialskills.sh/brave/skills/suggest",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/brave/brave-search-skills/blob/main/skills/suggest/SKILL.md",
+      "image": "assets/agent-skill-sources/0175.webp",
+      "installCommand": null
+    },
+    {
+      "index": 180,
+      "name": "brave/videos-search",
+      "directoryUrl": "https://officialskills.sh/brave/skills/videos-search",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/brave/brave-search-skills/blob/main/skills/videos-search/SKILL.md",
+      "image": "assets/agent-skill-sources/0176.webp",
+      "installCommand": null
+    },
+    {
+      "index": 181,
+      "name": "brave/web-search",
+      "directoryUrl": "https://officialskills.sh/brave/skills/web-search",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 185,
+      "name": "browserbase/browser",
+      "directoryUrl": "https://officialskills.sh/browserbase/skills/browser",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/browserbase/skills/blob/main/skills/browser/SKILL.md",
+      "image": "assets/agent-skill-sources/0181.webp",
+      "installCommand": null
+    },
+    {
+      "index": 186,
+      "name": "browserbase/browserbase-cli",
+      "directoryUrl": "https://officialskills.sh/browserbase/skills/browserbase-cli",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 187,
+      "name": "browserbase/cookie-sync",
+      "directoryUrl": "https://officialskills.sh/browserbase/skills/cookie-sync",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/browserbase/skills/blob/main/skills/cookie-sync/SKILL.md",
+      "image": "assets/agent-skill-sources/0183.webp",
+      "installCommand": null
+    },
+    {
+      "index": 188,
+      "name": "browserbase/fetch",
+      "directoryUrl": "https://officialskills.sh/browserbase/skills/fetch",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/browserbase/skills/blob/main/skills/fetch/SKILL.md",
+      "image": "assets/agent-skill-sources/0184.webp",
+      "installCommand": null
+    },
+    {
+      "index": 189,
+      "name": "browserbase/functions",
+      "directoryUrl": "https://officialskills.sh/browserbase/skills/functions",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/browserbase/skills/blob/main/skills/functions/SKILL.md",
+      "image": "assets/agent-skill-sources/0185.webp",
+      "installCommand": null
+    },
+    {
+      "index": 190,
+      "name": "browserbase/search",
+      "directoryUrl": "https://officialskills.sh/browserbase/skills/search",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/browserbase/skills/blob/main/skills/search/SKILL.md",
+      "image": "assets/agent-skill-sources/0186.webp",
+      "installCommand": null
+    },
+    {
+      "index": 191,
+      "name": "browserbase/ui-test",
+      "directoryUrl": "https://officialskills.sh/browserbase/skills/ui-test",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/browserbase/skills/blob/main/skills/ui-test/SKILL.md",
+      "image": "assets/agent-skill-sources/0187.webp",
+      "installCommand": null
+    },
+    {
+      "index": 194,
+      "name": "callstackincubator/github",
+      "directoryUrl": "https://officialskills.sh/callstackincubator/skills/github",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 195,
+      "name": "callstackincubator/react-native-best-practices",
+      "directoryUrl": "https://officialskills.sh/callstackincubator/skills/react-native-best-practices",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/callstackincubator/agent-skills/blob/main/skills/react-native-best-practices/SKILL.md",
+      "image": "assets/agent-skill-sources/0191.webp",
+      "installCommand": null
+    },
+    {
+      "index": 196,
+      "name": "callstackincubator/upgrading-react-native",
+      "directoryUrl": "https://officialskills.sh/callstackincubator/skills/upgrading-react-native",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/callstackincubator/agent-skills/blob/main/skills/upgrading-react-native/SKILL.md",
+      "image": "assets/agent-skill-sources/0192.webp",
+      "installCommand": null
+    },
+    {
+      "index": 216,
+      "name": "clickhouse/chdb-datastore",
+      "directoryUrl": "https://officialskills.sh/clickhouse/skills/chdb-datastore",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 217,
+      "name": "clickhouse/chdb-sql",
+      "directoryUrl": "https://officialskills.sh/clickhouse/skills/chdb-sql",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/clickhouse/agent-skills/blob/main/skills/chdb-sql/SKILL.md",
+      "image": "assets/agent-skill-sources/0213.webp",
+      "installCommand": null
+    },
+    {
+      "index": 218,
+      "name": "clickhouse/clickhouse-architecture-advisor",
+      "directoryUrl": "https://officialskills.sh/clickhouse/skills/clickhouse-architecture-advisor",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 219,
+      "name": "clickhouse/clickhouse-best-practices",
+      "directoryUrl": "https://officialskills.sh/clickhouse/skills/clickhouse-best-practices",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/ClickHouse/agent-skills",
+      "image": "assets/agent-skill-sources/0215.webp",
+      "installCommand": null
+    },
+    {
+      "index": 220,
+      "name": "clickhouse/clickhousectl-cloud-deploy",
+      "directoryUrl": "https://officialskills.sh/clickhouse/skills/clickhousectl-cloud-deploy",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 221,
+      "name": "clickhouse/clickhousectl-local-dev",
+      "directoryUrl": "https://officialskills.sh/clickhouse/skills/clickhousectl-local-dev",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 223,
+      "name": "cloudflare/agents-sdk",
+      "directoryUrl": "https://officialskills.sh/cloudflare/skills/agents-sdk",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/cloudflare/skills/blob/main/skills/agents-sdk/SKILL.md",
+      "image": "assets/agent-skill-sources/0219.webp",
+      "installCommand": null
+    },
+    {
+      "index": 224,
+      "name": "cloudflare/cloudflare",
+      "directoryUrl": "https://officialskills.sh/cloudflare/skills/cloudflare",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/cloudflare/skills/blob/main/skills/cloudflare/SKILL.md",
+      "image": "assets/agent-skill-sources/0220.webp",
+      "installCommand": null
+    },
+    {
+      "index": 225,
+      "name": "cloudflare/cloudflare-email-service",
+      "directoryUrl": "https://officialskills.sh/cloudflare/skills/cloudflare-email-service",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/cloudflare/skills/blob/main/skills/cloudflare-email-service/SKILL.md",
+      "image": "assets/agent-skill-sources/0221.webp",
+      "installCommand": null
+    },
+    {
+      "index": 226,
+      "name": "cloudflare/durable-objects",
+      "directoryUrl": "https://officialskills.sh/cloudflare/skills/durable-objects",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/cloudflare/skills/blob/main/skills/durable-objects/SKILL.md",
+      "image": "assets/agent-skill-sources/0222.webp",
+      "installCommand": null
+    },
+    {
+      "index": 227,
+      "name": "cloudflare/sandbox-sdk",
+      "directoryUrl": "https://officialskills.sh/cloudflare/skills/sandbox-sdk",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 229,
+      "name": "cloudflare/web-perf",
+      "directoryUrl": "https://officialskills.sh/cloudflare/skills/web-perf",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/cloudflare/skills/blob/main/skills/web-perf/SKILL.md",
+      "image": "assets/agent-skill-sources/0225.webp",
+      "installCommand": null
+    },
+    {
+      "index": 230,
+      "name": "cloudflare/workers-best-practices",
+      "directoryUrl": "https://officialskills.sh/cloudflare/skills/workers-best-practices",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/cloudflare/skills/blob/main/skills/workers-best-practices/SKILL.md",
+      "image": "assets/agent-skill-sources/0226.webp",
+      "installCommand": null
+    },
+    {
+      "index": 231,
+      "name": "cloudflare/wrangler",
+      "directoryUrl": "https://officialskills.sh/cloudflare/skills/wrangler",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/cloudflare/skills/tree/main/skills/wrangler",
+      "image": "assets/agent-skill-sources/0227.webp",
+      "installCommand": null
+    },
+    {
+      "index": 232,
+      "name": "coderabbitai/autofix",
+      "directoryUrl": "https://officialskills.sh/coderabbitai/skills/autofix",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    }
+  ],
+  "categoryComplete": false
+}
