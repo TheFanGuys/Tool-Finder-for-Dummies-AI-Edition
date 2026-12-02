@@ -1,0 +1,152 @@
+[
+  {
+    "name": "EricJujianZou/rederive",
+    "description": "Understand any codebase by re-designing its decisions from first principles",
+    "example": "Understand why a small module uses its current data structure.",
+    "steps": "Read the first-principles reconstruction workflow. Trace requirements and callers, sketch an alternative, compare tradeoffs, then inspect the actual code and tests."
+  },
+  {
+    "name": "Ericyoung-183/alpha-insights",
+    "description": "Harness-enforced business research for Claude Code and Codex",
+    "example": "Research a public company with dated source evidence.",
+    "steps": "Read the research harness and citation requirements. Ask a narrow question, inspect original filings or company pages, and separate supported facts from inference."
+  },
+  {
+    "name": "EveryInc/charlie-cfo-skill",
+    "description": "Bootstrapped CFO financial management inspired by Charlie Munger",
+    "example": "Build a simple cash runway view for a fictional bootstrapped company.",
+    "steps": "Read the finance inputs and decision framework. Use sample revenue, expenses and cash, recalculate the figures, and keep assumptions separate from actual financial advice."
+  },
+  {
+    "name": "Expo Skills",
+    "description": "Official skills by the Expo team for developing Expo apps",
+    "example": "Find the official Expo skill for a sample React Native task.",
+    "steps": "Open Expo’s skill catalog, choose a specific skill file, check version prerequisites, and test it in a disposable app rather than loading every skill."
+  },
+  {
+    "name": "duckdb/read-file",
+    "description": "Read any data file (CSV, JSON, Parquet, Avro, Excel, spatial) locally or from remote storage",
+    "example": "Inspect the first rows and schema of a local Parquet file.",
+    "steps": "Read supported formats and local-versus-remote access. Open a disposable sample, check inferred types and nulls, then compare a few rows with the source."
+  },
+  {
+    "name": "duckdb/read-memories",
+    "description": "Search past Claude Code session logs to recover context from previous conversations",
+    "example": "Recover a past Claude Code decision from your own session logs.",
+    "steps": "Read where session logs live and the search scope. Search a distinctive project term, inspect the surrounding messages, and confirm the decision against current files."
+  },
+  {
+    "name": "duyunzhoudyz/dyz-gongwen-skills",
+    "description": "Chinese official document drafting, review and GB/T 9704 formatting",
+    "example": "Draft a correctly formatted sample Chinese official document.",
+    "steps": "Read document type and GB/T 9704 formatting guidance. Use a fictional notice, inspect headings, seals and layout, and have a qualified reader check formal wording."
+  },
+  {
+    "name": "e2e-inc/e2e",
+    "description": "Write, run and debug end-to-end tests for web and mobile",
+    "example": "Run an end-to-end test of a sample web checkout without payment.",
+    "steps": "Read web/mobile setup and test-run workflow. Define an observable path, use a disposable app, review generated steps, and reproduce any failure."
+  },
+  {
+    "name": "eatmoreduck/boss-zhipin-scraper",
+    "description": "BOSS Zhipin (zhipin.com) job scraper via Chrome CDP, plaintext salaries",
+    "example": "Collect a few public job listings from BOSS Zhipin for a test comparison.",
+    "steps": "Read Chrome CDP and field extraction setup. Use a small query, inspect titles, salary text and dates on original listings, and respect site access controls."
+  },
+  {
+    "name": "edonadei/evaluate-skill",
+    "description": "Measures skill reliability with repeated runs, with and without it",
+    "example": "Measure whether a coding skill improves a repeatable test task.",
+    "steps": "Read its with-skill and without-skill run procedure. Choose a small objective task, repeat both conditions, inspect outputs and variance, and avoid judging from one run."
+  },
+  {
+    "name": "eduardo-sl/go-agent-skills",
+    "description": "Curated Go skills for code review, concurrency, testing, and architecture",
+    "example": "Review a small Go routine for concurrency and error handling.",
+    "steps": "Read the skill catalog and select the relevant concurrency or testing guide. Apply it to a disposable package, run go test and race detection, and inspect proposed changes."
+  },
+  {
+    "name": "efremidze/swift-patterns-skill",
+    "description": "Modern Swift/SwiftUI best practices",
+    "example": "Improve state ownership in a sample SwiftUI screen.",
+    "steps": "Read its Swift and SwiftUI patterns. Show the assistant one test view, inspect its state and lifecycle advice, then build and test on the intended platform."
+  },
+  {
+    "name": "ehmo/platform-design-skills",
+    "description": "300+ design rules from Apple HIG, Material Design 3, and WCAG 2.2 for cross-platform apps",
+    "example": "Compare a sample form with platform accessibility and design rules.",
+    "steps": "Read the Apple HIG, Material and WCAG topic organization. Choose the platform and one form, verify every cited rule against current guidance, and preview at mobile size."
+  },
+  {
+    "name": "elithril/blender-kiln",
+    "description": "Text or photo to game-ready GLB through Blender MCP",
+    "example": "Turn a simple object sketch into a game-ready GLB.",
+    "steps": "Read Blender MCP and source-image prerequisites. Use a disposable sketch, inspect geometry, texture and polygon count in Blender, then export and open the GLB."
+  },
+  {
+    "name": "emotixco/claude-skills-founder",
+    "description": "Validate ideas, research competitors, price, pitch, and plan launches.",
+    "example": "Test a startup idea with a short customer-problem brief.",
+    "steps": "Read the founder skill sequence. Choose validation before pitch or launch, gather real competitor evidence, and label assumptions about demand and price."
+  },
+  {
+    "name": "ethos-link/rails-conventions",
+    "description": "Rails 8 conventions for consistent production code changes",
+    "example": "Check a Rails 8 controller change against project conventions.",
+    "steps": "Read the Rails version and production rules. Apply one small change in a test app, run its tests and lint, and inspect routes, authorization and database behavior."
+  },
+  {
+    "name": "everyinfra/everyinfra-agent-plugins",
+    "description": "Public data from 100+ platforms, web search, CAPTCHA solving",
+    "example": "Find one public-data connector for a test research task.",
+    "steps": "Read the platform catalog and permission requirements. Choose a read-only public source, inspect returned fields and provenance, and do not attempt to bypass a site challenge."
+  },
+  {
+    "name": "everyinfra/seo-skills",
+    "description": "Open-source SEO and GEO audits, keyword and SERP research",
+    "example": "Audit a sample site’s search appearance with source-backed findings.",
+    "steps": "Read the SEO and GEO skill choices. Run one focused audit, verify page metadata and search results directly, and prioritize confirmed problems."
+  },
+  {
+    "name": "exadel-inc/agentic-readiness-assessment",
+    "description": "Assess repository readiness for AI coding agents and prioritize fixes.",
+    "example": "Check whether a repository is easy for an AI coding agent to work in.",
+    "steps": "Read the readiness criteria. Assess a disposable repository for instructions, tests and build reproducibility, verify each reported gap, and fix one high-impact issue."
+  },
+  {
+    "name": "explorium-ai/vibe-prospecting",
+    "description": "B2B prospecting enrichment and GTM data workflows",
+    "example": "Enrich a fictional B2B prospect list with permitted public company data.",
+    "steps": "Read data-source and account permissions. Try a small test list, inspect source and freshness of each field, and review privacy and outreach requirements before use."
+  },
+  {
+    "name": "expo/expo-dev-client",
+    "description": "Build and distribute Expo dev clients locally or via TestFlight",
+    "example": "Build a development client for a sample Expo app.",
+    "steps": "Read local-build and TestFlight options. Set up a disposable project, generate a development build, install it on a test device or simulator, and inspect native module behavior."
+  },
+  {
+    "name": "family-history-research",
+    "description": "Provides assistance with planning family history and genealogy research projects.",
+    "example": "Plan a genealogy search for a fictional ancestor.",
+    "steps": "Read its source and citation workflow. Start with known dates and locations, search one record set, record conflicting evidence, and avoid merging people solely by name."
+  },
+  {
+    "name": "federicodeponte/autonomous-research",
+    "description": "One topic line to a cited paper, every DOI checked",
+    "example": "Draft a short cited paper on a narrow public topic.",
+    "steps": "Read its research and DOI-check procedure. Supply a limited question, open each cited paper, verify DOI and quoted claims, and mark unsupported conclusions."
+  },
+  {
+    "name": "figma/figma-create-new-file",
+    "description": "Create a new blank Figma Design or FigJam file",
+    "example": "Create a blank test design file in Figma.",
+    "steps": "Read the Figma connection and file-type options. Choose Design or FigJam, confirm workspace and name, create the empty file, and verify its sharing settings."
+  },
+  {
+    "name": "figma/figma-generate-library",
+    "description": "Build or update a design system library in Figma from a codebase",
+    "example": "Turn a small codebase’s colors and buttons into a draft Figma library.",
+    "steps": "Read the code inspection and library generation steps. Use a test project, compare extracted tokens and components with source CSS, and review the file before sharing."
+  }
+]
