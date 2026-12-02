@@ -5,7 +5,7 @@ from PIL import Image
 from playwright.sync_api import sync_playwright
 root=Path(__file__).resolve().parents[1];p=root/'index.html';html=p.read_text()
 m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',html,re.S);rows=json.loads(m.group(2))
-items=[r for r in rows if r['category']=='Discover'];assert len(items)==21
+items=[r for r in rows if r['category']=='Discover'];assert len(items)==20
 with sync_playwright() as browser_runtime:
  browser=browser_runtime.chromium.launch(headless=True,executable_path=os.environ['CHROME_PATH'],args=['--no-sandbox'])
  page=browser.new_page(viewport={'width':1280,'height':920},device_scale_factor=1)
@@ -31,7 +31,7 @@ with sync_playwright() as browser_runtime:
   r['accessNote']='Actual page capture from '+capture+' at review time. Verify the listing and terms at the maker’s site.'
   print(r['name'],capture,title[:65],dest.stat().st_size,flush=True)
  browser.close()
-assert len({r['preview'] for r in items})==21
+assert len({r['preview'] for r in items})==20
 html=html[:m.start(2)]+json.dumps(rows,ensure_ascii=False,separators=(',',':'))+html[m.end(2):]
 html=html.replace("if(r.category==='JavaScript')visual.classList.add('realCapture')", "if(r.category==='JavaScript'||r.category==='Discover')visual.classList.add('realCapture')")
 html=html.replace("r.category==='JavaScript'?'Actual project page for '", "(r.category==='JavaScript'||r.category==='Discover')?'Actual project page for '")

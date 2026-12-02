@@ -5,7 +5,7 @@ root=Path(__file__).resolve().parents[1];p=root/'index.html';html=p.read_text()
 m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',html,re.S);assert m
 rows=json.loads(m.group(2));original=[r for r in rows if r['category']=='Discover'];assert len(original)==56
 move={
-'Fireflies.ai':'Research','Napkin AI':'Design','Humata':'Research','QuillBot':'Research','Grammarly':'Research','Jasper':'Research','Writesonic':'Research','Rytr':'Research','PocketWebTools':'Build','Google Flow':'Video & audio','Krea':'Design','Clipchamp':'Video & audio','Wan 2.2 source':'Video & audio','ComfyUI':'Design','Upscayl':'Design','Hugging Face':'Build','Hugging Face Datasets':'Data','OpenRouter':'Build','Replicate':'Build','fal.ai':'Build','Together AI':'Build','Hugging Face Trending Papers':'Research'}
+'Fireflies.ai':'Research','Napkin AI':'Design','Humata':'Research','QuillBot':'Research','Grammarly':'Research','Jasper':'Research','Writesonic':'Research','Rytr':'Research','PocketWebTools':'Build','Civitai':'Design','Google Flow':'Video & audio','Krea':'Design','Clipchamp':'Video & audio','Wan 2.2 source':'Video & audio','ComfyUI':'Design','Upscayl':'Design','Hugging Face':'Build','Hugging Face Datasets':'Data','OpenRouter':'Build','Replicate':'Build','fal.ai':'Build','Together AI':'Build','Hugging Face Trending Papers':'Research'}
 remove={'Free AI tools for student essays','Today Tech Blog: best free AI tools','Falcon’s 100 agent skills guide','GitHub Awesome Lists','Awesome Lists','Lists of Lists','Awesome Awesomeness','Awesome Awesome','Ultimate Awesome','Awesome Index','Best-of Lists','Keebox','Awesome Self-Hosted'}
 examples={
 'The AI Library':('Choose one AI research tool from its directory, open the maker’s page, and compare its current free plan.','Find two tools for summarizing a long technical PDF.'),
@@ -15,7 +15,6 @@ examples={
 'Uncensored AI for your PC':('Read the device requirements for one local model, then verify the download at its original publisher before installing.','Find a private local assistant compatible with a modest laptop.'),
 'OpenVibes: uncensored AI':('Select a model or local runner from the list, then check the original publisher’s license and hardware needs.','Compare two local image-generation setups.'),
 'Hugging Face Spaces':('Search Spaces for a task, open a running demo, and check its creator and license before relying on it.','Try two public image-captioning demos on a harmless sample.'),
-'Civitai':('Filter image models by a visual task and inspect their license, examples, and safety information before downloading.','Compare two illustration models for a fictional landscape.'),
 'AI Tools Directory by Futurepedia':('Search a specific task, open one product profile, then verify its current plans on the product website.','Find a tool for transcribing a short meeting.'),
 'There’s An AI For That':('Search in everyday words, open a promising entry, and check its maker’s page for current availability.','Find an AI tool to organize a pile of PDFs.'),
 'Product Hunt AI':('Open the AI topic feed, choose a recent launch, then inspect the maker’s actual site and release date.','Discover an AI tool for drawing a quick interface mockup.'),
@@ -42,7 +41,7 @@ for r in rows:
   r['plain']='A directory or collection to discover AI resources. Open the original maker page before choosing a tool; listings, costs and licenses can change.'
   r['preview']='assets/discover-pages/'+re.sub('[^a-z0-9]+','-',n.lower()).strip('-')+'.webp'
 rows=[r for r in rows if r['name'] not in remove]
-retained=[r for r in rows if r['category']=='Discover'];assert len(retained)==len(examples)==21
+retained=[r for r in rows if r['category']=='Discover'];assert len(retained)==len(examples)==20
 html=html[:m.start(2)]+json.dumps(rows,ensure_ascii=False,separators=(',',':'))+html[m.end(2):]
 p.write_text(html)
-(root/'audit/discover-category.md').write_text('# Discover category\n\nOriginal: 56 cards. Retained 21 focused AI directories and collections, moved 22 tools to their functional categories, removed 13 generic, weak or inaccessible lists. The 21 cards have specific discovery steps and example searches. Real project-page captures are produced separately.\n')
+(root/'audit/discover-category.md').write_text('# Discover category\n\nOriginal: 56 cards. Retained 20 focused AI directories and collections, moved 23 tools to their functional categories, removed 13 generic, weak or inaccessible lists. The 21 cards have specific discovery steps and example searches. Real project-page captures are produced separately.\n')
