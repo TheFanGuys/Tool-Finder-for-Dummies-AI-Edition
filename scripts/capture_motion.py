@@ -37,7 +37,7 @@ with sync_playwright() as playwright:
                 readme.scroll_into_view_if_needed(timeout=5000)
                 page.evaluate('window.scrollBy(0, -95)')
                 page.wait_for_timeout(450)
-            target = root / 'assets' / 'motion-sources' / (Path(row['preview']).stem + '.webp')
+        target = root / 'assets' / 'motion-sources' / (('pixijs' if row['name'] == 'PixiJS' else Path(row['preview']).stem) + '.webp')
             target.parent.mkdir(parents=True, exist_ok=True)
             temporary = target.with_suffix('.png')
             page.screenshot(path=str(temporary), animations='disabled')
@@ -47,6 +47,9 @@ with sync_playwright() as playwright:
                 raise ValueError('Mostly blank screenshot')
             picture.save(target, 'WEBP', quality=82, method=6)
             temporary.unlink()
+            if row['name'] == 'PixiJS':
+                for stale in (target.parent / '.webp', target.parent / 'pixijs.png'):
+                    stale.unlink(missing_ok=True)
             row['preview'] = str(target.relative_to(root))
             row['linkStatus'] = 'reviewed'
             row['accessNote'] = 'Actual screenshot of the official project site.' if row['name'] == 'PixiJS' else 'Actual screenshot of the linked source repository; check its current README for setup and license.'
