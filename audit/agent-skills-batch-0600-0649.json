@@ -1,0 +1,505 @@
+{
+  "start": 600,
+  "endExclusive": 650,
+  "results": [
+    {
+      "index": 600,
+      "name": "google/cloud/google-cloud-waf-reliability",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-reliability",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-reliability",
+      "title": "skills/skills/cloud/google-cloud-waf-reliability at main \u00b7 google/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0600.webp"
+    },
+    {
+      "index": 601,
+      "name": "google/cloud/google-cloud-waf-security",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-security",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-security",
+      "title": "skills/skills/cloud/google-cloud-waf-security at main \u00b7 google/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0601.webp"
+    },
+    {
+      "index": 602,
+      "name": "google/cloud/google-cloud-waf-sustainability",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-sustainability",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/google/skills/tree/main/skills/cloud/google-cloud-waf-sustainability",
+      "title": "skills/skills/cloud/google-cloud-waf-sustainability at main \u00b7 google/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0602.webp"
+    },
+    {
+      "index": 603,
+      "name": "googleworkspace/gws-admin-reports",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-admin-reports",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-admin-reports",
+      "title": "Google Workspace/gws-admin-reports \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0603.webp"
+    },
+    {
+      "index": 604,
+      "name": "googleworkspace/gws-calendar",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-calendar",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-calendar",
+      "title": "Google Workspace/gws-calendar \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0604.webp"
+    },
+    {
+      "index": 605,
+      "name": "googleworkspace/gws-chat",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-chat",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-chat",
+      "title": "Google Workspace/gws-chat \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0605.webp"
+    },
+    {
+      "index": 606,
+      "name": "googleworkspace/gws-classroom",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-classroom",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-classroom",
+      "title": "Google Workspace/gws-classroom \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0606.webp"
+    },
+    {
+      "index": 607,
+      "name": "googleworkspace/gws-docs",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-docs",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-docs",
+      "title": "Google Workspace/gws-docs \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0607.webp"
+    },
+    {
+      "index": 608,
+      "name": "googleworkspace/gws-drive",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-drive",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-drive",
+      "title": "Google Workspace/gws-drive \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0608.webp"
+    },
+    {
+      "index": 609,
+      "name": "googleworkspace/gws-events",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-events",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-events",
+      "title": "Google Workspace/gws-events \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0609.webp"
+    },
+    {
+      "index": 610,
+      "name": "googleworkspace/gws-forms",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-forms",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-forms",
+      "title": "Google Workspace/gws-forms \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0610.webp"
+    },
+    {
+      "index": 611,
+      "name": "googleworkspace/gws-gmail",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-gmail",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-gmail",
+      "title": "Google Workspace/gws-gmail \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0611.webp"
+    },
+    {
+      "index": 612,
+      "name": "googleworkspace/gws-keep",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-keep",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-keep",
+      "title": "Google Workspace/gws-keep \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0612.webp"
+    },
+    {
+      "index": 613,
+      "name": "googleworkspace/gws-modelarmor",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-modelarmor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-modelarmor",
+      "title": "Google Workspace/gws-modelarmor \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0613.webp"
+    },
+    {
+      "index": 614,
+      "name": "googleworkspace/gws-people",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-people",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-people",
+      "title": "Google Workspace/gws-people \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0614.webp"
+    },
+    {
+      "index": 615,
+      "name": "googleworkspace/gws-shared",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-shared",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-shared",
+      "title": "Google Workspace/gws-shared \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0615.webp"
+    },
+    {
+      "index": 616,
+      "name": "googleworkspace/gws-sheets",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-sheets",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-sheets",
+      "title": "Google Workspace/gws-sheets \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0616.webp"
+    },
+    {
+      "index": 617,
+      "name": "googleworkspace/gws-slides",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-slides",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-slides",
+      "title": "Google Workspace/gws-slides \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0617.webp"
+    },
+    {
+      "index": 618,
+      "name": "googleworkspace/gws-tasks",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-tasks",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-tasks",
+      "title": "Google Workspace/gws-tasks \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0618.webp"
+    },
+    {
+      "index": 619,
+      "name": "googleworkspace/gws-workflow",
+      "url": "https://officialskills.sh/googleworkspace/skills/gws-workflow",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/googleworkspace/skills/gws-workflow",
+      "title": "Google Workspace/gws-workflow \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0619.webp"
+    },
+    {
+      "index": 620,
+      "name": "gooseworks-ai/goose-skills",
+      "url": "https://github.com/gooseworks-ai/goose-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/gooseworks-ai/goose-skills",
+      "title": "GitHub - gooseworks-ai/goose-skills: Library of Growth & GTM skills + data APIs for Claude Code, Codex, Cursor to run ads, social, content, lead gen, seo and data scraping \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0620.webp"
+    },
+    {
+      "index": 621,
+      "name": "goul4rt/lgpd-skills",
+      "url": "https://github.com/goul4rt/lgpd-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/goul4rt/lgpd-skills",
+      "title": "GitHub - goul4rt/lgpd-skills: Agent Skills de conformidade LGPD (Lei 13.709/2018), resolu\u00e7\u00f5es ANPD e ECA Digital (Lei 15.211/2025) \u2014 instal\u00e1veis em Claude Code, Codex, Gemini CLI, Cursor e OpenCode. 1 maestro (lgpd-audit) + 18 sub-skills. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0621.webp"
+    },
+    {
+      "index": 622,
+      "name": "greatcto",
+      "url": "https://github.com/avelikiy/great_cto",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "HTTP 404; title Page not found \u00b7 GitHub \u00b7 GitHub"
+    },
+    {
+      "index": 623,
+      "name": "greensock/gsap-core",
+      "url": "https://officialskills.sh/greensock/skills/gsap-core",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/greensock/skills/gsap-core",
+      "title": "GSAP/gsap-core \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0623.webp"
+    },
+    {
+      "index": 624,
+      "name": "greensock/gsap-frameworks",
+      "url": "https://officialskills.sh/greensock/skills/gsap-frameworks",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/greensock/skills/gsap-frameworks",
+      "title": "GSAP/gsap-frameworks \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0624.webp"
+    },
+    {
+      "index": 625,
+      "name": "greensock/gsap-performance",
+      "url": "https://officialskills.sh/greensock/skills/gsap-performance",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/greensock/skills/gsap-performance",
+      "title": "GSAP/gsap-performance \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0625.webp"
+    },
+    {
+      "index": 626,
+      "name": "greensock/gsap-plugins",
+      "url": "https://officialskills.sh/greensock/skills/gsap-plugins",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/greensock/skills/gsap-plugins",
+      "title": "GSAP/gsap-plugins \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0626.webp"
+    },
+    {
+      "index": 627,
+      "name": "greensock/gsap-react",
+      "url": "https://officialskills.sh/greensock/skills/gsap-react",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/greensock/skills/gsap-react",
+      "title": "GSAP/gsap-react \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0627.webp"
+    },
+    {
+      "index": 628,
+      "name": "greensock/gsap-scrolltrigger",
+      "url": "https://officialskills.sh/greensock/skills/gsap-scrolltrigger",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/greensock/skills/gsap-scrolltrigger",
+      "title": "GSAP/gsap-scrolltrigger \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0628.webp"
+    },
+    {
+      "index": 629,
+      "name": "greensock/gsap-timeline",
+      "url": "https://officialskills.sh/greensock/skills/gsap-timeline",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/greensock/skills/gsap-timeline",
+      "title": "GSAP/gsap-timeline \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0629.webp"
+    },
+    {
+      "index": 630,
+      "name": "greensock/gsap-utils",
+      "url": "https://officialskills.sh/greensock/skills/gsap-utils",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/greensock/skills/gsap-utils",
+      "title": "GSAP/gsap-utils \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0630.webp"
+    },
+    {
+      "index": 631,
+      "name": "hanfang/claude-memory-skill",
+      "url": "https://github.com/hanfang/claude-memory-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/hanfang/claude-memory-skill",
+      "title": "GitHub - hanfang/claude-memory-skill: A minimal, low-friction memory system for Claude Code \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0631.webp"
+    },
+    {
+      "index": 632,
+      "name": "hanhuark/mechanical-engineering-research-skill",
+      "url": "https://github.com/hanhuark/mechanical-engineering-research-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/hanhuark/mechanical-engineering-research-skill",
+      "title": "GitHub - hanhuark/mechanical-engineering-research-skill: A Codex/Claude skill for thermal-fluid mechanical engineering research, proposal development, technical writing, data analysis, presentations, and AI-assisted workflows. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0632.webp"
+    },
+    {
+      "index": 633,
+      "name": "harshmaur/apify-reddit-scraper",
+      "url": "https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper",
+      "title": "awesome-skills/skills/apify-reddit-scraper at main \u00b7 apify/awesome-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0633.webp"
+    },
+    {
+      "index": 634,
+      "name": "hashicorp/azure-verified-modules",
+      "url": "https://officialskills.sh/hashicorp/skills/azure-verified-modules",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/hashicorp/skills/azure-verified-modules",
+      "title": "HashiCorp/azure-verified-modules \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0634.webp"
+    },
+    {
+      "index": 635,
+      "name": "hashicorp/new-terraform-provider",
+      "url": "https://officialskills.sh/hashicorp/skills/new-terraform-provider",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/hashicorp/skills/new-terraform-provider",
+      "title": "HashiCorp/new-terraform-provider \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0635.webp"
+    },
+    {
+      "index": 636,
+      "name": "hashicorp/provider-actions",
+      "url": "https://officialskills.sh/hashicorp/skills/provider-actions",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/hashicorp/skills/provider-actions",
+      "title": "HashiCorp/provider-actions \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0636.webp"
+    },
+    {
+      "index": 637,
+      "name": "hashicorp/provider-resources",
+      "url": "https://officialskills.sh/hashicorp/skills/provider-resources",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/hashicorp/skills/provider-resources",
+      "title": "HashiCorp/provider-resources \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0637.webp"
+    },
+    {
+      "index": 638,
+      "name": "hashicorp/provider-test-patterns",
+      "url": "https://officialskills.sh/hashicorp/skills/provider-test-patterns",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/hashicorp/skills/provider-test-patterns",
+      "title": "HashiCorp/provider-test-patterns \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0638.webp"
+    },
+    {
+      "index": 639,
+      "name": "hashicorp/refactor-module",
+      "url": "https://officialskills.sh/hashicorp/skills/refactor-module",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/hashicorp/skills/refactor-module",
+      "title": "HashiCorp/refactor-module \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0639.webp"
+    },
+    {
+      "index": 640,
+      "name": "hashicorp/run-acceptance-tests",
+      "url": "https://officialskills.sh/hashicorp/skills/run-acceptance-tests",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/hashicorp/skills/run-acceptance-tests",
+      "title": "HashiCorp/run-acceptance-tests \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0640.webp"
+    },
+    {
+      "index": 641,
+      "name": "hashicorp/terraform-search-import",
+      "url": "https://officialskills.sh/hashicorp/skills/terraform-search-import",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/hashicorp/skills/terraform-search-import",
+      "title": "HashiCorp/terraform-search-import \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0641.webp"
+    },
+    {
+      "index": 642,
+      "name": "hashicorp/terraform-stacks",
+      "url": "https://officialskills.sh/hashicorp/skills/terraform-stacks",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/hashicorp/skills/terraform-stacks",
+      "title": "HashiCorp/terraform-stacks \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0642.webp"
+    },
+    {
+      "index": 643,
+      "name": "hashicorp/terraform-style-guide",
+      "url": "https://officialskills.sh/hashicorp/skills/terraform-style-guide",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/hashicorp/skills/terraform-style-guide",
+      "title": "HashiCorp/terraform-style-guide \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0643.webp"
+    },
+    {
+      "index": 644,
+      "name": "hashicorp/terraform-test",
+      "url": "https://officialskills.sh/hashicorp/skills/terraform-test",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/hashicorp/skills/terraform-test",
+      "title": "HashiCorp/terraform-test \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0644.webp"
+    },
+    {
+      "index": 645,
+      "name": "hasuwini77/3d-logo",
+      "url": "https://github.com/hasuwini77/3d-logo-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/hasuwini77/3d-logo-skill",
+      "title": "GitHub - hasuwini77/3d-logo-skill: Agent skill: turn any flat logo into a premium 3D spinning coin (React Three Fiber). One command, try it live in your browser. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0645.webp"
+    },
+    {
+      "index": 646,
+      "name": "hedralab/eskill",
+      "url": "https://github.com/hedralab/eskill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/hedralab/eskill",
+      "title": "GitHub - hedralab/eskill: Meta-skill to build top-tier Agent Skills: spec-compliant SKILL.md, eval loop, naming, commercialization checklist (MIT) \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0646.webp"
+    },
+    {
+      "index": 647,
+      "name": "helius-labs/helius-skills",
+      "url": "https://github.com/helius-labs/core-ai/tree/main/helius-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/helius-labs/core-ai/tree/main/helius-skills",
+      "title": "core-ai/helius-skills at main \u00b7 helius-labs/core-ai \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0647.webp"
+    },
+    {
+      "index": 648,
+      "name": "helloo1568/slidemuse",
+      "url": "https://github.com/helloo1568/slidemuse",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/helloo1568/slidemuse",
+      "title": "GitHub - helloo1568/slidemuse: \u5c06 PDF\u3001\u8bba\u6587\u3001\u62a5\u544a\u4e0e\u7b14\u8bb0\u5236\u4f5c\u6210\u98ce\u683c\u7edf\u4e00\u7684\u56fe\u7247 PPT\uff0c\u6309\u9700\u8fd8\u539f\u4e3a\u53ef\u7f16\u8f91 PPTX\u3002\u7528\u4e8e\u5de5\u4f5c\u6c47\u62a5\u3001\u6559\u5b66\u57f9\u8bad\u3001\u5b66\u672f\u5206\u4eab\u3001\u7ade\u8d5b\u7b54\u8fa9\u3001\u4ea7\u54c1\u8def\u6f14\u4e0e\u521b\u610f\u5c55\u793a\u3002 \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0648.webp"
+    },
+    {
+      "index": 649,
+      "name": "hermes-labs-ai/lintlang",
+      "url": "https://github.com/hermes-labs-ai/lintlang/blob/main/.agents/skills/lintlang/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/hermes-labs-ai/lintlang/blob/main/.agents/skills/lintlang/SKILL.md",
+      "title": "lintlang/.agents/skills/lintlang/SKILL.md at main \u00b7 hermes-labs-ai/lintlang \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0649.webp"
+    }
+  ],
+  "categoryComplete": false
+}
