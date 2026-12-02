@@ -1,0 +1,35 @@
+name: Publish second official MCP batch
+on:
+  push:
+    paths:
+      - 'scripts/review_official_mcp_batch_2.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Review official provider entries
+        run: |
+          python scripts/review_official_mcp_batch_2.py
+          python - <<'PY'
+          import json,xml.etree.ElementTree as ET
+          rows=json.load(open('deep-library.json'))
+          assert len(rows)==10220
+          assert sum(r['c']=='MCP servers' for r in rows)==5430
+          seen=[r for r in rows if r['c']=='MCP servers' and r.get('i','').startswith('assets/mcp-official-examples/')]
+          assert len(seen)==19
+          for r in seen: ET.parse(r['i'])
+          checked=json.load(open('audit/mcp-official-checked.json'))
+          assert len(checked)==19
+          PY
+      - name: Commit site
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add deep-library.json assets/mcp-official-examples audit/mcp-official-checked.json CONTINUATION-PLAN.md
+          git diff --cached --check
+          git commit -m 'Review eleven more official MCP providers'
+          git push
