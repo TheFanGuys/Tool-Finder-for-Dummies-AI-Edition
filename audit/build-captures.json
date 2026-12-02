@@ -7,7 +7,7 @@
     },
     {
       "name": "Cursor",
-      "source": "https://cursor.com/",
+      "source": "https://cursor.com/product",
       "title": "AI Coding Agent for Building Ambitious Software | Cursor"
     },
     {
@@ -56,19 +56,9 @@
       "title": "Aider - AI Pair Programming in Your Terminal"
     },
     {
-      "name": "Continue",
-      "source": "https://www.continue.dev/",
-      "title": "Continue (acquired by Cursor)"
-    },
-    {
       "name": "GitHub Copilot",
       "source": "https://github.com/features/copilot",
       "title": "GitHub Copilot \u00b7 Your AI coding agent \u00b7 GitHub \u00b7 GitHub"
-    },
-    {
-      "name": "Sourcegraph Cody",
-      "source": "https://sourcegraph.com/docs/cody",
-      "title": "Cody documentation"
     },
     {
       "name": "CodeRabbit",
@@ -104,20 +94,22 @@
       "name": "DSPy",
       "source": "https://dspy.ai/",
       "title": "DSPy: Program, don't prompt, your LLMs"
-    }
-  ],
-  "unavailable": [
+    },
     {
       "name": "Lovable",
-      "reason": "403 Just a moment..."
+      "source": "https://lovable.dev/",
+      "title": "Official landing page (second reader)"
     },
     {
       "name": "Replit",
-      "reason": "403 Attention Required! | Cloudflare"
+      "source": "https://replit.com/",
+      "title": "Official landing page (second reader)"
     },
     {
       "name": "Codex by OpenAI",
-      "reason": "403 Just a moment..."
+      "source": "https://openai.com/codex/",
+      "title": "Official landing page (second reader)"
     }
-  ]
+  ],
+  "unavailable": []
 }

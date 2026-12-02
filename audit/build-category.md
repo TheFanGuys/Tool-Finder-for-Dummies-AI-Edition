@@ -106,3 +106,10 @@ Original: 121. Retained: 24. Moved: 69. Removed generic, unrelated, or archived:
 - Archify
 
 Source screenshots and access checks are recorded in `build-captures.json`. Moved entries need their own category audit before they count as complete.
+
+## Later review
+
+- Continue removed: acquired by Cursor; its official site says its open-source code remains available but its repository is read-only.
+- Sourcegraph Cody removed: Sourcegraph announced end of life on January 31, 2027.
+- Lovable, Replit, and Codex screenshots obtained from their official landing pages with a second reader after headless access challenges.
+- Final retained Build cards: 22, with 22 real captures and no unavailable previews.
