@@ -1,0 +1,146 @@
+[
+  {
+    "name": "BehiSecc/vibesec",
+    "description": "A security review skill for AI-written web code, including exposed API keys, missing access checks, and unsafe uploads.",
+    "example": "Check a sample app for an admin route that ordinary users can reach.",
+    "steps": "Read its threat checklist and setup. Run it on a disposable app, reproduce any reported access-control issue with a non-admin test account, and fix confirmed vulnerabilities."
+  },
+  {
+    "name": "BingoWon/apple-dev-docs",
+    "description": "A skill that lets an AI assistant search Apple developer documentation and WWDC transcripts through an MCP or command-line connection.",
+    "example": "Find the current documentation for one SwiftUI API.",
+    "steps": "Read its connection choices and search guidance. Search the API name with platform and version, open the cited Apple page, and compare the answer with the current signature."
+  },
+  {
+    "name": "Blog post about its development",
+    "description": "The author’s article explaining the naming and design of Claude plugins; background reading rather than an installable skill.",
+    "example": "Understand why a plugin collection uses particular names before browsing its skills.",
+    "steps": "Read the author’s examples and linked repository. Note which claims describe the design at publication time, then open the current project files for up-to-date setup."
+  },
+  {
+    "name": "Blog: Superpowers",
+    "description": "The author’s overview of Superpowers, a collection of coding-agent workflows; an article rather than a skill file.",
+    "example": "Decide whether its brainstorming and review approach fits a small coding task.",
+    "steps": "Read the workflow examples in the post, then open the current Superpowers repository and one actual skill before trying it in a test project."
+  },
+  {
+    "name": "Bomx/distribb-skill",
+    "description": "An SEO and publishing agent skill with keyword, article, CMS, and outreach workflows.",
+    "example": "Draft a search-focused article outline for a sample site.",
+    "steps": "Read the installation and Quick Start, choose only the keyword or draft step, verify proposed claims and sources, and inspect publishing permissions before connecting a live CMS."
+  },
+  {
+    "name": "Brand Build Skills",
+    "description": "A collection of Claude skills covering brand research, site design, content, SEO, and operations.",
+    "example": "Choose one focused skill for a sample service website.",
+    "steps": "Read the catalog and focused-subset installation instructions. Install only the relevant subset, run one small draft task, and check any market or performance claims."
+  },
+  {
+    "name": "better-auth/best-practices",
+    "description": "Agent guidance for integrating Better Auth with a database and a web framework.",
+    "example": "Review a test app’s auth schema before migrating it.",
+    "steps": "Read the documentation version and adapter-specific setup. Choose the actual ORM, generate a migration in a test database, review its SQL, and test sign-in and sign-out."
+  },
+  {
+    "name": "better-auth/create-auth",
+    "description": "An agent skill that plans and creates a Better Auth setup after inspecting a project’s framework and database.",
+    "example": "Add a test-only sign-in route to a small web app.",
+    "steps": "Follow its planning phase: scan the framework, database and existing auth files first. Ask for a proposed integration, inspect file and schema changes, then test in a disposable environment."
+  },
+  {
+    "name": "better-auth/emailAndPassword",
+    "description": "Instructions for adding email and password sign-in through Better Auth.",
+    "example": "Enable verified-email sign-in in a sample app.",
+    "steps": "Read the quick start, verification and callback URL sections. Configure a test mail route and user record, then try registration, verification, wrong-password and reset flows."
+  },
+  {
+    "name": "better-auth/organization",
+    "description": "A Better Auth skill for multi-user organizations, membership, and client-side organization controls.",
+    "example": "Create a sample workspace with an owner and a member.",
+    "steps": "Read the server and client setup. Add the organization plugin in a test app, create two test users, then verify invitation and role boundaries."
+  },
+  {
+    "name": "better-auth/twoFactor",
+    "description": "Instructions for adding two-factor authentication to a Better Auth application.",
+    "example": "Require a test user to supply a second sign-in factor.",
+    "steps": "Read server and client setup plus enrollment steps. Enable it in a disposable app, enroll a test account, verify sign-in and recovery, and check that existing sessions behave as intended."
+  },
+  {
+    "name": "bevibing/tutor-skills",
+    "description": "Agent skills that turn documents or a codebase into an Obsidian study vault with quizzes.",
+    "example": "Make a small study vault from one public technical guide.",
+    "steps": "Read the Quick Start and installation route. Provide one short public document, inspect the generated Obsidian notes and quiz, and compare answers with the source."
+  },
+  {
+    "name": "binance/crypto-market-rank",
+    "description": "A Binance agent skill that queries crypto market ranking data across supported chains.",
+    "example": "Compare the top entries in a test market ranking request.",
+    "steps": "Read supported chains, API commands and data fields. Make a read-only ranking request, record the response time, and check the result against the source page before drawing conclusions."
+  },
+  {
+    "name": "binance/meme-rush",
+    "description": "A Binance skill for agent queries about newly launched meme tokens and hot-market lists.",
+    "example": "Inspect a read-only snapshot of recent token launches.",
+    "steps": "Read the supported chain and preset rules. Ask for a small launch list, open the underlying token records, and treat rankings as changing market data rather than a recommendation."
+  },
+  {
+    "name": "binance/query-address-info",
+    "description": "A Binance agent skill for looking up public token balances at a blockchain wallet address.",
+    "example": "Inspect the token holdings of a public sample address.",
+    "steps": "Read supported chains and address-input rules. Query a public test address without connecting a wallet, then compare chain, contract and amounts with a block explorer."
+  },
+  {
+    "name": "binance/query-token-audit",
+    "description": "A Binance agent skill that requests token security signals such as honeypot and contract warnings.",
+    "example": "Check a test token contract for reported risk flags.",
+    "steps": "Read the token-audit API inputs and supported chains. Submit a public contract address, inspect each flag and its evidence, and do not treat an empty report as proof of safety."
+  },
+  {
+    "name": "binance/query-token-info",
+    "description": "A Binance skill for public token metadata, price data, and candlestick history.",
+    "example": "Look up a sample token’s contract and recent price range.",
+    "steps": "Read the search and chain selection commands. Query one public token, verify its contract address independently, then compare timestamps and units before graphing prices."
+  },
+  {
+    "name": "binance/trading-signal",
+    "description": "A Binance agent skill that reads on-chain buy and sell signals attributed to watched wallets.",
+    "example": "Inspect the historical signals for one public token.",
+    "steps": "Read the supported chains and API field definitions. Retrieve a small read-only signal sample, verify transaction timestamps on-chain, and avoid interpreting it as an instruction to trade."
+  },
+  {
+    "name": "bitwize-music-studio/claude-ai-music-skills",
+    "description": "A collection of AI agent skills for planning, generating, and finishing a music project.",
+    "example": "Plan a short instrumental demo and its cover concept.",
+    "steps": "Read the example workflow and install requirements. Choose a single stage, make a brief test piece, and check the generated audio, credits and reuse terms."
+  },
+  {
+    "name": "blader/humanizer",
+    "description": "An agent skill for revising stiff or repetitive AI-written text into plainer prose.",
+    "example": "Rewrite a short project introduction while preserving its facts.",
+    "steps": "Read the five writing patterns and install route for your assistant. Revise a copy of a short draft, compare every claim to the original, and keep the wording that sounds natural."
+  },
+  {
+    "name": "bloom-directory/bloom",
+    "description": "An agent skill for connecting to Bloom financial tools with transaction approval through a passkey.",
+    "example": "Inspect what a connected agent may read before authorizing anything.",
+    "steps": "Read its connection and permission contract first. In a test account, inspect the offered tools and scopes; review each proposed transaction and its destination before any passkey approval."
+  },
+  {
+    "name": "brainstorming",
+    "description": "A Superpowers skill that helps an AI assistant clarify a design through targeted questions and alternatives.",
+    "example": "Turn a rough app idea into a small implementation plan.",
+    "steps": "Read the skill’s rules for known facts and missing decisions. Supply a specific goal and constraints, answer a focused design question, and review the proposed alternatives before building."
+  },
+  {
+    "name": "brave/answers",
+    "description": "A Brave skill for AI answers grounded in live search results with optional citations and deeper research.",
+    "example": "Answer a narrow factual question with links to original pages.",
+    "steps": "Read the API Quick Start and citation option. Run one small query, open its cited pages, and compare their dates and claims with the generated answer."
+  },
+  {
+    "name": "brave/bx",
+    "description": "Agent instructions for the Brave Search command-line client, which supplies web results to a coding assistant.",
+    "example": "Find current documentation for one public software API.",
+    "steps": "Read the install and API-key instructions. Configure the CLI in a test shell, run one narrow search, then open the returned source before using its guidance."
+  }
+]
