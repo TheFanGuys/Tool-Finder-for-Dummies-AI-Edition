@@ -1,0 +1,503 @@
+{
+  "start": 450,
+  "endExclusive": 500,
+  "results": [
+    {
+      "index": 450,
+      "name": "firebase/developing-genkit-dart",
+      "url": "https://officialskills.sh/firebase/skills/developing-genkit-dart",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firebase/skills/developing-genkit-dart",
+      "title": "Firebase/developing-genkit-dart \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0450.webp"
+    },
+    {
+      "index": 451,
+      "name": "firebase/developing-genkit-go",
+      "url": "https://officialskills.sh/firebase/skills/developing-genkit-go",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firebase/skills/developing-genkit-go",
+      "title": "Firebase/developing-genkit-go \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0451.webp"
+    },
+    {
+      "index": 452,
+      "name": "firebase/developing-genkit-js",
+      "url": "https://officialskills.sh/firebase/skills/developing-genkit-js",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firebase/skills/developing-genkit-js",
+      "title": "Firebase/developing-genkit-js \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0452.webp"
+    },
+    {
+      "index": 453,
+      "name": "firebase/firebase-ai-logic-basics",
+      "url": "https://officialskills.sh/firebase/skills/firebase-ai-logic-basics",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firebase/skills/firebase-ai-logic-basics",
+      "title": "Firebase/firebase-ai-logic-basics \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0453.webp"
+    },
+    {
+      "index": 454,
+      "name": "firebase/firebase-app-hosting-basics",
+      "url": "https://officialskills.sh/firebase/skills/firebase-app-hosting-basics",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firebase/skills/firebase-app-hosting-basics",
+      "title": "Firebase/firebase-app-hosting-basics \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0454.webp"
+    },
+    {
+      "index": 455,
+      "name": "firebase/firebase-auth-basics",
+      "url": "https://officialskills.sh/firebase/skills/firebase-auth-basics",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firebase/skills/firebase-auth-basics",
+      "title": "Firebase/firebase-auth-basics \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0455.webp"
+    },
+    {
+      "index": 456,
+      "name": "firebase/firebase-basics",
+      "url": "https://officialskills.sh/firebase/skills/firebase-basics",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firebase/skills/firebase-basics",
+      "title": "Firebase/firebase-basics \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0456.webp"
+    },
+    {
+      "index": 457,
+      "name": "firebase/firebase-data-connect-basics",
+      "url": "https://officialskills.sh/firebase/skills/firebase-data-connect-basics",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firebase/skills/firebase-data-connect-basics",
+      "title": "Firebase/firebase-data-connect-basics \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0457.webp"
+    },
+    {
+      "index": 458,
+      "name": "firebase/firebase-firestore-enterprise-native-mode",
+      "url": "https://officialskills.sh/firebase/skills/firebase-firestore-enterprise-native-mode",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firebase/skills/firebase-firestore-enterprise-native-mode",
+      "title": "Firebase/firebase-firestore-enterprise-native-mode \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0458.webp"
+    },
+    {
+      "index": 459,
+      "name": "firebase/firebase-firestore-standard",
+      "url": "https://officialskills.sh/firebase/skills/firebase-firestore-standard",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firebase/skills/firebase-firestore-standard",
+      "title": "Firebase/firebase-firestore-standard \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0459.webp"
+    },
+    {
+      "index": 460,
+      "name": "firebase/firebase-hosting-basics",
+      "url": "https://officialskills.sh/firebase/skills/firebase-hosting-basics",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firebase/skills/firebase-hosting-basics",
+      "title": "Firebase/firebase-hosting-basics \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0460.webp"
+    },
+    {
+      "index": 461,
+      "name": "firebase/firebase-security-rules-auditor",
+      "url": "https://officialskills.sh/firebase/skills/firebase-security-rules-auditor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firebase/skills/firebase-security-rules-auditor",
+      "title": "Firebase/firebase-security-rules-auditor \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0461.webp"
+    },
+    {
+      "index": 462,
+      "name": "firecrawl/firecrawl-alexandria",
+      "url": "https://github.com/firecrawl/cli/tree/main/skills/firecrawl-alexandria",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/firecrawl/cli/tree/main/skills/firecrawl-alexandria",
+      "title": "cli/skills/firecrawl-alexandria at main \u00b7 firecrawl/cli \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0462.webp"
+    },
+    {
+      "index": 463,
+      "name": "firecrawl/firecrawl-build",
+      "url": "https://officialskills.sh/firecrawl/skills/firecrawl-build",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firecrawl/skills/firecrawl-build",
+      "title": "Firecrawl/firecrawl-build \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0463.webp"
+    },
+    {
+      "index": 464,
+      "name": "firecrawl/firecrawl-build-interact",
+      "url": "https://officialskills.sh/firecrawl/skills/firecrawl-build-interact",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firecrawl/skills/firecrawl-build-interact",
+      "title": "Firecrawl/firecrawl-build-interact \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0464.webp"
+    },
+    {
+      "index": 465,
+      "name": "firecrawl/firecrawl-build-onboarding",
+      "url": "https://officialskills.sh/firecrawl/skills/firecrawl-build-onboarding",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firecrawl/skills/firecrawl-build-onboarding",
+      "title": "Firecrawl/firecrawl-build-onboarding \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0465.webp"
+    },
+    {
+      "index": 466,
+      "name": "firecrawl/firecrawl-build-scrape",
+      "url": "https://officialskills.sh/firecrawl/skills/firecrawl-build-scrape",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firecrawl/skills/firecrawl-build-scrape",
+      "title": "Firecrawl/firecrawl-build-scrape \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0466.webp"
+    },
+    {
+      "index": 467,
+      "name": "firecrawl/firecrawl-build-search",
+      "url": "https://officialskills.sh/firecrawl/skills/firecrawl-build-search",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/firecrawl/skills/firecrawl-build-search",
+      "title": "Firecrawl/firecrawl-build-search \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0467.webp"
+    },
+    {
+      "index": 468,
+      "name": "fishzjp/qa-skills",
+      "url": "https://github.com/fishzjp/qa-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/fishzjp/qa-skills",
+      "title": "GitHub - fishzjp/qa-skills: Testing skills for AI coding agents: evidence-backed strategy, executable cases, Playwright/API testing, regression and QA memory. \u9762\u5411 AI Agent \u7684\u6d4b\u8bd5\u5de5\u7a0b\u6280\u80fd\u3002 \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0468.webp"
+    },
+    {
+      "index": 469,
+      "name": "flutter/flutter-adding-home-screen-widgets",
+      "url": "https://officialskills.sh/flutter/skills/flutter-adding-home-screen-widgets",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-adding-home-screen-widgets",
+      "title": "Flutter/flutter-adding-home-screen-widgets \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0469.webp"
+    },
+    {
+      "index": 470,
+      "name": "flutter/flutter-animating-apps",
+      "url": "https://officialskills.sh/flutter/skills/flutter-animating-apps",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-animating-apps",
+      "title": "Flutter/flutter-animating-apps \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0470.webp"
+    },
+    {
+      "index": 471,
+      "name": "flutter/flutter-architecting-apps",
+      "url": "https://officialskills.sh/flutter/skills/flutter-architecting-apps",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-architecting-apps",
+      "title": "Flutter/flutter-architecting-apps \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0471.webp"
+    },
+    {
+      "index": 472,
+      "name": "flutter/flutter-building-forms",
+      "url": "https://officialskills.sh/flutter/skills/flutter-building-forms",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-building-forms",
+      "title": "Flutter/flutter-building-forms \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0472.webp"
+    },
+    {
+      "index": 473,
+      "name": "flutter/flutter-building-layouts",
+      "url": "https://officialskills.sh/flutter/skills/flutter-building-layouts",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-building-layouts",
+      "title": "Flutter/flutter-building-layouts \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0473.webp"
+    },
+    {
+      "index": 474,
+      "name": "flutter/flutter-building-plugins",
+      "url": "https://officialskills.sh/flutter/skills/flutter-building-plugins",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-building-plugins",
+      "title": "Flutter/flutter-building-plugins \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0474.webp"
+    },
+    {
+      "index": 475,
+      "name": "flutter/flutter-caching-data",
+      "url": "https://officialskills.sh/flutter/skills/flutter-caching-data",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-caching-data",
+      "title": "Flutter/flutter-caching-data \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0475.webp"
+    },
+    {
+      "index": 476,
+      "name": "flutter/flutter-embedding-native-views",
+      "url": "https://officialskills.sh/flutter/skills/flutter-embedding-native-views",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-embedding-native-views",
+      "title": "Flutter/flutter-embedding-native-views \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0476.webp"
+    },
+    {
+      "index": 477,
+      "name": "flutter/flutter-handling-concurrency",
+      "url": "https://officialskills.sh/flutter/skills/flutter-handling-concurrency",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-handling-concurrency",
+      "title": "Flutter/flutter-handling-concurrency \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0477.webp"
+    },
+    {
+      "index": 478,
+      "name": "flutter/flutter-handling-http-and-json",
+      "url": "https://officialskills.sh/flutter/skills/flutter-handling-http-and-json",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-handling-http-and-json",
+      "title": "Flutter/flutter-handling-http-and-json \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0478.webp"
+    },
+    {
+      "index": 479,
+      "name": "flutter/flutter-implementing-navigation-and-routing",
+      "url": "https://officialskills.sh/flutter/skills/flutter-implementing-navigation-and-routing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-implementing-navigation-and-routing",
+      "title": "Flutter/flutter-implementing-navigation-and-routing \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0479.webp"
+    },
+    {
+      "index": 480,
+      "name": "flutter/flutter-improving-accessibility",
+      "url": "https://officialskills.sh/flutter/skills/flutter-improving-accessibility",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-improving-accessibility",
+      "title": "Flutter/flutter-improving-accessibility \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0480.webp"
+    },
+    {
+      "index": 481,
+      "name": "flutter/flutter-interoperating-with-native-apis",
+      "url": "https://officialskills.sh/flutter/skills/flutter-interoperating-with-native-apis",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-interoperating-with-native-apis",
+      "title": "Flutter/flutter-interoperating-with-native-apis \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0481.webp"
+    },
+    {
+      "index": 482,
+      "name": "flutter/flutter-localizing-apps",
+      "url": "https://officialskills.sh/flutter/skills/flutter-localizing-apps",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-localizing-apps",
+      "title": "Flutter/flutter-localizing-apps \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0482.webp"
+    },
+    {
+      "index": 483,
+      "name": "flutter/flutter-managing-state",
+      "url": "https://officialskills.sh/flutter/skills/flutter-managing-state",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-managing-state",
+      "title": "Flutter/flutter-managing-state \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0483.webp"
+    },
+    {
+      "index": 484,
+      "name": "flutter/flutter-reducing-app-size",
+      "url": "https://officialskills.sh/flutter/skills/flutter-reducing-app-size",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-reducing-app-size",
+      "title": "Flutter/flutter-reducing-app-size \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0484.webp"
+    },
+    {
+      "index": 485,
+      "name": "flutter/flutter-setting-up-on-linux",
+      "url": "https://officialskills.sh/flutter/skills/flutter-setting-up-on-linux",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-setting-up-on-linux",
+      "title": "Flutter/flutter-setting-up-on-linux \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0485.webp"
+    },
+    {
+      "index": 486,
+      "name": "flutter/flutter-setting-up-on-macos",
+      "url": "https://officialskills.sh/flutter/skills/flutter-setting-up-on-macos",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-setting-up-on-macos",
+      "title": "Flutter/flutter-setting-up-on-macos \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0486.webp"
+    },
+    {
+      "index": 487,
+      "name": "flutter/flutter-setting-up-on-windows",
+      "url": "https://officialskills.sh/flutter/skills/flutter-setting-up-on-windows",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-setting-up-on-windows",
+      "title": "Flutter/flutter-setting-up-on-windows \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0487.webp"
+    },
+    {
+      "index": 488,
+      "name": "flutter/flutter-testing-apps",
+      "url": "https://officialskills.sh/flutter/skills/flutter-testing-apps",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-testing-apps",
+      "title": "Flutter/flutter-testing-apps \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0488.webp"
+    },
+    {
+      "index": 489,
+      "name": "flutter/flutter-theming-apps",
+      "url": "https://officialskills.sh/flutter/skills/flutter-theming-apps",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-theming-apps",
+      "title": "Flutter/flutter-theming-apps \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0489.webp"
+    },
+    {
+      "index": 490,
+      "name": "flutter/flutter-working-with-databases",
+      "url": "https://officialskills.sh/flutter/skills/flutter-working-with-databases",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/flutter/skills/flutter-working-with-databases",
+      "title": "Flutter/flutter-working-with-databases \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0490.webp"
+    },
+    {
+      "index": 491,
+      "name": "forjd/better-writing",
+      "url": "https://github.com/forjd/better-writing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/forjd/better-writing",
+      "title": "GitHub - forjd/better-writing: An agent skill for prose that sounds clear, specific, and human. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0491.webp"
+    },
+    {
+      "index": 492,
+      "name": "foryourhealth111-pixel/Vibe-Skills",
+      "url": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
+      "title": "GitHub - foryourhealth111-pixel/Vibe-Skills: Intelligent Skill routing and workflow orchestration for AI agents \u2014 +21.12 pp reward, \u221229.6% tokens on SkillsBench with DeepSeekV4Flash-VE. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0492.webp"
+    },
+    {
+      "index": 493,
+      "name": "Frihet-io/frihet-mcp",
+      "url": "https://github.com/Frihet-io/frihet-mcp/tree/main/skills/frihet-mcp",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Frihet-io/frihet-mcp/tree/main/skills/frihet-mcp",
+      "title": "frihet-mcp/skills/frihet-mcp at main \u00b7 Frihet-io/frihet-mcp \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0493.webp"
+    },
+    {
+      "index": 494,
+      "name": "frmoretto/clarity-gate",
+      "url": "https://github.com/frmoretto/clarity-gate",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 495,
+      "name": "frontend-design",
+      "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "HTTP 503; title Unicorn! \u00b7 GitHub"
+    },
+    {
+      "index": 496,
+      "name": "fujibee/agmsg",
+      "url": "https://github.com/fujibee/agmsg",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/fujibee/agmsg",
+      "title": "GitHub - fujibee/agmsg: Cross-vendor messaging for CLI AI coding agents \u2014 let Claude Code, Codex, Gemini & Copilot talk to each other in one team. Bash + SQLite, no daemon, no framework. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0496.webp"
+    },
+    {
+      "index": 497,
+      "name": "Full-Page Screenshot",
+      "url": "https://github.com/LewisLiu007/full-page-screenshot",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LewisLiu007/full-page-screenshot",
+      "title": "GitHub - LewisLiu007/full-page-screenshot: Claude Code skill: zero-dependency full-page screenshot via Chrome DevTools Protocol \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0497.webp"
+    },
+    {
+      "index": 498,
+      "name": "fullselfbrowsing/fsb",
+      "url": "https://github.com/fullselfbrowsing/FSB/tree/main/skills/fsb",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/fullselfbrowsing/FSB/tree/main/skills/fsb",
+      "title": "FSB/skills/fsb at main \u00b7 fullselfbrowsing/FSB \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0498.webp"
+    },
+    {
+      "index": 499,
+      "name": "fvadicamo/dev-agent-skills",
+      "url": "https://github.com/fvadicamo/dev-agent-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/fvadicamo/dev-agent-skills",
+      "title": "GitHub - fvadicamo/dev-agent-skills: Claude Code skills plugin for Git, GitHub, and skill authoring workflows \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0499.webp"
+    }
+  ],
+  "categoryComplete": false
+}
