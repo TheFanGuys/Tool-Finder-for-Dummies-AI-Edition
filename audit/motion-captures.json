@@ -81,9 +81,11 @@
   },
   {
     "name": "PixiJS",
-    "url": "https://github.com/pixijs/pixijs",
-    "status": "unavailable",
-    "reason": "Mostly blank screenshot"
+    "url": "https://pixijs.com/",
+    "status": "captured",
+    "captureUrl": "https://pixijs.com/",
+    "title": "PixiJS | The HTML5 Creation Engine, now in 2D and 3D",
+    "image": "assets/motion-sources/.webp"
   },
   {
     "name": "PixelFX",
