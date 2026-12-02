@@ -38,5 +38,60 @@
     "status": "reviewed",
     "checked_at": "2026-12-01",
     "method": "Official documentation or provider repository reviewed"
+  },
+  "https://support.box.com/hc/en-us/articles/43847256139923-Managing-Box-MCP-Servers": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider documentation or repository reviewed"
+  },
+  "https://docs.brightdata.com/ai/mcp-server/overview": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider documentation or repository reviewed"
+  },
+  "https://github.com/callhub/callhub-mcp": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider documentation or repository reviewed"
+  },
+  "https://www.trychroma.com/package-search": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider documentation or repository reviewed"
+  },
+  "https://mcp.api.coingecko.com/": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider documentation or repository reviewed"
+  },
+  "https://context7.com/docs/resources/all-clients": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider documentation or repository reviewed"
+  },
+  "https://docs.convex.dev/ai/convex-mcp-server": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider documentation or repository reviewed"
+  },
+  "https://coresignal.com/mcp-server/": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider documentation or repository reviewed"
+  },
+  "https://github.com/cycodehq/cycode-cli/blob/main/README.md": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider documentation or repository reviewed"
+  },
+  "https://www.dartai.com/features/dart-mcp": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider documentation or repository reviewed"
+  },
+  "https://www.dash0.com/hub/integrations/int_dash0_mcp/overview": {
+    "status": "reviewed",
+    "checked_at": "2026-12-01",
+    "method": "Official provider documentation or repository reviewed"
   }
 }
