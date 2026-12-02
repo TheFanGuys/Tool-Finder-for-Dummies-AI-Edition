@@ -1,0 +1,503 @@
+{
+  "start": 1350,
+  "endExclusive": 1400,
+  "results": [
+    {
+      "index": 1350,
+      "name": "Vladimir-Human/ru-marketplace-mcp",
+      "url": "https://github.com/Vladimir-Human/ru-marketplace-mcp",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp",
+      "title": "GitHub - Vladimir-Human/ru-marketplace-mcp: MCP-\u0441\u0435\u0440\u0432\u0435\u0440\u044b \u0438 \u0441\u0440\u0430\u0432\u043d\u0435\u043d\u0438\u0435 \u0446\u0435\u043d \u0431\u0435\u0437 API-\u043a\u043b\u044e\u0447\u0435\u0439 \u0434\u043b\u044f 12 \u043f\u043b\u043e\u0449\u0430\u0434\u043e\u043a \u0420\u0424 \u0438 \u041a\u0438\u0442\u0430\u044f (Wildberries / WB, Ozon, \u042f\u043d\u0434\u0435\u043a\u0441 \u041c\u0430\u0440\u043a\u0435\u0442, \u0410\u0432\u0438\u0442\u043e, AliExpress, Taobao, DNS, \u0421\u0438\u0442\u0438\u043b\u0438\u043d\u043a, Lamoda, \u041c\u0435\u0433\u0430\u043c\u0430\u0440\u043a\u0435\u0442, \u0414\u0435\u0442\u0441\u043a\u0438\u0439 \u043c\u0438\u0440, \u0426\u0438\u0430\u043d) | Read-only MCP servers & 14 Agent Skills for 12 RU/CN marketplaces & Cian real estate \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1350.webp"
+    },
+    {
+      "index": 1351,
+      "name": "vmware-skills/VMware-AIops",
+      "url": "https://github.com/vmware-skills/VMware-AIops",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vmware-skills/VMware-AIops",
+      "title": "GitHub - vmware-skills/VMware-AIops: MCP server and CLI for VMware vCenter/ESXi VM lifecycle, deployment and guest operations. Part of the VMware Skills family; policy checks and audit logging. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1351.webp"
+    },
+    {
+      "index": 1352,
+      "name": "voltagent/create-voltagent",
+      "url": "https://officialskills.sh/voltagent/skills/create-voltagent",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/voltagent/skills/create-voltagent",
+      "title": "VoltAgent/create-voltagent \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1352.webp"
+    },
+    {
+      "index": 1353,
+      "name": "voltagent/voltagent-best-practices",
+      "url": "https://officialskills.sh/voltagent/skills/voltagent-best-practices",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/voltagent/skills/voltagent-best-practices",
+      "title": "VoltAgent/voltagent-best-practices \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1353.webp"
+    },
+    {
+      "index": 1354,
+      "name": "voltagent/voltagent-core-reference",
+      "url": "https://officialskills.sh/voltagent/skills/voltagent-core-reference",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/voltagent/skills/voltagent-core-reference",
+      "title": "VoltAgent/voltagent-core-reference \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1354.webp"
+    },
+    {
+      "index": 1355,
+      "name": "voltagent/voltagent-docs-bundle",
+      "url": "https://officialskills.sh/voltagent/skills/voltagent-docs-bundle",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/voltagent/skills/voltagent-docs-bundle",
+      "title": "VoltAgent/voltagent-docs-bundle \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1355.webp"
+    },
+    {
+      "index": 1356,
+      "name": "voygr-tech/placecall",
+      "url": "https://github.com/voygr-tech/placecall/tree/main/skills/placecall",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/voygr-tech/placecall/tree/main/skills/placecall",
+      "title": "placecall/skills/placecall at main \u00b7 voygr-tech/placecall \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1356.webp"
+    },
+    {
+      "index": 1357,
+      "name": "vshulcz/deja-history",
+      "url": "https://github.com/vshulcz/deja-vu/tree/main/claude-plugin/skills/deja-history",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vshulcz/deja-vu/tree/main/claude-plugin/skills/deja-history",
+      "title": "deja-vu/claude-plugin/skills/deja-history at main \u00b7 vshulcz/deja-vu \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1357.webp"
+    },
+    {
+      "index": 1358,
+      "name": "vshulcz/deja-reflect",
+      "url": "https://github.com/vshulcz/deja-vu/tree/main/skills/deja-reflect",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vshulcz/deja-vu/tree/main/skills/deja-reflect",
+      "title": "deja-vu/skills/deja-reflect at main \u00b7 vshulcz/deja-vu \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1358.webp"
+    },
+    {
+      "index": 1359,
+      "name": "vshulcz/deja-search",
+      "url": "https://github.com/vshulcz/deja-vu/tree/main/skills/deja-search",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vshulcz/deja-vu/tree/main/skills/deja-search",
+      "title": "deja-vu/skills/deja-search at main \u00b7 vshulcz/deja-vu \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1359.webp"
+    },
+    {
+      "index": 1360,
+      "name": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "title": "GitHub - wanshuiyin/Auto-claude-code-research-in-sleep: ARIS \u2694\ufe0f (Auto-Research-In-Sleep) \u2014 Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in \u2014 works with Claude Code, Codex, OpenClaw, or any LLM agent. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1360.webp"
+    },
+    {
+      "index": 1361,
+      "name": "Weaponizing Claude Code Skills",
+      "url": "https://medium.com/@yossifqassim/weaponizing-claude-code-skills-from-5-5-to-remote-shell-a14af2d109c9",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "HTTP 403; title Just a moment..."
+    },
+    {
+      "index": 1362,
+      "name": "webapp-testing",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "title": "skills/skills/webapp-testing at main \u00b7 anthropics/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1362.webp"
+    },
+    {
+      "index": 1363,
+      "name": "wendylabsinc/claude-skills",
+      "url": "https://github.com/wendylabsinc/claude-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/wendylabsinc/claude-skills",
+      "title": "GitHub - wendylabsinc/claude-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1363.webp"
+    },
+    {
+      "index": 1364,
+      "name": "wgwtest/novel-writing",
+      "url": "https://github.com/wgwtest/novel-writing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/wgwtest/novel-writing",
+      "title": "GitHub - wgwtest/novel-writing: Codex skill for fiction planning and revision: grounded viewpoints, consequential dialogue, and style-preserving edits. English and Chinese examples. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1364.webp"
+    },
+    {
+      "index": 1365,
+      "name": "wiltodelta/remove-ai-watermarks",
+      "url": "https://github.com/wiltodelta/remove-ai-watermarks/tree/main/skills/remove-ai-watermarks",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/wiltodelta/remove-ai-watermarks/tree/main/skills/remove-ai-watermarks",
+      "title": "remove-ai-watermarks/skills/remove-ai-watermarks at main \u00b7 wiltodelta/remove-ai-watermarks \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1365.webp"
+    },
+    {
+      "index": 1366,
+      "name": "Windsurf Cascade Skills",
+      "url": "https://docs.windsurf.com/windsurf/cascade/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://docs.devin.ai/desktop/devin-local/customizations",
+      "title": "Devin Local Customizations",
+      "image": "assets/agent-skill-sources/1366.webp"
+    },
+    {
+      "index": 1367,
+      "name": "woniu9524/open-web-bridge",
+      "url": "https://github.com/woniu9524/open-web-bridge",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/woniu9524/open-web-bridge",
+      "title": "GitHub - woniu9524/open-web-bridge: Drive your real Chrome from any AI agent \u2014 logged-in sessions, real fingerprint, live tabs. CLI-based, works with OpenCode, Pi, or any Harness. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1367.webp"
+    },
+    {
+      "index": 1368,
+      "name": "WordPress/wordpress-router",
+      "url": "https://officialskills.sh/WordPress/skills/wordpress-router",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/WordPress/skills/wordpress-router",
+      "title": "WordPress/wordpress-router \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1368.webp"
+    },
+    {
+      "index": 1369,
+      "name": "WordPress/wp-abilities-api",
+      "url": "https://officialskills.sh/WordPress/skills/wp-abilities-api",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/WordPress/skills/wp-abilities-api",
+      "title": "WordPress/wp-abilities-api \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1369.webp"
+    },
+    {
+      "index": 1370,
+      "name": "WordPress/wp-block-development",
+      "url": "https://officialskills.sh/WordPress/skills/wp-block-development",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/WordPress/skills/wp-block-development",
+      "title": "WordPress/wp-block-development \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1370.webp"
+    },
+    {
+      "index": 1371,
+      "name": "WordPress/wp-block-themes",
+      "url": "https://officialskills.sh/WordPress/skills/wp-block-themes",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/WordPress/skills/wp-block-themes",
+      "title": "WordPress/wp-block-themes \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1371.webp"
+    },
+    {
+      "index": 1372,
+      "name": "WordPress/wp-interactivity-api",
+      "url": "https://officialskills.sh/WordPress/skills/wp-interactivity-api",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/WordPress/skills/wp-interactivity-api",
+      "title": "WordPress/wp-interactivity-api \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1372.webp"
+    },
+    {
+      "index": 1373,
+      "name": "WordPress/wp-performance",
+      "url": "https://officialskills.sh/WordPress/skills/wp-performance",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/WordPress/skills/wp-performance",
+      "title": "WordPress/wp-performance \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1373.webp"
+    },
+    {
+      "index": 1374,
+      "name": "WordPress/wp-phpstan",
+      "url": "https://officialskills.sh/WordPress/skills/wp-phpstan",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/WordPress/skills/wp-phpstan",
+      "title": "WordPress/wp-phpstan \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1374.webp"
+    },
+    {
+      "index": 1375,
+      "name": "WordPress/wp-playground",
+      "url": "https://officialskills.sh/WordPress/skills/wp-playground",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/WordPress/skills/wp-playground",
+      "title": "WordPress/wp-playground \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1375.webp"
+    },
+    {
+      "index": 1376,
+      "name": "WordPress/wp-plugin-development",
+      "url": "https://officialskills.sh/WordPress/skills/wp-plugin-development",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/WordPress/skills/wp-plugin-development",
+      "title": "WordPress/wp-plugin-development \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1376.webp"
+    },
+    {
+      "index": 1377,
+      "name": "WordPress/wp-project-triage",
+      "url": "https://officialskills.sh/WordPress/skills/wp-project-triage",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/WordPress/skills/wp-project-triage",
+      "title": "WordPress/wp-project-triage \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1377.webp"
+    },
+    {
+      "index": 1378,
+      "name": "WordPress/wp-rest-api",
+      "url": "https://officialskills.sh/WordPress/skills/wp-rest-api",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/WordPress/skills/wp-rest-api",
+      "title": "WordPress/wp-rest-api \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1378.webp"
+    },
+    {
+      "index": 1379,
+      "name": "WordPress/wp-wpcli-and-ops",
+      "url": "https://officialskills.sh/WordPress/skills/wp-wpcli-and-ops",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/WordPress/skills/wp-wpcli-and-ops",
+      "title": "WordPress/wp-wpcli-and-ops \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1379.webp"
+    },
+    {
+      "index": 1380,
+      "name": "WordPress/wpds",
+      "url": "https://officialskills.sh/WordPress/skills/wpds",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/WordPress/skills/wpds",
+      "title": "WordPress/wpds \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1380.webp"
+    },
+    {
+      "index": 1381,
+      "name": "wrg32786/aigent-os",
+      "url": "https://github.com/wrg32786/aigent-os",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/wrg32786/aigent-os",
+      "title": "GitHub - wrg32786/aigent-os: aigent-OS is an open-source Claude Code harness for long-running and multi-agent sessions. Instead of auto-compact, at 80% context it writes a verified capsule, runs /clear and resumes, with persistent memory as markdown in git. Ships skills and sub-agents. MIT, runs locally, Node 18+. Codex adapter. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1381.webp"
+    },
+    {
+      "index": 1382,
+      "name": "wrsmith108/linear-claude-skill",
+      "url": "https://github.com/wrsmith108/linear-claude-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/wrsmith108/linear-claude-skill",
+      "title": "GitHub - wrsmith108/linear-claude-skill: Agent skill for managing Linear issues, projects, and teams. MCP tools, SDK automation, GraphQL API patterns. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1382.webp"
+    },
+    {
+      "index": 1383,
+      "name": "wrsmith108/varlock-claude-skill",
+      "url": "https://github.com/wrsmith108/varlock-claude-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/wrsmith108/varlock-claude-skill",
+      "title": "GitHub - wrsmith108/varlock-claude-skill: Claude Code skill for secure environment variable management with Varlock. Never expose secrets in Claude sessions. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1383.webp"
+    },
+    {
+      "index": 1384,
+      "name": "wshuyi/x-article-publisher-skill",
+      "url": "https://github.com/wshuyi/x-article-publisher-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/wshuyi/x-article-publisher-skill",
+      "title": "GitHub - wshuyi/x-article-publisher-skill: Claude Code skill for publishing Markdown articles to X (Twitter) Articles \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1384.webp"
+    },
+    {
+      "index": 1385,
+      "name": "xberg-io/xberg",
+      "url": "https://github.com/xberg-io/xberg/tree/main/plugin/skills/xberg",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/xberg-io/xberg/tree/main/plugin/skills/xberg",
+      "title": "xberg/plugin/skills/xberg at main \u00b7 xberg-io/xberg \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1385.webp"
+    },
+    {
+      "index": 1386,
+      "name": "Xquik-dev/tweetclaw",
+      "url": "https://github.com/Xquik-dev/tweetclaw",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Xquik-dev/tweetclaw",
+      "title": "GitHub - Xquik-dev/tweetclaw: OpenClaw X (Twitter) plugin, a Twitter bot to scrape tweets & export followers. Not affiliated with X Corp. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1386.webp"
+    },
+    {
+      "index": 1387,
+      "name": "yang0/handraw-style",
+      "url": "https://github.com/yang0/handraw-style",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/yang0/handraw-style",
+      "title": "GitHub - yang0/handraw-style: \u624b\u7ed8\u98ce\u683c\u7f16\u53f7\u753b\u5eca\u4e0e\u53cc\u8bed\u63d0\u793a\u8bcd Skill \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1387.webp"
+    },
+    {
+      "index": 1388,
+      "name": "YannisKiefer/dark-psychology-skills",
+      "url": "https://github.com/YannisKiefer/dark-psychology-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/YannisKiefer/dark-psychology-skills",
+      "title": "GitHub - YannisKiefer/dark-psychology-skills: 13 negotiation & persuasion skills for AI agents, distilled from 36 books: CIA psyops, FBI behavior files, propaganda science, dark psychology. Plain English. MIT. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1388.webp"
+    },
+    {
+      "index": 1389,
+      "name": "youtube-transcript",
+      "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/michalparkola/tapestry-skills/tree/main/youtube-transcript",
+      "title": "tapestry-skills/youtube-transcript at main \u00b7 michalparkola/tapestry-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1389.webp"
+    },
+    {
+      "index": 1390,
+      "name": "ysskrishna/ai-agent-skills",
+      "url": "https://github.com/ysskrishna/ai-agent-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/ysskrishna/ai-agent-skills",
+      "title": "GitHub - ysskrishna/ai-agent-skills: Structured thinking skills for AI agents: brainstorming, decision support, systems thinking, and strategy. Built for Claude Code & Cursor. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1390.webp"
+    },
+    {
+      "index": 1391,
+      "name": "yuwen-cool/yuwen-publish-precheck",
+      "url": "https://github.com/yuwen-cool/yuwen-publish-precheck",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "Mostly blank screenshot"
+    },
+    {
+      "index": 1392,
+      "name": "zapier/zapier-mcp",
+      "url": "https://github.com/zapier/zapier-mcp",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/zapier/mcp",
+      "title": "GitHub - zapier/mcp: Official plugin distribution for the hosted Zapier MCP server. Install it in your AI client and connect to thousands of apps. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1392.webp"
+    },
+    {
+      "index": 1393,
+      "name": "zero/zero",
+      "url": "https://github.com/officialzeroxyz/zero-plugins/blob/main/plugins/zero/skills/zero/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/officialzeroxyz/zero-plugins/blob/main/plugins/zero/skills/zero/SKILL.md",
+      "title": "zero-plugins/plugins/zero/skills/zero/SKILL.md at main \u00b7 officialzeroxyz/zero-plugins \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1393.webp"
+    },
+    {
+      "index": 1394,
+      "name": "zero/zero-gemini",
+      "url": "https://github.com/officialzeroxyz/zero-plugins/tree/main/plugins/zero-gemini",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/officialzeroxyz/zero-plugins/tree/main/plugins/zero-gemini",
+      "title": "zero-plugins/plugins/zero-gemini at main \u00b7 officialzeroxyz/zero-plugins \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1394.webp"
+    },
+    {
+      "index": 1395,
+      "name": "ZeroPointRepo/youtube-skills",
+      "url": "https://github.com/ZeroPointRepo/youtube-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/ZeroPointRepo/youtube-skills",
+      "title": "GitHub - ZeroPointRepo/youtube-skills: YouTube Transcript API skills for AI agents. Get transcripts, search videos, browse channels. Works with OpenClaw, Hermes Agent, and other agent runtimes. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1395.webp"
+    },
+    {
+      "index": 1396,
+      "name": "ZhangHanDong/makepad-skills",
+      "url": "https://github.com/ZhangHanDong/makepad-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/ZhangHanDong/makepad-skills",
+      "title": "GitHub - ZhangHanDong/makepad-skills: Build App with Makepad and AI skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1396.webp"
+    },
+    {
+      "index": 1397,
+      "name": "ZhuLinsen/alphasift",
+      "url": "https://github.com/ZhuLinsen/alphasift/tree/main/.github/skills/alphasift",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/ZhuLinsen/alphasift/tree/main/.github/skills/alphasift",
+      "title": "alphasift/.github/skills/alphasift at main \u00b7 ZhuLinsen/alphasift \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1397.webp"
+    },
+    {
+      "index": 1398,
+      "name": "zhuyansen/backlink-guard",
+      "url": "https://github.com/zhuyansen/backlink-guard",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/zhuyansen/backlink-guard",
+      "title": "GitHub - zhuyansen/backlink-guard: Check a link source before you submit to it, verify the listing, and audit your own backlinks for link-spam patterns. A CLI and an agent skill. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1398.webp"
+    },
+    {
+      "index": 1399,
+      "name": "zhuyansen/new-term-radar",
+      "url": "https://github.com/zhuyansen/new-term-radar",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/zhuyansen/new-term-radar",
+      "title": "GitHub - zhuyansen/new-term-radar: Daily radar for new AI terms: names of new models, products and repos, caught on X, Hugging Face, GitHub and sitemaps before keyword tools list them. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1399.webp"
+    }
+  ],
+  "categoryComplete": false
+}
