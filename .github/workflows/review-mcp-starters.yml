@@ -1,0 +1,26 @@
+name: Review MCP starter cards
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/review_mcp_starters.py
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - run: python scripts/review_mcp_starters.py
+      - name: Publish reviewed cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add deep-library.json index.html audit/mcp-official-checked.json assets/mcp-starter-projects
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish reviewed MCP starter cards"
+            git push origin HEAD:main
+          fi
