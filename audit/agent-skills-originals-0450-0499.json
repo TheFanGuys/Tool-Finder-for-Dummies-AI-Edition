@@ -1,0 +1,431 @@
+{
+  "start": 450,
+  "endExclusive": 500,
+  "results": [
+    {
+      "index": 876,
+      "name": "microsoft/mcp-builder",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/mcp-builder",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 877,
+      "name": "microsoft/microsoft-azure-webjobs-extensions-authentication-events-dotnet",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-dotnet/skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet/SKILL.md",
+      "image": "assets/agent-skill-sources/0873.webp",
+      "installCommand": null
+    },
+    {
+      "index": 878,
+      "name": "microsoft/podcast-generation",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/podcast-generation",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 879,
+      "name": "microsoft/pydantic-models-py",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/pydantic-models-py",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/blob/main/.github/plugins/azure-sdk-python/skills/pydantic-models-py/SKILL.md",
+      "image": "assets/agent-skill-sources/0875.webp",
+      "installCommand": null
+    },
+    {
+      "index": 880,
+      "name": "microsoft/react-flow-node-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/react-flow-node-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/react-flow-node-ts",
+      "image": "assets/agent-skill-sources/0876.webp",
+      "installCommand": null
+    },
+    {
+      "index": 881,
+      "name": "microsoft/skill-creator",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/skill-creator",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 882,
+      "name": "microsoft/zustand-store-ts",
+      "directoryUrl": "https://officialskills.sh/microsoft/skills/zustand-store-ts",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/zustand-store-ts",
+      "image": "assets/agent-skill-sources/0878.webp",
+      "installCommand": null
+    },
+    {
+      "index": 884,
+      "name": "MiniMax-AI/android-native-dev",
+      "directoryUrl": "https://officialskills.sh/MiniMax-AI/skills/android-native-dev",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 885,
+      "name": "MiniMax-AI/cli",
+      "directoryUrl": "https://officialskills.sh/MiniMax-AI/skills/cli",
+      "status": "directory_capture_retained",
+      "reason": "Original GitHub skill link not present"
+    },
+    {
+      "index": 886,
+      "name": "MiniMax-AI/frontend-dev",
+      "directoryUrl": "https://officialskills.sh/MiniMax-AI/skills/frontend-dev",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 887,
+      "name": "MiniMax-AI/fullstack-dev",
+      "directoryUrl": "https://officialskills.sh/MiniMax-AI/skills/fullstack-dev",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/MiniMax-AI/skills/blob/main/skills/fullstack-dev/SKILL.md",
+      "image": "assets/agent-skill-sources/0883.webp",
+      "installCommand": null
+    },
+    {
+      "index": 888,
+      "name": "MiniMax-AI/gif-sticker-maker",
+      "directoryUrl": "https://officialskills.sh/MiniMax-AI/skills/gif-sticker-maker",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/MiniMax-AI/skills/blob/main/skills/gif-sticker-maker/SKILL.md",
+      "image": "assets/agent-skill-sources/0884.webp",
+      "installCommand": null
+    },
+    {
+      "index": 889,
+      "name": "MiniMax-AI/ios-application-dev",
+      "directoryUrl": "https://officialskills.sh/MiniMax-AI/skills/ios-application-dev",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/MiniMax-AI/skills/blob/main/skills/ios-application-dev/SKILL.md",
+      "image": "assets/agent-skill-sources/0885.webp",
+      "installCommand": null
+    },
+    {
+      "index": 890,
+      "name": "MiniMax-AI/minimax-docx",
+      "directoryUrl": "https://officialskills.sh/MiniMax-AI/skills/minimax-docx",
+      "status": "directory_capture_retained",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 891,
+      "name": "MiniMax-AI/minimax-pdf",
+      "directoryUrl": "https://officialskills.sh/MiniMax-AI/skills/minimax-pdf",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/MiniMax-AI/skills/blob/main/skills/minimax-pdf/SKILL.md",
+      "image": "assets/agent-skill-sources/0887.webp",
+      "installCommand": null
+    },
+    {
+      "index": 892,
+      "name": "MiniMax-AI/minimax-xlsx",
+      "directoryUrl": "https://officialskills.sh/MiniMax-AI/skills/minimax-xlsx",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/MiniMax-AI/skills/blob/main/skills/minimax-xlsx/SKILL.md",
+      "image": "assets/agent-skill-sources/0888.webp",
+      "installCommand": null
+    },
+    {
+      "index": 893,
+      "name": "MiniMax-AI/pptx-generator",
+      "directoryUrl": "https://officialskills.sh/MiniMax-AI/skills/pptx-generator",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/MiniMax-AI/skills/blob/main/skills/pptx-generator/SKILL.md",
+      "image": "assets/agent-skill-sources/0889.webp",
+      "installCommand": null
+    },
+    {
+      "index": 894,
+      "name": "MiniMax-AI/shader-dev",
+      "directoryUrl": "https://officialskills.sh/MiniMax-AI/skills/shader-dev",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/MiniMax-AI/skills/blob/main/skills/shader-dev/SKILL.md",
+      "image": "assets/agent-skill-sources/0890.webp",
+      "installCommand": null
+    },
+    {
+      "index": 900,
+      "name": "mongodb/atlas-stream-processing",
+      "directoryUrl": "https://officialskills.sh/mongodb/skills/atlas-stream-processing",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 901,
+      "name": "mongodb/mongodb-connection",
+      "directoryUrl": "https://officialskills.sh/mongodb/skills/mongodb-connection",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-connection/SKILL.md",
+      "image": "assets/agent-skill-sources/0897.webp",
+      "installCommand": null
+    },
+    {
+      "index": 902,
+      "name": "mongodb/mongodb-mcp-setup",
+      "directoryUrl": "https://officialskills.sh/mongodb/skills/mongodb-mcp-setup",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-mcp-setup/SKILL.md",
+      "image": "assets/agent-skill-sources/0898.webp",
+      "installCommand": null
+    },
+    {
+      "index": 903,
+      "name": "mongodb/mongodb-natural-language-querying",
+      "directoryUrl": "https://officialskills.sh/mongodb/skills/mongodb-natural-language-querying",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-natural-language-querying/SKILL.md",
+      "image": "assets/agent-skill-sources/0899.webp",
+      "installCommand": null
+    },
+    {
+      "index": 904,
+      "name": "mongodb/mongodb-query-optimizer",
+      "directoryUrl": "https://officialskills.sh/mongodb/skills/mongodb-query-optimizer",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-query-optimizer/SKILL.md",
+      "image": "assets/agent-skill-sources/0900.webp",
+      "installCommand": null
+    },
+    {
+      "index": 905,
+      "name": "mongodb/mongodb-schema-design",
+      "directoryUrl": "https://officialskills.sh/mongodb/skills/mongodb-schema-design",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-schema-design/SKILL.md",
+      "image": "assets/agent-skill-sources/0901.webp",
+      "installCommand": null
+    },
+    {
+      "index": 906,
+      "name": "mongodb/mongodb-search-and-ai",
+      "directoryUrl": "https://officialskills.sh/mongodb/skills/mongodb-search-and-ai",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/mongodb/agent-skills/blob/main/skills/mongodb-search-and-ai/SKILL.md",
+      "image": "assets/agent-skill-sources/0902.webp",
+      "installCommand": null
+    },
+    {
+      "index": 934,
+      "name": "neondatabase/claimable-postgres",
+      "directoryUrl": "https://officialskills.sh/neondatabase/skills/claimable-postgres",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 935,
+      "name": "neondatabase/neon-postgres",
+      "directoryUrl": "https://officialskills.sh/neondatabase/skills/neon-postgres",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/neondatabase/agent-skills/blob/main/skills/neon-postgres/SKILL.md",
+      "image": "assets/agent-skill-sources/0931.webp",
+      "installCommand": null
+    },
+    {
+      "index": 936,
+      "name": "neondatabase/neon-postgres-egress-optimizer",
+      "directoryUrl": "https://officialskills.sh/neondatabase/skills/neon-postgres-egress-optimizer",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 937,
+      "name": "netlify/netlify-ai-gateway",
+      "directoryUrl": "https://officialskills.sh/netlify/skills/netlify-ai-gateway",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/netlify/context-and-tools/blob/main/skills/netlify-ai-gateway/SKILL.md",
+      "image": "assets/agent-skill-sources/0933.webp",
+      "installCommand": null
+    },
+    {
+      "index": 938,
+      "name": "netlify/netlify-blobs",
+      "directoryUrl": "https://officialskills.sh/netlify/skills/netlify-blobs",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/netlify/context-and-tools/blob/main/skills/netlify-blobs/SKILL.md",
+      "image": "assets/agent-skill-sources/0934.webp",
+      "installCommand": null
+    },
+    {
+      "index": 939,
+      "name": "netlify/netlify-caching",
+      "directoryUrl": "https://officialskills.sh/netlify/skills/netlify-caching",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/netlify/context-and-tools/blob/main/skills/netlify-caching/SKILL.md",
+      "image": "assets/agent-skill-sources/0935.webp",
+      "installCommand": null
+    },
+    {
+      "index": 940,
+      "name": "netlify/netlify-cli-and-deploy",
+      "directoryUrl": "https://officialskills.sh/netlify/skills/netlify-cli-and-deploy",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 941,
+      "name": "netlify/netlify-config",
+      "directoryUrl": "https://officialskills.sh/netlify/skills/netlify-config",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/netlify/context-and-tools/blob/main/skills/netlify-config/SKILL.md",
+      "image": "assets/agent-skill-sources/0937.webp",
+      "installCommand": null
+    },
+    {
+      "index": 942,
+      "name": "netlify/netlify-db",
+      "directoryUrl": "https://officialskills.sh/netlify/skills/netlify-db",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 943,
+      "name": "netlify/netlify-deploy",
+      "directoryUrl": "https://officialskills.sh/netlify/skills/netlify-deploy",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/netlify/context-and-tools/blob/main/skills/netlify-deploy/SKILL.md",
+      "image": "assets/agent-skill-sources/0939.webp",
+      "installCommand": null
+    },
+    {
+      "index": 944,
+      "name": "netlify/netlify-edge-functions",
+      "directoryUrl": "https://officialskills.sh/netlify/skills/netlify-edge-functions",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/netlify/context-and-tools/blob/main/skills/netlify-edge-functions/SKILL.md",
+      "image": "assets/agent-skill-sources/0940.webp",
+      "installCommand": null
+    },
+    {
+      "index": 945,
+      "name": "netlify/netlify-forms",
+      "directoryUrl": "https://officialskills.sh/netlify/skills/netlify-forms",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/netlify/context-and-tools/blob/main/skills/netlify-forms/SKILL.md",
+      "image": "assets/agent-skill-sources/0941.webp",
+      "installCommand": null
+    },
+    {
+      "index": 946,
+      "name": "netlify/netlify-frameworks",
+      "directoryUrl": "https://officialskills.sh/netlify/skills/netlify-frameworks",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/netlify/context-and-tools/tree/main/skills/netlify-frameworks",
+      "image": "assets/agent-skill-sources/0942.webp",
+      "installCommand": null
+    },
+    {
+      "index": 947,
+      "name": "netlify/netlify-functions",
+      "directoryUrl": "https://officialskills.sh/netlify/skills/netlify-functions",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/netlify/context-and-tools/tree/main/skills/netlify-functions",
+      "image": "assets/agent-skill-sources/0943.webp",
+      "installCommand": null
+    },
+    {
+      "index": 948,
+      "name": "netlify/netlify-image-cdn",
+      "directoryUrl": "https://officialskills.sh/netlify/skills/netlify-image-cdn",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/netlify/context-and-tools/blob/main/skills/netlify-image-cdn/SKILL.md",
+      "image": "assets/agent-skill-sources/0944.webp",
+      "installCommand": null
+    },
+    {
+      "index": 979,
+      "name": "openai/aspnet-core",
+      "directoryUrl": "https://officialskills.sh/openai/skills/aspnet-core",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/aspnet-core",
+      "image": "assets/agent-skill-sources/0975.webp",
+      "installCommand": null
+    },
+    {
+      "index": 980,
+      "name": "openai/chatgpt-apps",
+      "directoryUrl": "https://officialskills.sh/openai/skills/chatgpt-apps",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/chatgpt-apps",
+      "image": "assets/agent-skill-sources/0976.webp",
+      "installCommand": null
+    },
+    {
+      "index": 981,
+      "name": "openai/cloudflare-deploy",
+      "directoryUrl": "https://officialskills.sh/openai/skills/cloudflare-deploy",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/cloudflare-deploy",
+      "image": "assets/agent-skill-sources/0977.webp",
+      "installCommand": null
+    },
+    {
+      "index": 982,
+      "name": "openai/doc",
+      "directoryUrl": "https://officialskills.sh/openai/skills/doc",
+      "status": "directory_capture_retained",
+      "reason": "Source HTTP 404; File not found \u00b7 GitHub"
+    },
+    {
+      "index": 983,
+      "name": "openai/figma",
+      "directoryUrl": "https://officialskills.sh/openai/skills/figma",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/figma",
+      "image": "assets/agent-skill-sources/0979.webp",
+      "installCommand": null
+    },
+    {
+      "index": 984,
+      "name": "openai/figma-code-connect-components",
+      "directoryUrl": "https://officialskills.sh/openai/skills/figma-code-connect-components",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/figma-code-connect-components",
+      "image": "assets/agent-skill-sources/0980.webp",
+      "installCommand": null
+    },
+    {
+      "index": 985,
+      "name": "openai/figma-create-design-system-rules",
+      "directoryUrl": "https://officialskills.sh/openai/skills/figma-create-design-system-rules",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/figma-create-design-system-rules",
+      "image": "assets/agent-skill-sources/0981.webp",
+      "installCommand": null
+    },
+    {
+      "index": 986,
+      "name": "openai/figma-create-new-file",
+      "directoryUrl": "https://officialskills.sh/openai/skills/figma-create-new-file",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/tree/main/skills/.curated/figma-create-new-file",
+      "image": "assets/agent-skill-sources/0982.webp",
+      "installCommand": null
+    },
+    {
+      "index": 987,
+      "name": "openai/figma-generate-design",
+      "directoryUrl": "https://officialskills.sh/openai/skills/figma-generate-design",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/blob/main/skills/.curated/figma-generate-design/SKILL.md",
+      "image": "assets/agent-skill-sources/0983.webp",
+      "installCommand": null
+    },
+    {
+      "index": 988,
+      "name": "openai/figma-generate-library",
+      "directoryUrl": "https://officialskills.sh/openai/skills/figma-generate-library",
+      "status": "original_source_captured",
+      "sourceUrl": "https://github.com/openai/skills/blob/main/skills/.curated/figma-generate-library/SKILL.md",
+      "image": "assets/agent-skill-sources/0984.webp",
+      "installCommand": null
+    }
+  ],
+  "categoryComplete": false
+}
