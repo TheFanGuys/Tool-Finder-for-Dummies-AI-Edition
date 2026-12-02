@@ -1,0 +1,505 @@
+{
+  "start": 1300,
+  "endExclusive": 1350,
+  "results": [
+    {
+      "index": 1300,
+      "name": "trailofbits/variant-analysis",
+      "url": "https://officialskills.sh/trailofbits/skills/variant-analysis",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/trailofbits/skills/variant-analysis",
+      "title": "Trail of Bits/variant-analysis \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1300.webp"
+    },
+    {
+      "index": 1301,
+      "name": "transloadit/skills",
+      "url": "https://github.com/transloadit/skills/tree/main/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/transloadit/skills/tree/main/skills",
+      "title": "skills/skills at main \u00b7 transloadit/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1301.webp"
+    },
+    {
+      "index": 1302,
+      "name": "truongduy2611/app-store-preflight-skills",
+      "url": "https://github.com/truongduy2611/app-store-preflight-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/truongduy2611/app-store-preflight-skills",
+      "title": "GitHub - truongduy2611/app-store-preflight-skills: AI agent skill to scan iOS/macOS projects for App Store rejection patterns before submission \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1302.webp"
+    },
+    {
+      "index": 1303,
+      "name": "trycourier/courier-skills",
+      "url": "https://github.com/trycourier/courier-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/trycourier/courier-skills",
+      "title": "GitHub - trycourier/courier-skills: AI agent skill for building production-ready notifications across email, SMS, push, in-app, Slack, Teams, and WhatsApp. Covers deliverability, compliance, and growth patterns. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1303.webp"
+    },
+    {
+      "index": 1304,
+      "name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify/tree/main/archify",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/tt-a1i/archify/tree/main/archify",
+      "title": "archify/archify at main \u00b7 tt-a1i/archify \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1304.webp"
+    },
+    {
+      "index": 1305,
+      "name": "Tubo2333/obsidian-knowledge-brain",
+      "url": "https://github.com/Tubo2333/obsidian-knowledge-brain",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Tubo2333/obsidian-knowledge-brain",
+      "title": "GitHub - Tubo2333/obsidian-knowledge-brain: AI agent skill that remembers every technical decision & bug fix across sessions \u2014 and learns from them. v4.0, MIT. | \u8de8\u4f1a\u8bdd\u8bb0\u5fc6\u7684AI\u7f16\u7a0b\u52a9\u624b\u77e5\u8bc6\u5927\u8111 \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1305.webp"
+    },
+    {
+      "index": 1306,
+      "name": "tushaarmehtaa/tushar-skills",
+      "url": "https://github.com/tushaarmehtaa/tushar-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/tushaarmehtaa/tushar-skills",
+      "title": "GitHub - tushaarmehtaa/tushar-skills: Reusable agent workflows from real projects. Browse, inspect, and install skills for Codex, Claude Code, and Cursor. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1306.webp"
+    },
+    {
+      "index": 1307,
+      "name": "tw93/mole",
+      "url": "https://github.com/tw93/Mole/tree/main/skills/mole",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/tw93/Mole/tree/main/skills/mole",
+      "title": "Mole/skills/mole at main \u00b7 tw93/Mole \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1307.webp"
+    },
+    {
+      "index": 1308,
+      "name": "typefully/typefully",
+      "url": "https://officialskills.sh/typefully/skills/typefully",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/typefully/skills/typefully",
+      "title": "Typefully/typefully \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1308.webp"
+    },
+    {
+      "index": 1309,
+      "name": "UiPath/check-skill",
+      "url": "https://github.com/UiPath/coder_eval/tree/main/plugins/coder-eval/skills/check-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/UiPath/coder_eval/tree/main/plugins/coder-eval/skills/check-skill",
+      "title": "coder_eval/plugins/coder-eval/skills/check-skill at main \u00b7 UiPath/coder_eval \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1309.webp"
+    },
+    {
+      "index": 1310,
+      "name": "UiPath/task",
+      "url": "https://github.com/UiPath/coder_eval/tree/main/plugins/coder-eval/skills/task",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/UiPath/coder_eval/tree/main/plugins/coder-eval/skills/task",
+      "title": "coder_eval/plugins/coder-eval/skills/task at main \u00b7 UiPath/coder_eval \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1310.webp"
+    },
+    {
+      "index": 1311,
+      "name": "unbrowse-ai/unbrowse",
+      "url": "https://github.com/unbrowse-ai/unbrowse/tree/main/skill",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "HTTP 404; title File not found \u00b7 GitHub"
+    },
+    {
+      "index": 1312,
+      "name": "Upload-Post/upload-post-skill",
+      "url": "https://github.com/Upload-Post/upload-post-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Upload-Post/upload-post-skill",
+      "title": "GitHub - Upload-Post/upload-post-skill: Upload to social media skill \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1312.webp"
+    },
+    {
+      "index": 1313,
+      "name": "using-git-worktrees",
+      "url": "https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees",
+      "title": "superpowers/skills/using-git-worktrees at main \u00b7 obra/superpowers \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1313.webp"
+    },
+    {
+      "index": 1314,
+      "name": "uucz/moyu",
+      "url": "https://github.com/uucz/moyu",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/uucz/moyu",
+      "title": "GitHub - uucz/moyu: \ud83d\udc1f \u72e0\u72e0 PUA \u4f60\u7684 AI\uff0c\u7136\u540e\u81ea\u5df1\u51c6\u65f6\u4e0b\u73ed\u3002Anti-over-engineering rules, Agent Hooks & PR Linter for AI coding assistants. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1314.webp"
+    },
+    {
+      "index": 1315,
+      "name": "vaibhavarora14/job-application-agent",
+      "url": "https://github.com/vaibhavarora14/job-application-agent",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vaibhavarora14/job-application-agent",
+      "title": "GitHub - vaibhavarora14/job-application-agent: JobAppAgent: open-source AI job application agent (Agent Skill + CLI). Searches wide, matches one verified r\u00e9sum\u00e9, applies within your rules on Greenhouse, Ashby and Lever, tracks confirmed submissions. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1315.webp"
+    },
+    {
+      "index": 1316,
+      "name": "vanshyadav1408/linkedin-outreach",
+      "url": "https://github.com/vanshyadav1408/Omentir/tree/main/plugins/omentir/skills/linkedin-outreach",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vanshyadav1408/Omentir/tree/main/plugins/omentir/skills/linkedin-outreach",
+      "title": "Omentir/plugins/omentir/skills/linkedin-outreach at main \u00b7 vanshyadav1408/Omentir \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1316.webp"
+    },
+    {
+      "index": 1317,
+      "name": "veniceai/venice-api-keys",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-api-keys",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-api-keys",
+      "title": "skills/skills/venice-api-keys at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1317.webp"
+    },
+    {
+      "index": 1318,
+      "name": "veniceai/venice-api-overview",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-api-overview",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-api-overview",
+      "title": "skills/skills/venice-api-overview at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1318.webp"
+    },
+    {
+      "index": 1319,
+      "name": "veniceai/venice-audio-music",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-audio-music",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-audio-music",
+      "title": "skills/skills/venice-audio-music at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1319.webp"
+    },
+    {
+      "index": 1320,
+      "name": "veniceai/venice-audio-speech",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-audio-speech",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-audio-speech",
+      "title": "skills/skills/venice-audio-speech at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1320.webp"
+    },
+    {
+      "index": 1321,
+      "name": "veniceai/venice-audio-transcription",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-audio-transcription",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-audio-transcription",
+      "title": "skills/skills/venice-audio-transcription at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1321.webp"
+    },
+    {
+      "index": 1322,
+      "name": "veniceai/venice-augment",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-augment",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-augment",
+      "title": "skills/skills/venice-augment at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1322.webp"
+    },
+    {
+      "index": 1323,
+      "name": "veniceai/venice-auth",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-auth",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-auth",
+      "title": "skills/skills/venice-auth at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1323.webp"
+    },
+    {
+      "index": 1324,
+      "name": "veniceai/venice-billing",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-billing",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-billing",
+      "title": "skills/skills/venice-billing at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1324.webp"
+    },
+    {
+      "index": 1325,
+      "name": "veniceai/venice-characters",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-characters",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-characters",
+      "title": "skills/skills/venice-characters at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1325.webp"
+    },
+    {
+      "index": 1326,
+      "name": "veniceai/venice-chat",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-chat",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-chat",
+      "title": "skills/skills/venice-chat at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1326.webp"
+    },
+    {
+      "index": 1327,
+      "name": "veniceai/venice-crypto-rpc",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-crypto-rpc",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-crypto-rpc",
+      "title": "skills/skills/venice-crypto-rpc at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1327.webp"
+    },
+    {
+      "index": 1328,
+      "name": "veniceai/venice-embeddings",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-embeddings",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-embeddings",
+      "title": "skills/skills/venice-embeddings at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1328.webp"
+    },
+    {
+      "index": 1329,
+      "name": "veniceai/venice-errors",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-errors",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-errors",
+      "title": "skills/skills/venice-errors at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1329.webp"
+    },
+    {
+      "index": 1330,
+      "name": "veniceai/venice-image-edit",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-image-edit",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-image-edit",
+      "title": "skills/skills/venice-image-edit at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1330.webp"
+    },
+    {
+      "index": 1331,
+      "name": "veniceai/venice-image-generate",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-image-generate",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-image-generate",
+      "title": "skills/skills/venice-image-generate at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1331.webp"
+    },
+    {
+      "index": 1332,
+      "name": "veniceai/venice-models",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-models",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-models",
+      "title": "skills/skills/venice-models at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1332.webp"
+    },
+    {
+      "index": 1333,
+      "name": "veniceai/venice-responses",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-responses",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-responses",
+      "title": "skills/skills/venice-responses at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1333.webp"
+    },
+    {
+      "index": 1334,
+      "name": "veniceai/venice-video",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-video",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-video",
+      "title": "skills/skills/venice-video at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1334.webp"
+    },
+    {
+      "index": 1335,
+      "name": "veniceai/venice-x402",
+      "url": "https://github.com/veniceai/skills/tree/main/skills/venice-x402",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/veniceai/skills/tree/main/skills/venice-x402",
+      "title": "skills/skills/venice-x402 at main \u00b7 veniceai/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1335.webp"
+    },
+    {
+      "index": 1336,
+      "name": "vercel-labs/composition-patterns",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns",
+      "title": "agent-skills/skills/composition-patterns at main \u00b7 vercel-labs/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1336.webp"
+    },
+    {
+      "index": 1337,
+      "name": "vercel-labs/deploy-to-vercel",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel",
+      "title": "agent-skills/skills/deploy-to-vercel at main \u00b7 vercel-labs/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1337.webp"
+    },
+    {
+      "index": 1338,
+      "name": "vercel-labs/next-best-practices",
+      "url": "https://officialskills.sh/vercel-labs/skills/next-best-practices",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/vercel-labs/skills/next-best-practices",
+      "title": "Vercel/next-best-practices \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1338.webp"
+    },
+    {
+      "index": 1339,
+      "name": "vercel-labs/next-cache-components",
+      "url": "https://officialskills.sh/vercel-labs/skills/next-cache-components",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/vercel-labs/skills/next-cache-components",
+      "title": "Vercel/next-cache-components \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1339.webp"
+    },
+    {
+      "index": 1340,
+      "name": "vercel-labs/next-upgrade",
+      "url": "https://officialskills.sh/vercel-labs/skills/next-upgrade",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/vercel-labs/skills/next-upgrade",
+      "title": "Vercel/next-upgrade \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/1340.webp"
+    },
+    {
+      "index": 1341,
+      "name": "vercel-labs/react-best-practices",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+      "title": "agent-skills/skills/react-best-practices at main \u00b7 vercel-labs/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1341.webp"
+    },
+    {
+      "index": 1342,
+      "name": "vercel-labs/react-native-skills",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-native-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-native-skills",
+      "title": "agent-skills/skills/react-native-skills at main \u00b7 vercel-labs/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1342.webp"
+    },
+    {
+      "index": 1343,
+      "name": "vercel-labs/react-view-transitions",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-view-transitions",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-view-transitions",
+      "title": "agent-skills/skills/react-view-transitions at main \u00b7 vercel-labs/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1343.webp"
+    },
+    {
+      "index": 1344,
+      "name": "vercel-labs/vercel-cli-with-tokens",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-cli-with-tokens",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-cli-with-tokens",
+      "title": "agent-skills/skills/vercel-cli-with-tokens at main \u00b7 vercel-labs/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1344.webp"
+    },
+    {
+      "index": 1345,
+      "name": "vercel-labs/vercel-optimize",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-optimize",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-optimize",
+      "title": "agent-skills/skills/vercel-optimize at main \u00b7 vercel-labs/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1345.webp"
+    },
+    {
+      "index": 1346,
+      "name": "vercel-labs/web-design-guidelines",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+      "title": "agent-skills/skills/web-design-guidelines at main \u00b7 vercel-labs/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1346.webp"
+    },
+    {
+      "index": 1347,
+      "name": "vercel-labs/writing-guidelines",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/writing-guidelines",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/vercel-labs/agent-skills/tree/main/skills/writing-guidelines",
+      "title": "agent-skills/skills/writing-guidelines at main \u00b7 vercel-labs/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1347.webp"
+    },
+    {
+      "index": 1348,
+      "name": "verdikta/verdikta-bounties-onboarding",
+      "url": "https://github.com/verdikta/verdikta-applications/tree/main/skills/verdikta-bounties-onboarding",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/verdikta/verdikta-applications/tree/main/skills/verdikta-bounties-onboarding",
+      "title": "verdikta-applications/skills/verdikta-bounties-onboarding at main \u00b7 verdikta/verdikta-applications \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1348.webp"
+    },
+    {
+      "index": 1349,
+      "name": "video-db/skills",
+      "url": "https://github.com/video-db/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/video-db/skills",
+      "title": "GitHub - video-db/skills: Server-side video workflows for agents: ingest, understand, search, edit, stream. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/1349.webp"
+    }
+  ],
+  "categoryComplete": false
+}
