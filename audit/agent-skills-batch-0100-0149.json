@@ -1,0 +1,505 @@
+{
+  "start": 100,
+  "endExclusive": 150,
+  "results": [
+    {
+      "index": 100,
+      "name": "apollographql/apollo-kotlin",
+      "url": "https://officialskills.sh/apollographql/skills/apollo-kotlin",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/apollographql/skills/apollo-kotlin",
+      "title": "Apollo GraphQL/apollo-kotlin \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0100.webp"
+    },
+    {
+      "index": 101,
+      "name": "apollographql/apollo-mcp-server",
+      "url": "https://officialskills.sh/apollographql/skills/apollo-mcp-server",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/apollographql/skills/apollo-mcp-server",
+      "title": "Apollo GraphQL/apollo-mcp-server \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0101.webp"
+    },
+    {
+      "index": 102,
+      "name": "apollographql/apollo-router",
+      "url": "https://officialskills.sh/apollographql/skills/apollo-router",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/apollographql/skills/apollo-router",
+      "title": "Apollo GraphQL/apollo-router \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0102.webp"
+    },
+    {
+      "index": 103,
+      "name": "apollographql/apollo-router-plugin-creator",
+      "url": "https://officialskills.sh/apollographql/skills/apollo-router-plugin-creator",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/apollographql/skills/apollo-router-plugin-creator",
+      "title": "Apollo GraphQL/apollo-router-plugin-creator \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0103.webp"
+    },
+    {
+      "index": 104,
+      "name": "apollographql/apollo-server",
+      "url": "https://officialskills.sh/apollographql/skills/apollo-server",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/apollographql/skills/apollo-server",
+      "title": "Apollo GraphQL/apollo-server \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0104.webp"
+    },
+    {
+      "index": 105,
+      "name": "apollographql/graphql-operations",
+      "url": "https://officialskills.sh/apollographql/skills/graphql-operations",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/apollographql/skills/graphql-operations",
+      "title": "Apollo GraphQL/graphql-operations \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0105.webp"
+    },
+    {
+      "index": 106,
+      "name": "apollographql/graphql-schema",
+      "url": "https://officialskills.sh/apollographql/skills/graphql-schema",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/apollographql/skills/graphql-schema",
+      "title": "Apollo GraphQL/graphql-schema \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0106.webp"
+    },
+    {
+      "index": 107,
+      "name": "apollographql/rover",
+      "url": "https://officialskills.sh/apollographql/skills/rover",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/apollographql/skills/rover",
+      "title": "Apollo GraphQL/rover \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0107.webp"
+    },
+    {
+      "index": 108,
+      "name": "apollographql/rust-best-practices",
+      "url": "https://officialskills.sh/apollographql/skills/rust-best-practices",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/apollographql/skills/rust-best-practices",
+      "title": "Apollo GraphQL/rust-best-practices \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0108.webp"
+    },
+    {
+      "index": 109,
+      "name": "apollographql/skill-creator",
+      "url": "https://officialskills.sh/apollographql/skills/skill-creator",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/apollographql/skills/skill-creator",
+      "title": "Apollo GraphQL/skill-creator \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0109.webp"
+    },
+    {
+      "index": 110,
+      "name": "appeeky/aso-skills",
+      "url": "https://github.com/appeeky/aso-skills",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "Locator.scroll_into_view_if_needed: Element is not attached to the DOM\nCall log:\n  - attempting scroll into view action\n    - waiting for element to be stable\n"
+    },
+    {
+      "index": 111,
+      "name": "archcore-ai/archcore",
+      "url": "https://github.com/archcore-ai/archcore",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/archcore-ai/archcore",
+      "title": "GitHub - archcore-ai/archcore: Spec-driven development and context engineering for Claude Code, Cursor, Codex, and GitHub Copilot \u2014 backed by project context in Git. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0111.webp"
+    },
+    {
+      "index": 112,
+      "name": "arcmira/find-quotes",
+      "url": "https://github.com/arcmira/mcp/tree/master/plugins/arcmira/skills/find-quotes",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/arcmira/mcp/tree/master/plugins/arcmira/skills/find-quotes",
+      "title": "mcp/plugins/arcmira/skills/find-quotes at master \u00b7 arcmira/mcp \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0112.webp"
+    },
+    {
+      "index": 113,
+      "name": "arifszn/slide-wright",
+      "url": "https://github.com/arifszn/slide-wright",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/arifszn/slide-wright",
+      "title": "GitHub - arifszn/slide-wright: Make presentations with your coding agent. Compare design directions in short previews, pick one, then build and export to PowerPoint or PDF. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0113.webp"
+    },
+    {
+      "index": 114,
+      "name": "article-extractor",
+      "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/article-extractor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/michalparkola/tapestry-skills/tree/main/article-extractor",
+      "title": "tapestry-skills/article-extractor at main \u00b7 michalparkola/tapestry-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0114.webp"
+    },
+    {
+      "index": 115,
+      "name": "ASD-AuDHD-PAI-Skills",
+      "url": "https://github.com/emory/ASD-AuDHD-PAI-Skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/emory/ASD-AuDHD-PAI-Skills",
+      "title": "GitHub - emory/ASD-AuDHD-PAI-Skills: A collection of Skills for your Personal AI Infrastructure and mobile apps like Claude Mobile useful for parents of children of autism spectrum disorders or anyone else that has demand avoidance impulses. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0115.webp"
+    },
+    {
+      "index": 116,
+      "name": "assafkip/claudemy",
+      "url": "https://github.com/assafkip/claudemy",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/assafkip/claudemy",
+      "title": "GitHub - assafkip/claudemy: Claudemy: an open-source alternative to Udemy and Coursera. Give Claude a topic, it researches the web and builds a course of 2-minute audio lessons with cited sources. A free Claude Code skill. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0116.webp"
+    },
+    {
+      "index": 117,
+      "name": "Atomic-Mail/atomicmail",
+      "url": "https://github.com/Atomic-Mail/atomic-mail-agentic/tree/main/integrations/skill/atomicmail",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Atomic-Mail/atomic-mail-agentic/tree/main/integrations/skill/atomicmail",
+      "title": "atomic-mail-agentic/integrations/skill/atomicmail at main \u00b7 Atomic-Mail/atomic-mail-agentic \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0117.webp"
+    },
+    {
+      "index": 118,
+      "name": "AugustusW/audio-tldr",
+      "url": "https://github.com/AugustusW/audio-tldr-skill/tree/main/skills/audio-tldr",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/AugustusW/audio-tldr-skill/tree/main/skills/audio-tldr",
+      "title": "audio-tldr-skill/skills/audio-tldr at main \u00b7 AugustusW/audio-tldr-skill \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0118.webp"
+    },
+    {
+      "index": 119,
+      "name": "aurite-ai/agent-verifier",
+      "url": "https://github.com/Aurite-ai/agent-verifier",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Aurite-ai/agent-verifier",
+      "title": "GitHub - Aurite-ai/agent-verifier: \ud83d\udd0d Agent Verifier is a coding agent skill that verifies code against organizational policies, code quality patterns, security requirements, and framework best practices \u2014 before code ships. Works with Claude Code, Cursor, Windsurf, and 30+ agents. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0119.webp"
+    },
+    {
+      "index": 120,
+      "name": "auth0/auth0-android",
+      "url": "https://officialskills.sh/auth0/skills/auth0-android",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/auth0/skills/auth0-android",
+      "title": "Auth0/auth0-android \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0120.webp"
+    },
+    {
+      "index": 121,
+      "name": "auth0/auth0-angular",
+      "url": "https://officialskills.sh/auth0/skills/auth0-angular",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/auth0/skills/auth0-angular",
+      "title": "Auth0/auth0-angular \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0121.webp"
+    },
+    {
+      "index": 122,
+      "name": "auth0/auth0-aspnetcore-api",
+      "url": "https://officialskills.sh/auth0/skills/auth0-aspnetcore-api",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/auth0/skills/auth0-aspnetcore-api",
+      "title": "Auth0/auth0-aspnetcore-api \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0122.webp"
+    },
+    {
+      "index": 123,
+      "name": "auth0/auth0-express",
+      "url": "https://officialskills.sh/auth0/skills/auth0-express",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/auth0/skills/auth0-express",
+      "title": "Auth0/auth0-express \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0123.webp"
+    },
+    {
+      "index": 124,
+      "name": "auth0/auth0-fastify",
+      "url": "https://officialskills.sh/auth0/skills/auth0-fastify",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/auth0/skills/auth0-fastify",
+      "title": "Auth0/auth0-fastify \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0124.webp"
+    },
+    {
+      "index": 125,
+      "name": "auth0/auth0-fastify-api",
+      "url": "https://officialskills.sh/auth0/skills/auth0-fastify-api",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/auth0/skills/auth0-fastify-api",
+      "title": "Auth0/auth0-fastify-api \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0125.webp"
+    },
+    {
+      "index": 126,
+      "name": "auth0/auth0-mfa",
+      "url": "https://officialskills.sh/auth0/skills/auth0-mfa",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/auth0/skills/auth0-mfa",
+      "title": "Auth0/auth0-mfa \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0126.webp"
+    },
+    {
+      "index": 127,
+      "name": "auth0/auth0-migration",
+      "url": "https://officialskills.sh/auth0/skills/auth0-migration",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/auth0/skills/auth0-migration",
+      "title": "Auth0/auth0-migration \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0127.webp"
+    },
+    {
+      "index": 128,
+      "name": "auth0/auth0-nextjs",
+      "url": "https://officialskills.sh/auth0/skills/auth0-nextjs",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/auth0/skills/auth0-nextjs",
+      "title": "Auth0/auth0-nextjs \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0128.webp"
+    },
+    {
+      "index": 129,
+      "name": "auth0/auth0-nuxt",
+      "url": "https://officialskills.sh/auth0/skills/auth0-nuxt",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/auth0/skills/auth0-nuxt",
+      "title": "Auth0/auth0-nuxt \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0129.webp"
+    },
+    {
+      "index": 130,
+      "name": "auth0/auth0-quickstart",
+      "url": "https://officialskills.sh/auth0/skills/auth0-quickstart",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/auth0/skills/auth0-quickstart",
+      "title": "Auth0/auth0-quickstart \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0130.webp"
+    },
+    {
+      "index": 131,
+      "name": "auth0/auth0-react",
+      "url": "https://officialskills.sh/auth0/skills/auth0-react",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/auth0/skills/auth0-react",
+      "title": "Auth0/auth0-react \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0131.webp"
+    },
+    {
+      "index": 132,
+      "name": "auth0/auth0-react-native",
+      "url": "https://officialskills.sh/auth0/skills/auth0-react-native",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/auth0/skills/auth0-react-native",
+      "title": "Auth0/auth0-react-native \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0132.webp"
+    },
+    {
+      "index": 133,
+      "name": "auth0/auth0-vue",
+      "url": "https://officialskills.sh/auth0/skills/auth0-vue",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/auth0/skills/auth0-vue",
+      "title": "Auth0/auth0-vue \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0133.webp"
+    },
+    {
+      "index": 134,
+      "name": "AvdLee/swiftui-expert-skill",
+      "url": "https://github.com/AvdLee/SwiftUI-Agent-Skill/tree/main/swiftui-expert-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/AvdLee/SwiftUI-Agent-Skill/blob/main/swiftui-expert-skill",
+      "title": "SwiftUI-Agent-Skill/swiftui-expert-skill at main \u00b7 AvdLee/SwiftUI-Agent-Skill \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0134.webp"
+    },
+    {
+      "index": 135,
+      "name": "awrshift/agent-memory-kit",
+      "url": "https://github.com/awrshift/agent-memory-kit",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/awrshift/agent-memory-kit",
+      "title": "GitHub - awrshift/agent-memory-kit: Multi-Agent Driven Development Kit for Claude Code: you talk to one agent, it runs the team \u2014 a main session orchestrates full sessions and their subagents through brief, report and acceptance files; memory as plain dated files lets any session be cleared without losing the work. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0135.webp"
+    },
+    {
+      "index": 136,
+      "name": "awss1i/checking-a-page",
+      "url": "https://github.com/awss1i/assay/tree/main/plugins/assay/skills/checking-a-page",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/awss1i/assay/tree/main/plugins/assay/skills/checking-a-page",
+      "title": "assay/plugins/assay/skills/checking-a-page at main \u00b7 awss1i/assay \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0136.webp"
+    },
+    {
+      "index": 137,
+      "name": "bablobanov/hermes-agent-telegram-checklist",
+      "url": "https://github.com/bablobanov/hermes-agent-telegram-checklist",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/bablobanov/hermes-agent-telegram-checklist",
+      "title": "GitHub - bablobanov/hermes-agent-telegram-checklist: Native Telegram checklists (To-Do lists) for Hermes Agent - create, read, append and toggle interactive checklist messages in chats and forum topics via a Telethon user session \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0137.webp"
+    },
+    {
+      "index": 138,
+      "name": "backtrue/thinkwithblack-skill",
+      "url": "https://github.com/backtrue/thinkwithblack-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/backtrue/thinkwithblack-skill",
+      "title": "GitHub - backtrue/thinkwithblack-skill: 365 free AI marketing skills (zh-TW/en) for ChatGPT, Claude, Gemini, Claude Code & Cursor \u2014 copywriting, ads budget, margin, CRM, email. 365 \u500b\u514d\u8cbb AI \u884c\u92b7 Skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0138.webp"
+    },
+    {
+      "index": 139,
+      "name": "baskduf/codex-fable5",
+      "url": "https://github.com/baskduf/FableCodex/tree/main/plugins/codex-fable5/skills/codex-fable5",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/baskduf/FableCodex/tree/main/plugins/codex-fable5/skills/codex-fable5",
+      "title": "FableCodex/plugins/codex-fable5/skills/codex-fable5 at main \u00b7 baskduf/FableCodex \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0139.webp"
+    },
+    {
+      "index": 140,
+      "name": "beastlabai/multi-llm",
+      "url": "https://github.com/beastlabai/multi-llm-plugin/tree/master/skills/multi-llm",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/beastlabai/multi-llm-plugin/tree/master/skills/multi-llm",
+      "title": "multi-llm-plugin/skills/multi-llm at master \u00b7 beastlabai/multi-llm-plugin \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0140.webp"
+    },
+    {
+      "index": 141,
+      "name": "BehiSecc/vibesec",
+      "url": "https://github.com/BehiSecc/VibeSec-Skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/BehiSecc/VibeSec-Skill",
+      "title": "GitHub - BehiSecc/VibeSec-Skill: This skill helps Claude write secure code and prevent common vulnerabilities. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0141.webp"
+    },
+    {
+      "index": 142,
+      "name": "better-auth/best-practices",
+      "url": "https://officialskills.sh/better-auth/skills/best-practices",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/better-auth/skills/best-practices",
+      "title": "Better Auth/best-practices \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0142.webp"
+    },
+    {
+      "index": 143,
+      "name": "better-auth/create-auth",
+      "url": "https://officialskills.sh/better-auth/skills/create-auth",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/better-auth/skills/create-auth",
+      "title": "Better Auth/create-auth \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0143.webp"
+    },
+    {
+      "index": 144,
+      "name": "better-auth/emailAndPassword",
+      "url": "https://officialskills.sh/better-auth/skills/emailAndPassword",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/better-auth/skills/emailAndPassword",
+      "title": "Better Auth/emailAndPassword \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0144.webp"
+    },
+    {
+      "index": 145,
+      "name": "better-auth/explain-error",
+      "url": "https://officialskills.sh/better-auth/skills/explain-error",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/better-auth/skills/explain-error",
+      "title": "Better Auth/explain-error \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0145.webp"
+    },
+    {
+      "index": 146,
+      "name": "better-auth/organization",
+      "url": "https://officialskills.sh/better-auth/skills/organization",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/better-auth/skills/organization",
+      "title": "Better Auth/organization \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0146.webp"
+    },
+    {
+      "index": 147,
+      "name": "better-auth/providers",
+      "url": "https://officialskills.sh/better-auth/skills/providers",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/better-auth/skills/providers",
+      "title": "Better Auth/providers \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0147.webp"
+    },
+    {
+      "index": 148,
+      "name": "better-auth/twoFactor",
+      "url": "https://officialskills.sh/better-auth/skills/twoFactor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/better-auth/skills/twoFactor",
+      "title": "Better Auth/twoFactor \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0148.webp"
+    },
+    {
+      "index": 149,
+      "name": "bevibing/tutor-skills",
+      "url": "https://github.com/bevibing/tutor-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/bevibing/tutor-skills",
+      "title": "GitHub - bevibing/tutor-skills: A Claude Code skill that turns PDFs, docs, and codebases into Obsidian study vaults \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0149.webp"
+    }
+  ],
+  "categoryComplete": false
+}
