@@ -1,0 +1,25 @@
+name: Add verified Discover screenshots
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/restore-discover-screens.yml]
+permissions:
+  contents: write
+jobs:
+  add-shots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - run: python scripts/restore_discover_screens.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html assets/discover-pages
+          git commit -m "Add three authentic Discover source screenshots"
+          git push origin HEAD:main
