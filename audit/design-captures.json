@@ -53,7 +53,8 @@
     {
       "name": "Microsoft Designer",
       "source": "https://designer.microsoft.com/",
-      "title": "Microsoft Designer - Stunning designs in a flash"
+      "title": "Microsoft Designer - Stunning designs in a flash",
+      "method": "connected page reader; replaced blank or error capture"
     },
     {
       "name": "Photopea",
@@ -103,7 +104,8 @@
     {
       "name": "Vectary",
       "source": "https://www.vectary.com/",
-      "title": "The collaborative platform for AI-accelerated ideation and interactive 3D | Vectary"
+      "title": "The collaborative platform for AI-accelerated ideation and interactive 3D | Vectary",
+      "method": "connected page reader; replaced blank or error capture"
     },
     {
       "name": "Sketchfab",
