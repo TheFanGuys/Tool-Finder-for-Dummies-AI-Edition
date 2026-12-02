@@ -1,0 +1,792 @@
+[
+  {
+    "url": "https://github.com/TimMcCauley/nintynine-boundaries",
+    "final": "https://github.com/homingpigeom/nintynine-boundaries",
+    "status": 200,
+    "answer": "Type and Purpose: A simple command line utility to generate administrative boundary polygons from OpenStreetMap via Overpass and OSM Land Polygons.\n\nSetup: Install via pip (`pip install nintynine-boundaries`). For development, use poetry (`poetry install`). Requires Python 3.10+ and GDAL/GEOS libraries.\n\nFirst Operation: Generate the maritime boundary as GeoJSON for Australia (admin level 2 only):\n`make_boundary --alpha2 AU --formats geojson`\n\nSample Project: Generate the maritime and land boundary as GeoJSON, GeoPackage and ESRI Shapefile for Spain:\n`make_boundary --alpha2 ES --formats geojson shp gpkg --land_data_dir /path/to/land-polygons-split-4326`\n\nCautions: Land boundary generation for large territories can take 30–45 minutes and require up to 8GB of memory. Shapefile format truncates the tags field to 254 characters due to DBF limits. GeoJSON is automatically skipped for geometries with over 50,000 coordinates. Requires an active internet connection.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/gadomski/antimeridian",
+    "final": "https://github.com/gadomski/antimeridian",
+    "status": 200,
+    "answer": "**Type and Purpose:** A Python package to fix shapes and GeoJSON geometries that cross the antimeridian (180th meridian).\n\n**Setup:**\n```\npython -m pip install antimeridian\n```\n\n**First Operation:**\n```\nimport antimeridian\nfixed = antimeridian.fix_geojson(geojson)\n```\n\n**Sample Project:** Fixing an input JSON file via the CLI:\n```\npython -m pip install 'antimeridian[cli]'\nantimeridian fix input.json > output.json\n```\n\n**Cautions:** `fix_geojson` mutates the input dictionary in-place. Use `copy.deepcopy(geojson)` if you need to preserve the original.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/placemark/betterknown",
+    "final": "https://github.com/placemark/betterknown",
+    "status": 200,
+    "answer": "Type and purpose: Modern parser and stringifier for WKT, EWKT, and GeoJSON in 100% TypeScript.\nSetup and first operation: Install and import `wktToGeoJSON` and `geoJSONToWkt` from \"betterknown\". First operation example: `wktToGeoJSON('SRID=3857;POINT(-400004.3 60000.1)', { proj: proj4 })`.\nSample project: Converting & reprojecting an EWKT string and converting GeoJSON to WKT.\nCautions: The page mentions no specific cautions about data, account, fees, or output.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/placemark/check-geojson",
+    "final": "https://github.com/placemark/check-geojson",
+    "status": 200,
+    "answer": "Type and Purpose: A parser and validator for GeoJSON strings, tailored to validating user-generated GeoJSON content or troubleshooting received GeoJSON.\n\nSetup & First Operation:\n```\npnpm add @placemarkio/check-geojson\n```\n```\nimport { check } from \"@placemarkio/check-geojson\"\n\nlet geojsonObject;\ntry {\n  geojsonObject = check('… geojson string …')\n} catch (e) {\n  /// e.issues\n}\n```\n\nSample Project: Checking issues in a JSON stringified GeoJSON object:\n```\nconst issues = getIssues(JSON.stringify(geojsonObject));\nif (issues.length > 0) {\n  // ...\n}\n```\n\nCautions: The API is not yet stable. If your GeoJSON is already an object, you must convert it to a string first and re-parse it, incurring a performance penalty.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/berlinermorgenpost/cogran",
+    "final": "https://github.com/funkeinteraktiv/cogran",
+    "status": 200,
+    "answer": "Type and purpose: A command-line tool (cogran.js) for combining data of different spatial granularity, allowing spatial re-organization of geodata containing quantitative information.\n\nBeginner setup:\n```\ngit clone https://github.com/berlinermorgenpost/cogran.git\ncd /path/to/cogran\nnpm install\nnpm link\n```\nRequires node.js 5.0 or higher. Use GeoJSON files with WGS84 (EPSG: 4326) coordinate system.\n\nFirst operation:\n```\ncogran -d -i path/input.geojson -t path/target.geojson -o path/output.geojson --attr attributeName\n```\n\nRealistic sample project:\n```\ncogran -d -i testdata/berlin/kriminalitaet_bezirksregionen.geojson -t testdata/berlin/447_lor_planungsraeume.geojson -o testdata/berlin/arealWeighting_kriminalitaet_bezirksregionenToPlanungsraeume.geojson --attr Alle_2012\n```\n\nCautions:\n- Project is still under development.\n- Only use GeoJSON files with WGS84 (EPSG: 4326) as coordinate system.\n- Negative attribute values may result due to missing endpoints of linear regression line.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/hyperknot/country-levels-export",
+    "final": "https://github.com/hyperknot/country-levels-export",
+    "status": 200,
+    "answer": "- **Type and Purpose:** Export repository for country-levels containing data files, folders (docs, geojson), JSON files (fips.json, iso1.json, iso2.json), and a README.md.\n- **Specific Beginner Setup and First Operation:** Not available on the page.\n- **Realistic Sample Project:** Not available on the page.\n- **Caution about Data, Account, Fees or Output:** GeoJSON files are from OpenStreetMap (© OpenStreetMap contributors); population information and corrections are from Wikidata (CC0 License); US County shapes and FIPS codes are from the US Census Bureau; Brazilian municipality data and IBGE codes are from IBGE.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/csv2geojson",
+    "final": "https://github.com/mapbox/csv2geojson",
+    "status": 200,
+    "answer": "Type and Purpose: Converts CSV and TSV files into GeoJSON data suitable for maps.\n\nSetup and First Operation:\n```\nnpm install -g csv2geojson\ncsv2geojson geodata.csv > geodata.geojson\n```\n\nSample Project: Convert a CSV file to GeoJSON using the binary command line tool with specified latitude and longitude columns.\n\nCautions: Err has any parsing errors (non-falsy if latitude and longitude values cannot be detected or if there are invalid rows in the file).",
+    "error": null
+  },
+  {
+    "url": "https://github.com/dpmcmlxxvi/de9im",
+    "final": "https://github.com/dpmcmlxxvi/de9im",
+    "status": 200,
+    "answer": "**Type and Purpose:** A JavaScript library providing spatial predicate functions defined by the Dimensionally Extended Nine-Intersection Model (DE-9IM) for GeoJSON objects.\n\n**Setup and First Operation:** \nIn Node:\n```\nnpm install de9im\nconst de9im = require('de9im');\n```\nFirst operation:\n```\nconst line = {'type': 'LineString', 'coordinates': [[0, 0], [1, 1], [2, 2]]};\nconst point = {'type': 'Point', 'coordinates': [1, 1]};\nde9im.contains(line, point);\n```\n\n**Sample Project:** Testing if a line contains a point or is disjoint from it using `de9im.contains(line, point)` or `de9im.disjoint(line, point)`.\n\n**Cautions:** Data must be in WGS 84 coordinates. Complex geometries with self-intersections or repeated coordinates may produce invalid results. Coordinates should be truncated to avoid precision over 6 decimal places. Unsupported geometry types throw exceptions unless the optional `error` argument is set to false.",
+    "error": null
+  },
+  {
+    "url": "http://dropchop.io/",
+    "final": "https://dropchop.io/",
+    "status": 200,
+    "answer": "Type and Purpose: A web-based geospatial tool (dropchop) to upload files and perform GIS operations.\n\nSetup and First Operation: Drag and drop files onto the page to show them in the layer list, or use example data/US States. Select specific layers to unlock available geospatial operations on the right.\n\nSample Project: Calculate a buffer for input features for a given radius using the buffer operation.\n\nCautions: The page provides no information about data, account, fees, or output cautions.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/project-open-data/esri2open",
+    "final": "https://github.com/project-open-data/esri2open",
+    "status": 200,
+    "answer": "- Type and Purpose: An ESRI toolbox and python script that exports ESRI Feature Classes to open data formats (CSV, JSON, SQLite, GeoJSON, and TopoJSON).\n- Beginner Setup: Copy the .tbx file and the .py file to any local directory, run ArcGIS desktop software (e.g. ArcCatalog), right-click and choose 'Add Toolbox' to add the .tbx file, then double-click the desired script.\n- First Operation: Run \"ESRI To Open\" by selecting a Feature Class and an Output Dataset format.\n- Sample Project: Exporting one feature to an open format using the \"ESRI To Open\" tool.\n- Cautions: Does not handle blob fields or raster fields.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/vancebw/eudr-geojson-fixtures",
+    "final": "https://github.com/vancebw/eudr-geojson-fixtures",
+    "status": 200,
+    "answer": "Type and purpose: Open test fixtures for validating EUDR geolocation files (plot data under Regulation (EU) 2023/1115).\nBeginner setup and first operation: Open the free EUDR GeoJSON validator, paste a fixture's contents (valid or invalid), and compare reported findings against the fixture index.\nRealistic sample project: Coffee plot ≤ 4 ha as a single six-decimal point (`fixtures/valid/point-under-4ha.geojson`) or Cocoa plot ≈ 25 ha polygon (`fixtures/valid/polygon-over-4ha.geojson`).\nCautions: Every coordinate is synthetic (plots do not exist) to avoid privacy-sensitive supplier data.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/featureserver/featureserver",
+    "final": "https://github.com/koopjs/FeatureServer",
+    "status": 200,
+    "answer": "Type and Purpose: An open source implementation of the GeoServices specification meant to be used as a plugin to Express.\nSetup and First Operation: Use as an Express plugin by requiring `featureserver`, setting up a basic express server and handler with `FeatureServer.route(req, res, data)`, and configuring routes for GET and POST requests.\nSample Project: An Express server example using `const FeatureServer = require('featureserver')`, setting up routes for `/FeatureServer`, `/FeatureServer/layers`, `/FeatureServer/:layer`, and `/FeatureServer/:layer/:method`, and handling requests with `FeatureServer.route`.\nCautions: The project is deprecated and now migrated to a package in the Koop monorepo (`@koopjs/featureserver`), with no maintenance intended.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/toblerity/fiona",
+    "final": "https://github.com/toblerity/fiona",
+    "status": 200,
+    "answer": "**Type and purpose:** Python modules and a command line interface that streams simple feature data to and from GIS formats like GeoPackage and Shapefile.\n\n**Setup:** `pip install fiona`\n\n**First operation / Sample project:** Read features from a source data file, change their geometry attributes using Shapely, and write them to a new data file:\n```python\nimport fiona\nfrom fiona import Feature, Geometry\nfrom shapely.geometry import mapping, shape\n\nwith fiona.open(\"zip+https://github.com/Toblerity/Fiona/files/11151652/coutwildrnp.zip\") as src:\n    profile = src.profile\n    profile[\"schema\"][\"geometry\"] = \"Point\"\n    profile[\"driver\"] = \"GPKG\"\n    with fiona.open(\"centroids.gpkg\", \"w\", **profile) as dst:\n        for feat in src.filter(bbox=(-107.0, 37.0, -105.0, 39.0)):\n            centroid_shp = shape(feat.geometry).centroid\n            new_geom = Geometry.from_dict(centroid_shp)\n            dst.write(Feature(geometry=new_geom, properties=f.properties))\n```\n\n**Cautions:** Binary distributions (wheels) are not tested for compatibility with all other binary wheels, conda packages, or QGIS, and omit many GDAL optional format drivers.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/gregoiredavid/france-geojson",
+    "final": "https://github.com/gregoiredavid/france-geojson",
+    "status": 200,
+    "answer": "**Type and Purpose:** A GeoJSON dataset containing paths of French geographical and administrative entities (regions, departments, cantons, arrondissements, communes) for mapping and spatial analysis.\n\n**Setup and First Operation:** Download the repository or specific files (such as `regions.geojson`), or convert raw SHP files using Mapshaper with commands like `mapshaper -i input.shp snap -proj wgs84 -simplify 25% weighted keep-shapes -o format=geojson precision=0.00001 output.json`.\n\n**Sample Project:** Displaying the departments of the Bourgogne-Franche-Comté region using `departements-bourgogne-franche-comte.geojson`.\n\n**Cautions:** Missing data for Mayotte, Martinique, and certain overseas collectivities (COM) like French Polynesia, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon, and Wallis-et-Futuna. Subject to the Etalab Open Licence via Admin Express terms of use.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/simonepri/geo-maps",
+    "final": "https://github.com/simonepri/geo-maps",
+    "status": 200,
+    "answer": "**Type and Purpose:** A project that programmatically extracts maps from open databases like OpenStreetMap, providing ready-to-use GeoJSON maps.\n\n**Setup and First Operation:** Run `npm i` then `npm run test` from the root.\n\n**Sample Project:** `country-iso` (Get ISO 3166-1 alpha-3 country code for geographic coordinates) or `is-sea`.\n\n**Cautions:** All data is licensed under the Open Data Commons Public Domain Dedication and License as stated in the OpenStreetMap License. Source code is licensed under the MIT License.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/stadt-karlsruhe/geo_assigner",
+    "final": "https://github.com/stadt-karlsruhe/geo_assigner",
+    "status": 200,
+    "answer": "**Type and purpose:** A command-line tool and Python module to assign a property from one set of GeoJSON features to another.\n\n**Beginner setup and first operation:** \nSetup: `pip install -e git+https://https://github.com/stadt-karlsruhe/geo_assigner.git#egg=geo_assigner`\nFirst operation: `geo_assigner districts.geojson trees.geojson DistrictName output.geojson`\n\n**Realistic sample project:** Adding the name of the district a tree is located in to each tree feature using `trees.geojson` and `districts.geojson`.\n\n**Cautions:** The provided page text contains no cautions about data, accounts, fees, or output.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/geobuf",
+    "final": "https://github.com/mapbox/geobuf",
+    "status": 200,
+    "answer": "Type and purpose: Compact binary encoding for geographic data providing nearly lossless compression of GeoJSON data into protocol buffers.\nSetup: `npm install geobuf` or `npm install -g geobuf`.\nFirst operation: `const buffer = geobuf.encode(geojson, new Pbf());` or `json2geobuf data.json > data.pbf`.\nSample project: Converting GeoJSON to Geobuf (`json2geobuf data.json > data.pbf`) or turning a Shapefile into Geobuf (`shp2geobuf myshapefile > data.pbf`).\nCautions: The encoding schema is not stable yet. Coordinates are encoded with precision of 6 digits after the decimal point (about 10cm). For big files, `geobuf2json` can be slow due to native `JSON.stringify`.",
+    "error": null
+  },
+  {
+    "url": "https://tomscholz.github.io/geojson-editor/",
+    "final": "https://tomscholz.github.io/geojson-editor/",
+    "status": 200,
+    "answer": "The page provides a GeoJSON editor. No setup, operation, sample project, or cautions are mentioned.",
+    "error": null
+  },
+  {
+    "url": "https://formatjsononline.com/geojson-formatter",
+    "final": "https://formatjsononline.com/geojson-formatter",
+    "status": 200,
+    "answer": "Type and purpose: A browser-based GeoJSON formatter and validator to format, minify, and check geographic data structures.\n\nSetup and operation: Input data by pasting text or uploading a .geojson/.json file, select \"Format\" or \"Minify\", configure settings, and click \"Format\" or \"Minify\" to process.\n\nSample project: A FeatureCollection with a Point feature containing name properties and coordinates.\n\nCautions: Ensure coordinates are in [longitude, latitude] order and polygon rings are closed. All processing happens locally in your browser, keeping data secure and private.",
+    "error": null
+  },
+  {
+    "url": "https://open-innovations.github.io/geojson-minify/",
+    "final": "https://open-innovations.github.io/geojson-minify/",
+    "status": 200,
+    "answer": "Type and purpose: Web-based GeoJSON minifier (compressor) to reduce file sizes and make web-mapping quicker.\nSetup and first operation: Drop a GeoJSON file into the page (or click to browse files), adjust coordinate precision, and save the minified GeoJSON.\nSample project: None on page.\nCautions: Assumes GeoJSON conforms to RFC 7946 (2016), meaning coordinates are in WGS 84. No other cautions mentioned.",
+    "error": null
+  },
+  {
+    "url": "https://9revolution9.com/tools/geo/geojson-viewer",
+    "final": "https://9revolution9.com/tools/geo/geojson-viewer",
+    "status": 200,
+    "answer": "**Type and Purpose:** A browser-based GeoJSON Viewer & Validator that draws GeoJSON on a map and validates it against RFC 7946 (checking ring closure, winding order, coordinate ranges, and bbox matches).\n\n**Setup & First Operation:** Paste your GeoJSON into the text area and press View GeoJSON.\n\n**Sample Project:** A FeatureCollection containing Tokyo and Osaka point features.\n\n**Cautions:** Parsing, validation, and rendering run entirely in your browser and nothing is uploaded to a server. Coordinate order must be longitude then latitude, and projected coordinate systems must be reprojected to WGS84 first.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/geojson-coords",
+    "final": "https://github.com/mapbox/geojson-coords",
+    "status": 200,
+    "answer": "**Type and purpose:** A JavaScript package to extract coordinates from GeoJSON.\n**Setup:** Run `npm install --save @mapbox/geojson-coords`.\n**First operation:** Require the package (`var geojsonCoords = require('@mapbox/geojson-coords');`) and pass a valid GeoJSON object to `coords(geojson)`.\n**Sample project:** Pass a `GeometryCollection` containing a Point and a LineString to `geojsonCoords()` to return a single array of coordinates (`[[100, 0], [101, 0], [102, 1]]`).\n**Cautions:** None stated on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/geojson-extent",
+    "final": "https://github.com/mapbox/geojson-extent",
+    "status": 200,
+    "answer": "- **Type and Purpose:** JavaScript package/tool to compute an extent given a GeoJSON object.\n- **Beginner Setup:** `npm install --save @mapbox/geojson-extent`\n- **First Operation:** \n  ```js\n  var geojsonExtent = require('geojson-extent');\n  geojsonExtent({ type: 'Point', coordinates: [0, 0] });\n  ```\n- **Sample Project:** Compute extent or use the CLI binary with stdin: `geojson-extent < file.geojson`\n- **Caution:** Invalid objects will return `null`.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/tmcw/geojson-flatten",
+    "final": "https://github.com/tmcw/geojson-flatten",
+    "status": 200,
+    "answer": "Type and Purpose: A tool to flatten MultiPoint, MultiPolygon, MultiLineString, and GeometryCollection geometries in GeoJSON files into simple non-complex geometries.\n\nSetup and First Operation:\nInstall via:\n```\nnpm install --save geojson-flatten\n```\nOr download `geojson-flatten.js`. First operation example:\n```\nlet flatten = require('geojson-flatten');\n\nflattened = flatten(geojsonObject);\n```\n\nSample Project: Not provided on the page.\n\nCautions: Not provided on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/andrewharvey/geojson-id-streaming",
+    "final": "https://github.com/andrewharvey/geojson-id-streaming",
+    "status": 200,
+    "answer": "The page does not contain information to answer all requested parts (such as a realistic sample project, or cautions regarding data, accounts, fees, or output).",
+    "error": null
+  },
+  {
+    "url": "https://github.com/armanjr/geojson-indoor-tools",
+    "final": "https://github.com/armanjr/geojson-indoor-tools",
+    "status": 200,
+    "answer": "**Type and Purpose:** A collection of Python scripts to edit and modify GeoJSON data, focusing on indoor features.\n\n**Setup and First Operation:** Beginner setup requires Python scripts from the repository. First operation can be run using a command such as `python3 features-inside-area.py`.\n\n**Realistic Sample Project:** Processing indoor spatial data, such as removing features outside an area, adding polygon heights, creating walls from polygon rooms, or cutting out room doors from polygons.\n\n**Cautions:** \n- Multiple doors for a single wall is NOT supported.\n- Setting `circle_radius_cm` to a big number will cause problems in finding the correct wall for a door.\n- The page does not mention data, account, or fee cautions.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/chrieke/geojson-invalid-geometry",
+    "final": "https://github.com/chrieke/geojson-invalid-geometry",
+    "status": 200,
+    "answer": "- **Type and Purpose:** A GitHub repository providing a list of GeoJSON invalid and problematic geometry issues accompanied by example files.\n- **Beginner Setup and First Operation:** Not provided.\n- **Realistic Sample Project:** Not provided.\n- **Caution:** Self-intersection cleanup using a zero-buffer operation might lead to unintended changes of the geometry for larger self-intersections as significant parts could be removed.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/opendatalab-de/geojson-jackson",
+    "final": "https://github.com/opendatalab-de/geojson-jackson",
+    "status": 200,
+    "answer": "Type and purpose: A small package of all GeoJson POJOs (Plain Old Java Objects) for serializing and deserializing objects via JSON Jackson Parser, conforming to the 2008 GeoJSON specification.\n\nSetup: Add the Maven dependency:\n```\n<dependency>\n <groupId>de.grundid.opendatalab</groupId>\n <artifactId>geojson-jackson</artifactId>\n <version>1.14</version>\n</dependency>\n```\n\nFirst operation / sample project: Read a FeatureCollection directly:\n```\nFeatureCollection featureCollection =\n\tnew ObjectMapper().readValue(inputStream, FeatureCollection.class);\n```\nOr write JSON:\n```\nFeatureCollection featureCollection = new FeatureCollection();\nfeatureCollection.add(new Feature());\nString json= new ObjectMapper().writeValueAsString(featureCollection);\n```\n\nCautions: None stated on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/tmcw/geojson-join",
+    "final": "https://github.com/node-geojson/geojson-join",
+    "status": 200,
+    "answer": "Type and purpose: A GitHub repository for geojson-join, used to join a stream of GeoJSON against a dataset.\n\nSetup: \n```\nnpm install -g geojson-join\n```\n\nFirst operation:\n```\n$ geojson-join test/against.json \\\n    --againstField=id \\\n    --geojsonField=id < test/random.geojson\n```\n\nSample project: Joining against a dbf format:\n```\n$ geojson-join --format=dbf \\\n    test/against.dbf \\\n    --againstField=id \\\n    --geojsonField=id < test/random.geojson\n```\n\nCautions: The page mentions that this repository was archived by the owner on Jan 30, 2019, and is now read-only. No cautions about data, account, fees, or output are provided.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/maxogden/geojson-js-utils",
+    "final": "https://github.com/max-mapper/geojson-js-utils",
+    "status": 200,
+    "answer": "**Type and Purpose:** JavaScript helper functions for manipulating and working with GeoJSON objects.\n**Setup:** Load up in a browser OR `npm install geojson-utils`, then require it: `var gju = require('geojson-utils');`\n**First Operation:** `gju.pointInPolygon({\"type\":\"Point\",\"coordinates\":[3,3]}, {\"type\":\"Polygon\", \"coordinates\":[[[0,0],[6,0],[6,6],[0,6]]]})`\n**Realistic Sample Project:** Filtering rectangular result sets by circular radius after retrieving results from bounding box queries.\n**Cautions:** Provided AS IS without warranty of any kind, express or implied; authors or copyright holders shall not be liable for any claim, damages, or other liability.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/geojson-mapnikify",
+    "final": "https://github.com/mapbox/geojson-mapnikify",
+    "status": 200,
+    "answer": "**Type and Purpose:** Transform GeoJSON objects into Mapnik XML stylesheets with embedded GeoJSON data and simplestyle-spec-derived styles.\n**Setup and First Operation:** Install as dependency (`npm install --save @mapbox/geojson-mapnikify`) or binary (`npm install -g @mapbox/geojson-mapnikify`). Run binary taking a single GeoJSON file: `geojson-mapnikify test/data/point-retina.geojson > stylesheet.xml`.\n**Sample Project:** `geojson-mapnikify test/data/point-retina.geojson > stylesheet.xml` or `geojson-mapnikify test/data/point-retina.geojson retina > stylesheet-retina.xml`.\n**Cautions:** Repository is archived and no longer actively maintained by Mapbox. Features with a `marker-url` write images into a temporary directory using a 5-second default timeout.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/geojson-merge",
+    "final": "https://github.com/mapbox/geojson-merge",
+    "status": 200,
+    "answer": "Type and purpose: A JavaScript package/CLI tool to merge multiple GeoJSON files into one FeatureCollection.\n\nSetup and first operation:\n```bash\nnpm install --save @mapbox/geojson-merge\n```\n```javascript\nvar geojsonMerge = require('@mapbox/geojson-merge');\nvar mergedGeoJSON = geojsonMerge.merge([\n  { type: 'Point', coordinates: [0, 1] },\n  { type: 'Feature', geometry: { type: 'Point', coordinates: [0, 1] }, properties: {} }\n]);\n```\n\nSample project:\n```bash\ngeojson-merge file.geojson otherfile.geojson > combined.geojson\n```\n\nCautions: None stated on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/andrewharvey/geojson-mesh",
+    "final": "https://github.com/andrewharvey/geojson-mesh",
+    "status": 200,
+    "answer": "Type and purpose: A command line tool to extract borders of GeoJSON Polygons into a non-overlapping set of LineString's.\n\nSetup and first operation: Run `npm install` to build, then run `geojson-mesh [--explode] < input.geojson > output.geojson`.\n\nSample project: An example file named `example.geojson` is provided in the repository.\n\nCautions: The provided page does not contain cautions about data, accounts, fees, or output.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/haoliangyu/geojson-multiply",
+    "final": "https://github.com/haoliangyu/geojson-multiply",
+    "status": 200,
+    "answer": "**Type and Purpose:** A software library to multiply single type geojsons into a multi type geojson.\n**Setup and First Operation:** Install using `npm install geojson-multiply`, then require it in code using `var multiply = require('geojson-multiply');` and call `multiply(geojsons[, options])`.\n**Sample Project:** Combining two Point feature geojsons (`geojsonA` and `geojsonB`) with properties using an `onEachFeature` function to aggregate counts and return a MultiPoint geometry feature.\n**Cautions:** If the operation fails, the function will return a `null`.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/geojson-normalize",
+    "final": "https://github.com/mapbox/geojson-normalize",
+    "status": 200,
+    "answer": "Type and purpose: A JavaScript package to normalize any GeoJSON object into a GeoJSON FeatureCollection.\n\nSetup and first operation: Install via `npm install --save @mapbox/geojson-normalize` and use the API function `normalize(object) -> featurecollection object`.\n\nSample project: Not provided on the page.\n\nCautions: None mentioned on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/node-geojson/geojson-pick",
+    "final": "https://github.com/node-geojson/geojson-pick",
+    "status": 200,
+    "answer": "Type and Purpose: A GitHub repository for geojson-pick, which picks properties from features in a GeoJSON FeatureCollection.\n\nSetup: \n```\nnpm install -g geojson-pick\n```\n\nFirst Operation / Sample Project:\n```\ngeojson-pick PROPERTYNAME1 < file.geojson > output.geojson\n```\n\nCautions: None mentioned on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/andrewharvey/geojson-polygon-labels",
+    "final": "https://github.com/andrewharvey/geojson-polygon-labels",
+    "status": 200,
+    "answer": "- **Type & Purpose:** Command line tool to generate point labels from GeoJSON polygons.\n- **Beginner Setup:** `npm install --global geojson-polygon-labels`\n- **First Operation:** `geojson-polygon-labels layer.geojson > labels.geojson`\n- **Realistic Sample Project:** Processing a polygon layer file (`layer.geojson`) to output labeled points (`labels.geojson`).\n- **Cautions:** None stated on the page regarding data, account, fees, or output.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/developmentseed/geojson-pydantic",
+    "final": "https://github.com/developmentseed/geojson-pydantic",
+    "status": 200,
+    "answer": "Type and purpose: Pydantic models matching the GeoJSON specification rfc7946, used for creating or validating geojson data.\n\nBeginner setup:\n```\npython -m pip install -U pip\npython -m pip install geojson-pydantic\n```\nFirst operation: Not provided on the page.\n\nRealistic sample project: Not provided on the page.\n\nCautions: Not provided on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/tmcw/geojson-random",
+    "final": "https://github.com/tmcw/geojson-random",
+    "status": 200,
+    "answer": "- **Type and Purpose:** Generate random GeoJSON features. Usable in node.js and in browsers with browserify.\n- **Beginner Setup and First Operation:** \n  ```bash\n  npm install -g geojson-random\n  geojson-random\n  ```\n- **Realistic Sample Project:** \n  ```bash\n  # special fast-mode for points\n  geojson-random 10000 point-stream\n  ```\n  Or in Node.js:\n  ```javascript\n  var random = require('geojson-random');\n  ```\n- **Caution:** None stated on the page regarding data, account, fees, or output.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/geojson-rewind",
+    "final": "https://github.com/mapbox/geojson-rewind",
+    "status": 200,
+    "answer": "**Type and Purpose:** A JavaScript utility (mapbox/geojson-rewind) to enforce polygon ring winding order for GeoJSON, generating compliant Polygon and MultiPolygon geometries and letting drawing libraries color interior rings.\n\n**Beginner Setup & First Operation:** \nInstall as a console utility:\n```\nnpm install -g @mapbox/geojson-rewind\n```\nUse:\n```\ngeojson-rewind foo.geojson\n```\n\n**Realistic Sample Project:** Processing a GeoJSON file (`foo.geojson`) via the console utility to fix ring winding orders.\n\n**Cautions:** None stated on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/ancore/geojson-serializer",
+    "final": "https://github.com/ancore/geojson-serializer",
+    "status": 200,
+    "answer": "- Type and Purpose: A Java library containing a `JsonSerializer` and annotations to serialize any POJO as GeoJSON.\n- Setup and First Operation: Add the Maven dependency, annotate a POJO with `@GeoJson` and `@JsonSerialize(using = GeoJsonSerializer.class)`, register `JtsModule` on an `ObjectMapper`, and serialize using `objectMapper.writeValueAsString(object)`.\n- Sample Project: An `Attraction` class representing a Feature with UUID `id`, `name`, `description`, and a JTS `Point` location serialized via `ObjectMapper`.\n- Cautions: None mentioned.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/ben-n93/geojson-shave",
+    "final": "https://github.com/ben-nour/geojson-shave",
+    "status": 200,
+    "answer": "**Type and Purpose:** A command-line tool for reducing the size of GeoJSON files by reducing coordinate precision, eliminating whitespace, and optionally modifying properties.\n\n**Setup and First Operation:** \nInstall using:\n```\n$ pip install geojson-shave\n```\nRun first operation:\n```\n$ geojson-shave roads.geoson\n```\n\n**Realistic Sample Project:** \n```\n$ geojson-shave roads.geojson -d 3\n```\n\n**Cautions:** Using fewer decimal places can result in a loss of accuracy (e.g., the fifth decimal place distinguishes trees from each other at up to 1.1 m).",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/geojson-summary",
+    "final": "https://github.com/mapbox/geojson-summary",
+    "status": 200,
+    "answer": "Type and purpose: Generate a plain-english summary of what is in a GeoJSON file.\nBeginner setup: Run `npm install geojson-summary`.\nFirst operation: Call `summary(geojson, options)` given a GeoJSON object to return an object with `sentence` and `parts` members.\nRealistic sample project: The provided example takes an array containing a Feature with a Polygon geometry and returns `{ sentence: '1 polygon', parts: ['1 polygon'] }`.\nCaution: The provided page does not contain cautions about data, accounts, fees, or output.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/juliuste/geojson-svgify",
+    "final": "https://github.com/juliuste/geojson-svgify",
+    "status": 200,
+    "answer": "**Type and purpose:** A JavaScript library to convert GeoJSON geometry paths to virtual-dom `<polyline>` nodes using a projection.\n\n**Setup and first operation:**\n```\nnpm install geojson-svgify\n```\nFirst operation:\n```\nconst svgify = require('geojson-svgify')\nconst polylines = svgify(geoJSON, {projection: myProjection})\n```\n\n**Realistic sample project:** Converting loaded GeoJSON file data with a custom projection `const myProjection = ([lon, lat]) => [lon, lat]` into polylines, bounding box calculation via `@turf/bbox`, wrapping in an SVG via `virtual-hyperscript-svg`, and converting to HTML using `virtual-dom-stringify`.\n\n**Cautions:** None stated.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/derhuerst/geojson-to-svg-cli",
+    "final": "https://github.com/derhuerst/geojson-to-svg-cli",
+    "status": 200,
+    "answer": "**Type and purpose:** Command line tool to convert GeoJSON to SVG.\n**Setup and first operation:** Run directly using npx: `cat example.geo.json | npx geojson-to-svg-cli > example.svg` or install globally: `npm install -g geojson-to-svg-cli` then run `cat example.geo.json | geojson-to-svg-cli > example.svg`.\n**Sample project:** `cat example.geo.json | npx geojson-to-svg-cli > example.svg` or `cat example.geo.json | geojson-to-svg -p lambert > example.svg`.\n**Cautions:** The page contains no specific cautions about data, accounts, fees, or output.",
+    "error": null
+  },
+  {
+    "url": "https://gitlab.com/mjbecze/GeoJSON-Validation",
+    "final": "https://gitlab.com/mjbecze/GeoJSON-Validation",
+    "status": 200,
+    "answer": "- **Type and Purpose:** A GeoJSON Validation Library to check whether JSON objects are valid GeoJSON based on the GeoJSON Format Specification revision 1.0.\n- **Beginner Setup:** `npm install geojson-validation`\n- **First Operation:** \n  ```javascript\n  const gjv = require(\"geojson-validation\");\n  if(gjv.valid(validFeatureCollection)){ console.log(\"this is valid GeoJSON!\"); }\n  ```\n- **Sample Project:** Testing a `validFeatureCollection` object containing a Point and a LineString, or checking an `invalidFeature` with `gjv.isFeature(invalidFeature, true)`.\n- **Cautions:** \n  - Does not check ordering of Bounding Box coordinates.\n  - Does not check Coordinate Reference System Objects.\n  - Does not check order of rings for polygons with multiple rings.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/geojson-vt",
+    "final": "https://github.com/mapbox/geojson-vt",
+    "status": 200,
+    "answer": "Type and purpose: A highly efficient JavaScript library for slicing GeoJSON data into vector tiles on the fly, for rendering large geospatial datasets in the browser or Node.js.\n\nBeginner setup: Install using NPM (`npm install geojson-vt`), then import as an ES module (`import GeoJSONVT from 'geojson-vt';`), via CDN, or using a script tag.\n\nFirst operation: Build an initial index of tiles using `const tileIndex = new GeoJSONVT(geoJSON);`, then request a tile using `const features = tileIndex.getTile(z, x, y).features;`.\n\nSample project: Dynamically loading and rendering a US zip codes GeoJSON dataset.\n\nCautions: Treat raw tile arrays as read-only and do not hold them past the index's lifetime; GeoJSON-VT only operates on zoom levels up to 24.",
+    "error": null
+  },
+  {
+    "url": "http://geojson.org/",
+    "final": "https://geojson.org/",
+    "status": 200,
+    "answer": "**Type and purpose:** Format for encoding a variety of geographic data structures.\n**Specific beginner setup and first operation:** Not mentioned on the page.\n**Realistic sample project:** Not mentioned on the page.\n**Caution about data, account, fees or output:** Not mentioned on the page.",
+    "error": null
+  },
+  {
+    "url": "http://geojson.tools/",
+    "final": "https://geojson.tools/",
+    "status": 200,
+    "answer": "The page does not provide the actual type and purpose, specific beginner setup, first operation, realistic sample project, or cautions about data, account, fees, or output.",
+    "error": null
+  },
+  {
+    "url": "http://geojson.xyz/",
+    "final": "http://geojson.xyz/",
+    "status": 200,
+    "answer": "**Type and Purpose**: A simple, open-source website, CDN, and CLI utility for fast access to GeoJSON data for web mapping examples and experiments.\n\n**Setup and First Operation**: Use a direct URL, Mapbox.js (`L.mapbox.featureLayer().loadURL(...)`), or Leaflet + jQuery (`$.getJSON(...)`) to load a dataset endpoint, or use the CLI utility.\n\n**Sample Project**: Load Natural Earth Data datasets like `admin 1 states provinces shp` or `wgs84 bounding box` into web mapping examples via Mapbox.js or Leaflet + jQuery.\n\n**Cautions**: Data is from Natural Earth Data (Public Domain). The page lists no account, fees, data, or output cautions.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/tmcw/geojson2dsv",
+    "final": "https://github.com/node-geojson/geojson2dsv",
+    "status": 200,
+    "answer": "- Type and Purpose: A JavaScript GitHub repository providing the `geojson2dsv` module, which shuttles GeoJSON points into CSV/DSV encoding (the reverse of csv2geojson).\n- Setup and First Operation: Given a valid GeoJSON object, call `var csvString = geojson2dsv(geojsonObject)`.\n- Sample Project: Not mentioned on the page.\n- Cautions: Not mentioned on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/brycejohnston/geojson2image",
+    "final": "https://github.com/brycejohnston/geojson2image",
+    "status": 200,
+    "answer": "Type and Purpose: Ruby library for generating images from GeoJSON using the ChunkyPNG library.\n\nSetup: Add `gem 'geojson2image'` to your application's Gemfile and execute `bundle`, or install via `gem install geojson2image`.\n\nFirst Operation: Initialize a new `Geojson2image::Convert` object with JSON, width, height, padding, background, fill, stroke, and output parameters, then call `to_image`.\n\nSample Project:\n```\ngjson = '{\"type\":\"Feature\",\"geometry\":{\"type\":\"MultiPolygon\",\"coordinates\":[......'\ng2i = Geojson2image::Convert.new(\n  json: gjson,\n  width: 500,\n  height: 500,\n  padding: 50,\n  background: \"#ffffff\",\n  fill: \"#008000\",\n  stroke: \"#006400\",\n  output: \"output.png\"\n)\ng2i.to_image\n```\n\nCautions: None stated on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/stevage/geojson2ndjson",
+    "final": "https://github.com/stevage/geojson2ndjson",
+    "status": 200,
+    "answer": "Type and Purpose: A JavaScript repository providing tools (`geojson2ndjson` and `ndjson2geojson`) to convert GeoJSON files into newline-delimited JSON output (one line per feature) and vice-versa.\n\nBeginner Setup and First Operation:\nSetup: `npm install -g geojson2ndjson`\nOperation: `geojson2ndjson myfile.geojson | ...` (or `cat myfile.geojson | geojson2ndjson | ...`)\n\nRealistic Sample Project: List the properties of every feature, without the geometries:\n`geojson2ndjson myfile.geojson | ndjson-map d.properties`\n\nCautions: None mentioned on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/Rub21/geojson2osm",
+    "final": "https://github.com/Rub21/geojson2osm",
+    "status": 200,
+    "answer": "Type and Purpose: Convert geojson files to osm file.\n\nBeginner Setup and First Operation:\nInstall via:\n```\nnpm install geojson2osm\n```\nFirst operation (CLI):\n```\ngeojson2osm file.geojson > file.osm\n```\n\nRealistic Sample Project:\nConverting a FeatureCollection object containing a building Polygon with properties like `building`, `height`, and `building:levels` using Node.js:\n```\nvar geojson2osm = require('geojson2osm');\nvar geo = { ... }\ngeojson2osm.geojson2osm(geo);\n```\n\nCaution: The provided page does not contain cautions about data, accounts, fees, or output.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/DenisCarriere/geojson2osm-es6/",
+    "final": "https://github.com/DenisCarriere/geojson2osm-es6/",
+    "status": 200,
+    "answer": "Type and purpose: An ES6 library to convert GeoJSON into OpenStreetMap XML string.\n\nBeginner setup and first operation: \n$ npm install --save geojson2osm-es6\n\nRealistic sample project: Not provided on the page.\n\nCautions: Not provided on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/maxogden/geojson2rtree",
+    "final": "https://github.com/max-mapper/geojson2rtree",
+    "status": 200,
+    "answer": "**Type and Purpose:** A GitHub repository for geojson2rtree, used to generate a static rtree (using terraformer) from a set of geojson features.\n\n**Setup and First Operation:** \nSetup: `npm install geojson2rtree -g`\nFirst operation: `geojson2rtree features.geojson > features.rtree`\n\n**Sample Project:** Not provided.\n\n**Cautions:** None stated.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/gagan-bansal/geojson2svg",
+    "final": "https://github.com/gagan-bansal/geojson2svg",
+    "status": 200,
+    "answer": "**Type and Purpose:** Converts GeoJSON to an SVG string, given the SVG viewport size and map extent (client or server side).\n\n**Beginner Setup and First Operation:**\n```\nnpm install geojson2svg\n```\n```\nconst {GeoJSON2SVG} = require('geojson2svg');\nconst converter = new GeoJSON2SVG(options);\nconst svgStrings = converter.convert(geojson, options);\n```\n\n**Realistic Sample Project:** Converting a FeatureCollection with a Point, LineString, and Polygon using specified `mapExtent`, `viewportSize`, attributes, and radius (`r`).\n\n**Caution:** The library does not automatically project GeoJSON coordinates. If input GeoJSON and `mapExtent` are in WGS84, you must provide a `coordinateConverter` function. If a feature lacks a value at a specified path, the attribute key is omitted without throwing an error.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/geojsonhint",
+    "final": "https://github.com/mapbox/geojsonhint",
+    "status": 200,
+    "answer": "**Type and Purpose:** A lint tool for the GeoJSON standard providing complete, fast, standards-based validation.\n**Setup:** Install via npm: `npm install --save @mapbox/geojsonhint` or `npm install -g @mapbox/geojsonhint` for the command-line utility.\n**First Operation:** Lint a file via CLI: `geojsonhint FILE.geojson`\n**Sample Project:** Linting a GeoJSON string or object via API:\n`geojsonhint.hint(string or object, options)`\n**Cautions:** This repo has been archived and is read-only; development is paused. You can use `@placemarkio/check-geojson` instead.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/geojsonio-cli",
+    "final": "https://github.com/mapbox/geojsonio-cli",
+    "status": 200,
+    "answer": "Type and Purpose: A node.js module/CLI tool to shoot files from your shell to geojson.io for visualization and editing.\n\nSetup: \n```\nnpm install -g geojsonio-cli\n```\n\nFirst Operation: \n```\ngeojsonio map.geojson\n```\nor \n```\ngeojsonio < run.geojson\n```\n\nSample Project: \n```\nnpm install -g geojsonio-cli\nnpm install -g wellknown\necho \"MultiPoint(0 0, 1 1, 3 3)\" | wellknown | geojsonio\n```\n\nCautions: None stated on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/geojsonio-extension",
+    "final": "https://github.com/mapbox/geojsonio-extension",
+    "status": 200,
+    "answer": "Type and Purpose: A Chrome extension for editing GitHub files in geojson.io, adding a `geojson.io` button to GitHub Gists and other files.\n\nSetup and First Operation: Available on the Chrome Web Store.\n\nSample Project: Not provided on the page.\n\nCautions: Not provided on the page.",
+    "error": null
+  },
+  {
+    "url": "http://geojsonlint.com/",
+    "final": "https://geojsonlint.com/",
+    "status": 200,
+    "answer": "Type/Purpose: Validate and view GeoJSON.\nSetup: Paste GeoJSON text into the text area on the site.\nFirst Operation: Click \"Test GeoJSON\" to render and check it, or use \"Clear Current Features\" to clear.\nSample Project: Paste a GeoJSON Point feature and view it on the interactive map.\nCautions: None stated on page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/micolous/geojsontools",
+    "final": "https://github.com/micolous/geojsontools",
+    "status": 200,
+    "answer": "**Type and Purpose:** Small Python tools to work with GeoJSON files, converting data between formats or performing operations difficult to do in software like gpsbabel, ogr2ogr, or QGIS.\n\n**Beginner Setup and First Operation:** Uses the python-geojson library. Example operation:\n`$ python geojsonify.py -o points.geojson points.json`\n\n**Realistic Sample Project:** Transforming a JSON file containing a list of points (such as Adelaide and Melbourne with latitude and longitude) into a GeoJSON file.\n\n**Caution:** Latitude and longitude are read/written as a `Decimal` type to avoid precision loss, but other software or JavaScript may convert values to floating-point and lose precision. Some GIS software does not read the `id` field of a Feature.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/tyrasd/geojsontoosm",
+    "final": "https://github.com/tyrasd/geojsontoosm",
+    "status": 200,
+    "answer": "Type and purpose: Converts GeoJSON to OSM data (OSM XML).\nSetup and first operation: \n```\n    $ npm install -g geojsontoosm\n    $ geojsontoosm file.geojson > file.osm\n```\nSample project: Not on the page.\nCautions: Not on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/geomet/geomet",
+    "final": "https://github.com/geomet/geomet",
+    "status": 200,
+    "answer": "Type and Purpose: Pure-Python conversion library for common geospatial data formats (GeoJSON, WKT/WKB, Extended WKB/WKT, GeoPackage Binary, EsriJSON).\n\nSetup and First Operation: Install via `pip install geomet`. First operation:\n```python\nfrom geomet import wkt\npoint = {'type': 'Point', 'coordinates': [116.4, 45.2, 11.1]}\nwkt.dumps(point, decimals=4)\n```\n\nSample Project: Converting a Point GeoJSON object to WKT.\n\nCautions: Attempting to output an empty geometry (e.g., `POINT EMPTY`) to binary formats raises a `ValueError` because binary formats require an explicit dimension type and dimensionality would be ambiguous.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/koopjs/geoxform",
+    "final": "https://github.com/GeoXForm/GeoXForm",
+    "status": 200,
+    "answer": "**Type and purpose:** A library for transforming large streams of geojson into csv, kml, shapefile and other formats.\n\n**Beginner setup:** \n- Install GDAL (Homebrew on OSX: `brew install gdal`; Ubuntu: `sudo apt-get install gdal-bin`)\n- Install node dependencies: `(sudo) npm install`\n\n**First operation:** \n```\nconst GeoXForm = require('geo-xform')\nconst request = require('request')\nconst fs = require('fs')\nconst id = '593b88391b614123890f54a1db8fbf55_0'\nrequest.get(`http://opendata.arcgis.com/datasets/${id}.geojson`)\n.pipe(GeoXForm.createStream('csv'))\n.pipe(fs.createWriteStream('./trees.csv'))\n.on('finish', () => console.log('File written to trees.csv'))\n```\n\n**Realistic sample project:** Getting GeoJSON from the web, transforming it into CSV, and writing it to disk.\n\n**Cautions:** None stated.",
+    "error": null
+  },
+  {
+    "url": "http://ustroetz.github.io/gimmeOSM/",
+    "final": "http://ustroetz.github.io/gimmeOSM/",
+    "status": 200,
+    "answer": "The provided page does not contain the actual type and purpose, beginner setup, first operation, sample project, or cautions about data, account, fees, or output.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/yazeed44/gjf",
+    "final": "https://github.com/yazeed44/gjf",
+    "status": 200,
+    "answer": "**Type and Purpose:** A Python tool and command-line utility for fixing and validating invalid GeoJSON objects and files.\n\n**Beginner Setup & First Operation:** \nInstall via `pip install gjf`, then verify with `gjf --version`. \nFirst operation: Run `gjf invalid.geojson` in the CLI to fix a file, or use Python:\n```python\nfrom gjf.geojson_fixer import apply_fixes_if_needed\nfixed_obj = apply_fixes_if_needed(obj)\n```\n\n**Realistic Sample Project:** Fixing an invalid Polygon GeoJSON object containing a coordinate error or validating its structure with `validity(obj)`.\n\n**Cautions:** The `overwrite` output method writes the fixed GeoJSON directly to the source file, overwriting the original.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/anandthakker/gjv",
+    "final": "https://github.com/anandthakker/gjv",
+    "status": 200,
+    "answer": "- **Type and Purpose:** A simple cli-driven GeoJSON viewer built with electron and mapbox-gl.\n- **Setup:** `npm install -g gjv`\n- **First Operation:** `gjv [FILE]`\n- **Sample Project:** Not provided on the page.\n- **Caution:** Not provided on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/tmcw/gtfs2geojson",
+    "final": "https://github.com/node-geojson/gtfs2geojson",
+    "status": 200,
+    "answer": "Type and purpose: A software library (`gtfs2geojson`) to convert GTFS data into GeoJSON.\nSetup and first operation: Install via `npm install --save gtfs2geojson`. Use its API via `lines(gtfs)` to parse GTFS shapes.txt data into a GeoJSON FeatureCollection of LineStrings, or `stops(gtfs)` to parse stops.txt data into a GeoJSON FeatureCollection of Points.\nSample project: Not provided on the page.\nCautions: Not mentioned on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/aourednik/historical-basemaps",
+    "final": "https://github.com/aourednik/historical-basemaps",
+    "status": 200,
+    "answer": "Type and Purpose: A collection of georeferenced boundaries of world countries and cultural regions for mapping historical data on global or continental scale.\n\nSetup and First Operation: Import GeoJSON files into tools like QGIS, or use in D3 or Leaflet. Regenerate index.json via `node scripts/generateIndex.js`.\n\nSample Project: Visualizing the world in 1492 using `world_1492.geojson`.\n\nCaution: Work in progress; verify maps against other sources before academic use.",
+    "error": null
+  },
+  {
+    "url": "https://caseymm.github.io/img2geojson/",
+    "final": "https://caseymm.github.io/img2geojson/",
+    "status": 200,
+    "answer": "Type and purpose: A web tool to draw and convert images to GeoJSON files.\nSetup and operation: Drag and drop or click to select a file, adjust map/image opacity or image width, use drawing tools, and click \"Download GeoJSONfile\".\nSample project: Not provided.\nCautions: Not provided.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/M-Scott-Lassiter/jest-geojson",
+    "final": "https://github.com/M-Scott-Lassiter/jest-geojson",
+    "status": 200,
+    "answer": "- **Type and Purpose:** A Jest unit testing framework extension providing matchers tailored to checking GeoJSON object validity and geodesy attributes.\n- **Beginner Setup:** Install Jest, run `npm install --save-dev jest-geojson`, and configure Jest by adding `setupFilesAfterEnv: ['jest-geojson/setup/all']` to `jest.config.js` or `package.json`.\n- **First Operation:** Write a test using a custom matcher like `expect(testPoint).toBePointGeometry()`.\n- **Realistic Sample Project:**\n```javascript\nconst testPoint = {\n    type: 'Point',\n    coordinates: [25, 10.2]\n}\n\ntest('Object is valid GeoJSON Point Geometry', () => {\n    expect(testPoint).toBePointGeometry()\n})\n```\n- **Cautions:** The page notes this library DOES NOT create or manipulate GeoJSON. No specific data, account, fee, or output cautions are mentioned.",
+    "error": null
+  },
+  {
+    "url": "https://koopjs.github.io",
+    "final": "https://koopjs.github.io/",
+    "status": 200,
+    "answer": "Type and purpose: A JavaScript toolkit/open source geospatial data server for connecting spatial APIs and transforming geospatial data on the fly.\nBeginner setup and first operation: Not provided on the page.\nRealistic sample project: Not provided on the page.\nCaution about data, account, fees or output: Not provided on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/mapbox-java",
+    "final": "https://github.com/mapbox/mapbox-java",
+    "status": 200,
+    "answer": "- Type and purpose: Java wrappers around Mapbox APIs and other location data to build Java/Android applications with directions, geocoding, etc.\n- Setup and first operation: Include inside your project via documentation instructions or use Gradle snapshots with a secret Mapbox token with DOWNLOADS:READ scope.\n- Realistic sample project: CLI samples or the Mapbox Demo App / Mapbox Android examples page.\n- Cautions: Requires a secret Mapbox token with DOWNLOADS:READ scope for snapshots.",
+    "error": null
+  },
+  {
+    "url": "https://www.mapdraw.net/",
+    "final": "https://www.mapdraw.net/#map=5/33.779147/-116.411133",
+    "status": 200,
+    "answer": "**Type and Purpose:** A free and open-source web application (MapDraw.net) to draw, edit, and view paths, areas, markers, routing, elevation profiles, and map layers.\n\n**Beginner Setup & First Operation:** Open the app and click the draw path, area, or marker tools (or sign in, or provide Strava API keys to see activities).\n\n**Realistic Sample Project:** Drawing a path with routing for driving, biking, or walking, and viewing its elevation profile.\n\n**Cautions:** Your files never leave your browser. Strava integration excludes Strava activities and unsaved routes.",
+    "error": null
+  },
+  {
+    "url": "https://mapforge.org",
+    "final": "https://mapforge.org/",
+    "status": 200,
+    "answer": "- Type and purpose: Free map editor built on OpenStreetMap to create individual maps for places, tracks, and events.\n- Setup and first operation: Start for free in the Playground or click \"Create a new map\" (free to try, no signup needed).\n- Sample project: Plan a bicycle tour, map a conference floor plan, or create a guide for wedding guests.\n- Cautions: The page states \"Your data is yours. No ads, no tracking, no lock-in. Export anytime as GPX or GeoJSON – or run Mapforge on your own server.\" No specific fees or negative data cautions are mentioned.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/veltman/mapstarter",
+    "final": "https://github.com/veltman/mapstarter",
+    "status": 200,
+    "answer": "**Type and Purpose:** A tool for turning a geographic data file into a map for the web.\n\n**Setup and First Operation:** Select a GeoJSON file, TopoJSON file, or ESRI Shapefile. (For shapefiles, select/drag .shp, .prj, .shx, and optionally .dbf files, or submit a .zip file).\n\n**Sample Project:** An election map or focused map ignoring the world at large.\n\n**Cautions:** Only supports a single layer of geometries. Downloaded code relies on D3, which is not compatible with IE8 and below. Requires modern browsers; not recommended on smartphones. Converting shapefiles or converting from GeoJSON to TopoJSON requires an internet connection.",
+    "error": null
+  },
+  {
+    "url": "https://app.interline.io/osm_extracts/interactive_view",
+    "final": "https://app.interline.io/osm_extracts/interactive_view",
+    "status": 200,
+    "answer": "**Type and Purpose:** OSM Extracts by Interline mirrors the entire OpenStreetMap planet and creates city and region-sized extracts.\n**Setup and First Operation:** Subscribe to OSM Extracts (free) and select a region/city from the list.\n**Sample Project:** Create a custom web map using OSM Extracts by following the tutorial using HERE XYZ.\n**Caution:** OSM Extracts are free. Downloads are available in PBF, GeoJSON, or GeoJSON Line formats.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/minjur",
+    "final": "https://github.com/mapbox/minjur",
+    "status": 200,
+    "answer": "Type and Purpose: Osmium-based converter of OSM data to GeoJSON.\nBeginner Setup: Install from binaries using mason:\n```\nmkdir mason && curl -sSfL https://github.com/mapbox/mason/archive/v0.6.0.tar.gz | tar --gunzip --extract --strip-components=1 --directory=./mason\n./mason/mason install minjur 0.1.0\n./mason/mason link minjur 0.1.0\n```\nFirst Operation:\n```\nminjur [OPTIONS] OSMFILE >out.geojson\n```\nSample Project: Convert an OSM file to GeoJSON:\n```\nminjur OSMFILE >out.geojson\n```\nCautions: For planet updates, you'll need at least 40GB RAM for the node location cache (twice that on OS/X and Windows). Output is a possibly rather large file with one GeoJSON object per line. Nodes without tags, and ways with zero or a single node, will not appear in the output.",
+    "error": null
+  },
+  {
+    "url": "http://www.macwright.org/2015/03/23/geojson-second-bite.html",
+    "final": "https://macwright.com/2015/03/23/geojson-second-bite.html",
+    "status": 200,
+    "answer": "- Type and purpose: An in-depth guide on GeoJSON format concepts, structure, and topics to understand geospatial data.\n- Beginner setup and first operation: Not provided.\n- Sample project: A \"null island\" feature collection object containing a Point geometry with coordinates [0, 0] and properties name \"null island\".\n- Cautions: RFC 7946 GeoJSON now recommends right-hand rule winding order. The current GeoJSON standard removed alternative coordinate reference systems (crs). The IETF draft specifically advises against using the crs property.",
+    "error": null
+  },
+  {
+    "url": "http://www.gdal.org/ogr2ogr.html",
+    "final": "https://gdal.org/en/stable/programs/ogr2ogr.html",
+    "status": 200,
+    "answer": "Type and purpose: Converts simple features data between file formats, performing operations like spatial/attribute selection, attribute reduction, and reprojection.\nBeginner setup and first operation: Run `ogr2ogr -spat -13.931 34.886 46.23 74.12 output.gpkg natural_earth_vector.gpkg` in the command line.\nRealistic sample project: Clipping an input layer with a bounding box (e.g., clipping `natural_earth_vector.gpkg` to `output.gpkg`).\nCautions: `-skipfailures` overrides `-gt` to 1, causing severe slowdown in databases. Forcing geometry conversions (e.g., `-nlt POLYGON`) may result in invalid geometries breaking Simple Features rules.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/tmcw/openflights-geojson",
+    "final": "https://github.com/node-geojson/openflights-geojson",
+    "status": 200,
+    "answer": "**Type and Purpose:** A GitHub repository (openflights-geojson) to download and reformat OpenFlights.org data into GeoJSON.\n\n**Setup and First Operation:** \nSetup:\n`$ npm install -g openflights-geojson`\nOperation:\n`$ openflights-airports > airports.geojson`\n\n**Sample Project:** Download airport data, convert to GeoJSON, write to stdout, or interpolate flight paths with a great circle arc algorithm:\n`$ openflights-airports --arc > airports.geojson`\nOr download airport and routes data:\n`$ openflights-routes > routes.geojson`\n\n**Cautions:** None stated on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/aaronlidman/osm-and-geojson",
+    "final": "https://github.com/aaronlidman/osm-and-geojson",
+    "status": 200,
+    "answer": "**Type and purpose:** A JavaScript library that converts OSM XML to GeoJSON, and vice versa (GeoJSON to OSM XML).\n\n**Beginner setup and first operation:** \n- Browser: `<script src='osm_geojson.js'></script>`\n- Node.js: `npm install osm-and-geojson`\n- First operation: Parse and convert a string of OSM XML using `osm_geojson.osm2geojson(osmXmlStringOrDOM)` or convert GeoJSON using `osm_geojson.geojson2osm(GeoJSONObject)`.\n\n**Realistic sample project:** Not provided on the page.\n\n**Caution:** When converting GeoJSON to OSM XML, only points, polygons, and multipolygons (standalone or in feature collections) are supported right now.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/rclark/osm2geojson",
+    "final": "https://github.com/rclark/osm2geojson",
+    "status": 200,
+    "answer": "Type and purpose: Streams OSM data in XML format (or any format) to GeoJSON.\nBeginner setup: `npm install -g osm2geojson`\nFirst operation: `osm2geojson [options] <filepath>`\nSample project: Use in another Node.js module:\n```javascript\nvar filepath = '/path/to/osm/data';\nvar osm2geojson = require('osm2geojson')(filepath);\nosm2geojson.pipe(aWritableStream);\n```\nCaution: By default, the stream will fail hard and emit an error event if it encounters bad data in the file which cannot be converted to GeoJSON.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/aspectumapp/osm2geojson",
+    "final": "https://github.com/rapkin/osm2geojson",
+    "status": 200,
+    "answer": "**Type and Purpose:**\nA Python library and command-line tool to convert OpenStreetMap and Overpass API data (JSON or XML) to GeoJSON or Shapely geometries.\n\n**Beginner Setup and First Operation:**\n```\npip install osm2geojson\n```\n```python\nimport osm2geojson\n\nxml = osm2geojson.overpass_call('rel(448930); out geom;')\ngeojson = osm2geojson.xml2geojson(xml)\n```\n\n**Realistic Sample Project:**\n```python\nimport osm2geojson\n\nquery = \"\"\"\n[out:json];\n(\n  node[\"amenity\"=\"restaurant\"](50.746,7.154,50.748,7.157);\n  way[\"amenity\"=\"restaurant\"](50.746,7.154,50.748,7.157);\n);\nout body geom;\n\"\"\"\n\nresult = osm2geojson.overpass_call(query)\ngeojson = osm2geojson.json2geojson(result)\n```\n\n**Cautions:**\n- Conversion functions never modify the data passed to them.\n- Raising `ConversionError` on geometry conversion failure requires setting `raise_on_failure=True` (otherwise elements are skipped).",
+    "error": null
+  },
+  {
+    "url": "https://github.com/tyrasd/osmtogeojson",
+    "final": "https://github.com/tyrasd/osmtogeojson",
+    "status": 200,
+    "answer": "**Type and Purpose:** A tool/library to convert OpenStreetMap (OSM) data to GeoJSON.\n\n**Setup & First Operation:** \nInstall via command line:\n```\n$ npm install -g osmtogeojson\n```\nRun operation:\n```\n$ osmtogeojson file.osm > file.geojson\n```\n\n**Realistic Sample Project:** Converting an OSM data file (`file.osm`) into a GeoJSON file (`file.geojson`).\n\n**Cautions:** When working with extra large data files (≳ 100 MB), run the program with extra memory (e.g., `node --max_old_space_size=8192 `which osmtogeojson` large.osm > large.geojson`) to avoid process out of memory errors.",
+    "error": null
+  },
+  {
+    "url": "https://play.placemark.io/",
+    "final": "https://play.placemark.io/",
+    "status": 200,
+    "answer": "Type and Purpose: Open source tool for working with files, featuring a map, feature table, and drawing tools.\nSetup and First Operation: Select a drawing tool from the menu, then click to draw points, draw vertexes along a line and double-click/press Enter or Escape to finish, click to draw vertexes for a polygon and click the first point/press Enter/Escape to finish, or click and drag to draw a rectangle.\nSample Project: Not provided on the page.\nCaution: Not provided on the page.",
+    "error": null
+  },
+  {
+    "url": "https://zverik.github.io/point_ed/",
+    "final": "https://zverik.github.io/point_ed/",
+    "status": 200,
+    "answer": "The provided page contains only a Leaflet-based interactive map interface utilizing OpenStreetMap tiles, with zoom controls and copyright notices. It does not contain any text describing a specific type, purpose, setup instructions, first operation, sample project, or cautions about data, accounts, fees, or output.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/frewsxcv/python-geojson",
+    "final": "https://github.com/jazzband/geojson",
+    "status": 200,
+    "answer": "Type and purpose: A Python library containing functions for encoding/decoding GeoJSON formatted data, classes for all GeoJSON Objects, and an implementation of the Python __geo_interface__ Specification.\n\nSetup: Install via pip:\n`pip install geojson`\n\nFirst operation:\n```python\nfrom geojson import Point\nPoint((-115.81, 37.24))\n```\n\nSample project:\n```python\nfrom geojson import Point, Feature, FeatureCollection\nmy_feature = Feature(geometry=Point((1.6432, -19.123)))\nmy_other_feature = Feature(geometry=Point((-80.234, -22.532)))\nfeature_collection = FeatureCollection([my_feature, my_other_feature])\n```\n\nCautions: None mentioned on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/perliedman/query-overpass",
+    "final": "https://github.com/perliedman/query-overpass",
+    "status": 200,
+    "answer": "**Type and Purpose:** A software tool to make queries to OpenStreetMap's Overpass API and output as GeoJSON.\n**Beginner Setup:** `npm install -g query-overpass`\n**First Operation:** `echo 'node(57.7,11.9,57.8,12.0)[amenity=bar];out;' | query-overpass`\n**Realistic Sample Project:** Passing a query file, e.g., `query-overpass query.ql`\n**Cautions:** None stated on the page.",
+    "error": null
+  },
+  {
+    "url": "https://tools.ietf.org/html/rfc7946",
+    "final": "https://www.rfc-editor.org/info/rfc7946/",
+    "status": 200,
+    "answer": "Type and purpose: GeoJSON is a geospatial data interchange format based on JavaScript Object Notation (JSON) for encoding geographic data structures (geometries, features, or feature collections) using WGS 84 coordinates and decimal degrees.\n\nBeginner setup and first operation: Construct a JSON object containing a \"type\" member (e.g., \"Point\") and a \"coordinates\" array with longitude and latitude values (e.g., `{\"type\": \"Point\", \"coordinates\": [100.0, 0.0]}`).\n\nSample project: A Point geometry object (`{\"type\": \"Point\", \"coordinates\": [100.0, 0.0]}`).\n\nCautions: Sensitive location details can expose entities to unauthorized tracking; location obscuration has limited effectiveness. Excessive coordinate precision unnecessarily inflates file size. Privacy, integrity, or storage protection must be provided by transport (like TLS/HTTPS).",
+    "error": null
+  },
+  {
+    "url": "https://github.com/tyrasd/rfc7946-to-d3",
+    "final": "https://github.com/tyrasd/rfc7946-to-d3",
+    "status": 200,
+    "answer": "Type and purpose: A software module (npm package / CLI utility) that converts polygon winding order between RFC7946 GeoJSON and D3-compatible conventions.\n\nSetup and first operation: Install via `npm install --save rfc7946-to-d3` (or globally with `npm install -g rfc7946-to-d3` for CLI use). First CLI operation: `rfc7946-to-d3 < rfc7946.geojson > d3.geojson`.\n\nSample project: Converting an RFC7946 geojson file to a D3-compatible geojson file using the command line utility.\n\nCautions: The input is modified in place when using the API. No other data, account, fee, or output cautions are mentioned.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/rgeo/rgeo-geojson",
+    "final": "https://github.com/rgeo/rgeo-geojson",
+    "status": 200,
+    "answer": "Type and purpose: RGeo component for reading and writing GeoJSON, providing GeoJSON encoding and decoding for RGeo.\nSetup: Requires Ruby 2.1.0 or later and rgeo 1.0.0 or later. Include `gem 'rgeo-geojson'` in your bundle or run `gem install rgeo-geojson`.\nFirst operation: `require 'rgeo/geo_json'`\nSample project: Decoding a GeoJSON string point:\n```ruby\nrequire 'rgeo/geo_json'\nstr1 = '{\"type\":\"Point\",\"coordinates\":[1,2]}'\ngeom = RGeo::GeoJSON.decode(str1)\ngeom.as_text # => \"POINT (1.0 2.0)\"\n```\nCautions: None stated on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/georust/rust-geojson",
+    "final": "https://github.com/georust/geojson",
+    "status": 200,
+    "answer": "- **Type and Purpose:** A Rust library for serializing and deserializing the GeoJSON vector GIS file format.\n- **Beginner Setup:** Requires a minimum Rust version of 1.34.\n- **First Operation:** Reading a GeoJSON string via `let geojson = geojson_str.parse::<GeoJson>().unwrap();`.\n- **Realistic Sample Project:** Parsing or constructing GeoJSON data representing a point with properties (e.g., \"Firestone Grill\").\n- **Cautions:** None stated on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mbostock/shapefile",
+    "final": "https://github.com/mbostock/shapefile",
+    "status": 200,
+    "answer": "- Type and purpose: Cross-platform streaming parser for the ESRI Shapefile spatial data format.\n- Setup and first operation: In Node, require shapefile: `var shapefile = require(\"shapefile\");` and call `shapefile.open(\"example.shp\")`.\n- Sample project: Converting a shapefile to GeoJSON in a terminal using `shp2json example.shp`.\n- Cautions: Caveat emptor: this is a work in progress, does not currently support all shapefile geometry types, only supports dBASE III, has little error checking, and does not support parsing coordinate reference system specifications (.prj).",
+    "error": null
+  },
+  {
+    "url": "https://github.com/maxogden/simplify-geojson",
+    "final": "https://github.com/max-mapper/simplify-geojson",
+    "status": 200,
+    "answer": "- **Type and Purpose:** Apply Ramer–Douglas–Peucker line simplification to GeoJSON features or feature collections in JS or on the CLI.\n- **Beginner Setup:** `npm install simplify-geojson`\n- **First Operation:** `cat data.geojson | simplify-geojson -t 0.01`\n- **Sample Project:** Convert a CSV with lat/lon columns into geojson, simplify it, and open it in geojson.io:\n  ```\n  npm install simplify-geojson geojsonio-cli csv2geojson -g\n  curl https://raw.github.com/maxogden/simplify-geojson/master/test-data/oakland-route.csv | \\\n    csv2geojson --lat \"LATITUDE N/S\" --lon \"LONGITUDE E/W\" --line true | \\\n    simplify-geojson -t 0.001 | \\\n    geojsonio\n  ```\n- **Caution:** None stated on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/tmcw/strava-geojson",
+    "final": "https://github.com/node-geojson/strava-geojson",
+    "status": 200,
+    "answer": "Type and purpose: Export runs from Strava into GeoJSON.\n\nSpecific beginner setup and first operation:\n1. Go to http://www.strava.com/developers, click 'Manage Your Application', show `Your Access Token`, and copy & paste it verbatim.\n2. Install with node: `npm i -g strava-geojson`\n3. First operation (CLI): `strava-geojson YOUR_ACCESS_TOKEN_HERE > my_runs.geojson`\n\nRealistic sample project: Exporting runs from Strava into a GeoJSON file named `my_runs.geojson` using the CLI command.\n\nCaution about data, account, fees or output: The provided page does not contain cautions about data, account, fees, or output.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/taketime/strava-to-geojsonio",
+    "final": "https://github.com/taketime/strava-to-geojsonio",
+    "status": 200,
+    "answer": "Type and purpose: A repository to create and edit geojson from Strava activities, allowing you to export a Strava activity as geojson for editing on geojson.io and saving in a gist.\n\nSetup and first operation: Edit `stravaSettings.json` with your Strava API credentials, run `npm install`, and run `node index.js`. \n\nSample project: Export some rides with http://strava.thingandthing.com/ or export an activity to geojson.io.\n\nCautions: None mentioned on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/supercluster",
+    "final": "https://github.com/mapbox/supercluster",
+    "status": 200,
+    "answer": "Type and Purpose: A very fast JavaScript library for geospatial point clustering for browsers and Node.\n\nSetup and First Operation:\nInstall using NPM (`npm install supercluster`) or Yarn (`yarn add supercluster`), then import:\n```\nimport Supercluster from 'supercluster';\nconst index = new Supercluster({radius: 40, maxZoom: 16});\nindex.load(points);\nconst clusters = index.getClusters([-180, -85, 180, 85], 2);\n```\n\nRealistic Sample Project: Setting up a `sum` cluster property:\n```\nconst index = new Supercluster({\n    map: (props) => ({sum: props.myValue}),\n    reduce: (accumulated, props) => { accumulated.sum += props.sum; }\n});\n```\n\nCaution: `map` must return a new object, not existing `properties` of a point. `reduce` must not mutate the second argument (`props`). Once loaded, index is immutable.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/mapbox/svg-to-geojson",
+    "final": "https://github.com/mapbox/svg-to-geojson",
+    "status": 200,
+    "answer": "Type and Purpose: A tool to drag and drop an SVG on a map and have it return GeoJSON back to you (Upload SVG, return GeoJSON).\n\nBeginner Setup and First Operation:\n```\ngit clone https://github.com/mapbox/svg-to-geojson.git\ncd svg-to-geojson\nnpm install\nnpm start\n```\nRuns the app from http://localhost:8080/svg-to-geojson/\n\nSample Project: Drag and drop SVG on the map to get GeoJSON back.\n\nCautions: None mentioned on the page.",
+    "error": null
+  },
+  {
+    "url": "https://github.com/straup/tgn-geojson",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://github.com/tmcw/togeojson",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://github.com/mapbox/tokml",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://github.com/topojson/topojson",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://github.com/mattijn/topojson",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://github.com/Turfjs/turf",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://github.com/dartclub/turf_dart",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "http://umap.openstreetmap.fr/en/",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://github.com/topojson/us-atlas",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://github.com/spider-hand/vector-tile-lab",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://github.com/developmentseed/vt-geojson",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://drewweth.github.io/geodebugger",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://github.com/mapbox/wellknown",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://github.com/straup/whereonearth-airport",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://github.com/straup/whereonearth-building/",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://github.com/dmfenton/winnow",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://github.com/topojson/world-atlas",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  },
+  {
+    "url": "https://data.zagreb.hr/dataset/zg3d-2022-3d-model-gz",
+    "answer": "",
+    "error": "Insufficient credits for this connected-app request. Hosted MCP calls (from apps such as ChatGPT, Claude or Codex) spend a daily MCP credit allowance first and then your team's credits, and neither can cover this request; the allowance resets at 2026-12-02T02:23:33.188Z. To continue now, add credits or upgrade your plan at https://firecrawl.dev/pricing."
+  }
+]

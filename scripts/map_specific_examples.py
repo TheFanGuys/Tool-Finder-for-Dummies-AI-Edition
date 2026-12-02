@@ -118,7 +118,7 @@ EXAMPLES = [
     "Parse one sample WKT polygon to GeoJSON and write it back to WKT.",
     "Display an airport boundary from the experimental dataset and read its provenance.",
     "Explore sample building footprints from the GeoPlanet-derived dataset.",
-    "Run one small spatial query against a sample map layer using the current Koop package.",
+    "Filter a small GeoJSON park layer by one named property using the current Koop package.",
     "Compare two available natural-earth resolution levels for a sample world map.",
     "Explore a sample 3D neighborhood model of Zagreb buildings.",
 ]

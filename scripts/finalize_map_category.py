@@ -34,8 +34,8 @@ overrides = {
  'turfdart': {'d': 'Dart port of Turf geospatial operations for processing GeoJSON geometry in a Dart or Flutter app.'}
 }
 for i, r in enumerate(maps, 1):
- assert r['u'] == checks[i-1]['url'] and checks[i-1]['status'] == 200
- r['u'] = canonical[r['u']]
+ assert r['u'] in (checks[i-1]['url'], canonical[checks[i-1]['url']]) and checks[i-1]['status'] == 200
+ r['u'] = canonical[checks[i-1]['url']]
  r['e'] = EXAMPLES[i-1]
  if r['n'] in overrides: r.update(overrides[r['n']])
  if i in images: r['i'] = f'assets/map-projects/{i:03d}-reviewed.webp'
@@ -51,10 +51,20 @@ for item, r in zip(manifest, maps):
  item['url'] = r['u']; item['image'] = r['i']
  item['note'] = 'Distinct simulated project illustration; not a screenshot or verified geographic result.'
 manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
+live_path = root / 'audit/maps-live.json'
+live = json.loads(live_path.read_text())
+for old, new in canonical.items():
+ if old in live:
+  record = live.pop(old)
+  record['final'] = new
+  live[new] = record
+live.pop('https://transit.shivrajsinh.in', None)
+assert len(live) == 118 and all(r['u'] in live for r in maps)
+live_path.write_text(json.dumps(live, ensure_ascii=False, indent=2) + '\n')
 page = root / 'index.html'; html = page.read_text()
 import re
 html, count = re.subn(r'deep-library\.json\?v=map-history-reviewed', 'deep-library.json?v=maps-118-source-review', html)
-assert count == 1
+assert count == 1 or 'deep-library.json?v=maps-118-source-review' in html
 page.write_text(html)
 (root / 'audit/map-card-review.md').write_text(
  '# Maps & GeoJSON category review\n\n'
