@@ -106,7 +106,10 @@
   {
     "name": "PocketPal AI",
     "url": "https://pocketpal.dev/",
-    "status": "unavailable",
-    "reason": "HTTP 403; title Just a moment..."
+    "status": "captured",
+    "captureUrl": "https://github.com/a-ghorbani/pocketpal-ai",
+    "title": "GitHub - a-ghorbani/pocketpal-ai: An app that brings language models directly to your phone. \u00b7 GitHub",
+    "image": "assets/local-ai-sources/pocketpal-ai.webp",
+    "relatedPage": true
   }
 ]
