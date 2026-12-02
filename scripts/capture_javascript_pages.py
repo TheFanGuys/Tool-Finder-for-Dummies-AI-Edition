@@ -12,24 +12,24 @@ with sync_playwright() as p:
  page=browser.new_page(viewport={'width':1280,'height':920},device_scale_factor=1)
  for row in rows:
   url=row['u'];dest=root/row['i'];dest.parent.mkdir(parents=True,exist_ok=True)
-  response=page.goto(url,wait_until='domcontentloaded',timeout=45000)
+  capture_url=url
+  if 'github.com' in url:
+   readme_url=url.rstrip('/')+'/blob/HEAD/README.md'
+   try:
+    test=page.goto(readme_url,wait_until='domcontentloaded',timeout=25000)
+    if test and test.status==200:capture_url=readme_url
+   except Exception:pass
+  response=page.goto(capture_url,wait_until='domcontentloaded',timeout=45000)
   page.wait_for_timeout(1200)
   title=page.title()
   if not response or response.status>=400 or not title or '404' in title.lower():raise RuntimeError(f'Cannot capture {row["n"]}: {response.status if response else "no response"} {title}')
-  if 'github.com' in url:
-   page.evaluate('''() => {
-     const node=document.querySelector('article.markdown-body') || document.querySelector('#readme .markdown-body') || document.querySelector('#readme');
-     if (node) window.scrollTo(0, Math.max(0, node.getBoundingClientRect().top + window.scrollY - 80));
-     else window.scrollTo(0, Math.min(1000, document.body.scrollHeight / 2));
-    }''')
-   print('scroll',row['n'],page.evaluate('window.scrollY'),flush=True)
   raw=dest.with_suffix('.png');page.screenshot(path=str(raw),animations='disabled')
   im=Image.open(raw).convert('RGB')
   # Preserve an unaltered viewport capture, scaled to a practical card size.
   im.thumbnail((960,690));im.save(dest,'WEBP',quality=82,method=6);raw.unlink()
   row['i']=str(dest.relative_to(root))
-  row['p']='A code library or developer project for an AI-related JavaScript workflow. The preview is a capture of its linked page at review time; inspect the project documentation for current behavior.'
-  print(row['n'],response.status,title[:90],dest.stat().st_size,flush=True)
+  row['p']='A code library or developer project for an AI-related JavaScript workflow. The preview is captured from its project page or README at review time; inspect the current documentation for behavior.'
+  print(row['n'],response.status,capture_url,title[:90],dest.stat().st_size,flush=True)
  browser.close()
 assert len({r['i'] for r in rows})==16
 all_rows=json.loads((root/'deep-library.json').read_text())
