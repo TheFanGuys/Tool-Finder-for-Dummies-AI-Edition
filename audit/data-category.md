@@ -1,20 +1,11 @@
-# Data category audit — December 1, 2026
+# Data category audit — December 1, 2026 (Arizona)
 
-Reviewed all **31 featured Data entries** and their exact URLs. There were no duplicate URLs among them or exact duplicates in the imported main catalog. All remain in Data because the main category includes charts, datasets, diagrams, and geographic data; the narrower **Maps & GeoJSON** category is a separate imported collection of technical GeoJSON resources.
+The live Data category has **34 cards**, including Hugging Face Datasets, Observable Framework, and DuckDB moved from Build. All 34 have distinct descriptions, projects, and beginner steps. The three moved cards received specific instructions in this pass. Their intended AI use is dataset inspection, data dashboards, and analysis for AI workflows; ordinary chart and map tools support those projects.
 
-| Subcategory | Count | Examples |
-| --- | ---: | --- |
-| Chart builders | 6 | ECharts, Chart.js, D3, Observable Plot, Datawrapper, Flourish |
-| Official data & research | 7 | UN DESA, UNHCR, World Bank, Census, DHS, IOM, Our World in Data |
-| Maps & location | 11 | QGIS, OpenStreetMap, MapLibre, GeoJSON.io |
-| Satellite imagery | 3 | NASA Earthdata, USGS EarthExplorer, Copernicus Browser |
-| Data directories | 3 | Public APIs, Awesome Public Datasets, Awesome Jupyter AI |
-| Diagrams | 1 | Mermaid |
+**Captures:** 31 authentic source images; 27 direct source pages and four labeled related pages of the same official organization (Observable Framework repository, UNHCR Data Finder, NASA Earthdata Search, and Copernicus Browser documentation). Three source destinations rejected capture: UN DESA International Migrant Stock (HTTP 403), IOM Migration Data Portal (HTTP 403), and USGS EarthExplorer (HTTP 403). These three show “Screenshot unavailable” in the card, with the original Visit website link retained and the access block noted. A denial to an automated browser does not establish that a visitor’s link is broken. No fictional preview is presented as a capture. `data-captures.json` records all 34 URL, outcome, and capture details.
 
-Each card now names the kind of resource, gives a specific beginner project and instructions, notes account or coding requirements, and uses a separate SVG illustration of a plausible project. All 31 SVGs parse successfully. They are **fictional simulated examples**, not product screenshots or real data; text on each image says so. D3 retains its verified official example-gallery link. No unverified production-site examples were invented.
+A contact sheet of the 31 images was inspected. The repository cards show real README text and the web tools show their live landing or application pages. Some are documentation-heavy; the Public APIs capture includes its own README advertisement.
 
-## Address results
+**Live check:** the published site filtered to Data, showed 34 resources and all 34 cards after Show more, including the final World Bank card. It showed actual-page labels on captured cards and explicit unavailable labels on the three exceptions. All 31 published image URLs returned HTTP 200. The original external links are present on all 34 cards; the three blocked destinations and four alternative capture destinations remain identified as inconclusive rather than claimed fully verified.
 
-Automated GET checks returned HTTP 200 for **25 of 31** addresses on December 1. Six returned a block or service error: UN DESA (403), UNHCR (429), IOM (403), DHS (403), Natural Earth (406), and USGS EarthExplorer (503). Search results from those organizations showed the official pages at the listed destinations, but the automated request did not establish that they load in every visitor's browser. These six remain **inconclusive**, not broken. The UN DESA and UNHCR URLs were normalized to the official indexed form; Observable Plot was updated to its current official documentation URL.
-
-An HTTP response establishes that a page answered a request, not that the product can be installed, its data is current, or every action in the project example works. The separate expanded data-topic collection and the other main categories remain outside this category audit.
+This review covers the main Data category; it does not certify the separately imported 10,000-plus directory rows.
