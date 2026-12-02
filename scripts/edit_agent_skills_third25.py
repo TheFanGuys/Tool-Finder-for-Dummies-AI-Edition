@@ -5,8 +5,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parents[1]
 catalog = root / 'deep-library.json'
 rows = json.loads(catalog.read_text())
-# Description, practical example, and first actions. The SwiftUI source was not
-# readable in this audit and is deliberately excluded pending direct review.
+# Description, practical example, and first actions.
 edits = {
  'apollographql/apollo-router': ('Instructions for an AI coding assistant to configure Apollo Router for a federated GraphQL service.', 'Prepare a development router configuration for two sample GraphQL services.', 'Read the version and environment choices in SKILL.md. Tell the assistant your Router version and whether this is development or production, generate router.yaml for a test supergraph, and validate it before deploying.'),
  'apollographql/apollo-router-plugin-creator': ('A guide for an AI coding assistant writing Rust plugins for Apollo Router request hooks.', 'Add a small request header check to a test Router plugin.', 'Read the request lifecycle and service-hook examples. Choose the correct hook for a test header check, generate the Rust plugin, run its tests, and inspect how failures affect requests.'),
@@ -26,6 +25,7 @@ edits = {
  'Atomic-Mail/atomicmail': ('An email integration skill that lets an agent create an inbox and read or send messages.', 'Test receiving a message in an isolated agent inbox.', 'Read the credential and capability setup in the skill. Use a separate test inbox, inspect permissions and stored tokens, receive one test message, and review any proposed outgoing mail before sending.'),
  'AugustusW/audio-tldr': ('An agent skill that transcribes audio or video and then makes a cached digest, optionally with a local model.', 'Summarize a short public podcast episode with timestamps.', 'Read its transcription and digest phases and choose the default or ollama model setting. Process a short public recording, compare several points with the audio, and inspect the cached transcript.'),
  'aurite-ai/agent-verifier': ('A code reviewer aimed at AI agents that checks secret exposure, risky loops, invented tools, and ordinary code quality.', 'Review a small agent script for an unbounded retry loop.', 'Read the verifier’s supported checks and setup. Run it against a disposable agent project, reproduce the reported loop or secret finding in source, and fix confirmed issues.'),
+ 'AvdLee/swiftui-expert-skill': ('Agent instructions for writing and reviewing SwiftUI views, state flow, layouts, and current Apple APIs.', 'Review a sample iPhone view for state updates and layout problems.', 'Open the current SKILL.md and its relevant API reference. Give the assistant one small SwiftUI view, inspect its suggestions, build the sample in Xcode, and check the result in a simulator.'),
  'awrshift/agent-memory-kit': ('A multi-agent development workflow using persistent notes and separate visible coding sessions.', 'Keep a small feature plan and review record across two coding sessions.', 'Read the main-session and worker-session responsibilities. Try the workflow in a disposable project, inspect what each session writes to memory, and verify decisions against the actual code.'),
  'awss1i/checking-a-page': ('A browser-checking skill that drives controls on one page and reports what happened.', 'Check that a test form can be completed with a keyboard.', 'Read the exact command in SKILL.md and run it against a page you control. Inspect the printed report and reproduce any failure yourself; the skill explicitly says not to act automatically on findings.'),
  'bablobanov/hermes-agent-telegram-checklist': ('A Hermes agent skill for creating and updating native Telegram checklists.', 'Make a private checklist of steps for a test project.', 'Read the allowlist and checklist operations. Set up a test Saved Messages list, create two tasks, retrieve its structured IDs, and verify a toggle before using a group.'),
@@ -37,6 +37,8 @@ names = set()
 for row in rows:
     if row.get('c') == 'Agent skills' and row.get('n') in edits:
         row['d'], row['e'], row['h'] = edits[row['n']]
+        if row['n'] == 'AvdLee/swiftui-expert-skill':
+            row['u'] = 'https://github.com/AvdLee/SwiftUI-Agent-Skill/blob/main/skills/swiftui-expert-skill/SKILL.md'
         names.add(row['n'])
 assert names == set(edits), sorted(set(edits) - names)
 catalog.write_text(json.dumps(rows, ensure_ascii=False, separators=(',', ':')) + '\n')
@@ -44,4 +46,4 @@ catalog.write_text(json.dumps(rows, ensure_ascii=False, separators=(',', ':')) +
     {'name': n, 'description': edits[n][0], 'example': edits[n][1], 'steps': edits[n][2]}
     for n in sorted(names)
 ], ensure_ascii=False, indent=2) + '\n')
-print('Edited', len(names), 'cards; one unreadable source reserved for review')
+print('Edited', len(names), 'cards')
