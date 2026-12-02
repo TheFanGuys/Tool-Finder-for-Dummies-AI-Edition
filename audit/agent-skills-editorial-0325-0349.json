@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Digidai/product-manager-skills",
+    "description": "Senior PM agent with 30+ frameworks and SaaS metrics",
+    "example": "Use a product-management framework to compare two roadmap options.",
+    "steps": "Read the skill catalog and choose one decision framework. Supply goals and evidence, check metric formulas, and review tradeoffs before committing a roadmap."
+  },
+  {
+    "name": "dmoshehun-prog/learn-from-materials",
+    "description": "Turn documents into source-grounded interactive learning pages for AI agents",
+    "example": "Build an interactive learning page from a short public document.",
+    "steps": "Read supported source formats and citation behavior. Import one non-sensitive lesson, try its questions, and verify each answer against the original pages."
+  },
+  {
+    "name": "dreammis/alipay-upload",
+    "description": "Publish video posts to Alipay Life Services",
+    "example": "Prepare a video post for an Alipay Life Services test profile.",
+    "steps": "Read account and media requirements. Use a draft clip, inspect category, caption and thumbnail, and confirm the destination before publishing."
+  },
+  {
+    "name": "dreammis/baijiahao-upload",
+    "description": "Publish videos to Baijiahao",
+    "example": "Prepare a Baijiahao video draft from a sample clip.",
+    "steps": "Read platform login and upload steps. Check title, category and rights in a test draft, preview the post, and verify any publication result in the account."
+  },
+  {
+    "name": "dreammis/bilibili-upload",
+    "description": "Upload videos to Bilibili with category selection",
+    "example": "Stage a video for Bilibili with the right category.",
+    "steps": "Read the uploader’s session and category rules. Use a rights-cleared test clip, preview cover and subtitles, and inspect the destination before submission."
+  },
+  {
+    "name": "dreammis/dayu-upload",
+    "description": "Publish videos and articles to Dayuhao",
+    "example": "Draft a Dayuhao article and matching short video.",
+    "steps": "Read supported content types and required fields. Use sample media, inspect title and category, and verify the account and final preview before posting."
+  },
+  {
+    "name": "dreammis/douyin-upload",
+    "description": "Publish videos and image-text posts to Douyin",
+    "example": "Prepare a Douyin short video with a clear caption.",
+    "steps": "Read authentication and video requirements. Use a test draft, preview vertical framing and text, and confirm the selected account before publication."
+  },
+  {
+    "name": "dreammis/facebook-upload",
+    "description": "Publish video and image posts to Facebook profiles",
+    "example": "Stage a Facebook profile video or image post.",
+    "steps": "Read session and media-type requirements. Use a non-sensitive sample, check audience and caption in preview, and confirm the exact profile before submitting."
+  },
+  {
+    "name": "dreammis/hupu-upload",
+    "description": "Publish video posts to Hupu",
+    "example": "Prepare a short Hupu video post.",
+    "steps": "Read the platform-specific upload instructions. Use a rights-cleared test clip, inspect title, category and thumbnail, and verify the destination account before publishing."
+  },
+  {
+    "name": "dreammis/instagram-upload",
+    "description": "Publish Reels, images, and carousels to Instagram",
+    "example": "Stage an Instagram Reel with its cover and caption.",
+    "steps": "Read the Reel versus carousel upload flows. Use a test clip, preview crop and audio, check account and audience, and verify posting only after review."
+  },
+  {
+    "name": "dreammis/kuaishou-upload",
+    "description": "Publish videos and image-text posts to Kuaishou",
+    "example": "Prepare a Kuaishou video or image-text draft.",
+    "steps": "Read file format and session requirements. Try a sample draft, inspect sequence and caption, and confirm the account before submission."
+  },
+  {
+    "name": "dreammis/meta-upload",
+    "description": "Schedule videos and image posts to Facebook Pages",
+    "example": "Schedule a sample post for a Facebook Page.",
+    "steps": "Read Pages permissions and scheduling workflow. Use a draft image or video, check Page, time zone and audience, then verify the scheduled item in the Page."
+  },
+  {
+    "name": "dreammis/social-auto-upload",
+    "description": "Cross-platform publishing CLI and skills for 17 social platforms",
+    "example": "Choose the right uploader for two social platforms.",
+    "steps": "Read its supported-platform table and shared CLI setup. Test a draft on disposable accounts, inspect platform-specific fields, and confirm each account separately before posting."
+  },
+  {
+    "name": "dreammis/tencent-upload",
+    "description": "Publish and schedule videos on WeChat Channels",
+    "example": "Stage a video for WeChat Channels.",
+    "steps": "Read login and scheduling requirements. Use a test clip, inspect cover, caption and schedule in the preview, and confirm the channel before release."
+  },
+  {
+    "name": "dreammis/tiktok-upload",
+    "description": "Upload TikTok videos with the repository's Chrome uploader",
+    "example": "Prepare a TikTok clip through its Chrome-based uploader.",
+    "steps": "Read browser session and media prerequisites. Use a draft clip, preview caption and privacy setting, and verify the selected account before submitting."
+  },
+  {
+    "name": "dreammis/weibo-upload",
+    "description": "自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili.",
+    "example": "Prepare a Weibo video draft using the repository’s uploader.",
+    "steps": "Read the Weibo-specific route rather than the general platform list. Check login, media length, title and audience, then verify the post in the target account."
+  },
+  {
+    "name": "dreammis/xiaohongshu-upload",
+    "description": "Publish videos and image-text posts to Xiaohongshu",
+    "example": "Stage an image-text post for Xiaohongshu.",
+    "steps": "Read image and video flows. Use rights-cleared sample assets, inspect sequence, caption and cover, and confirm the selected account before publication."
+  },
+  {
+    "name": "dreammis/xueqiu-upload",
+    "description": "Publish long-form articles to Xueqiu",
+    "example": "Draft a long-form Xueqiu article for a test account.",
+    "steps": "Read article formatting and session requirements. Use non-sensitive sample text, inspect citations and preview, and confirm the account before posting."
+  },
+  {
+    "name": "dreammis/youtube-upload",
+    "description": "Upload and schedule YouTube videos",
+    "example": "Prepare a YouTube upload with a title and thumbnail.",
+    "steps": "Read authentication and scheduling steps. Use a short rights-cleared test clip, review visibility, audience and description, then verify the resulting video in YouTube Studio."
+  },
+  {
+    "name": "dreammis/zhihu-upload",
+    "description": "Publish articles and videos to Zhihu",
+    "example": "Draft a Zhihu article or video with source links.",
+    "steps": "Read the article versus video workflow. Use a sample draft, check formatting, images and source attribution, and inspect the target account before publishing."
+  },
+  {
+    "name": "drogers0/github-image-upload",
+    "description": "Attach screenshots, PDFs, logs, zips, and videos to GitHub PRs, issues, and comments, returning canonical user-attachments URLs. GitHub has no public attachment-upload API. Works with Claude Code, Cod",
+    "example": "Attach a test screenshot to a GitHub issue.",
+    "steps": "Read supported file sizes and authentication. Use a disposable issue, upload one non-sensitive image, open the resulting attachment, and verify visibility before using it in a private thread."
+  },
+  {
+    "name": "duckdb/attach-db",
+    "description": "Attach a DuckDB database file for interactive querying with automatic schema exploration",
+    "example": "Ask an assistant to inspect a local DuckDB test database schema.",
+    "steps": "Read the attach workflow. Attach a disposable database file, list tables and column types, run a small read-only query, and detach when finished."
+  },
+  {
+    "name": "duckdb/duckdb-docs",
+    "description": "Search DuckDB and DuckLake documentation using full-text search over HTTPS",
+    "example": "Find current DuckDB guidance for reading a Parquet file.",
+    "steps": "Read documentation search and result format. Search a precise feature, open the official page, and test its example against your installed DuckDB version."
+  },
+  {
+    "name": "duckdb/install-duckdb",
+    "description": "Install or update DuckDB CLI and extensions with version management",
+    "example": "Install a pinned DuckDB CLI in a disposable environment.",
+    "steps": "Read version and extension management steps. Choose an official release, verify the installed version, add only a needed extension, and run a test query."
+  },
+  {
+    "name": "duckdb/query",
+    "description": "Run SQL queries against attached databases or ad-hoc against files using Friendly SQL dialect",
+    "example": "Summarize a small CSV with DuckDB SQL.",
+    "steps": "Read query and file-access rules. Run a read-only count and grouping against a sample file, compare results with source rows, and check types and null handling."
+  }
+]
