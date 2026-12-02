@@ -1,0 +1,352 @@
+[
+  {
+    "name": "SkillSeekers",
+    "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+    "description": "Turns a documentation site, repository, or PDF into a reusable AI skill. It is a command-line builder, not a ready-made skill.",
+    "example": "Turn the instructions for one small tool into a skill folder your coding assistant can reuse.",
+    "steps": "Install the Python package with `pip install skill-seekers`, following its Quick Start. Try converting one small documentation page, review the generated skill folder, then package it for the assistant you use."
+  },
+  {
+    "name": "Agent Skills Blog Post",
+    "url": "https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+    "description": "Anthropic’s explanation of how skill folders give Claude instructions and supporting files for particular jobs. This is an article, not software to install.",
+    "example": "Understand why Claude can load task instructions only when needed before choosing a skill.",
+    "steps": "Read the examples of a skill folder and when Claude loads one. Then open a linked sample skill and compare its SKILL.md instructions with the task it is meant to handle."
+  },
+  {
+    "name": "Charlie85270/Dorothy",
+    "url": "https://github.com/Charlie85270/Dorothy",
+    "description": "A command-line workspace for coordinating several AI agents, scheduled tasks, and connected tools.",
+    "example": "Coordinate a small coding task between two CLI agents and inspect their handoff.",
+    "steps": "Read Dorothy’s setup and automation sections. Install it only in a test project, give one agent a small task, and inspect its task history and tool access before adding schedules."
+  },
+  {
+    "name": "conorluddy/ios-simulator-skill",
+    "url": "https://github.com/conorluddy/ios-simulator-skill",
+    "description": "Instructions for an AI coding agent to build an iOS app and operate the Xcode simulator while keeping command output short.",
+    "example": "Have an agent build and launch a sample iPhone app in the Xcode simulator.",
+    "steps": "Check the Xcode and simulator prerequisites in the README. Follow its Claude Code installation section, then have the agent build and launch a disposable sample app in the simulator and report any errors."
+  },
+  {
+    "name": "jthack/ffuf-claude-skill",
+    "url": "https://github.com/jthack/ffuf_claude_skill",
+    "description": "A Claude skill that uses the ffuf web testing utility to discover paths on a site you are authorized to test.",
+    "example": "Check a local test website for an unexpectedly exposed path with ffuf.",
+    "steps": "Install ffuf as the README requires and add the skill to Claude. Use a local test server with permission, ask for a small path discovery run, and inspect the command and results before any wider scan."
+  },
+  {
+    "name": "K-Dense-AI/scientific-agent-skills",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "description": "A collection of specialized agent instructions for scientific analysis, from genomics and chemistry to literature research.",
+    "example": "Use a focused research procedure to analyze a public scientific dataset.",
+    "steps": "Choose one research discipline from the README, then read that skill’s prerequisites and example. Try it on a small public dataset or paper and check its citations and calculations."
+  },
+  {
+    "name": "lackeyjb/playwright-skill",
+    "url": "https://github.com/lackeyjb/playwright-skill",
+    "description": "A skill that lets Claude write and run Playwright browser automation for a task.",
+    "example": "Have an agent verify a button or form in a browser using Playwright.",
+    "steps": "Read the installation and browser requirements. In a disposable test project, ask Claude to open one public page and check a visible element; watch the browser run and review the script it produced."
+  },
+  {
+    "name": "scarletkc/vexor",
+    "url": "https://github.com/scarletkc/vexor",
+    "description": "A command-line semantic search tool that helps coding agents find relevant files by meaning.",
+    "example": "Find the file that implements a feature when its filename is unfamiliar.",
+    "steps": "Follow Vexor’s install and indexing guide on a small local repository. Search for a feature using everyday words and compare the returned files with a normal filename search."
+  },
+  {
+    "name": "Skills User Guide",
+    "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude",
+    "description": "A guide to choosing, enabling, and using skills in Claude.",
+    "example": "Enable a single Claude skill and see when it is invoked.",
+    "steps": "Open the guide’s skill management section, enable one appropriate skill, and ask Claude for a small task that uses it. Check which skill was invoked and what files it could access."
+  },
+  {
+    "name": "aeonfun/aeon",
+    "url": "https://github.com/aeonfun/aeon",
+    "description": "A collection of Claude Code skills with a GitHub Actions framework for running agent work.",
+    "example": "Test a scheduled agent workflow in a fork without touching a production repository.",
+    "steps": "Read the Quick Start and inspect the workflow permissions. Fork or clone it into a test repository, run one simple skill locally, and inspect any proposed automated action before enabling the GitHub workflow."
+  },
+  {
+    "name": "antonbabenko/terraform-skill",
+    "url": "https://github.com/antonbabenko/terraform-skill",
+    "description": "Terraform and OpenTofu guidance for AI agents, including modules, testing, state, and CI.",
+    "example": "Review a Terraform module’s tests and remote state settings.",
+    "steps": "Read its module and testing guidance. Ask your coding assistant to review a disposable Terraform example for state handling and tests, then compare each suggestion with the project’s own requirements."
+  },
+  {
+    "name": "artifacts-builder",
+    "url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+    "description": "A skill for building richer interactive HTML artifacts with React and related frontend tools.",
+    "example": "Build a small interactive HTML artifact with a working control.",
+    "steps": "Read the Quick Start and initialize a sample artifact project as described. Ask the assistant to make one interactive component, run the provided preview, and inspect the generated files before reusing them."
+  },
+  {
+    "name": "Claude Skills Overview",
+    "url": "https://www.anthropic.com/news/skills",
+    "description": "Anthropic’s overview of Claude Skills and the kinds of tasks they can support.",
+    "example": "Choose the right Claude skill for a document or analysis task.",
+    "steps": "Read the supported surfaces and examples. Pick one capability you actually need, then follow its linked setup guide and try a small input before using it on important files."
+  },
+  {
+    "name": "Creating Custom Skills",
+    "url": "https://support.claude.com/en/articles/12512198-creating-custom-skills",
+    "description": "Documentation for authoring a reusable Claude skill folder.",
+    "example": "Write a tiny SKILL.md that guides an assistant through a repeatable task.",
+    "steps": "Follow the folder structure and SKILL.md guidance to write a tiny test skill for one repeatable task. Try it with a sample request, then revise the trigger and steps based on the result."
+  },
+  {
+    "name": "D3.js Visualization",
+    "url": "https://github.com/chrisvoncsefalvay/claude-d3js-skill",
+    "description": "An agent instruction set for making interactive charts with the D3 JavaScript library.",
+    "example": "Make a labeled interactive D3 chart from a few values.",
+    "steps": "Open the repository’s root SKILL.md and read its setup and chart examples. Try a small bar chart with three values, then inspect the axes, labels, and interaction in a browser."
+  },
+  {
+    "name": "docx",
+    "url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+    "description": "A document skill with detailed guidance for creating and editing Word files, including layout and review.",
+    "example": "Create a Word report with a table and check its page layout.",
+    "steps": "Read the DOCX guide’s creation section. Make a one-page sample document with a table and a US Letter page size, render it, and check spacing and tracked changes before using it for a real report."
+  },
+  {
+    "name": "first-fluke/oh-my-agent",
+    "url": "https://github.com/first-fluke/oh-my-agent",
+    "description": "A tool that connects agent skills across coding assistants such as Claude Code, Codex, and Cursor.",
+    "example": "Use one skill across a test setup of your preferred coding assistant.",
+    "steps": "Read the installer and supported-host sections. Try it in one test coding assistant, install a single example skill, and confirm where the files were placed before connecting additional tools."
+  },
+  {
+    "name": "iart-ai/motion-skills",
+    "url": "https://github.com/iart-ai/motion-skills",
+    "description": "Separate agent skill packs for motion graphics such as kinetic type, animated charts, and explainers.",
+    "example": "Create a short animated chart or title sequence.",
+    "steps": "Browse the 19 packs and choose the one matching your video. Follow the repository’s `npx skills add` command for that pack, then make a five-second test and inspect timing and output."
+  },
+  {
+    "name": "lean-ctx",
+    "url": "https://github.com/yvgude/lean-ctx",
+    "description": "A context and search runtime for AI coding agents that controls what project information is passed to the model.",
+    "example": "Reduce the irrelevant files sent to a coding model for a small question.",
+    "steps": "Read its architecture and permission sections. Try it on a small repository, compare the context selected for one coding question with your usual workflow, and inspect its path restrictions."
+  },
+  {
+    "name": "metalbear-co/skills",
+    "url": "https://github.com/metalbear-co/skills",
+    "description": "Agent instructions for coding and testing against a Kubernetes environment with mirrord.",
+    "example": "Test a Kubernetes service with an agent in a development environment.",
+    "steps": "Check the README’s host-specific install steps and mirrord requirements. Test one skill against a development cluster you control, and inspect the requested cluster access before running it."
+  },
+  {
+    "name": "MetcalfSolutions/Satori",
+    "url": "https://github.com/MetcalfSolutions/Satori",
+    "description": "A reflective companion skill with local memory for working through decisions and questions.",
+    "example": "Work through a non-sensitive decision while controlling local memory.",
+    "steps": "Read its privacy and memory sections, then install the skill with `npx skills add metcalfsolutions/satori` in a test assistant. Try one non-sensitive decision and inspect what it stores locally."
+  },
+  {
+    "name": "NeoLabHQ/prompt-engineering",
+    "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/customaize-agent/skills/prompt-engineering",
+    "description": "Reusable prompting patterns, including examples, templates, and ways to improve a prompt.",
+    "example": "Improve an ambiguous prompt by adding an example and output format.",
+    "steps": "Read the few-shot and template examples. Rewrite one vague request using a concrete example and a required output format, then compare the two answers for accuracy and clarity."
+  },
+  {
+    "name": "obra/superpowers-lab",
+    "url": "https://github.com/obra/superpowers-lab",
+    "description": "A test collection for trying experimental Superpowers skills, including duplicate-function detection.",
+    "example": "Find duplicated utility functions before a code cleanup.",
+    "steps": "Open the Current Skills list and read the duplicate-function example. Run it on a small codebase, inspect the reported matches, and decide whether the suggested consolidation is actually safe."
+  },
+  {
+    "name": "ohad6k/emulo",
+    "url": "https://github.com/ohad6k/emulo",
+    "description": "A local tool that analyzes coding-agent conversation logs to build a profile of repeated preferences.",
+    "example": "Inspect how an agent profile inferred a preference from your own log.",
+    "steps": "Read its privacy and install notes. Use a disposable log sample, run the usage report and verification command, and inspect which quoted lines support each inferred preference."
+  },
+  {
+    "name": "openaccountants/openaccountants",
+    "url": "https://github.com/openaccountants/openaccountants",
+    "description": "A repository of tax classification skills organized by country with linked official source material.",
+    "example": "Trace a fictional tax classification to the linked official source.",
+    "steps": "Choose one country and classification skill. Open the linked tax authority source and verify the cited rule and date before testing the skill with a fictional example; do not rely on it for a filing decision."
+  },
+  {
+    "name": "OpenWeb",
+    "url": "https://github.com/openweb-org/openweb",
+    "description": "A tool for agents to use a website’s structured API rather than interpreting screenshots.",
+    "example": "Fetch structured data from a public site for an agent workflow.",
+    "steps": "Read the authentication and adapter sections. On a public test site, try one read-only request and inspect the JSON response and any credentials or cookies it would use before enabling writes."
+  },
+  {
+    "name": "orwa-mahmoud/nightshift",
+    "url": "https://github.com/orwa-mahmoud/nightshift",
+    "description": "Agent workflow tools for long coding runs, with a punch list, stop gate, and evidence of completed steps.",
+    "example": "Run a short agent task list and check the evidence attached to each item.",
+    "steps": "Read the Claude Code or Codex install section for your assistant. Give it a short task list in a test repository, then check the receipts and stop condition before trusting a longer unattended run."
+  },
+  {
+    "name": "pdf",
+    "url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+    "description": "A PDF processing skill covering text extraction, tables, forms, and file creation.",
+    "example": "Extract text from a sample PDF and compare it with the original.",
+    "steps": "Open the Quick Start and try extracting text from a small sample PDF. Compare the result with the original page, especially tables, before using its merge or annotation examples."
+  },
+  {
+    "name": "PleasePrompto/notebooklm-skill",
+    "url": "https://github.com/PleasePrompto/notebooklm-skill",
+    "description": "A local Claude Code skill for asking NotebookLM questions about uploaded sources.",
+    "example": "Ask a question about one NotebookLM source and verify its citation.",
+    "steps": "Read the local-only requirement and authentication setup. Use a notebook with one non-sensitive document, ask a question, and open the cited source passage to check the answer."
+  },
+  {
+    "name": "rlaope/oh-my-hermes",
+    "url": "https://github.com/rlaope/oh-my-hermes",
+    "description": "An add-on for Hermes Agent that supplies task routing, skills, and project memory.",
+    "example": "Route a coding task through a suitable Hermes skill in a test project.",
+    "steps": "Read the Hermes prerequisite and installation guide. Try one example skill in a disposable project and inspect which model, memory, and external tools the workflow calls."
+  },
+  {
+    "name": "sanjay3290/deep-research",
+    "url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research",
+    "description": "A Gemini Deep Research skill for longer, multi-step research requests.",
+    "example": "Research a narrow question and inspect the source trail.",
+    "steps": "Check its Python dependencies and Gemini API key requirement. Run a narrow research question, then inspect the returned source links and verify important claims against them."
+  },
+  {
+    "name": "sanjay3290/imagen",
+    "url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen",
+    "description": "A skill that calls Google’s Imagen image API for generated visuals.",
+    "example": "Generate one sample illustration through Imagen.",
+    "steps": "Read the API key and setup instructions. Generate one low-stakes sample image, inspect the prompt and output, and check usage costs before making a larger batch."
+  },
+  {
+    "name": "sanjay3290/postgres",
+    "url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres",
+    "description": "A read-only PostgreSQL querying skill for AI assistants.",
+    "example": "Ask for a read-only database summary and verify the SQL result.",
+    "steps": "Follow the connection configuration on a disposable database. Ask for a simple SELECT query, confirm the connection uses read-only privileges, and compare its result with a manual query."
+  },
+  {
+    "name": "sergebulaev/linkedin-skills",
+    "url": "https://github.com/sergebulaev/linkedin-skills",
+    "description": "LinkedIn writing and marketing skill files for Claude Code, Codex, and other assistants.",
+    "example": "Draft alternate LinkedIn openings for a post you will edit.",
+    "steps": "Pick one host-specific installation method from the README. Use a draft post as a test, ask for alternate hooks, and edit the language yourself before publishing."
+  },
+  {
+    "name": "taisly/agent",
+    "url": "https://github.com/taisly/agent",
+    "description": "An agent kit for preparing and publishing short videos to connected social accounts.",
+    "example": "Prepare a short video post for review without publishing it.",
+    "steps": "Read account connection and validation steps. Use a local test clip to prepare a post, inspect the destination accounts and payload, and require your own review before any publication."
+  },
+  {
+    "name": "tjboudreaux/cc-thinking-skills",
+    "url": "https://github.com/tjboudreaux/cc-thinking-skills",
+    "description": "A catalog of decision and debugging methods packaged as Claude Code skills.",
+    "example": "Apply one decision framework to a concrete problem.",
+    "steps": "Browse the 28 methods and pick one suited to a small decision. Read that skill’s procedure, ask the agent to apply it, and check whether its assumptions and evidence fit your case."
+  },
+  {
+    "name": "tronghieu/agent-skills",
+    "url": "https://github.com/tronghieu/agent-skills",
+    "description": "A collection of method-based skills for research, writing, strategy, and other knowledge work.",
+    "example": "Structure a short research or writing task with one method-based skill.",
+    "steps": "Install the collection with `npx skills add tronghieu/agent-skills` as shown in Quick Start. Choose one method, run it on a small draft or question, and compare the result with the method’s steps."
+  },
+  {
+    "name": "Vladimir-Human/humanizer-ru",
+    "url": "https://github.com/Vladimir-Human/humanizer-ru",
+    "description": "A Russian-language editing skill that revises AI-sounding prose while preserving names, dates, and numbers.",
+    "example": "Revise Russian prose while preserving its factual details.",
+    "steps": "Use the repository’s browser checker or install the skill with its `npx skills add` command. Try a short Russian sample, then compare the revised text line by line with the original facts."
+  },
+  {
+    "name": "VoDaiLocz/kilo-kit-mcp",
+    "url": "https://github.com/VoDaiLocz/kilo-kit-mcp",
+    "description": "A large skill library with an MCP runtime that gates agent commands and changes.",
+    "example": "See how an MCP runtime gates a harmless agent command.",
+    "steps": "Read the runtime permissions and workflow gate documentation. Install only in a disposable repository, try one harmless skill, and inspect which commands are blocked or allowed."
+  },
+  {
+    "name": "web-asset-generator",
+    "url": "https://github.com/alonw0/web-asset-generator",
+    "description": "A Claude Code skill for producing web icons, favicons, and social sharing assets.",
+    "example": "Generate and preview a favicon set for a sample site.",
+    "steps": "Check its Claude Code and Python prerequisites, including Pillow. Follow the plugin install guide, generate one favicon set from a sample image, and preview each size before replacing site assets."
+  },
+  {
+    "name": "What are Skills?",
+    "url": "https://support.claude.com/en/articles/12512176-what-are-skills",
+    "description": "Anthropic’s support article explaining what Claude Skills are and when they run.",
+    "example": "Understand what a Claude skill can access before enabling it.",
+    "steps": "Read the explanation of skill activation and file access. Open one skill you might use, inspect its instructions, then test a small request to see whether Claude invokes it."
+  },
+  {
+    "name": "xlsx",
+    "url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+    "description": "A spreadsheet skill with rules for formulas, formatting, recalculation, and error checking.",
+    "example": "Make a simple spreadsheet with a checked formula and chart.",
+    "steps": "Read the output requirements and create a tiny workbook with one formula and a chart. Recalculate it with the supplied checker and open the file to inspect both values and layout."
+  },
+  {
+    "name": "Xquik-dev/x-twitter-scraper",
+    "url": "https://github.com/Xquik-dev/x-twitter-scraper",
+    "description": "A Twitter/X data and posting integration with an MCP server and agent skill.",
+    "example": "Collect public X posts about one topic without posting from the account.",
+    "steps": "Read the access, rate, and install requirements. Try a read-only search on a test topic first, inspect the returned fields, and keep posting permissions disabled until you need them."
+  },
+  {
+    "name": "zarazhangrui/frontend-slides",
+    "url": "https://github.com/zarazhangrui/frontend-slides",
+    "description": "A skill for generating animated single-file HTML presentations with visual style previews.",
+    "example": "Build a three-slide animated HTML presentation.",
+    "steps": "Read the style discovery and output examples. Make a three-slide sample, open the HTML locally, and check the animations, text overflow, and mobile layout."
+  },
+  {
+    "name": "ZeKaiNie/universal-examprep-skill",
+    "url": "https://github.com/ZeKaiNie/universal-examprep-skill",
+    "description": "A study coach skill that uses source pages from course PDFs, slides, and documents.",
+    "example": "Quiz yourself on a short lesson with answers tied to source pages.",
+    "steps": "Read its supported document formats and install it with `npx skills add ZeKaiNie/universal-examprep-skill`. Import a short sample lesson, ask one practice question, and verify the cited page."
+  },
+  {
+    "name": "zxkane/aws-skills",
+    "url": "https://github.com/zxkane/aws-skills",
+    "description": "Claude Code plugins for AWS development, including cloud architecture and Bedrock AgentCore.",
+    "example": "Review a proposed AWS architecture and its permissions before deployment.",
+    "steps": "Read the common plugin dependency and AWS credential guidance. Test one architecture question without deployment, inspect the proposed AWS services and permissions, and verify estimated costs."
+  },
+  {
+    "name": "0design/unslop-skill",
+    "url": "https://github.com/0design/unslop-skill",
+    "description": "An audit skill for checking quality in Claude Code or Codex output.",
+    "example": "Audit a short draft for clarity and keep the useful fixes.",
+    "steps": "Install the project’s skill with `npx skills add 0design/unslop-skill` or follow its Claude plugin route. Run it on a small draft, inspect each finding, and keep only changes that improve clarity."
+  },
+  {
+    "name": "777genius/agent-notifications",
+    "url": "https://github.com/777genius/agent-notifications/tree/main/skills/agent-notifications",
+    "description": "An agent skill that sends desktop progress or attention alerts while a task runs.",
+    "example": "Get a desktop alert when a test agent task needs attention.",
+    "steps": "Read its notification policy and install method. Trigger one test alert, then check whether it was submitted, suppressed, or rejected; do not assume delivery means the user saw it."
+  },
+  {
+    "name": "9929y/mesh-gradient-generation",
+    "url": "https://github.com/9929y/mesh-gradient-generation",
+    "description": "A skill for creating editable mesh gradients for interface designs.",
+    "example": "Create an editable gradient for a sample page.",
+    "steps": "Read its sample output and installation instructions. Generate a gradient for a test page, open the SVG or Figma result, and inspect the colors and editability."
+  },
+  {
+    "name": "aaron-he-zhu/aaron-marketing-skills",
+    "url": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+    "description": "A large marketing skill collection spanning search, ads, outreach, and email.",
+    "example": "Run one marketing page audit and check its recommendations against real metrics.",
+    "steps": "Open the Install and First run sections. Choose one specific skill such as a page audit, run it on a draft you own, and verify claims and metrics before using its recommendations."
+  }
+]
