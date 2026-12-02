@@ -18,6 +18,12 @@
     "steps": "Read its transcription and digest phases and choose the default or ollama model setting. Process a short public recording, compare several points with the audio, and inspect the cached transcript."
   },
   {
+    "name": "AvdLee/swiftui-expert-skill",
+    "description": "Agent instructions for writing and reviewing SwiftUI views, state flow, layouts, and current Apple APIs.",
+    "example": "Review a sample iPhone view for state updates and layout problems.",
+    "steps": "Open the current SKILL.md and its relevant API reference. Give the assistant one small SwiftUI view, inspect its suggestions, build the sample in Xcode, and check the result in a simulator."
+  },
+  {
     "name": "apollographql/apollo-router",
     "description": "Instructions for an AI coding assistant to configure Apollo Router for a federated GraphQL service.",
     "example": "Prepare a development router configuration for two sample GraphQL services.",
