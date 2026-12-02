@@ -1,0 +1,32 @@
+name: Capture featured Agent skills
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/capture-featured-agent-skills.yml]
+permissions:
+  contents: write
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: browser-actions/setup-chrome@v1
+        id: chrome
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow playwright
+      - name: Capture source previews
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: python scripts/capture_featured_agent_skills.py
+      - name: Commit source previews
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html audit/featured-agent-skills-captures.json assets/featured-agent-skills
+          git commit -m "Replace featured Agent skills art with real pages"
+          git push origin HEAD:main
