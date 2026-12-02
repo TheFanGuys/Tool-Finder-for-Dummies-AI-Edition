@@ -10,14 +10,20 @@
   {
     "name": "Gamma",
     "url": "https://gamma.app/",
-    "status": "unavailable",
-    "reason": "HTTP 403; title Just a moment..."
+    "status": "captured",
+    "captureUrl": "https://help.gamma.app/en/articles/18343586-what-is-gamma-and-how-do-i-get-started",
+    "title": "What is Gamma and how do I get started? | Gamma Help Center",
+    "image": "assets/present-sources/gamma.webp",
+    "relatedPage": true
   },
   {
     "name": "Beautiful.ai",
     "url": "https://www.beautiful.ai/",
-    "status": "unavailable",
-    "reason": "Mostly blank screenshot"
+    "status": "captured",
+    "captureUrl": "https://www.beautiful.ai/presentations",
+    "title": "Presentation Templates for Every Use Case | Beautiful.ai",
+    "image": "assets/present-sources/beautiful-ai.webp",
+    "relatedPage": true
   },
   {
     "name": "Anthropic PPTX skill",
@@ -94,8 +100,11 @@
   {
     "name": "Google Slides",
     "url": "https://slides.google.com/",
-    "status": "unavailable",
-    "reason": "Mostly blank screenshot"
+    "status": "captured",
+    "captureUrl": "https://workspace.google.com/products/slides/",
+    "title": "Google Slides: Presentation Slideshow Maker | Google Workspace",
+    "image": "assets/present-sources/google-slides.webp",
+    "relatedPage": true
   },
   {
     "name": "LibreOffice Impress",
@@ -108,8 +117,11 @@
   {
     "name": "diagrams.net",
     "url": "https://app.diagrams.net/",
-    "status": "unavailable",
-    "reason": "HTTP 200; title Flowchart Maker & Online Diagram Software"
+    "status": "captured",
+    "captureUrl": "https://www.drawio.com/docs/integrations/",
+    "title": "draw.io integrations | draw.io",
+    "image": "assets/present-sources/diagrams-net.webp",
+    "relatedPage": true
   },
   {
     "name": "Canva Whiteboards",
