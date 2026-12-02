@@ -44,4 +44,4 @@ rows=[r for r in rows if r['name'] not in remove]
 retained=[r for r in rows if r['category']=='Discover'];assert len(retained)==len(examples)==20
 html=html[:m.start(2)]+json.dumps(rows,ensure_ascii=False,separators=(',',':'))+html[m.end(2):]
 p.write_text(html)
-(root/'audit/discover-category.md').write_text('# Discover category\n\nOriginal: 56 cards. Retained 20 focused AI directories and collections, moved 23 tools to their functional categories, removed 13 generic, weak or inaccessible lists. The 21 cards have specific discovery steps and example searches. Real project-page captures are produced separately.\n')
+(root/'audit/discover-category.md').write_text('# Discover category\n\nOriginal: 56 cards. Retained 20 focused AI directories and collections, moved 23 tools to their functional categories, removed 13 generic, weak or inaccessible lists. The retained cards have specific discovery steps and example searches. Actual source-page captures are logged separately; unavailable pages show an explicit screenshot-unavailable state.\n')

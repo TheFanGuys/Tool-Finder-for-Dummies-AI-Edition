@@ -30,6 +30,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html assets/discover-pages audit/discover-category.md
+          git add index.html assets/discover-pages audit/discover-category.md audit/discover-captures.json
           git commit -m "Publish reviewed Discover category with real page captures"
           git push origin HEAD:main
