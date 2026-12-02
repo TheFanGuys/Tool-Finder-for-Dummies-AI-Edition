@@ -1,3 +1,1 @@
-# Video & audio category
-
-Original: 67 cards. Grok moved to general AI apps and Wispr Flow moved to Productivity. The 65 retained tools cover creation, recording, editing, transcription, models, and permitted sound assets. Each has a specific beginner action and use case; source screenshots are audited separately.
+# Video & audio category\n\nOriginal: 67 cards. Moved Grok to AI tools and Wispr Flow to Productivity. Removed Sora by OpenAI after the official discontinuation notice (web/app April 26, 2026; API September 24, 2026). Retained 64 with specific beginner actions and real source-page captures. Check video-captures.json for original capture URLs and visual review corrections.\n

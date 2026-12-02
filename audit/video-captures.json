@@ -314,16 +314,20 @@
       "name": "Coqui AI TTS",
       "source": "https://github.com/idiap/coqui-ai-TTS/blob/main/README.md",
       "title": "coqui-ai-TTS/README.md at main \u00b7 idiap/coqui-ai-TTS \u00b7 GitHub"
-    }
-  ],
-  "unavailable": [
-    {
-      "name": "Sora by OpenAI",
-      "reason": "403 Just a moment..."
     },
     {
       "name": "Turboscribe",
-      "reason": "403 Just a moment..."
+      "source": "https://turboscribe.ai/",
+      "title": "Transcribe Audio and Video to Text | TurboScribe",
+      "method": "connected page reader"
+    }
+  ],
+  "unavailable": [],
+  "removed": [
+    {
+      "name": "Sora by OpenAI",
+      "reason": "Official OpenAI help page says web/app discontinued April 26, 2026 and API September 24, 2026",
+      "source": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
     }
   ]
 }
