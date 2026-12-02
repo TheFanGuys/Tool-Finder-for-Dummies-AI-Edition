@@ -44,3 +44,7 @@ Latest December 2 checkpoint: positions 300–399 published in four editorial au
 Next December 2 checkpoint: positions 400–449 published. Imported Agent skills: 1,173 total, 443 individualized, 730 template. Continue at position 450. No category completion claim.
 
 December 2 continuation: positions 450–649 published. Exact imported Agent skills count: 1,173; 640 individualized use cases and steps; 533 template. Continue at 650. This category and the overall catalog remain unfinished.
+
+## 2026-12-02 checkpoint through position 699
+
+The Agent skills source-guided editorial pass reached positions 650–699. All 50 entries received distinct practical examples and first steps. ToolUniverse's repository and skills directory were checked through GitHub after a transient 404 in the source audit; it remains in the catalog. Repository JSON has 1,173 Agent skills entries, 690 with individualized examples/steps and 483 still carrying template guidance. Next batch starts at position 700. This is an editorial checkpoint, not category completion: official link checks, screenshots, descriptions, and rendered site review remain required across the category.
