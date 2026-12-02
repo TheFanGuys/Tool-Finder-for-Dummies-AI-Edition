@@ -18,14 +18,15 @@ prior = {r['name']:r for r in json.loads(prior_path.read_text())} if prior_path.
 alternates={'Gamma':'https://help.gamma.app/en/articles/18343586-what-is-gamma-and-how-do-i-get-started',
             'Beautiful.ai':'https://www.beautiful.ai/presentations',
             'Google Slides':'https://workspace.google.com/products/slides/',
-            'diagrams.net':'https://www.drawio.com/docs/integrations/'}
+            'diagrams.net':'https://www.drawio.com/docs/integrations/',
+            'Pitch':'https://help.pitch.com/en/articles/14844265-create-a-new-presentation'}
 audit=[]
 with sync_playwright() as playwright:
     browser=playwright.chromium.launch(headless=True, executable_path=os.environ.get('CHROME_PATH'), args=['--no-sandbox'])
     page=browser.new_page(viewport={'width':1280,'height':900},device_scale_factor=1)
     for r in cards:
         name,url=r['name'],r['url']
-        if prior.get(name,{}).get('status')=='captured':
+        if name!='Pitch' and prior.get(name,{}).get('status')=='captured':
             audit.append(prior[name]);continue
         result={'name':name,'url':url}
         slug=re.sub('[^a-z0-9]+','-',name.lower()).strip('-')
