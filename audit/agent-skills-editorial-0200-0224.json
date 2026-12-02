@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Codex Skills",
+    "description": "Give ChatGPT and Codex new capabilities and expertise",
+    "example": "Find the instructions for adding one useful capability to Codex.",
+    "steps": "Read the current skills documentation and select a narrow task. Inspect its SKILL.md and prerequisites, try it on a disposable example, and review its output."
+  },
+  {
+    "name": "ColinGPT9/clips-kitty",
+    "description": "Turn long videos into captioned vertical clips locally",
+    "example": "Cut a long test video into short captioned vertical clips locally.",
+    "steps": "Read local runtime and video prerequisites. Import a short sample, choose a proposed highlight, and inspect framing, captions, and audio before exporting."
+  },
+  {
+    "name": "Continuum-AI-Corp/orca-replay",
+    "description": "Answer questions about past agent runs from their recordings",
+    "example": "Find why an earlier AI agent run chose a particular tool.",
+    "steps": "Read the recording and replay setup. Record a small non-sensitive test run, ask a question about one step, and compare the answer with the actual trace."
+  },
+  {
+    "name": "Copilot Skills",
+    "description": "Give Copilot repeatable workflows with task-specific instructions, scripts, and resources.",
+    "example": "Give GitHub Copilot a repeatable task instruction for one repository.",
+    "steps": "Read the current skills format and placement rules. Write a tiny test skill, invoke it on a sample task, and inspect whether Copilot followed the intended instructions."
+  },
+  {
+    "name": "cloudflare/web-perf",
+    "description": "Audit Core Web Vitals and render-blocking resources",
+    "example": "Audit a test page’s loading and layout stability.",
+    "steps": "Read the Core Web Vitals and render-blocking sections. Measure a page first, change one heavy resource, then compare LCP, INP and CLS on the same device."
+  },
+  {
+    "name": "cloudflare/workers-best-practices",
+    "description": "Review and author Workers code against production best practices and wrangler.jsonc conventions",
+    "example": "Review a small Cloudflare Worker before deploying it.",
+    "steps": "Read the production and wrangler.jsonc conventions. Ask for a review of one test Worker, verify its bindings and error handling, and run local checks."
+  },
+  {
+    "name": "cloudflare/wrangler",
+    "description": "Deploy and manage Workers, KV, R2, D1, Vectorize, Queues, Workflows",
+    "example": "Test a Worker with a KV binding in a development environment.",
+    "steps": "Read the command and resource guides. Inspect project configuration, create a test binding, run Wrangler locally, and review deployment targets before publishing."
+  },
+  {
+    "name": "coderabbitai/skills",
+    "description": "Code review and PR autofix workflows for coding agents",
+    "example": "Review a small pull request with an AI code-review workflow.",
+    "steps": "Read its review and autofix skill choices. Run review-only on a disposable PR, reproduce any finding, and inspect suggested changes before allowing autofix."
+  },
+  {
+    "name": "composiohq/composio",
+    "description": "Connect AI agents to 1000+ external apps with managed authentication",
+    "example": "Connect a test AI agent to one external app action.",
+    "steps": "Read the supported integration and managed-auth guide. Use a disposable account, authorize only the needed scope, run a read-only call, and inspect what the agent could access."
+  },
+  {
+    "name": "coreyhaines31/ab-testing",
+    "description": "Plan and implement A/B tests or experiments for any digital experience",
+    "example": "Plan a test of two homepage headlines with a clear success measure.",
+    "steps": "Read the skill’s experiment planning questions. Define audience, baseline, metric and stopping rule, then review the proposed variants before implementing them."
+  },
+  {
+    "name": "coreyhaines31/ad-creative",
+    "description": "Generate and iterate ad creative including headlines, descriptions, and primary text",
+    "example": "Draft several ad headlines for a sample service offer.",
+    "steps": "Read its creative brief requirements. Supply a specific audience and offer, generate a few variants, and check claims, character limits and destination-page fit."
+  },
+  {
+    "name": "coreyhaines31/ads",
+    "description": "Create and optimize paid campaigns on Google, Meta, LinkedIn, and more",
+    "example": "Sketch a paid search campaign without changing a live account.",
+    "steps": "Read platform and campaign intake. Set a fictional budget and objective, review targeting and conversion setup, and verify the landing page before any launch."
+  },
+  {
+    "name": "coreyhaines31/ai-seo",
+    "description": "Optimize content to appear in AI-generated answers and LLM search results",
+    "example": "Check whether a public article answers questions AI search systems might cite.",
+    "steps": "Read its AI visibility audit criteria. Compare a draft article with original sources, improve clear answers and attribution, then monitor actual referrals rather than promising rank."
+  },
+  {
+    "name": "coreyhaines31/analytics",
+    "description": "Set up and audit analytics tracking and measurement pipelines",
+    "example": "Audit whether a sample signup event is tracked once.",
+    "steps": "Read its measurement-plan and event-check steps. Define the event, trigger it in a test session, inspect the analytics payload, and remove duplicate or sensitive fields."
+  },
+  {
+    "name": "coreyhaines31/churn-prevention",
+    "description": "Build cancellation flows, save offers, and recover failed payments",
+    "example": "Improve a sample subscription cancellation flow.",
+    "steps": "Read the cancellation and recovery choices. Map the current steps, draft a truthful save offer, and test that users can still cancel without obstruction."
+  },
+  {
+    "name": "coreyhaines31/cold-email",
+    "description": "Write B2B cold emails and follow-up sequences that convert",
+    "example": "Draft a short B2B introduction for a fictional prospect.",
+    "steps": "Read its personalization and follow-up guidance. Supply a verifiable business reason for contact, draft one email, and check facts and opt-out requirements before sending."
+  },
+  {
+    "name": "coreyhaines31/competitors",
+    "description": "Build competitor comparison and alternative landing pages for SEO",
+    "example": "Plan a fair comparison page for two products.",
+    "steps": "Read the comparison-page structure. Collect current primary-source feature and price evidence, draft the page, and label uncertain or changing details."
+  },
+  {
+    "name": "coreyhaines31/content-strategy",
+    "description": "Plan content strategy and decide what topics and formats to prioritize",
+    "example": "Choose three article topics for a new service website.",
+    "steps": "Read its audience and topic-prioritization intake. List user questions and available expertise, rank candidate topics, and verify demand with actual search or customer evidence."
+  },
+  {
+    "name": "coreyhaines31/copy-editing",
+    "description": "Edit and improve existing marketing copy for clarity and impact",
+    "example": "Improve a draft homepage paragraph without changing its claims.",
+    "steps": "Read the copy-editing checklist. Give the original copy and target reader, review line edits for clarity, and confirm every factual statement stayed accurate."
+  },
+  {
+    "name": "coreyhaines31/copywriting",
+    "description": "Write and rewrite marketing copy for landing pages, homepages, and ads",
+    "example": "Write a concise hero section for a sample product page.",
+    "steps": "Read its offer and audience intake. Supply the product facts and desired action, draft a headline and supporting copy, then check that promises match the product."
+  },
+  {
+    "name": "coreyhaines31/cro",
+    "description": "Improve conversion rates on any marketing page or form, including homepages, landing pages, and contact forms",
+    "example": "Identify one reason visitors abandon a test contact form.",
+    "steps": "Read the conversion-audit framework. Inspect the page and completion data, propose a single measurable change, and compare results rather than assuming an uplift."
+  },
+  {
+    "name": "coreyhaines31/emails",
+    "description": "Build email sequences, drip campaigns, and lifecycle email flows",
+    "example": "Build a three-message onboarding email sequence for a sample app.",
+    "steps": "Read its lifecycle and trigger guidance. Map who receives each message and when, draft the emails, and test links, unsubscribe and duplicate-send behavior."
+  },
+  {
+    "name": "coreyhaines31/free-tools",
+    "description": "Plan and build free tools for lead generation and SEO value",
+    "example": "Plan a small calculator that attracts relevant site visitors.",
+    "steps": "Read the free-tool planning criteria. Choose one user problem, define inputs and a useful result, make a test prototype, and verify calculations before release."
+  },
+  {
+    "name": "coreyhaines31/launch",
+    "description": "Plan product launches, feature announcements, and go-to-market strategies",
+    "example": "Prepare a launch checklist for a new feature.",
+    "steps": "Read its positioning and channel sequence. Define audience, proof and timing, draft a short announcement, and verify product availability and links before publishing."
+  },
+  {
+    "name": "coreyhaines31/marketing-ideas",
+    "description": "Generate marketing strategies and campaign ideas for SaaS products",
+    "example": "Generate testable promotion ideas for a small SaaS product.",
+    "steps": "Read the catalog’s idea criteria. Give the product, audience and budget, shortlist a few ideas, and define a measurable low-cost test for each."
+  }
+]
