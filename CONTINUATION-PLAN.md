@@ -48,3 +48,9 @@ December 2 continuation: positions 450–649 published. Exact imported Agent ski
 ## 2026-12-02 checkpoint through position 699
 
 The Agent skills source-guided editorial pass reached positions 650–699. All 50 entries received distinct practical examples and first steps. ToolUniverse's repository and skills directory were checked through GitHub after a transient 404 in the source audit; it remains in the catalog. Repository JSON has 1,173 Agent skills entries, 690 with individualized examples/steps and 483 still carrying template guidance. Next batch starts at position 700. This is an editorial checkpoint, not category completion: official link checks, screenshots, descriptions, and rendered site review remain required across the category.
+
+## AI Education — separate future workstream
+
+The user wants a dedicated AI Education section inside Tool Finder: a plain-language path to learn AI, a keyword glossary linked from lessons, educational sources the user will add, and cross-links to relevant catalog categories and cards. The detailed product requirements and completion standard are in `AI-EDUCATION-PLAN.md`.
+
+**Kickoff trigger:** When the user tells a new chat to work on the “Tool Finder AI Education section,” read that plan and start by asking its five numbered questions together. Use the answers to set the curriculum and page structure before implementation. This education workstream is planned; it is not yet built and does not mark any existing category complete. Continue the separate catalog editorial pass from Agent skills position 700 unless the user directs a different priority.
