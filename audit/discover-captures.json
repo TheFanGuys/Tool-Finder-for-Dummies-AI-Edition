@@ -4,7 +4,6 @@
     "FreeAiVideo: tools",
     "Free AI Tools",
     "FindAIforWork launch page",
-    "Uncensored AI for your PC",
     "OpenVibes: uncensored AI",
     "Hugging Face Spaces",
     "Awesome Self-Hosted AI",
@@ -19,6 +18,10 @@
     "Pbans Agent Skills"
   ],
   "unavailable": [
+    [
+      "Uncensored AI for your PC",
+      "200 Uncensored AI for your PC: 20 local models and apps"
+    ],
     [
       "AI Tools Directory by Futurepedia",
       "403 Just a moment..."
