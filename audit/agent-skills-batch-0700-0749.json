@@ -1,0 +1,505 @@
+{
+  "start": 700,
+  "endExclusive": 750,
+  "results": [
+    {
+      "index": 700,
+      "name": "kgraph57/strategy-consulting-visualization",
+      "url": "https://github.com/kgraph57/mckinsey-style-visualization-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/kgraph57/mckinsey-style-visualization-skill",
+      "title": "GitHub - kgraph57/mckinsey-style-visualization-skill: Agent Skill that turns messy notes into rendered strategy-consulting visuals, with SVG examples and validation. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0700.webp"
+    },
+    {
+      "index": 701,
+      "name": "KhazP/vibe-coding-prompt-template",
+      "url": "https://github.com/KhazP/vibe-coding-prompt-template",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/KhazP/vibe-coding-prompt-template",
+      "title": "GitHub - KhazP/vibe-coding-prompt-template: Templates and workflow for generating PRDs, Tech Designs, and MVP and more using LLMs for AI IDEs \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0701.webp"
+    },
+    {
+      "index": 702,
+      "name": "khendzel/skills-janitor",
+      "url": "https://github.com/khendzel/skills-janitor",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/khendzel/skills-janitor",
+      "title": "GitHub - khendzel/skills-janitor: Tinder for your Claude Code skills, subagents and MCP servers. Swipe away what wastes context, scan for prompt injection, get honest token costs. Fixes what it finds and actually deletes. Zero dependencies, Claude Code + Codex. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0702.webp"
+    },
+    {
+      "index": 703,
+      "name": "kinlace/parent-recap",
+      "url": "https://github.com/kinlace/parent-recap",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/kinlace/parent-recap",
+      "title": "GitHub - kinlace/parent-recap: Parent Recap, by Kinlace: an evening email about your kids' school, club and parent-group messages, in each parent's language. Runs on your own Mac or Windows PC as a Claude Code / Codex plugin. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0703.webp"
+    },
+    {
+      "index": 704,
+      "name": "kinprove/genealogy-research-recipes",
+      "url": "https://github.com/Kinprove/genealogy-research-recipes",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Kinprove/genealogy-research-recipes",
+      "title": "GitHub - Kinprove/genealogy-research-recipes: Fact-checked genealogy research recipes for AI agents: DNA evidence and record searches. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0704.webp"
+    },
+    {
+      "index": 705,
+      "name": "kklimuk/docx-cli",
+      "url": "https://github.com/kklimuk/docx-cli",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/kklimuk/docx-cli",
+      "title": "GitHub - kklimuk/docx-cli: Let AI agents edit Word documents without breaking them: fill in forms, update tables, restyle, write reports, and redline with tracked changes and comments. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0705.webp"
+    },
+    {
+      "index": 706,
+      "name": "kochetkov-ma/brewpage-publish",
+      "url": "https://github.com/kochetkov-ma/claude-brewcode/tree/main/skills/brewpage-publish",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/kochetkov-ma/claude-brewcode/tree/main/skills/brewpage-publish",
+      "title": "claude-brewcode/skills/brewpage-publish at main \u00b7 kochetkov-ma/claude-brewcode \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0706.webp"
+    },
+    {
+      "index": 707,
+      "name": "Koloyaaa/foreign-academic-translator",
+      "url": "https://github.com/Koloyaaa/academic-translation-toolkit",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Koloyaaa/academic-translation-toolkit",
+      "title": "GitHub - Koloyaaa/academic-translation-toolkit: \u3010\u5df2\u88ab4\u4e2aSkill\u5e93\u6536\u5f55\u3011\u4e00\u6b3e\u53ef\u4f9b\u5883\u5916\u7559\u5b66 / \u4e2d\u5916\u5408\u529e / \u5916\u6587\u6587\u732e\u7684AI\u5de5\u5177\u5305\uff0c\u542b\u591a\u6863\u4f4dSkill\u5e93\u548c\u57fa\u4e8e\u6b64\u7684\u76f8\u5173Prompt\u5e93\uff0c\u628a\u5916\u8bed\u5b66\u6848\u7cbe\u51c6\u7ffb\u8bd1\u6210\u4e2d\u6587\u5e76\u4e00\u952e\u5bfc\u51fa HTML/Word/Markdown \uff0c\u514d\u8d39\u8fde\u63a5 WikiData API \u505a\u672f\u8bed\u6743\u5a01\u5339\u914d\u4e0e\u6ce8\u8bd1\uff0c\u652f\u6301\u63d2\u5165AI\u6ce8\u89e3\uff08\u53ef\u9009\u6ce8\u89e3\u5f3a\u5ea6\uff09\u3001\u667a\u80fd\u8865\u5168\u7f3a\u5931\u3001\u5e03\u7f6e\u4e60\u9898\u3001\u4fdd\u5b58\u8fc7\u5f80\u7ffb\u8bd1\u559c\u597d\u3001\u5728\u5b66\u6848\u4e0a\u505a\u7b14\u8bb0\u5e76\u4fdd\u5b58\u3001\u63d0\u793a\u8bcd\u6ce8\u5165\u9632\u5fa1\u3002 \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0707.webp"
+    },
+    {
+      "index": 708,
+      "name": "komal-SkyNET/claude-skill-homeassistant",
+      "url": "https://github.com/komal-SkyNET/claude-skill-homeassistant",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/komal-SkyNET/claude-skill-homeassistant",
+      "title": "GitHub - komal-SkyNET/claude-skill-homeassistant: Claude Code skill to supercharge and manage all Home Assistant workflows \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0708.webp"
+    },
+    {
+      "index": 709,
+      "name": "krisyangdev/motionboard",
+      "url": "https://github.com/krisyangdev/motionboard/tree/main/skills/motionboard",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/krisyangdev/motionboard/tree/main/skills/motionboard",
+      "title": "motionboard/skills/motionboard at main \u00b7 krisyangdev/motionboard \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0709.webp"
+    },
+    {
+      "index": 710,
+      "name": "kulchankas/paranoid",
+      "url": "https://github.com/kulchankas/paranoid",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/kulchankas/paranoid",
+      "title": "GitHub - kulchankas/paranoid: Your app is guilty until proven secure: an agent skill whose /hack-me breaks into your own running app, proves each bug with a real request, patches it, and re-verifies. Claude Code \u00b7 Codex \u00b7 Cursor. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0710.webp"
+    },
+    {
+      "index": 711,
+      "name": "KyungHwanKim-devs/kubegap",
+      "url": "https://github.com/KyungHwanKim-devs/kubegap",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/KyungHwanKim-devs/kubegap",
+      "title": "GitHub - KyungHwanKim-devs/kubegap: Read-only Kubernetes operations audit as an Agent Skill. 411 checks, a report a person can read, every morning. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0711.webp"
+    },
+    {
+      "index": 712,
+      "name": "kyy-logs/code-review-gate-skill",
+      "url": "https://github.com/kyy-logs/code-review-gate-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/kyy-logs/code-review-gate-skill",
+      "title": "GitHub - kyy-logs/code-review-gate-skill: Auditable code review skill for Claude Code and Codex: four independent probes, evidence-backed findings, and a JSON-derived merge gate. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0712.webp"
+    },
+    {
+      "index": 713,
+      "name": "LambdaTest/agent-skills",
+      "url": "https://github.com/LambdaTest/agent-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/LambdaTest/agent-skills",
+      "title": "GitHub - LambdaTest/agent-skills: AI agent skills for TestMu AI (Formerly LambdaTest). \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0713.webp"
+    },
+    {
+      "index": 714,
+      "name": "laolaoshiren/zh-code-reviewer",
+      "url": "https://github.com/laolaoshiren/claude-code-skills-zh/tree/main/skills/zh-code-reviewer",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/laolaoshiren/claude-code-skills-zh/tree/main/skills/zh-code-reviewer",
+      "title": "claude-code-skills-zh/skills/zh-code-reviewer at main \u00b7 laolaoshiren/claude-code-skills-zh \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0714.webp"
+    },
+    {
+      "index": 715,
+      "name": "laulauraluo/ai-code-review-triage",
+      "url": "https://github.com/laulauraluo/ai-code-review-triage",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/laulauraluo/looks-good-to-ai",
+      "title": "GitHub - laulauraluo/looks-good-to-ai: Agent Skill for reviewing AI-written PRs in Claude Code, Codex, Copilot, Cursor and Gemini CLI: catch bugs, align context, own the sign-off. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0715.webp"
+    },
+    {
+      "index": 716,
+      "name": "lawve-ai/awesome-legal-skills",
+      "url": "https://github.com/lawve-ai/awesome-legal-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/lawve-ai/awesome-legal-skills",
+      "title": "GitHub - lawve-ai/awesome-legal-skills: A curated list of awesome Agent Skills for automating legal work \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0716.webp"
+    },
+    {
+      "index": 717,
+      "name": "Lenny's Newsletter",
+      "url": "https://www.lennysnewsletter.com/p/everyone-should-be-using-claude-code",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://www.lennysnewsletter.com/p/everyone-should-be-using-claude-code",
+      "title": "How to use Claude Code: 50 practical use cases",
+      "image": "assets/agent-skill-sources/0717.webp"
+    },
+    {
+      "index": 718,
+      "name": "lindblomstefan/skills-library",
+      "url": "https://github.com/lindblomstefan/skills-library",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/lindblomstefan/skills-library",
+      "title": "GitHub - lindblomstefan/skills-library: Claude Code skill \u2014 guided interview that recommends AI skills for your repo or team. Install with one prompt. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0718.webp"
+    },
+    {
+      "index": 719,
+      "name": "Linked-API/linkedin",
+      "url": "https://github.com/Linked-API/linkedin-skills/tree/main/linkedin",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Linked-API/linkedin-skills/tree/main/linkedin",
+      "title": "linkedin-skills/linkedin at main \u00b7 Linked-API/linkedin-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0719.webp"
+    },
+    {
+      "index": 720,
+      "name": "loki-mode",
+      "url": "https://github.com/asklokesh/claudeskill-loki-mode",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/asklokesh/loki-mode",
+      "title": "GitHub - asklokesh/loki-mode: Autonomous software factory. Give it a GitHub issue, a spec or a one-line task; get back a pull request with a signed receipt anyone can re-check offline. Runs on your machine with your own keys: Claude, Codex, OpenCode. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0720.webp"
+    },
+    {
+      "index": 721,
+      "name": "luchasarie/bro",
+      "url": "https://github.com/luchasarie/bro-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/luchasarie/bro-skill",
+      "title": "GitHub - luchasarie/bro-skill: \ud83e\udd19 /bro \u2014 re-explains the last answer in plain language, for when the reply made you go 'bro what'. One-file skill for Hermes, Claude Code, Codex, and opencode. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0721.webp"
+    },
+    {
+      "index": 722,
+      "name": "lukstei/slop-grader",
+      "url": "https://github.com/lukstei/slop-grader",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/lukstei/slop-grader",
+      "title": "GitHub - lukstei/slop-grader: Jev-powered, rule-based grader for text files. Runs every rule against every line in parallel. No skimming, no missed lines. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0722.webp"
+    },
+    {
+      "index": 723,
+      "name": "Lum1104/understand-anything",
+      "url": "https://github.com/Egonex-AI/Understand-Anything",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Egonex-AI/Understand-Anything",
+      "title": "GitHub - Egonex-AI/Understand-Anything: Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0723.webp"
+    },
+    {
+      "index": 724,
+      "name": "mailtrap/mailtrap-skills",
+      "url": "https://github.com/mailtrap/mailtrap-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/mailtrap/mailtrap-skills",
+      "title": "GitHub - mailtrap/mailtrap-skills: A set of Mailtrap Skills for AI agents \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0724.webp"
+    },
+    {
+      "index": 725,
+      "name": "makenotion/knowledge-capture",
+      "url": "https://officialskills.sh/makenotion/skills/knowledge-capture",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/makenotion/skills/knowledge-capture",
+      "title": "Notion/knowledge-capture \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0725.webp"
+    },
+    {
+      "index": 726,
+      "name": "makenotion/meeting-intelligence",
+      "url": "https://officialskills.sh/makenotion/skills/meeting-intelligence",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/makenotion/skills/meeting-intelligence",
+      "title": "Notion/meeting-intelligence \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0726.webp"
+    },
+    {
+      "index": 727,
+      "name": "makenotion/research-documentation",
+      "url": "https://officialskills.sh/makenotion/skills/research-documentation",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/makenotion/skills/research-documentation",
+      "title": "Notion/research-documentation \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0727.webp"
+    },
+    {
+      "index": 728,
+      "name": "makenotion/spec-to-implementation",
+      "url": "https://officialskills.sh/makenotion/skills/spec-to-implementation",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/makenotion/skills/spec-to-implementation",
+      "title": "Notion/spec-to-implementation \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0728.webp"
+    },
+    {
+      "index": 729,
+      "name": "makevoid/motion-graphics-music-video-skill-noimage",
+      "url": "https://github.com/makevoid/motion-graphics-music-video-skill-noimage",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/makevoid/motion-graphics-music-video-skill-noimage",
+      "title": "GitHub - makevoid/motion-graphics-music-video-skill-noimage: Opus 5.5 plugin for creating high quality motion graphics videos from just a music track and a prompt - NO IMAGE MODEL / NO VIDEO MODEL VERSION \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0729.webp"
+    },
+    {
+      "index": 730,
+      "name": "Maksim-Burtsev/simple-man",
+      "url": "https://github.com/Maksim-Burtsev/simple-man",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/Maksim-Burtsev/simple-man",
+      "title": "GitHub - Maksim-Burtsev/simple-man: Cut the chatter. Keep the work. A measured communication policy for coding agents: \u221232% output tokens, zero lost facts. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0730.webp"
+    },
+    {
+      "index": 731,
+      "name": "manavmishra/zero-slop",
+      "url": "https://github.com/manavmishra/ZeroSlop/blob/main/SKILL.md",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/manavmishra/ZeroSlop/blob/main/SKILL.md",
+      "title": "ZeroSlop/SKILL.md at main \u00b7 manavmishra/ZeroSlop \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0731.webp"
+    },
+    {
+      "index": 732,
+      "name": "Markdown to EPUB Converter",
+      "url": "https://github.com/smerchek/claude-epub-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/smerchek/claude-epub-skill",
+      "title": "GitHub - smerchek/claude-epub-skill: A Claude Skill for converting markdown documents, chat summaries, or research reports into a downloadable epub file that can be sent to kindle \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0732.webp"
+    },
+    {
+      "index": 733,
+      "name": "MartinDelophy/edit-timeline-studio",
+      "url": "https://github.com/MartinDelophy/ai-video-editor/tree/main/skills/edit-timeline-studio",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/MartinDelophy/ai-video-editor/tree/main/skills/edit-timeline-studio",
+      "title": "ai-video-editor/skills/edit-timeline-studio at main \u00b7 MartinDelophy/ai-video-editor \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0733.webp"
+    },
+    {
+      "index": 734,
+      "name": "marvkr/better-design",
+      "url": "https://github.com/marvkr/better-design/tree/main/skills/better-design",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/marvkr/better-design/tree/main/skills/better-design",
+      "title": "better-design/skills/better-design at main \u00b7 marvkr/better-design \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0734.webp"
+    },
+    {
+      "index": 735,
+      "name": "massimodeluisa/recursive-decomposition-skill",
+      "url": "https://github.com/massimodeluisa/recursive-decomposition-skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/massimodeluisa/recursive-decomposition-skill",
+      "title": "GitHub - massimodeluisa/recursive-decomposition-skill: Claude Code skill for handling long-context tasks through recursive decomposition \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0735.webp"
+    },
+    {
+      "index": 736,
+      "name": "Master Claude for Legal",
+      "url": "https://github.com/sboghossian/master-claude-for-legal",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/sboghossian/master-claude-for-legal",
+      "title": "GitHub - sboghossian/master-claude-for-legal: Master skill pack for legal teams using Claude. References, starter skills, templates, and the source webinar dataset. Built from Anthropic's Claude for Legal Teams webinar + HAQQ deployment experience. MIT. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0736.webp"
+    },
+    {
+      "index": 737,
+      "name": "materials-simulation-skills",
+      "url": "https://github.com/HeshamFS/materials-simulation-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/HeshamFS/materials-simulation-skills",
+      "title": "GitHub - HeshamFS/materials-simulation-skills: Agent Skills for computational materials science: numerical stability, solvers, meshing, convergence, V&V, HPC and simulation workflows. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0737.webp"
+    },
+    {
+      "index": 738,
+      "name": "mblode/agent-skills",
+      "url": "https://github.com/mblode/agent-skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/mblode/agent-skills",
+      "title": "GitHub - mblode/agent-skills: Nobody ships AI slop on purpose. These skills make sure you don\u2019t. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0738.webp"
+    },
+    {
+      "index": 739,
+      "name": "mcollina/skills",
+      "url": "https://github.com/mcollina/skills/tree/main/skills",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/mcollina/skills/tree/main/skills",
+      "title": "skills/skills at main \u00b7 mcollina/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0739.webp"
+    },
+    {
+      "index": 740,
+      "name": "mcp-builder",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+      "title": "skills/skills/mcp-builder at main \u00b7 anthropics/skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0740.webp"
+    },
+    {
+      "index": 741,
+      "name": "meodai/skill.color-expert",
+      "url": "https://github.com/meodai/skill.color-expert",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/meodai/skill.color-expert",
+      "title": "GitHub - meodai/skill.color-expert: Agent skill for color science expertise. Many references covering color spaces, accessibility (APCA, WCAG), palette generation, pigment mixing, and historical color theory. Works with Claude Code, Codex, Cursor, Copilot & others. \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0741.webp"
+    },
+    {
+      "index": 742,
+      "name": "mercury-mcp",
+      "url": "https://www.teamoffsite.ai/proton/docs/skill",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://joinoasis.com/",
+      "title": "Oasis HQ | Where humans and teammates come to work",
+      "image": "assets/agent-skill-sources/0742.webp"
+    },
+    {
+      "index": 743,
+      "name": "metadata-extraction",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/metadata-extraction",
+      "category": "Agent skills",
+      "status": "unavailable",
+      "reason": "HTTP 404; title File not found \u00b7 GitHub"
+    },
+    {
+      "index": 744,
+      "name": "MetaMask/metamask-agent-wallet",
+      "url": "https://github.com/MetaMask/agent-skills/tree/main/skills/metamask-agent-wallet",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/MetaMask/agent-skills/tree/main/skills/metamask-agent-wallet",
+      "title": "agent-skills/skills/metamask-agent-wallet at main \u00b7 MetaMask/agent-skills \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0744.webp"
+    },
+    {
+      "index": 745,
+      "name": "mhfed/vn-law-check",
+      "url": "https://github.com/mhfed/vn-law-check",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://github.com/mhfed/vn-law-check",
+      "title": "GitHub - mhfed/vn-law-check: Audit ph\u00e1p l\u00fd website theo lu\u1eadt Vi\u1ec7t Nam (BVDLCN 91/2025, TM\u0110T 122/2025, ANM 116/2025, AI 134/2025) cho Claude Code, Cursor, Copilot, Windsurf, Cline \u00b7 GitHub",
+      "image": "assets/agent-skill-sources/0745.webp"
+    },
+    {
+      "index": 746,
+      "name": "microsoft/agent-framework-azure-ai-py",
+      "url": "https://officialskills.sh/microsoft/skills/agent-framework-azure-ai-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/agent-framework-azure-ai-py",
+      "title": "Microsoft/agent-framework-azure-ai-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0746.webp"
+    },
+    {
+      "index": 747,
+      "name": "microsoft/agents-v2-py",
+      "url": "https://officialskills.sh/microsoft/skills/agents-v2-py",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/agents-v2-py",
+      "title": "Microsoft/agents-v2-py \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0747.webp"
+    },
+    {
+      "index": 748,
+      "name": "microsoft/azure-ai-anomalydetector-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-anomalydetector-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-anomalydetector-java",
+      "title": "Microsoft/azure-ai-anomalydetector-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0748.webp"
+    },
+    {
+      "index": 749,
+      "name": "microsoft/azure-ai-contentsafety-java",
+      "url": "https://officialskills.sh/microsoft/skills/azure-ai-contentsafety-java",
+      "category": "Agent skills",
+      "status": "captured",
+      "captureUrl": "https://officialskills.sh/microsoft/skills/azure-ai-contentsafety-java",
+      "title": "Microsoft/azure-ai-contentsafety-java \u2014 Agent Skills | officialskills.sh",
+      "image": "assets/agent-skill-sources/0749.webp"
+    }
+  ],
+  "categoryComplete": false
+}
