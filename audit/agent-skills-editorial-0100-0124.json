@@ -1,0 +1,146 @@
+[
+  {
+    "name": "ASD-AuDHD-PAI-Skills",
+    "description": "A personal AI skill collection beginning with a request-reframing aid for autistic and ADHD workflows.",
+    "example": "Rephrase a stressful decision into a few manageable choices.",
+    "steps": "Read the repository’s How to Use section and its first pda-reframing skill. Try a fictional low-stakes decision and check whether the response preserves your constraints and agency."
+  },
+  {
+    "name": "Atomic-Mail/atomicmail",
+    "description": "An email integration skill that lets an agent create an inbox and read or send messages.",
+    "example": "Test receiving a message in an isolated agent inbox.",
+    "steps": "Read the credential and capability setup in the skill. Use a separate test inbox, inspect permissions and stored tokens, receive one test message, and review any proposed outgoing mail before sending."
+  },
+  {
+    "name": "AugustusW/audio-tldr",
+    "description": "An agent skill that transcribes audio or video and then makes a cached digest, optionally with a local model.",
+    "example": "Summarize a short public podcast episode with timestamps.",
+    "steps": "Read its transcription and digest phases and choose the default or ollama model setting. Process a short public recording, compare several points with the audio, and inspect the cached transcript."
+  },
+  {
+    "name": "apollographql/apollo-router",
+    "description": "Instructions for an AI coding assistant to configure Apollo Router for a federated GraphQL service.",
+    "example": "Prepare a development router configuration for two sample GraphQL services.",
+    "steps": "Read the version and environment choices in SKILL.md. Tell the assistant your Router version and whether this is development or production, generate router.yaml for a test supergraph, and validate it before deploying."
+  },
+  {
+    "name": "apollographql/apollo-router-plugin-creator",
+    "description": "A guide for an AI coding assistant writing Rust plugins for Apollo Router request hooks.",
+    "example": "Add a small request header check to a test Router plugin.",
+    "steps": "Read the request lifecycle and service-hook examples. Choose the correct hook for a test header check, generate the Rust plugin, run its tests, and inspect how failures affect requests."
+  },
+  {
+    "name": "apollographql/apollo-server",
+    "description": "Agent instructions for setting up a GraphQL API with Apollo Server 5.",
+    "example": "Make a small test API that returns one product and its price.",
+    "steps": "Follow the Apollo Server 5 quick start and install @apollo/server and graphql in a disposable project. Define one schema field and resolver, start the server, and run a test query."
+  },
+  {
+    "name": "apollographql/graphql-operations",
+    "description": "Instructions for an AI assistant to write GraphQL queries and mutations against an existing schema.",
+    "example": "Request only the product fields a sample page needs.",
+    "steps": "Start with the actual GraphQL schema as the guide requires. Ask for a named query selecting a few fields, execute it against a test endpoint, and compare the response with the schema."
+  },
+  {
+    "name": "apollographql/graphql-schema",
+    "description": "A schema design reference that guides an AI coding assistant on GraphQL types, names, and null values.",
+    "example": "Design a simple product and inventory schema for two client screens.",
+    "steps": "Read the client-needs and nullability principles. Describe the screens, draft types and fields with the assistant, then test sample queries and review which fields can really be absent."
+  },
+  {
+    "name": "apollographql/rover",
+    "description": "Agent guidance for using Apollo Rover to check and manage GraphQL schemas.",
+    "example": "Check whether a sample subgraph composes with another one.",
+    "steps": "Read Rover’s installation and schema commands. Install the CLI in a test environment, run a local schema or composition check, and inspect its errors before publishing any schema."
+  },
+  {
+    "name": "apollographql/rust-best-practices",
+    "description": "Rust coding advice packaged as an AI agent skill, with references for ownership, linting, and tests.",
+    "example": "Review a small Rust function for needless cloning and error handling.",
+    "steps": "Read the linked reference chapter on borrowing and Result handling. Ask the assistant to review a small test function, run cargo clippy and tests, and keep only changes that preserve behavior."
+  },
+  {
+    "name": "apollographql/skill-creator",
+    "description": "Instructions for writing a reusable Agent Skill focused on Apollo GraphQL tasks.",
+    "example": "Create a skill that checks one GraphQL schema before a pull request.",
+    "steps": "Read the directory structure and required SKILL.md frontmatter. Draft a narrow test skill, try its trigger on a sample schema, and revise unclear steps after the first run."
+  },
+  {
+    "name": "appeeky/aso-skills",
+    "description": "A collection of agent skills for app-store keywords, listing copy, and launch marketing.",
+    "example": "Draft a clearer App Store listing for a sample mobile app.",
+    "steps": "Read the repository quick start, choose the listing or keyword skill that fits the task, supply a sample app and audience, then check proposed claims and store limits."
+  },
+  {
+    "name": "archcore-ai/archcore",
+    "description": "A coding-agent workflow for writing specifications, architecture decisions, and reviews before code changes.",
+    "example": "Record why a test API uses a particular rate limit.",
+    "steps": "Read the installation and example prompts first. In a disposable repository, ask it to plan API rate limiting, inspect the resulting spec and decision record, and review its proposed code changes."
+  },
+  {
+    "name": "arcmira/find-quotes",
+    "description": "Agent instructions for finding cited, timestamped passages in video and podcast transcripts.",
+    "example": "Find the minute where a speaker discusses a particular topic.",
+    "steps": "Read the skill’s speaker versus subject distinction. Search a known episode for a topic, open the returned timestamp, and verify the words in the original recording before quoting."
+  },
+  {
+    "name": "arifszn/slide-wright",
+    "description": "An agent skill for building themed HTML slide decks that can be exported to PDF or PowerPoint.",
+    "example": "Turn a three-point project update into a short deck.",
+    "steps": "Read the quick start and install with the documented skills command. Make a three-slide sample, open the HTML, export it, and inspect slide overflow and font rendering."
+  },
+  {
+    "name": "article-extractor",
+    "description": "A Claude Code skill for stripping a web article down to its text and metadata.",
+    "example": "Save the readable text of one public article for notes.",
+    "steps": "Open its extraction priority order, provide a public article URL, and compare the extracted title, author, date and body to the original page. Respect the source’s reuse terms."
+  },
+  {
+    "name": "assafkip/claudemy",
+    "description": "A project that turns a topic into short audio lessons with links to its sources.",
+    "example": "Make a two-minute lesson on a public historical topic.",
+    "steps": "Read its lesson example and setup. Give a narrow topic, listen to the result, open the cited pages, and correct any unsupported factual claims."
+  },
+  {
+    "name": "aurite-ai/agent-verifier",
+    "description": "A code reviewer aimed at AI agents that checks secret exposure, risky loops, invented tools, and ordinary code quality.",
+    "example": "Review a small agent script for an unbounded retry loop.",
+    "steps": "Read the verifier’s supported checks and setup. Run it against a disposable agent project, reproduce the reported loop or secret finding in source, and fix confirmed issues."
+  },
+  {
+    "name": "awrshift/agent-memory-kit",
+    "description": "A multi-agent development workflow using persistent notes and separate visible coding sessions.",
+    "example": "Keep a small feature plan and review record across two coding sessions.",
+    "steps": "Read the main-session and worker-session responsibilities. Try the workflow in a disposable project, inspect what each session writes to memory, and verify decisions against the actual code."
+  },
+  {
+    "name": "awss1i/checking-a-page",
+    "description": "A browser-checking skill that drives controls on one page and reports what happened.",
+    "example": "Check that a test form can be completed with a keyboard.",
+    "steps": "Read the exact command in SKILL.md and run it against a page you control. Inspect the printed report and reproduce any failure yourself; the skill explicitly says not to act automatically on findings."
+  },
+  {
+    "name": "bablobanov/hermes-agent-telegram-checklist",
+    "description": "A Hermes agent skill for creating and updating native Telegram checklists.",
+    "example": "Make a private checklist of steps for a test project.",
+    "steps": "Read the allowlist and checklist operations. Set up a test Saved Messages list, create two tasks, retrieve its structured IDs, and verify a toggle before using a group."
+  },
+  {
+    "name": "backtrue/thinkwithblack-skill",
+    "description": "Chinese-language marketing skills that guide an AI assistant through product positioning and practical next actions.",
+    "example": "Draft a product description for a sample local service.",
+    "steps": "Read the repository’s product and market intake. Supply the audience and market for a sample service, choose one suggested action, and verify the resulting copy and assumptions with a speaker of the target language."
+  },
+  {
+    "name": "baskduf/codex-fable5",
+    "description": "A Codex workflow skill that emphasizes evidence, active instructions, and review gates.",
+    "example": "Review a proposed code fix against the current repository rules.",
+    "steps": "Read its non-negotiables and evidence requirements. Try a small bug in a test repository, compare its claimed findings to actual files and tests, and accept only verified changes."
+  },
+  {
+    "name": "beastlabai/multi-llm",
+    "description": "A skill that asks multiple coding models to review a plan or code change.",
+    "example": "Compare two model reviews of a small pull request.",
+    "steps": "Read the supported CLI and permission requirements. Use a disposable repository, ask for review only, compare the different findings, and reproduce any claimed bug before editing."
+  }
+]
