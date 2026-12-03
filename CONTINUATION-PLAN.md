@@ -58,3 +58,7 @@ The user wants a dedicated AI Education section inside Tool Finder: a plain-lang
 ## Theme and education review checkpoint — December 2, 2026
 
 A reviewable Kyoto dusk palette change is prepared for `index.html`, `deep-library.html`, `catalog-auditor.html`, and the new `education.html`. Colors come from the owner-provided image. The education page has 12 lessons, three learning paths, 30 glossary terms and links to catalog categories. The change should be reviewed on iPhone Safari and published only after explicit approval; do not mark the education workstream or catalog categories complete based on a local syntax pass.
+
+
+## Mandatory completion validation
+Before claiming any category complete, follow [COMPLETION-HANDOFF.md](COMPLETION-HANDOFF.md). Run the validator against current inventory, inspect category findings and individual evidence, and never equate automated checks with editorial approval. See the Catalog completion validator workflow for reports.
