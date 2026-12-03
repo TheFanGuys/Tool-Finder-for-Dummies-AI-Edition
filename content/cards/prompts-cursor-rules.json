@@ -1,0 +1,1286 @@
+[
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for TypeScript, React and Node.js projects. Every rule explains its reason, covering clean structure and testing.",
+  "e": "Have the AI explain why it structures code a certain way while it writes a React and Node.js app.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one small, tested feature, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/ai-agent-specialist.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for finance research in Python: the AI helps design, test and backtest stock-picking 'factors' from plain-English ideas.",
+  "e": "Turn a trading idea into a backtest the AI writes and explains (research only, not financial advice).",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to backtest one simple factor on sample data, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/alpha-skills-quant-factor-research.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Android apps built with Jetpack Compose, Google's modern way to build Android screens.",
+  "e": "Keep an AI-written Android app organized the way Google recommends.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one simple Compose screen, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/android-jetpack-compose-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Angular web apps using the Novo Elements component library. It also sets general habits like verifying before changing code.",
+  "e": "Get consistent Angular screens built from Novo Elements parts.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create one form using Novo Elements, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/angular-novo-elements-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Angular web apps written in TypeScript, with Jest tests.",
+  "e": "Get readable, tested Angular code from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one Angular component with a test, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/angular-typescript-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for the Ankra command-line tool for managing Kubernetes server clusters.",
+  "e": "Have the AI write safe scripts that manage clusters through Ankra.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to list your clusters with a read-only command, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/ankra-cli.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for any project. It stops the AI from over-engineering: change only what was asked, pick the simplest fix, and ask when unsure.",
+  "e": "Stop an AI assistant from rewriting half your project when you asked for one small fix.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to make a one-line fix and confirm nothing else changed, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/anti-overengineering.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for any project. It blocks common AI coding honesty failures, such as inventing functions that don't exist, false confidence and downplaying risks.",
+  "e": "Make an AI coding assistant check facts and admit uncertainty instead of guessing.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to review a short file and flag anything it is unsure about, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/anti-sycophancy-code-discipline-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for a text-based (ASCII) simulation game on a grid, with random map generation.",
+  "e": "Build a simple text-graphics simulation game with an AI's help.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to generate and print one random map, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/ascii-simulation-game-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for websites built with Astro and TypeScript, including commit-message rules.",
+  "e": "Get tidy Astro site code and consistent commit messages.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one new page to an Astro site, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/astro-typescript-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for machine-learning projects in Python that tune models automatically with libraries like Optuna and Ray Tune.",
+  "e": "Have the AI set up fair model-tuning experiments that avoid common mistakes.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to set up a small tuning run on sample data, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/automl-hyperparameter-optimization.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for web apps that embed Beefree's drag-and-drop editors for emails, pages and popups.",
+  "e": "Add a no-code email designer to your own web app with AI help.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to embed the editor on a test page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/beefreeSDK-nocode-content-editor-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Blender add-ons written in Python: buttons, panels, settings and safe use of Blender's scripting tools.",
+  "e": "Have the AI write a Blender add-on that installs and uninstalls cleanly.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create an add-on with one button, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/blender-python-addon.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for C++ code, covering naming, explicit types, documentation comments and clean structure.",
+  "e": "Get consistent, well-documented C++ from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one small class with comments, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cpp-programming-guidelines-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for browser extensions for Chrome in JavaScript or TypeScript, styled with Tailwind and shadcn/ui.",
+  "e": "Build a small Chrome extension with an AI's help.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to make an extension that changes one thing on a page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/chrome-extension-dev-js-typescript-cursorrules-pro.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for forwarding your domain's email to Telegram using Cloudflare Email Routing and the mail2tg tool.",
+  "e": "Have the AI walk you through getting a Telegram alert for every email to your domain.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to set up forwarding for one test address, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cloudflare-email-telegram-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for full-stack web apps on Cloudflare Workers with a Hono API and an Angular front end.",
+  "e": "Have the AI build a small online service on Cloudflare's servers.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create one API endpoint and call it from the page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cloudflare-workers-hono-angular-saas-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for any project. General habits like verifying information, changing one file at a time, and no apologies or filler.",
+  "e": "Keep an AI assistant focused, careful and to the point.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to make a change and confirm it went one file at a time, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/code-guidelines-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for coding-interview practice: clean, well-organized code you'd show in a pair-programming interview.",
+  "e": "Practice interview-style coding with an AI that models good habits.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to solve one practice problem, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/code-pair-interviews.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for any project. The AI first studies your existing code style, then matches it in new code.",
+  "e": "Make AI-written code look like the rest of your project.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add a function and compare its style to your existing code, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/code-style-consistency-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for apps using Convex, a hosted database and back-end service, following Convex's current function syntax.",
+  "e": "Avoid outdated Convex code from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one Convex query function, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/convex-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React apps in TypeScript using the shadcn/ui component kit.",
+  "e": "Get clean, readable React screens from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one page with shadcn/ui parts, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for any project. A free sample of 7 rules (error handling, dependencies, state, webhook security) from a paid 50-rule pack.",
+  "e": "Try production-minded habits before deciding on the full paid pack.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to review an existing function using these rules, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cursor-rules-pack-v2-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for accessibility tests with Cypress, checking that websites work for people using screen readers or keyboards.",
+  "e": "Have the AI write tests that catch accessibility problems on your site.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one accessibility test for your home page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-accessibility-testing-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for API tests with Cypress, checking that a web service returns the right data.",
+  "e": "Get automatic checks that your web service still answers correctly.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one test for a single API endpoint, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-api-testing-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for tracking test failures with Cypress, so failed tests are documented clearly.",
+  "e": "Make test failures easier to report and fix.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write a test that records clear details when it fails, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-defect-tracking-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for end-to-end tests with Cypress, which click through a website like a real user.",
+  "e": "Have the AI write tests that click through your site and catch broken pages.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one test for a login or contact form, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-e2e-testing-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for integration tests with Cypress, checking that parts of a web app work together.",
+  "e": "Catch problems where two parts of your site stop working together.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one test covering a page and its data, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-integration-testing-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for automation scripts using Deno, a modern JavaScript runtime.",
+  "e": "Have the AI write tidy Deno automation scripts.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one small script that runs a task, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/deno-integration-techniques-cursorrules-prompt-fil.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for secure coding in any language: handling secrets, updating dependencies, login and permission checks, and security testing.",
+  "e": "Make the AI avoid common security mistakes, like leaving passwords in code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to review one file for security issues, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/security-devsecops-ssdls-appsec.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for games made with DragonRuby, a Ruby-based game toolkit.",
+  "e": "Get clean, idiomatic DragonRuby game code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to make one sprite move with the arrow keys, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/dragonruby-best-practices-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for websites built with Drupal 11 (PHP) following modern Symfony patterns.",
+  "e": "Have the AI write Drupal modules the current, recommended way.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create a module that adds one page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/drupal-11-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Elixir web apps using Phoenix, Docker and PostgreSQL.",
+  "e": "Get consistent Elixir and Phoenix code with a working Docker setup.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one page and run it in Docker, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/elixir-phoenix-docker-setup-cursorrules-prompt-fil.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Elixir projects using Phoenix, Docker and PostgreSQL, with general engineering guidelines.",
+  "e": "Have the AI follow senior-engineer habits in Elixir.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one tested function, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/elixir-engineer-guidelines-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for embedded C/C++ for STM32 microcontrollers: interrupts, DMA, tight memory and hardware testing.",
+  "e": "Get safer AI-written firmware for small electronics boards.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write a function that blinks an LED, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/embedded-stm32-hal.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for writing engineering tickets in a standard format with clear acceptance criteria.",
+  "e": "Turn a rough idea into a well-written task ticket.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one ticket for a small feature, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/engineering-ticket-template-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Node.js projects that use modern JavaScript modules (ES modules).",
+  "e": "Avoid mixing old and new module styles in AI-written Node.js code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to convert one file to ES module imports, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/es-module-nodejs-guidelines-cursorrules-prompt-fil.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Flutter apps, Google's toolkit for building iPhone and Android apps from one codebase.",
+  "e": "Keep an AI-written Flutter app well organized.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one Flutter screen, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/flutter-app-expert-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for modern Fortran for scientific computing, with modules, explicit interfaces and testing.",
+  "e": "Get cleaner, safer Fortran from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one tested subroutine, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/fortran.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for games made in GameMaker with its GML language: objects, events, rooms and performance.",
+  "e": "Have the AI write tidy GameMaker game code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create one object with movement, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/gamemaker-gml.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for writing behavior tests in Gherkin, the plain-English 'Given/When/Then' format.",
+  "e": "Describe how a feature should behave in plain English that testers can use.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write scenarios for one form, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/gherkin-style-testing-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for writing Git commit messages in the Conventional Commits format.",
+  "e": "Get consistent, readable commit messages from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write a commit message for your last change, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/git-conventional-commit-messages.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for any project. Code-quality rules such as verifying information and not inventing changes.",
+  "e": "Keep AI code reviews focused and honest.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to review one file, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/github-code-quality-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for any project. Writing simple, readable code with clear names.",
+  "e": "Get code from the AI that a beginner can follow.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to rewrite one confusing function more simply, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/github-cursorrules-prompt-file-instructions.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for simple web apps using HTMX with a Go back end.",
+  "e": "Build a lightweight interactive site in Go with AI help.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one button that loads content without a page reload, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-go-basic-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Go back-end services built to handle growth: performance, concurrency and databases.",
+  "e": "Have the AI design a Go service that stays fast under load.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one endpoint with a database call, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/go-backend-scalability-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for REST APIs in Go using the standard library's ServeMux.",
+  "e": "Build a simple web API in Go without extra frameworks.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create one GET endpoint, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/go-servemux-rest-api-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Go workflows built on Temporal, a system for long-running, reliable jobs. The file is very short.",
+  "e": "Use as a starting point for AI help with Temporal workflows.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to define one simple workflow, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/go-temporal-dsl-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for interactive sites using HTMX with Go and the Fiber framework.",
+  "e": "Build a fast Go web app with HTMX pages.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one live-updating section, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-go-fiber-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for AI agents built with Google's Agent Development Kit (ADK): tools, sessions, memory, evaluation and deployment.",
+  "e": "Have the AI build a Google ADK agent the recommended way.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build an agent with one tool, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/google-adk.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Pyllments, a Python library for building graphical and API-based AI chat apps.",
+  "e": "Get AI help building visual chat apps with Pyllments.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create one simple chat interface, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/graphical-apps-development-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React apps that fetch data with GraphQL through Apollo Client.",
+  "e": "Have the AI write clean data-fetching code for a React app.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to load one list of data with a query, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-graphql-apollo-client-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for HarmonyOS apps (Huawei's operating system) written in ArkTS.",
+  "e": "Get organized, accessible HarmonyOS app code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one screen, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/harmony-arkts.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for AI agents on the Hedera network using Hashgraph Online's TypeScript tools.",
+  "e": "Have the AI build a Hedera-based agent correctly.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to register one test agent, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/hol-hedera-typescript-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for writing how-to guides: step-by-step, task-focused documentation.",
+  "e": "Turn your know-how into clear step-by-step instructions.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write a how-to for one task you know well, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/how-to-documentation-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for plain websites using HTML, Tailwind CSS and JavaScript.",
+  "e": "Get clean, simple web pages from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one responsive page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/html-tailwind-css-javascript-cursorrules-prompt-fi.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for websites using HTMX, a small library that makes pages interactive without heavy JavaScript.",
+  "e": "Add interactivity to a simple site with minimal code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one button that updates part of the page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-basic-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Django websites (Python) made interactive with HTMX.",
+  "e": "Build interactive Django pages without a big JavaScript framework.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one live-search box, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-django-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Flask websites (Python) made interactive with HTMX.",
+  "e": "Build interactive Flask pages with little JavaScript.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one form that updates without reloading, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-flask-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Java back ends built with Spring Boot and JPA databases.",
+  "e": "Get standard, well-organized Spring Boot code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create one database-backed endpoint, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/java-springboot-jpa-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for websites using Astro and Tailwind CSS.",
+  "e": "Build fast, styled Astro sites with AI help.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one landing page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/javascript-astro-tailwind-css-cursorrules-prompt-f.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Chrome extensions using Chrome's extension APIs in JavaScript.",
+  "e": "Have the AI write Chrome extensions that follow Chrome's rules.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to make an extension popup with one button, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/javascript-chrome-apis-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for JavaScript and TypeScript code quality: readable, well-named, maintainable code.",
+  "e": "Raise the quality of AI-written JavaScript.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to clean up one messy function, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/javascript-typescript-code-quality-cursorrules-pro.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for unit tests written with Jest, a popular JavaScript testing tool.",
+  "e": "Have the AI write good automated tests for your functions.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write tests for one function, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/jest-unit-testing-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for cloud services on Knative with Istio, Typesense search and GPUs.",
+  "e": "Get AI help with an advanced cloud setup.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to deploy one test service, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/knative-istio-typesense-gpu-cursorrules-prompt-fil.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Kotlin web back ends built with Ktor.",
+  "e": "Get clean Ktor server code from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create one endpoint, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/kotlin-ktor-development-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Kubernetes documentation sites built with MkDocs.",
+  "e": "Have the AI write clear technical docs for cloud tools.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one docs page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/kubernetes-mkdocs-documentation-cursorrules-prompt.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for landing pages. It stops the AI from using placeholder or broken image links and checks alt text, sizes and licensing.",
+  "e": "Avoid broken or unlicensed images on AI-built web pages.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to audit the images on one page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/landing-page-image-quality-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Laravel packages written in PHP 8.3.",
+  "e": "Have the AI build a Laravel package the right way.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to scaffold one small package, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/laravel-php-83-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Laravel apps on the TALL stack (Tailwind, Alpine.js, Livewire, Laravel).",
+  "e": "Get consistent TALL-stack code from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one Livewire component, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/laravel-tall-stack-best-practices-cursorrules-prom.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Linux and Python projects that use NVIDIA CUDA GPUs, based on a model-shrinking (quantization) app.",
+  "e": "Get AI help with GPU-accelerated Python projects.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to check that CUDA is detected, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/linux-nvidia-cuda-python-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for YAML manifest and configuration files.",
+  "e": "Have the AI write tidy, valid configuration files.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one config file, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/manifest-yaml-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for custom front ends for apps built on Momen.app, a no-code back-end service, including AI agents and Stripe payments.",
+  "e": "Build your own front end on top of a Momen.app back end.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to show one list of data from Momen, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/momen-cursurrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for mobile apps built with NativeScript.",
+  "e": "Get clean NativeScript app code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one screen, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nativescript-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for sites deployed to Netlify, using Netlify's official guidance.",
+  "e": "Have the AI set up Netlify deployment correctly.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to deploy one test site, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/netlify-official-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for network troubleshooting: a systematic, safety-first way to diagnose connection problems.",
+  "e": "Have the AI walk you through fixing a network issue step by step without breaking anything.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to diagnose why a site won't load, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/network-troubleshoot.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js web apps using the App Router.",
+  "e": "Get up-to-date Next.js structure from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one page with the App Router, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-app-router-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps styled with Material UI and Tailwind CSS.",
+  "e": "Build consistent Next.js screens with Material UI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one dashboard page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-material-ui-tailwind-css-cursorrules-prompt.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps using React and Tailwind CSS.",
+  "e": "Get clean Next.js and Tailwind pages.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one styled page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-react-tailwind-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps written in React and TypeScript.",
+  "e": "Get type-safe Next.js code from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one typed component, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-react-typescript-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js sites optimized for search engines (SEO).",
+  "e": "Have the AI build pages that search engines can find and read.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add titles and descriptions to one page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-seo-dev-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for a to-do app built with Next.js and Supabase.",
+  "e": "Learn by building a small full-stack to-do app with AI help.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add and list to-do items, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-supabase-todo-app-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps using Tailwind CSS and TypeScript.",
+  "e": "Get consistent, typed, styled Next.js code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-tailwind-typescript-apps-cursorrules-prompt.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps that use TanStack Query v5 for server data, with patterns for loading, saving and instant updates.",
+  "e": "Have the AI handle data loading and saving smoothly in Next.js.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to load and update one list, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-tanstack-query-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps that connect to AI language models.",
+  "e": "Build an AI-powered Next.js feature with consistent code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one AI chat box, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/next-type-llm.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps in TypeScript.",
+  "e": "Get typed Next.js code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one typed page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-typescript-app-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps in TypeScript.",
+  "e": "Keep AI-written Next.js code typed and organized.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one API route, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-typescript-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps in TypeScript with Tailwind CSS.",
+  "e": "Get typed, styled Next.js pages.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one responsive page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-typescript-tailwind-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps hosted on Vercel with a Supabase database.",
+  "e": "Build and deploy a Next.js and Supabase app with AI help.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to connect one page to Supabase, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-vercel-supabase-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps in TypeScript deployed on Vercel.",
+  "e": "Have the AI prepare a Next.js app for Vercel.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to deploy one test page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-vercel-typescript-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js 14 sites with Tailwind CSS and search-engine optimization.",
+  "e": "Build search-friendly Next.js 14 pages.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add SEO details to one page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js 15 apps with React 19, the Vercel AI SDK and Tailwind.",
+  "e": "Build a modern AI chat feature in Next.js 15.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one streaming chat box, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js 15 apps with Supabase. It has 27 rules that block common AI mistakes like insecure login checks, missing database security and exposed payment keys.",
+  "e": "Stop an AI assistant from making security mistakes in a Next.js and Supabase app.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to review your login code against the rules, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs15-supabase-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Node.js apps using a MongoDB database.",
+  "e": "Get clean Node.js and MongoDB code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one database query, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nodejs-mongodb-cursorrules-prompt-file-tutorial.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for full-stack apps with Node.js, MongoDB, JWT logins, Express and React.",
+  "e": "Have the AI build a standard full-stack app with logins.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one protected page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nodejs-mongodb-jwt-express-react-cursorrules-promp.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for any project. It pushes the AI toward DRY (don't repeat yourself) and SOLID design principles.",
+  "e": "Have the AI clean up repeated or tangled code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to refactor one repeated block, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/optimize-dry-solid-principles-cursorrules-prompt-f.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for blockchain code written in Rell (Chromia).",
+  "e": "Get optimized Rell code from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to review one function, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/optimize-rell-blockchain-code-cursorrules-prompt-f.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for data analysis in Python with Pandas and scikit-learn.",
+  "e": "Have the AI write clean data-analysis and machine-learning code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to load one CSV and summarize it, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pandas-scikit-learn-guide-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Telegram bots built with the Plasticode framework.",
+  "e": "Get AI help building a Telegram bot.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to make the bot reply to one command, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/plasticode-telegram-api-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for accessibility tests with Playwright, which drives a real browser.",
+  "e": "Have the AI write tests that check your site works for everyone.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to test one page for accessibility, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-accessibility-testing-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for API tests with Playwright.",
+  "e": "Get automatic checks that your web service still answers correctly.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to test one endpoint, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-api-testing-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for tracking test failures with Playwright so they're documented clearly.",
+  "e": "Make failed tests easier to report.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add clear failure details to one test, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-defect-tracking-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for end-to-end tests with Playwright, which clicks through a site like a real user.",
+  "e": "Have the AI write browser tests that catch broken pages.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to test one form, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-e2e-testing-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for integration tests with Playwright.",
+  "e": "Check that parts of your web app work together.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to test one page with its data, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-integration-testing-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for reviewing code changes (pull requests), with separate passes for security, performance, tests and architecture, ranked by severity.",
+  "e": "Get thorough, organized AI code reviews that cite exact lines.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to review one recent change, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pr-review-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for writing pull request descriptions from a standard template.",
+  "e": "Get clear summaries of code changes for reviewers.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write a description for one change, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pr-template-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for writing project 'epics' (large feature plans) from a template.",
+  "e": "Turn a big idea into an organized project plan.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one epic, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/project-epic-template-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for PyQt6 desktop apps for processing EEG (brain-wave) data.",
+  "e": "Get AI help with a scientific desktop app.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one window that loads a data file, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pyqt6-eeg-processing-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for PySpark data pipelines: code style, joins, window functions and Iceberg tables.",
+  "e": "Have the AI write clean, efficient big-data pipelines.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one transformation, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pyspark-etl-best-practices-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Django websites in Python, following Django best practices.",
+  "e": "Get standard, well-organized Django code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one model and page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-django-best-practices-cursorrules-prompt-fi.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for FastAPI web services in Python.",
+  "e": "Get clean FastAPI code from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create one endpoint, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-fastapi-best-practices-cursorrules-prompt-f.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for production FastAPI services with clear layers, retries, isolation and well-defined errors.",
+  "e": "Have the AI design a robust Python web service.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one endpoint with proper error handling, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/fastapi-production-architecture-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for scalable FastAPI web services in Python.",
+  "e": "Build a Python API that can grow.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one async endpoint, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-fastapi-scalable-api-cursorrules-prompt-fil.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for FastAPI back ends in Python.",
+  "e": "Keep AI-written FastAPI code consistent.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one route, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/py-fast-api.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Flask web services in Python that return JSON.",
+  "e": "Get clean Flask API code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to return JSON from one route, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-flask-json-guide-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Python projects set up on GitHub with standard structure and tooling.",
+  "e": "Have the AI organize a Python project properly.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to set up one project skeleton, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-github-setup-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for FastAPI services on Python 3.12.",
+  "e": "Get modern FastAPI code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create one endpoint, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-312-fastapi-best-practices-cursorrules-prom.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for general Python best practices.",
+  "e": "Raise the quality of AI-written Python.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to clean up one script, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-cursorrules-prompt-file-best-practices.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for packaging Python apps in containers (Docker).",
+  "e": "Have the AI containerize a Python app correctly.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one Dockerfile, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-containerization-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for general Python development habits.",
+  "e": "Get consistent Python from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one small function with tests, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-developer-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Python projects that work with AI language models and machine learning.",
+  "e": "Have the AI write organized AI and ML Python code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to call one model and save the result, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-llm-ml-workflow-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for organizing Python projects.",
+  "e": "Get a sensible folder layout and habits for Python work.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to organize one existing script into a project, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-projects-guide-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for projects mixing Python and TypeScript.",
+  "e": "Keep both languages consistent in one project.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one feature on both sides, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python--typescript-guide-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for machine learning with PyTorch and scikit-learn.",
+  "e": "Get clean model-training code from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to train one tiny model on sample data, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pytorch-scikit-learn-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for writing bug reports in a clear QA format.",
+  "e": "Turn 'it's broken' into a bug report a developer can act on.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one bug report, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/qa-bug-report-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for websites using Qwik with TypeScript and Vite.",
+  "e": "Get correct Qwik code from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one component, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/qwik-basic-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Qwik websites styled with Tailwind CSS.",
+  "e": "Build styled Qwik pages.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/qwik-tailwind-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for R programming for statistics and data analysis.",
+  "e": "Get clean, reproducible R code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to summarize one dataset, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/r-cursorrules-prompt-file-best-practices.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Ruby on Rails 8 web apps.",
+  "e": "Get standard Rails 8 code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one model and page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/rails-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React apps styled with Chakra UI.",
+  "e": "Build consistent React screens with Chakra UI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one form, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-chakra-ui-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for generating React forms from screenshots, PDFs or descriptions using FormEngine's validated JSON format.",
+  "e": "Turn a paper or PDF form into a working web form with AI help.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to convert one simple form, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-formengine-ai-form-builder-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React apps that manage data with MobX.",
+  "e": "Get clean MobX state code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one store, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-mobx-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React interfaces in Next.js.",
+  "e": "Get well-built Next.js UI components.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one component, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-nextjs-ui-development-cursorrules-prompt-fil.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React apps that load data with React Query.",
+  "e": "Have the AI handle data loading cleanly.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to load one list, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-query-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React apps using Redux and TypeScript.",
+  "e": "Get typed, organized Redux code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one slice of state, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-redux-typescript-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React apps styled with Styled Components.",
+  "e": "Keep styling consistent in AI-written React code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to style one component, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-styled-components-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for single-page React apps combining TanStack Router and Query for fast, type-safe pages.",
+  "e": "Build React pages that load data without spinners.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one route that preloads data, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-tanstack-router-query-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for full-stack apps with React, TypeScript, Next.js and Node.js.",
+  "e": "Get consistent full-stack code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one feature end to end, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-typescript-nextjs-nodejs-cursorrules-prompt-.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React front ends with a Symfony (PHP) back end.",
+  "e": "Have the AI connect React to a Symfony API.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to call one endpoint from React, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-typescript-symfony-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React apps that manage data with Zustand stores.",
+  "e": "Get clean, testable Zustand state code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one store with a test, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-zustand-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for creating React components.",
+  "e": "Get reusable, well-built React components.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create one button component, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-components-creation-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for phone apps built with React Native and Expo.",
+  "e": "Have the AI build an iPhone and Android app the Expo way.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one screen, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-native-expo-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React Router v7 apps: loaders, actions and route modules.",
+  "e": "Get current React Router patterns from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one route with a loader, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-router-v7.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for writing README files, the front page of a code project.",
+  "e": "Get a clear README that explains your project.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write a README for one project, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/readme-best-practices-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for robots built with ROS and ROS2: nodes, launch files, messages, simulation and testing.",
+  "e": "Get AI help with robot software.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create one simple node, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/ros-ros2.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for right-to-left languages like Arabic and Hebrew in web and React Native apps.",
+  "e": "Make your app work correctly in right-to-left languages.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to audit one page for RTL problems, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/rtl-right-to-left-i18n-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Rust programs, focusing on safe, idiomatic code.",
+  "e": "Get safe, idiomatic Rust from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one small tested function, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/rust-general.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Salesforce development with Apex.",
+  "e": "Get standard Apex code from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one trigger, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/salesforce-apex-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for charts made with Semiotic, a React and D3 data-visualization library.",
+  "e": "Have the AI build charts from your data.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to make one chart, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/semiotic-react-dataviz-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Shopify store themes using Liquid, JavaScript and CSS.",
+  "e": "Customize a Shopify theme with AI help.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to edit one section of a theme, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/shopify-theme-dev-liquid.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Snowflake's built-in AI functions (like AI_COMPLETE and AI_CLASSIFY) and Cortex Search.",
+  "e": "Use AI directly inside your Snowflake data warehouse.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to classify one column of text, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/snowflake-cortex-ai-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Snowflake data engineering: SQL, pipelines, semi-structured data and cost control.",
+  "e": "Have the AI build efficient Snowflake pipelines.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one pipeline step, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/snowflake-data-engineering-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Snowflake's Snowpark Python and dbt data models.",
+  "e": "Get clean Snowpark and dbt code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one dbt model, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/snowflake-snowpark-dbt-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Solana crypto code with wallet-safety rules: isolated signing and transaction checks.",
+  "e": "Have the AI write crypto code that guards wallet keys (high risk; get expert review).",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to review one transaction function, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solana-wallet-aware.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for websites built with Solid.js.",
+  "e": "Get correct Solid.js code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one component, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidjs-basic-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Solid.js sites styled with Tailwind CSS.",
+  "e": "Build styled Solid.js pages.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidjs-tailwind-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Solid.js apps in TypeScript.",
+  "e": "Get typed Solid.js code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one typed component, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidjs-typescript-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Ethereum smart contracts in Solidity using Foundry.",
+  "e": "Get safer smart-contract code and tests (get an expert audit before real use).",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one contract with a test, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidity-foundry-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Ethereum smart contracts in Solidity using Hardhat.",
+  "e": "Get standard Hardhat projects from the AI (get an expert audit before real use).",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to deploy one contract to a test network, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidity-hardhat-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for blockchain apps with Solidity contracts and React front ends.",
+  "e": "Connect a React site to a smart contract.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to show one value from a contract, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidity-react-blockchain-apps-cursorrules-prompt-.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Svelte, explaining the differences between Svelte 5 and Svelte 4.",
+  "e": "Stop the AI mixing old and new Svelte syntax.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to convert one component to Svelte 5, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/svelte-5-vs-svelte-4-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for SvelteKit apps with a REST API and Tailwind.",
+  "e": "Build a SvelteKit app with an API.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one API route, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/sveltekit-restful-api-tailwind-css-cursorrules-pro.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for SvelteKit apps with Tailwind and TypeScript.",
+  "e": "Get typed, styled SvelteKit pages.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/sveltekit-tailwindcss-typescript-cursorrules-promp.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for SvelteKit apps in TypeScript.",
+  "e": "Get typed SvelteKit code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one route, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/sveltekit-typescript-guide-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for iPhone and Mac apps built with SwiftUI.",
+  "e": "Have the AI follow Apple's SwiftUI conventions.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one SwiftUI screen, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/swiftui-guidelines-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React apps with Tailwind and Firebase.",
+  "e": "Build a styled app on Firebase.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to save and load one item, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tailwind-react-firebase-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Tailwind CSS with the shadcn/ui component kit.",
+  "e": "Get consistent, polished UI from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one card component, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tailwind-shadcn-ui-integration-cursorrules-prompt-.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Tailwind CSS in Next.js apps.",
+  "e": "Keep Tailwind styling consistent.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to style one page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tailwind-css-nextjs-guide-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for TanStack Query v5: query keys, mutations, instant updates and prefetching.",
+  "e": "Have the AI handle app data loading the modern way.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one query and one mutation, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tanstack-query-v5-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for TanStack Router v1: file-based routes, typed links, data loaders and login guards.",
+  "e": "Get type-safe navigation from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one protected route, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tanstack-router-react-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for TanStack Start, a full-stack React framework with server functions and streaming.",
+  "e": "Build a full-stack React app with AI help.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one server function, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tanstack-start-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for desktop apps built with Tauri, Svelte and TypeScript.",
+  "e": "Have the AI build a small, fast desktop app.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to make one window with a button, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tauri-svelte-typescript-guide-cursorrules-prompt-f.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for TensorFlow deep-learning projects: building, training, evaluating and deploying models.",
+  "e": "Get organized TensorFlow code from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to train one small model on sample data, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tensorflow-deep-learning.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for writing test cases in TestRail's format.",
+  "e": "Turn a feature into documented test cases.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write test cases for one form, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/testrail-test-case-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for app design in the style of Toss (a Korean finance app): disciplined spacing, type, restrained color and dark mode.",
+  "e": "Make AI-built screens look clean and consistent.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to restyle one screen, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/toss-style-design-system.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for TypeScript code that calls web services with Axios.",
+  "e": "Get clean, typed web requests.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to call one API, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-axios-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Google Apps Script written in TypeScript and deployed with clasp.",
+  "e": "Automate Google Sheets or Docs with AI-written scripts.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write a script that fills one sheet, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-clasp-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Expo phone apps in TypeScript with Jest and Detox tests.",
+  "e": "Get a tested React Native app from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write one screen with a test, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-expo-jest-detox-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for TypeScript apps that use AI language models.",
+  "e": "Build AI features in TypeScript consistently.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one AI call, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-llm-tech-stack-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for NestJS (TypeScript) back ends. It blocks made-up or outdated imports, decorators and patterns.",
+  "e": "Stop the AI inventing NestJS code that doesn't exist.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to check one module against the rules, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nestjs-anti-hallucination-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for NestJS back ends following best practices.",
+  "e": "Get standard NestJS structure.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one module, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nestjs-best-practices-cursorrules-promp.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps in TypeScript.",
+  "e": "Keep Next.js code typed and tidy.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nextjs-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js and React apps in TypeScript.",
+  "e": "Get consistent typed React code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one component, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nextjs-react-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps with React, Tailwind and a Supabase database.",
+  "e": "Build a full app on Supabase with AI help.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to connect one page to the database, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nextjs-react-tailwind-supabase-cursorru.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps with Supabase.",
+  "e": "Get correct Supabase code in Next.js.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one data query, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nextjs-supabase-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps with Node.js in TypeScript.",
+  "e": "Get consistent full-stack TypeScript.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one API route, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nodejs-nextjs-app-cursorrules-prompt-fi.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js and Node.js apps in TypeScript that use AI.",
+  "e": "Build AI features into a Next.js app.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one AI-powered button, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nodejs-nextjs-ai-cursorrules-prompt-fil.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps with React, UI components and CSS in TypeScript.",
+  "e": "Get consistent, styled typed code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one UI section, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nodejs-nextjs-react-ui-css-cursorrules-.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React apps built with Vite and Node.js in TypeScript.",
+  "e": "Get a fast, typed React setup.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nodejs-react-vite-cursorrules-prompt-fi.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React apps in TypeScript.",
+  "e": "Get typed React components.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one component, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-react-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js and React apps deployed on Cloudflare.",
+  "e": "Prepare a Next.js app for Cloudflare.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to deploy one test page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-react-nextjs-cloudflare-cursorrules-pro.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for React apps using NextUI and Supabase.",
+  "e": "Build styled apps on Supabase.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one form that saves data, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-react-nextui-supabase-cursorrules-promp.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps using shadcn/ui in TypeScript.",
+  "e": "Get polished, typed Next.js screens.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-shadcn-ui-nextjs-cursorrules-prompt-fil.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for TypeScript projects using Vite and Tailwind.",
+  "e": "Get a fast, styled TypeScript setup.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-vite-tailwind-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Vue.js apps in TypeScript.",
+  "e": "Get typed Vue code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one component, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-vuejs-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Next.js apps with Zod data validation and Tailwind.",
+  "e": "Have the AI validate form data properly.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to validate one form, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for TypeScript naming and style conventions.",
+  "e": "Keep AI-written TypeScript consistent.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to clean up one file, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-code-convention-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for TYPO3 CMS extensions (PHP).",
+  "e": "Get standard TYPO3 extension code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create one extension, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typo3cms-extension-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for iPhone apps built with UIKit.",
+  "e": "Have the AI follow UIKit conventions.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one screen, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/uikit-guidelines-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Unity games written in C#.",
+  "e": "Get clean Unity game scripts.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to make one object move, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/unity-cursor-ai-c-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for deploying on Vercel: serverless functions, Edge Runtime, caching and configuration.",
+  "e": "Have the AI set up a production-ready Vercel deployment.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to deploy one function, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vercel-deployment-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for unit tests with Vitest.",
+  "e": "Have the AI write fast unit tests.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to test one function, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vitest-unit-testing-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for VS Code extensions written in TypeScript.",
+  "e": "Build your own VS Code add-on with AI help.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one command, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vscode-extension-dev-typescript-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Vue 3 apps that manage data with Pinia.",
+  "e": "Get clean, testable Pinia stores.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one store, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue-pinia-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Vue 3 apps using the Composition API.",
+  "e": "Get modern Vue 3 code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to build one component, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue3-composition-api-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Vue 3 apps built with Nuxt 3.",
+  "e": "Get standard Nuxt 3 structure.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue-3-nuxt-3-development-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Vue 3 and Nuxt 3 apps in TypeScript.",
+  "e": "Get typed Nuxt code.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one typed page, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for Vue 3 and Nuxt 3. A full AI setup with Cursor rules, a CLAUDE.md file, Copilot instructions and generation skills.",
+  "e": "Set up several AI coding assistants to follow the same Vue rules.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to generate one component, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue-claude-stack.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for speeding up web apps: loading, rendering and bundle size.",
+  "e": "Have the AI find and fix slow parts of a web app.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to audit one page's load time, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/web-app-optimization-cursorrules-prompt-file.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for a WebAssembly cellular-automata simulation (a Z80-themed project).",
+  "e": "Get AI help with a WebAssembly simulation.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to run one simulation step, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/webassembly-z80-cellular-automata-cursorrules-prom.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for WordPress development on a Mac.",
+  "e": "Set up WordPress work on macOS with AI help.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to create one theme file, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for WordPress plugins and themes using PHP, Guzzle and the Gutenberg editor.",
+  "e": "Get modern WordPress code from the AI.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to add one Gutenberg block, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for WordPress. A full AI setup covering themes, plugins, WooCommerce and the REST API, with Cursor rules, CLAUDE.md and generation skills.",
+  "e": "Set up several AI coding assistants for WordPress work.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to generate one plugin, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/wordpress-claude-stack.mdc"
+ },
+ {
+  "d": "A ready-made rules file for Cursor, an AI code editor, from the community collection awesome-cursorrules. Use it for writing test cases in Xray's format for Jira.",
+  "e": "Turn a feature into documented test cases.",
+  "h": "1. Open the file and read each rule; delete any that don't fit your project. 2. Save it in your project's .cursor/rules folder, or paste it into your AI editor's instruction settings. 3. Test it: ask the AI to write test cases for one feature, then check that the result follows the rules.",
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/xray-test-case-cursorrules-prompt-file.mdc"
+ }
+]
