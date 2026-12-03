@@ -1,0 +1,52 @@
+{
+ "checked": 526,
+ "tokenMismatch": 0,
+ "minCosine": 0.999999,
+ "problems": [],
+ "samples": {
+  "I want to make a short video": [
+   "0.618 https://pika.art/",
+   "0.615 https://shortgen.video/",
+   "0.565 https://kdenlive.org/",
+   "0.550 https://www.opus.pro/",
+   "0.548 https://github.com/Wan-Video/Wan2.2"
+  ],
+  "an AI assistant that works offline": [
+   "0.706 https://ailaflow.com",
+   "0.684 https://forms.gle/UXQFCogLYrPFvfoUA",
+   "0.677 https://github.com/Aider-AI/aider",
+   "0.671 https://www.compose.ai/",
+   "0.665 https://undermind.ai/home/"
+  ],
+  "learn the basics of AI": [
+   "0.817 https://www.appliedaicourse.com/blog/how-to-learn-artificial-intelligence-ai/",
+   "0.740 https://microsoft.github.io/generative-ai-for-beginners/",
+   "0.688 https://www.cloudskillsboost.google/course_templates/536",
+   "0.687 https://www.deeplearning.ai/courses/generative-ai-with-llms/",
+   "0.680 https://learnprompting.org/docs/intro"
+  ],
+  "connect Claude to my GitHub": [
+   "0.694 https://github.com/drogers0/gh-image/tree/main/skills/github-image-upload",
+   "0.676 https://github.com/anthropics/claude-code-action",
+   "0.639 https://github.com/katspaugh/machine",
+   "0.638 https://github.com/getcursor/cursor",
+   "0.614 https://github.com/gilles-g/localpr"
+  ],
+  "remove the background from a photo": [
+   "0.582 https://www.remove.bg/",
+   "0.545 https://codequest.work/generator/bg-remover/",
+   "0.535 https://www.photoroom.com/",
+   "0.454 https://www.photopea.com/",
+   "0.442 https://www.magiceraser.io/"
+  ],
+  "write better prompts": [
+   "0.720 https://www.promptingguide.ai/prompts/coding",
+   "0.711 https://www.promptingguide.ai/introduction/elements",
+   "0.704 https://www.promptingguide.ai/introduction/tips",
+   "0.701 https://www.promptingguide.ai/prompts/text-summarization",
+   "0.700 https://prompts.chat/prompts"
+  ]
+ },
+ "built": "2026-12-03T21:03:19Z",
+ "entries": 10366
+}

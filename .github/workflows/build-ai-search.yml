@@ -1,0 +1,61 @@
+name: Build AI search index
+on:
+  push:
+    branches: [main, smart-search]
+    paths:
+      - index.html
+      - deep-library.json
+      - assets/ai/engine.js
+      - scripts/ai/**
+      - .github/workflows/build-ai-search.yml
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Rebuild even if the catalog has not changed
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: ai-search-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install model tools
+        run: pip install "model2vec>=0.6" numpy
+      - name: Build index (downloads the model, embeds every catalog entry)
+        run: python scripts/ai/build_ai_search.py ${{ inputs.force && '--force' || '' }}
+      - name: Check browser engine matches the Python build
+        id: parity
+        run: |
+          set +e
+          node scripts/ai/parity_test.mjs
+          echo "ok=$([ $? -eq 0 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "${{ steps.parity.outputs.ok }}" = "true" ]; then
+            git add assets/ai
+          else
+            echo "Parity failed: committing only the report"
+            git add assets/ai/build-report.json
+          fi
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git commit -m "Rebuild in-browser AI search index"
+          git pull --rebase origin "${GITHUB_REF_NAME}" && git push
+      - name: Fail if parity failed
+        if: steps.parity.outputs.ok != 'true'
+        run: exit 1

@@ -1,34 +1,31 @@
 {
-  "total_records": 10664,
-  "unique_url_keys": 10664,
+  "total_records": 10368,
+  "unique_url_keys": 10366,
   "counts": {
-    "main": 442,
-    "url_syntax:valid": 10664,
-    "prior_link_check:working": 2892,
-    "description_review:provided; accuracy unverified": 10631,
-    "instruction_review:reused or generic; needs tool-specific instructions": 438,
-    "image_review:unique local image": 561,
-    "category_review:mapped to main and subcategory": 10664,
-    "current_http_check:unverified": 216,
-    "instruction_review:unique wording; accuracy unverified": 10226,
-    "current_http_check:responded": 10279,
-    "prior_link_check:unverified": 7745,
+    "main": 395,
+    "url_syntax:valid": 10368,
+    "prior_link_check:working": 2226,
+    "description_review:provided; accuracy unverified": 10338,
+    "instruction_review:reused or generic; needs tool-specific instructions": 247,
+    "image_review:unique local image": 2026,
+    "category_review:mapped to main and subcategory": 10368,
+    "current_http_check:unverified": 212,
+    "instruction_review:unique wording; accuracy unverified": 10121,
+    "current_http_check:responded": 9584,
+    "prior_link_check:unverified": 8127,
+    "current_http_check:not checked": 422,
+    "image_review:generated illustration; visual accuracy unverified": 8342,
     "verified_example_links": 4,
-    "current_http_check:not checked": 5,
-    "imported": 10222,
-    "image_review:generated illustration; visual accuracy unverified": 10103,
-    "description_review:needs review": 33,
-    "prior_link_check:broken": 27,
-    "current_http_check:broken": 164
+    "imported": 9973,
+    "duplicate_rows": 2,
+    "description_review:needs review": 30,
+    "prior_link_check:broken": 15,
+    "current_http_check:broken": 150
   },
   "top_domains": [
     [
       "github.com",
-      7780
-    ],
-    [
-      "officialskills.sh",
-      587
+      8080
     ],
     [
       "huggingface.co",
@@ -36,7 +33,7 @@
     ],
     [
       "www.promptingguide.ai",
-      66
+      65
     ],
     [
       "arxiv.org",
@@ -44,7 +41,7 @@
     ],
     [
       "openai.com",
-      17
+      16
     ],
     [
       "colab.research.google.com",
@@ -75,12 +72,16 @@
       7
     ],
     [
-      "prompts.chat",
+      "stability.ai",
       6
     ],
     [
-      "stability.ai",
-      6
+      "prompts.chat",
+      5
+    ],
+    [
+      "www.manning.com",
+      5
     ]
   ],
   "live_check_scope": "Current HTTP results come from check_links.py where available. Historical checks cover a limited subset. A response is not proof of accuracy or suitability; blocked or timed-out requests remain unverified.",
