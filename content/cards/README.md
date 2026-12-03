@@ -15,6 +15,11 @@ Cards are written by hand (no AI API key), one category at a time, from the real
 ## Progress
 | Category | Links | Status |
 | --- | ---: | --- |
-| Prompts & instructions | 306 | Done: 299 rewritten (3 moved to better categories), 7 removed |
+| Prompts & instructions | 306 | Done: 299 rewritten (3 moved to better categories), 7 removed; 294 real screenshots |
 | AI tools & LLM apps | 1,522 | Page text collected; next |
 | Everything else | ~8,150 | Not started |
+
+## Screenshots
+List categories in `content/previews/REQUEST.txt` and push. The "Capture real page screenshots" workflow opens each
+link in a real browser, saves a WebP to `assets/previews/<category>/`, sets the card's `i` field, and logs every
+outcome in `content/previews/<category>.json` with contact sheets for review. Run it again with "retry" to retry failures.
