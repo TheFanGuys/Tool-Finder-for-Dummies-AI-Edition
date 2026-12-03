@@ -35,6 +35,13 @@ def load(root):
     for r in read('deep-library.json',[]):
         if broken.get(r['u']) or audit.get(r['u'],{}).get('status')=='broken': continue
         rows.append(dict(name=r['n'],url=r['u'],category=r['c'],origin='imported',preview=r.get('i') or (images.get(r['u']) if r['c']=='Maps & GeoJSON' else None),imagePending=bool(r.get('x'))))
+    # Expanded archive uses the same category mapping as audit_catalog.py.
+    mapping={'Back-End Development':'Build','Big Data':'Data','Books':'Learning','Business':'Productivity','Computer Science':'Learning','Content Management Systems':'Build','Databases':'Data','Decentralized Systems':'Dev tools, APIs & lists','Development Environment':'Dev tools, APIs & lists','Editors':'Dev tools, APIs & lists','Entertainment':'Discover','Events':'Discover','Front-End Development':'Build','Gaming':'Design resources','Hardware':'IoT','Health and Social Science':'Research','Learn':'Learning','Maps & GeoJSON':'Maps & GeoJSON','Media':'Video & audio','Miscellaneous':'Discover','Networking':'Dev tools, APIs & lists','Platforms':'Dev tools, APIs & lists','Programming Languages':'Dev tools, APIs & lists','Security':'Dev tools, APIs & lists','Testing':'Dev tools, APIs & lists','Theory':'Learning','Work':'Productivity'}
+    if getattr(load,'include_expanded',False):
+        for meta in read('expanded-meta.json',[]):
+            for a in read('expanded-data/'+meta['slug']+'.json',[]):
+                if a[0] and a[1] and not broken.get(a[1]):
+                    rows.append(dict(name=a[0],url=a[1],category=mapping[meta['name']],origin='expanded'))
     return rows
 def local(root,p):
     if not isinstance(p,str) or not p.startswith('assets/'): return None
@@ -43,7 +50,7 @@ def local(root,p):
 def run(args):
     root=Path(args.root).resolve(); out=Path(args.out).resolve(); out.mkdir(parents=True,exist_ok=True)
     if out==root or out.is_relative_to(root): raise ValueError('Stage outside repository')
-    rows=load(root); state=out/'state.json'; records=json.loads(state.read_text()) if state.exists() else {}
+    load.include_expanded=getattr(args,'include_expanded',False); rows=load(root); state=out/'state.json'; records=json.loads(state.read_text()) if state.exists() else {}
     evidence={}
     for f in (root/'audit').glob('*.json'):
         try:
@@ -103,6 +110,6 @@ def run(args):
         browser.close()
     print(json.dumps({'attempted':count,'records':len(records),'statusCounts':{s:sum(v['status']==s for v in records.values()) for s in sorted({v['status'] for v in records.values()})}},indent=2))
 if __name__=='__main__':
-    p=argparse.ArgumentParser(); p.add_argument('--root',required=True); p.add_argument('--out',required=True); p.add_argument('--category',action='append'); p.add_argument('--limit',type=int,default=25); p.add_argument('--delay',type=float,default=3); p.add_argument('--distance',type=int,default=4); p.add_argument('--retry',action='store_true'); p.add_argument('--replace-svg',action='store_true'); p.add_argument('--chrome'); a=p.parse_args();
+    p=argparse.ArgumentParser(); p.add_argument('--root',required=True); p.add_argument('--out',required=True); p.add_argument('--category',action='append'); p.add_argument('--limit',type=int,default=25); p.add_argument('--delay',type=float,default=3); p.add_argument('--distance',type=int,default=4); p.add_argument('--retry',action='store_true'); p.add_argument('--replace-svg',action='store_true'); p.add_argument('--include-expanded',action='store_true'); p.add_argument('--chrome'); a=p.parse_args();
     if a.limit<1 or a.delay<1 or not 0<=a.distance<=64: p.error('Invalid limit, delay or distance')
     run(a)
