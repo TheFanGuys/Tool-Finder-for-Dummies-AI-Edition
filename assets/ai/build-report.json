@@ -28,9 +28,9 @@
   "connect Claude to my GitHub": [
    "0.694 https://github.com/drogers0/gh-image/tree/main/skills/github-image-upload",
    "0.676 https://github.com/anthropics/claude-code-action",
-   "0.672 https://raw.githubusercontent.com/f/prompts.chat/main/PROMPTS.md",
    "0.639 https://github.com/katspaugh/machine",
-   "0.638 https://github.com/getcursor/cursor"
+   "0.638 https://github.com/getcursor/cursor",
+   "0.614 https://github.com/gilles-g/localpr"
   ],
   "remove the background from a photo": [
    "0.582 https://www.remove.bg/",
@@ -40,13 +40,13 @@
    "0.442 https://www.magiceraser.io/"
   ],
   "write better prompts": [
-   "0.700 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
-   "0.668 https://prompts.chat/prompts/new",
-   "0.651 https://github.com/anthropics/prompt-eng-interactive-tutorial",
-   "0.640 https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/customaize-agent/skills/prompt-engineering",
-   "0.631 https://prompts.chat/kids"
+   "0.720 https://www.promptingguide.ai/prompts/coding",
+   "0.711 https://www.promptingguide.ai/introduction/elements",
+   "0.704 https://www.promptingguide.ai/introduction/tips",
+   "0.701 https://www.promptingguide.ai/prompts/text-summarization",
+   "0.700 https://prompts.chat/prompts"
   ]
  },
- "built": "2026-12-03T15:08:50Z",
- "entries": 10373
+ "built": "2026-12-03T21:03:19Z",
+ "entries": 10366
 }
