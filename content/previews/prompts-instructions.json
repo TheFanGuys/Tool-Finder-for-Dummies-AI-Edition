@@ -1,0 +1,2956 @@
+[
+ {
+  "u": "https://www.promptingguide.ai/risks/adversarial",
+  "n": "Prompt Engineering Guide: Adversarial prompting (risks)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/dbaed14efd26.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/risks/adversarial",
+  "title": "Adversarial Prompting in LLMs | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/",
+  "n": "Prompt Engineering Guide (home)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/c5b4343ec65c.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/",
+  "title": "Prompt Engineering Guide | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://fka.gumroad.com/l/art-of-chatgpt-prompting",
+  "n": "The Interactive Book of Prompting (paid ebook)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/72ce81ed3415.webp",
+  "http": 200,
+  "final": "https://fka.gumroad.com/l/art-of-chatgpt-prompting",
+  "title": "The Interactive Book of Prompting: A Guide to Crafting Clear and Effective Prompts (2nd Edition, 17 Languages)"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/ai-agent-specialist.mdc",
+  "n": "AI Agent Specialist",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/f4756546e068.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/ai-agent-specialist.mdc",
+  "title": "awesome-cursorrules/rules/ai-agent-specialist.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://awesome-copilot.github.com/agents",
+  "n": "Awesome GitHub Copilot: custom agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/f4fc787c01fb.webp",
+  "http": 200,
+  "final": "https://awesome-copilot.github.com/agents/",
+  "title": "Agents | Awesome GitHub Copilot"
+ },
+ {
+  "u": "https://awesome-copilot.github.com/instructions",
+  "n": "Awesome GitHub Copilot: custom instructions",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/c6be9e61b9c7.webp",
+  "http": 200,
+  "final": "https://awesome-copilot.github.com/instructions/",
+  "title": "Instructions | Awesome GitHub Copilot"
+ },
+ {
+  "u": "https://awesome-copilot.github.com/plugins",
+  "n": "Awesome GitHub Copilot: plugins",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/b7c6f14d91a1.webp",
+  "http": 200,
+  "final": "https://awesome-copilot.github.com/plugins/",
+  "title": "Plugins | Awesome GitHub Copilot"
+ },
+ {
+  "u": "https://awesome-copilot.github.com/skills",
+  "n": "Awesome GitHub Copilot: agent skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/54bc5d48e3bb.webp",
+  "http": 200,
+  "final": "https://awesome-copilot.github.com/skills/",
+  "title": "Skills | Awesome GitHub Copilot"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/alpha-skills-quant-factor-research.mdc",
+  "n": "Alpha Skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/91a3360973dd.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/alpha-skills-quant-factor-research.mdc",
+  "title": "awesome-cursorrules/rules/alpha-skills-quant-factor-research.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/android-jetpack-compose-cursorrules-prompt-file.mdc",
+  "n": "Android Native (Jetpack Compose)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/aa4944f7990c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/android-jetpack-compose-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/android-jetpack-compose-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/angular-novo-elements-cursorrules-prompt-file.mdc",
+  "n": "Angular (Novo Elements)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/fc6769028424.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/angular-novo-elements-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/angular-novo-elements-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Gi"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/angular-typescript-cursorrules-prompt-file.mdc",
+  "n": "Angular (TypeScript)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/f04657dfa660.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/angular-typescript-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/angular-typescript-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHu"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/ankra-cli.mdc",
+  "n": "Ankra CLI (Kubernetes Cluster Management)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d0b3ebe1cb02.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/ankra-cli.mdc",
+  "title": "awesome-cursorrules/rules/ankra-cli.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/anti-overengineering.mdc",
+  "n": "Anti-Over-Engineering",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d2cfb5bdc2e7.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/anti-overengineering.mdc",
+  "title": "awesome-cursorrules/rules/anti-overengineering.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/anti-sycophancy-code-discipline-cursorrules-prompt-file.mdc",
+  "n": "Anti-Sycophancy Code Discipline",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/8c82ca9630b5.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/anti-sycophancy-code-discipline-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/anti-sycophancy-code-discipline-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursor"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/ascii-simulation-game-cursorrules-prompt-file.mdc",
+  "n": "ASCII Simulation Game",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/1588e6b03dbe.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/ascii-simulation-game-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/ascii-simulation-game-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Gi"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/astro-typescript-cursorrules-prompt-file.mdc",
+  "n": "Astro (TypeScript)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/8638d6166467.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/astro-typescript-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/astro-typescript-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/automl-hyperparameter-optimization.mdc",
+  "n": "AutoML and Hyperparameter Optimization",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d2be5a7d244a.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/automl-hyperparameter-optimization.mdc",
+  "title": "awesome-cursorrules/rules/automl-hyperparameter-optimization.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/beefreeSDK-nocode-content-editor-cursorrules-prompt-file.mdc",
+  "n": "Beefree SDK (TypeScript, JavaScript, CSS, HTML, React, Angular, Vue)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/39256a19bba3.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/beefreeSDK-nocode-content-editor-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/beefreeSDK-nocode-content-editor-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-curso"
+ },
+ {
+  "u": "https://www.marktechpost.com/2023/04/04/best-free-prompt-engineering-resources-2023/",
+  "n": "Best Free Prompt Engineering Resources (2023 article)",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 520"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/blender-python-addon.mdc",
+  "n": "Blender Python Add-ons",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/4a3344a0e41d.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/blender-python-addon.mdc",
+  "title": "awesome-cursorrules/rules/blender-python-addon.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://prompts.chat/bots/teams",
+  "n": "prompts.chat Bot Teams",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/78e15667b34e.webp",
+  "http": 200,
+  "final": "https://prompts.chat/bots/teams",
+  "title": "AI Bot Teams: Agents That Hand Off Work | prompts.chat"
+ },
+ {
+  "u": "https://prompts.chat/bots",
+  "n": "prompts.chat Bots",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/ae48a96a5f3d.webp",
+  "http": 200,
+  "final": "https://prompts.chat/bots",
+  "title": "Ready-Made AI Agent Bots for OpenClaw, Hermes & Grok | prompts.chat"
+ },
+ {
+  "u": "https://prompts.chat/prompts",
+  "n": "prompts.chat prompt library",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/f1be0b2ea401.webp",
+  "http": 200,
+  "final": "https://prompts.chat/prompts",
+  "title": "Prompt Library: Browse Free ChatGPT & AI Prompts | prompts.chat"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cpp-programming-guidelines-cursorrules-prompt-file.mdc",
+  "n": "C++ Programming Guidelines",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/4059d3b3ced8.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cpp-programming-guidelines-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/cpp-programming-guidelines-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/chrome-extension-dev-js-typescript-cursorrules-pro.mdc",
+  "n": "Chrome Extension (JavaScript/TypeScript)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/231bd506362e.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/chrome-extension-dev-js-typescript-cursorrules-pro.mdc",
+  "title": "awesome-cursorrules/rules/chrome-extension-dev-js-typescript-cursorrules-pro.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cloudflare-email-telegram-cursorrules-prompt-file.mdc",
+  "n": "Cloudflare Email to Telegram",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/edc60a7256c9.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cloudflare-email-telegram-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/cloudflare-email-telegram-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cloudflare-workers-hono-angular-saas-cursorrules-prompt-file.mdc",
+  "n": "Cloudflare Workers (Hono, Angular)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/75d40fd6758c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cloudflare-workers-hono-angular-saas-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/cloudflare-workers-hono-angular-saas-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-c"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/code-guidelines-cursorrules-prompt-file.mdc",
+  "n": "Code Guidelines",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/414cee68a1a8.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/code-guidelines-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/code-guidelines-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/code-pair-interviews.mdc",
+  "n": "Code Pair Interviews",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d63dd94a61be.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/code-pair-interviews.mdc",
+  "title": "awesome-cursorrules/rules/code-pair-interviews.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/code-style-consistency-cursorrules-prompt-file.mdc",
+  "n": "Code Style Consistency",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/37162b34e044.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/code-style-consistency-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/code-style-consistency-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · G"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/convex-cursorrules-prompt-file.mdc",
+  "n": "Convex Best Practices",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/7509b2de9d74.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/convex-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/convex-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p.mdc",
+  "n": "Cursor AI (React, TypeScript, shadcn/ui)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/2d12ed1eb732.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p.mdc",
+  "title": "awesome-cursorrules/rules/cursor-ai-react-typescript-shadcn-ui-cursorrules-p.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cursor-rules-pack-v2-cursorrules-prompt-file.mdc",
+  "n": "Cursor Rules Pack v2",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/717fe9f5ac17.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cursor-rules-pack-v2-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/cursor-rules-pack-v2-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Git"
+ },
+ {
+  "u": "https://cursor.directory/",
+  "n": "Cursor Directory",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 429"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-accessibility-testing-cursorrules-prompt-file.mdc",
+  "n": "Cypress Accessibility Testing",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/10e5274c5c38.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-accessibility-testing-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/cypress-accessibility-testing-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorru"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-api-testing-cursorrules-prompt-file.mdc",
+  "n": "Cypress API Testing",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/62b1ab0efb51.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-api-testing-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/cypress-api-testing-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitH"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-defect-tracking-cursorrules-prompt-file.mdc",
+  "n": "Cypress Defect Tracking",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/e82bcf5cacc0.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-defect-tracking-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/cypress-defect-tracking-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-e2e-testing-cursorrules-prompt-file.mdc",
+  "n": "Cypress E2E Testing",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/fec33c70e6a2.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-e2e-testing-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/cypress-e2e-testing-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitH"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-integration-testing-cursorrules-prompt-file.mdc",
+  "n": "Cypress Integration Testing",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d47d276e4f2c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cypress-integration-testing-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/cypress-integration-testing-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrule"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/deno-integration-techniques-cursorrules-prompt-fil.mdc",
+  "n": "Deno Integration",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/db79511cbc52.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/deno-integration-techniques-cursorrules-prompt-fil.mdc",
+  "title": "awesome-cursorrules/rules/deno-integration-techniques-cursorrules-prompt-fil.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/security-devsecops-ssdls-appsec.mdc",
+  "n": "DevSecOps, SSDLC, and AppSec",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/533e977293f2.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/security-devsecops-ssdls-appsec.mdc",
+  "title": "awesome-cursorrules/rules/security-devsecops-ssdls-appsec.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/dragonruby-best-practices-cursorrules-prompt-file.mdc",
+  "n": "DragonRuby Best Practices",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/ec9c55c8ddaa.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/dragonruby-best-practices-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/dragonruby-best-practices-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/drupal-11-cursorrules-prompt-file.mdc",
+  "n": "Drupal 11",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/09452d7b8c9c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/drupal-11-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/drupal-11-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/elixir-phoenix-docker-setup-cursorrules-prompt-fil.mdc",
+  "n": "Elixir (Phoenix, Docker)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/bfa0c9c35e20.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/elixir-phoenix-docker-setup-cursorrules-prompt-fil.mdc",
+  "title": "awesome-cursorrules/rules/elixir-phoenix-docker-setup-cursorrules-prompt-fil.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/elixir-engineer-guidelines-cursorrules-prompt-file.mdc",
+  "n": "Elixir Engineer Guidelines",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/34c427fed335.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/elixir-engineer-guidelines-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/elixir-engineer-guidelines-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/embedded-stm32-hal.mdc",
+  "n": "Embedded MCU / STM32 / HAL",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/a88ed80fe65b.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/embedded-stm32-hal.mdc",
+  "title": "awesome-cursorrules/rules/embedded-stm32-hal.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/engineering-ticket-template-cursorrules-prompt-file.mdc",
+  "n": "Engineering Ticket Template",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/ffb9ab0a28a9.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/engineering-ticket-template-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/engineering-ticket-template-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrule"
+ },
+ {
+  "u": "https://academy.dair.ai/courses/introduction-prompt-engineering",
+  "n": "DAIR.AI Academy: Introduction to Prompt Engineering",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/a1902f537dee.webp",
+  "http": 200,
+  "final": "https://academy.dair.ai/courses/introduction-prompt-engineering",
+  "title": "DAIR.AI Academy"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/es-module-nodejs-guidelines-cursorrules-prompt-fil.mdc",
+  "n": "ES Module (Node.js)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/99ee4ff0e4e8.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/es-module-nodejs-guidelines-cursorrules-prompt-fil.mdc",
+  "title": "awesome-cursorrules/rules/es-module-nodejs-guidelines-cursorrules-prompt-fil.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/flutter-app-expert-cursorrules-prompt-file.mdc",
+  "n": "Flutter Expert",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/58282d0133be.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/flutter-app-expert-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/flutter-app-expert-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHu"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/fortran.mdc",
+  "n": "Fortran",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/49422976564d.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/fortran.mdc",
+  "title": "awesome-cursorrules/rules/fortran.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/gamemaker-gml.mdc",
+  "n": "GameMaker GML",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/46a133f3726b.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/gamemaker-gml.mdc",
+  "title": "awesome-cursorrules/rules/gamemaker-gml.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/gherkin-style-testing-cursorrules-prompt-file.mdc",
+  "n": "Gherkin Style Testing",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/2eb0a82ade65.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/gherkin-style-testing-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/gherkin-style-testing-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Gi"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/git-conventional-commit-messages.mdc",
+  "n": "Git Commit Messages",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/2177b313939e.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/git-conventional-commit-messages.mdc",
+  "title": "awesome-cursorrules/rules/git-conventional-commit-messages.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/github-code-quality-cursorrules-prompt-file.mdc",
+  "n": "GitHub Code Quality",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/fa032f0efa61.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/github-code-quality-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/github-code-quality-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitH"
+ },
+ {
+  "u": "https://code.visualstudio.com/docs/copilot/chat/copilot-chat",
+  "n": "VS Code: chatting with GitHub Copilot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/536abdaf9635.webp",
+  "http": 200,
+  "final": "https://code.visualstudio.com/docs/chat/chat-overview",
+  "title": "Work with chat messages and responses"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/github-cursorrules-prompt-file-instructions.mdc",
+  "n": "GitHub Instructions",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/a0ec8a5eeb06.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/github-cursorrules-prompt-file-instructions.mdc",
+  "title": "awesome-cursorrules/rules/github-cursorrules-prompt-file-instructions.mdc at main · PatrickJS/awesome-cursorrules · GitH"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-go-basic-cursorrules-prompt-file.mdc",
+  "n": "Go (Basic Setup)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/6d772305104a.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-go-basic-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/htmx-go-basic-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/go-backend-scalability-cursorrules-prompt-file.mdc",
+  "n": "Go Backend Scalability",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/8586ef215c24.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/go-backend-scalability-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/go-backend-scalability-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · G"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/go-servemux-rest-api-cursorrules-prompt-file.mdc",
+  "n": "Go ServeMux REST API",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/0b5daf80ef32.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/go-servemux-rest-api-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/go-servemux-rest-api-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Git"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/go-temporal-dsl-prompt-file.mdc",
+  "n": "Go Temporal DSL",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/03bc6d073834.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/go-temporal-dsl-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/go-temporal-dsl-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-go-fiber-cursorrules-prompt-file.mdc",
+  "n": "Go with Fiber",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/25861e5a339c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-go-fiber-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/htmx-go-fiber-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/google-adk.mdc",
+  "n": "Google ADK",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/cdd871d252ef.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/google-adk.mdc",
+  "title": "awesome-cursorrules/rules/google-adk.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/graphical-apps-development-cursorrules-prompt-file.mdc",
+  "n": "Graphical Apps Development",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/befdaae4d336.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/graphical-apps-development-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/graphical-apps-development-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-graphql-apollo-client-cursorrules-prompt-file.mdc",
+  "n": "GraphQL (Apollo Client)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d04c095931db.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-graphql-apollo-client-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/react-graphql-apollo-client-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrule"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/harmony-arkts.mdc",
+  "n": "HarmonyOS ArkTS",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/4328b0c03a1a.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/harmony-arkts.mdc",
+  "title": "awesome-cursorrules/rules/harmony-arkts.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/hol-hedera-typescript-cursorrules-prompt-file.mdc",
+  "n": "HOL (Hedera TypeScript SDK)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/e4ca52e04cf5.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/hol-hedera-typescript-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/hol-hedera-typescript-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Gi"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/how-to-documentation-cursorrules-prompt-file.mdc",
+  "n": "How-To Documentation",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/049020d656b0.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/how-to-documentation-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/how-to-documentation-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Git"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/html-tailwind-css-javascript-cursorrules-prompt-fi.mdc",
+  "n": "HTML (Tailwind CSS, JavaScript)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/435f01d06908.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/html-tailwind-css-javascript-cursorrules-prompt-fi.mdc",
+  "title": "awesome-cursorrules/rules/html-tailwind-css-javascript-cursorrules-prompt-fi.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-basic-cursorrules-prompt-file.mdc",
+  "n": "HTMX (Basic Setup)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/c3aac234c626.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-basic-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/htmx-basic-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-django-cursorrules-prompt-file.mdc",
+  "n": "HTMX (Django)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/fcb333c72eea.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-django-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/htmx-django-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-flask-cursorrules-prompt-file.mdc",
+  "n": "HTMX (Flask)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/04ea00eec205.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/htmx-flask-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/htmx-flask-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/java-springboot-jpa-cursorrules-prompt-file.mdc",
+  "n": "Java (Spring Boot, JPA)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/492adaab1841.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/java-springboot-jpa-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/java-springboot-jpa-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitH"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/javascript-astro-tailwind-css-cursorrules-prompt-f.mdc",
+  "n": "JavaScript (Astro, Tailwind CSS)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/914775414d93.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/javascript-astro-tailwind-css-cursorrules-prompt-f.mdc",
+  "title": "awesome-cursorrules/rules/javascript-astro-tailwind-css-cursorrules-prompt-f.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/javascript-chrome-apis-cursorrules-prompt-file.mdc",
+  "n": "JavaScript (Chrome APIs)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/13184586f24b.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/javascript-chrome-apis-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/javascript-chrome-apis-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · G"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/javascript-typescript-code-quality-cursorrules-pro.mdc",
+  "n": "JavaScript/TypeScript Code Quality",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/ae18de20a87a.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/javascript-typescript-code-quality-cursorrules-pro.mdc",
+  "title": "awesome-cursorrules/rules/javascript-typescript-code-quality-cursorrules-pro.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/jest-unit-testing-cursorrules-prompt-file.mdc",
+  "n": "Jest Unit Testing",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d942d66a0b53.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/jest-unit-testing-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/jest-unit-testing-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/knative-istio-typesense-gpu-cursorrules-prompt-fil.mdc",
+  "n": "Knative (Istio, Typesense, GPU)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/6765834d9ebc.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/knative-istio-typesense-gpu-cursorrules-prompt-fil.mdc",
+  "title": "awesome-cursorrules/rules/knative-istio-typesense-gpu-cursorrules-prompt-fil.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/kotlin-ktor-development-cursorrules-prompt-file.mdc",
+  "n": "Kotlin Ktor Development",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/2ee181dc93db.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/kotlin-ktor-development-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/kotlin-ktor-development-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/kubernetes-mkdocs-documentation-cursorrules-prompt.mdc",
+  "n": "Kubernetes (MkDocs Documentation)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/6e53933784e3.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/kubernetes-mkdocs-documentation-cursorrules-prompt.mdc",
+  "title": "awesome-cursorrules/rules/kubernetes-mkdocs-documentation-cursorrules-prompt.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/landing-page-image-quality-cursorrules-prompt-file.mdc",
+  "n": "Landing Page Image Quality",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/3e13f3114373.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/landing-page-image-quality-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/landing-page-image-quality-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/laravel-php-83-cursorrules-prompt-file.mdc",
+  "n": "Laravel (PHP 8.3)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/78e4e139c81a.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/laravel-php-83-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/laravel-php-83-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/laravel-tall-stack-best-practices-cursorrules-prom.mdc",
+  "n": "Laravel (TALL Stack)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/decb3de61c7e.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/laravel-tall-stack-best-practices-cursorrules-prom.mdc",
+  "title": "awesome-cursorrules/rules/laravel-tall-stack-best-practices-cursorrules-prom.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/linux-nvidia-cuda-python-cursorrules-prompt-file.mdc",
+  "n": "Linux (NVIDIA CUDA, Python)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/db1224129313.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/linux-nvidia-cuda-python-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/linux-nvidia-cuda-python-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules ·"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/manifest-yaml-cursorrules-prompt-file.mdc",
+  "n": "Manifest",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/ac65de96d472.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/manifest-yaml-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/manifest-yaml-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/momen-cursurrules-prompt-file.mdc",
+  "n": "Momen.app (Backend-as-a-Service)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/04d7745f4306.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/momen-cursurrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/momen-cursurrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nativescript-cursorrules-prompt-file.mdc",
+  "n": "NativeScript",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/62cb60d4e304.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nativescript-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nativescript-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/netlify-official-cursorrules-prompt-file.mdc",
+  "n": "Netlify",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/b06645b5d77d.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/netlify-official-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/netlify-official-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/network-troubleshoot.mdc",
+  "n": "Network Troubleshooting",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/8dcad8ed3419.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/network-troubleshoot.mdc",
+  "title": "awesome-cursorrules/rules/network-troubleshoot.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-app-router-cursorrules-prompt-file.mdc",
+  "n": "Next.js (App Router)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/df6cc177e2d4.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-app-router-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nextjs-app-router-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-material-ui-tailwind-css-cursorrules-prompt.mdc",
+  "n": "Next.js (Material UI, Tailwind CSS)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/bec7c1e76254.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-material-ui-tailwind-css-cursorrules-prompt.mdc",
+  "title": "awesome-cursorrules/rules/nextjs-material-ui-tailwind-css-cursorrules-prompt.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-react-tailwind-cursorrules-prompt-file.mdc",
+  "n": "Next.js (React, Tailwind)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/620862a94971.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-react-tailwind-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nextjs-react-tailwind-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Gi"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-react-typescript-cursorrules-prompt-file.mdc",
+  "n": "Next.js (React, TypeScript)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/5638ea164a3b.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-react-typescript-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nextjs-react-typescript-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-seo-dev-cursorrules-prompt-file.mdc",
+  "n": "Next.js (SEO Development)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/59c93a546d0b.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-seo-dev-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nextjs-seo-dev-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-supabase-todo-app-cursorrules-prompt-file.mdc",
+  "n": "Next.js (Supabase Todo App)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/1a36e7d3762a.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-supabase-todo-app-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nextjs-supabase-todo-app-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules ·"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-tailwind-typescript-apps-cursorrules-prompt.mdc",
+  "n": "Next.js (Tailwind, TypeScript)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/6a98906e34e1.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-tailwind-typescript-apps-cursorrules-prompt.mdc",
+  "title": "awesome-cursorrules/rules/nextjs-tailwind-typescript-apps-cursorrules-prompt.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-tanstack-query-cursorrules-prompt-file.mdc",
+  "n": "Next.js (TanStack Query v5)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/cd2b687bccb4.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-tanstack-query-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nextjs-tanstack-query-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Gi"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/next-type-llm.mdc",
+  "n": "Next.js (Type LLM)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/7ac760b24c04.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/next-type-llm.mdc",
+  "title": "awesome-cursorrules/rules/next-type-llm.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-typescript-app-cursorrules-prompt-file.mdc",
+  "n": "Next.js (TypeScript App)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/73aec20b0632.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-typescript-app-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nextjs-typescript-app-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Gi"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-typescript-cursorrules-prompt-file.mdc",
+  "n": "Next.js (TypeScript)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/72a0ee2f7954.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-typescript-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nextjs-typescript-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-typescript-tailwind-cursorrules-prompt-file.mdc",
+  "n": "Next.js (TypeScript, Tailwind)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/aca8008acd51.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-typescript-tailwind-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nextjs-typescript-tailwind-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-vercel-supabase-cursorrules-prompt-file.mdc",
+  "n": "Next.js (Vercel, Supabase)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/720afd162ab2.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-vercel-supabase-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nextjs-vercel-supabase-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · G"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-vercel-typescript-cursorrules-prompt-file.mdc",
+  "n": "Next.js (Vercel, TypeScript)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/bc9f58eaa3d7.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-vercel-typescript-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nextjs-vercel-typescript-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules ·"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup.mdc",
+  "n": "Next.js 14 (Tailwind, SEO)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/96b78d746f44.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup.mdc",
+  "title": "awesome-cursorrules/rules/cursorrules-cursor-ai-nextjs-14-tailwind-seo-setup.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file.mdc",
+  "n": "Next.js 15 (React 19, Vercel AI, Tailwind)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/bbbdbdb16ae8.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nextjs15-react19-vercelai-tailwind-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cur"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs15-supabase-cursorrules-prompt-file.mdc",
+  "n": "Next.js 15 (Supabase, TypeScript, Security)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/989f8eedb546.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs15-supabase-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nextjs15-supabase-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nodejs-mongodb-cursorrules-prompt-file-tutorial.mdc",
+  "n": "Node.js (MongoDB)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/17355b4de5ca.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nodejs-mongodb-cursorrules-prompt-file-tutorial.mdc",
+  "title": "awesome-cursorrules/rules/nodejs-mongodb-cursorrules-prompt-file-tutorial.mdc at main · PatrickJS/awesome-cursorrules · "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nodejs-mongodb-jwt-express-react-cursorrules-promp.mdc",
+  "n": "Node.js (MongoDB, JWT, Express, React)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/6daa8f4a46b8.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nodejs-mongodb-jwt-express-react-cursorrules-promp.mdc",
+  "title": "awesome-cursorrules/rules/nodejs-mongodb-jwt-express-react-cursorrules-promp.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/notebooks/pe-lecture.ipynb",
+  "n": "Prompt Engineering Guide: lecture notebook",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/38028f8688a4.webp",
+  "http": 200,
+  "final": "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/notebooks/pe-lecture.ipynb",
+  "title": "Prompt-Engineering-Guide/notebooks/pe-lecture.ipynb at main · dair-ai/Prompt-Engineering-Guide · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/optimize-dry-solid-principles-cursorrules-prompt-f.mdc",
+  "n": "Optimize (DRY, SOLID Principles)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/3534339f5343.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/optimize-dry-solid-principles-cursorrules-prompt-f.mdc",
+  "title": "awesome-cursorrules/rules/optimize-dry-solid-principles-cursorrules-prompt-f.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/optimize-rell-blockchain-code-cursorrules-prompt-f.mdc",
+  "n": "Optimize (Rell Blockchain Code)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/e06727d99b57.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/optimize-rell-blockchain-code-cursorrules-prompt-f.mdc",
+  "title": "awesome-cursorrules/rules/optimize-rell-blockchain-code-cursorrules-prompt-f.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pandas-scikit-learn-guide-cursorrules-prompt-file.mdc",
+  "n": "Pandas (scikit-learn Guide)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/44f691e9c18f.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pandas-scikit-learn-guide-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/pandas-scikit-learn-guide-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/plasticode-telegram-api-cursorrules-prompt-file.mdc",
+  "n": "Plasticode (Telegram API)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/7c50e08e950c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/plasticode-telegram-api-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/plasticode-telegram-api-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-accessibility-testing-cursorrules-prompt-file.mdc",
+  "n": "Playwright Accessibility Testing",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/e7dc0ca51a43.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-accessibility-testing-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/playwright-accessibility-testing-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-curso"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-api-testing-cursorrules-prompt-file.mdc",
+  "n": "Playwright API Testing",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/9302b5db4333.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-api-testing-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/playwright-api-testing-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · G"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-defect-tracking-cursorrules-prompt-file.mdc",
+  "n": "Playwright Defect Tracking",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/fe912af5b97c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-defect-tracking-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/playwright-defect-tracking-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-e2e-testing-cursorrules-prompt-file.mdc",
+  "n": "Playwright E2E Testing",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/de610a2cf377.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-e2e-testing-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/playwright-e2e-testing-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · G"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-integration-testing-cursorrules-prompt-file.mdc",
+  "n": "Playwright Integration Testing",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/3699c9578ae5.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/playwright-integration-testing-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/playwright-integration-testing-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorr"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pr-review-cursorrules-prompt-file.mdc",
+  "n": "PR Review (security / performance / tests / architecture)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/f731f8418e43.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pr-review-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/pr-review-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pr-template-cursorrules-prompt-file.mdc",
+  "n": "PR Template",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d476e9b4eb74.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pr-template-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/pr-template-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/project-epic-template-cursorrules-prompt-file.mdc",
+  "n": "Project Epic Template",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/3e22f745089e.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/project-epic-template-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/project-epic-template-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Gi"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/activeprompt",
+  "n": "Prompt Engineering Guide: Active-Prompt",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/91d911c5b329.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/activeprompt",
+  "title": "Active-Prompt | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/readings",
+  "n": "Prompt Engineering Guide: Additional readings",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/c5e0df692a86.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/readings",
+  "title": "Additional Readings | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/prompts/adversarial-prompting",
+  "n": "Prompt Engineering Guide: Adversarial prompt examples (Prompt Hub)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/03a7c8f02aa4.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/prompts/adversarial-prompting",
+  "title": "Adversarial Prompting in LLMs | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/applications",
+  "n": "Prompt Engineering Guide: Applications",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/9ff2985bdf95.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/applications",
+  "title": "LLM Applications & Guides | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/ape",
+  "n": "Prompt Engineering Guide: Automatic Prompt Engineer (APE)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/5958f4e5a5b8.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/ape",
+  "title": "Automatic Prompt Engineer (APE) | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/art",
+  "n": "Prompt Engineering Guide: Automatic Reasoning and Tool-use (ART)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/76a3c4189d07.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/art",
+  "title": "Automatic Reasoning and Tool-use (ART) | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/introduction/basics",
+  "n": "Prompt Engineering Guide: Basics of prompting",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/a254380fcfe0.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/introduction/basics",
+  "title": "Basics of Prompting | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/risks/biases",
+  "n": "Prompt Engineering Guide: Biases",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/eb40bf7cc936.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/risks/biases",
+  "title": "Biases | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/cot",
+  "n": "Prompt Engineering Guide: Chain-of-thought prompting",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/9f728ef45481.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/cot",
+  "title": "Chain-of-Thought Prompting | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/models/chatgpt",
+  "n": "Prompt Engineering Guide: ChatGPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/e946ae7d8818.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/models/chatgpt",
+  "title": "ChatGPT Prompt Engineering | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/prompts/classification",
+  "n": "Prompt Engineering Guide: Classification prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/7b506da8a455.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/prompts/classification",
+  "title": "LLMs for Classification | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/models/code-llama",
+  "n": "Prompt Engineering Guide: Code Llama",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/ada114b1f651.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/models/code-llama",
+  "title": "Prompting Guide for Code Llama | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/prompts/coding",
+  "n": "Prompt Engineering Guide: Coding prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/3dd9778edc87.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/prompts/coding",
+  "title": "LLMs for Code Generation | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/prompts/creativity",
+  "n": "Prompt Engineering Guide: Creativity prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/f82f03eff09e.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/prompts/creativity",
+  "title": "LLMs for Creativity | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/datasets",
+  "n": "Prompt Engineering Guide: Datasets",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/5520c0246e73.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/datasets",
+  "title": "Datasets | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/dsp",
+  "n": "Prompt Engineering Guide: Directional stimulus prompting",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/9ec7f6ce3eb3.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/dsp",
+  "title": "Directional Stimulus Prompting | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/prompts/evaluation",
+  "n": "Prompt Engineering Guide: Evaluation prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/c8d1d15ade17.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/prompts/evaluation",
+  "title": "LLM Evaluation | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/introduction/examples",
+  "n": "Prompt Engineering Guide: Examples of prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/1840a9aade36.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/introduction/examples",
+  "title": "Examples of Prompts | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/risks/factuality",
+  "n": "Prompt Engineering Guide: Factuality",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/57f037e21776.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/risks/factuality",
+  "title": "Factuality | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/fewshot",
+  "n": "Prompt Engineering Guide: Few-shot prompting",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/b7f367b9646b.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/fewshot",
+  "title": "Few-Shot Prompting | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/models/flan",
+  "n": "Prompt Engineering Guide: Flan (instruction tuning)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/3374c8a73adc.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/models/flan",
+  "title": "Scaling Instruction-Finetuned Language Models | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/applications/function_calling",
+  "n": "Prompt Engineering Guide: Function calling",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/ec3f805ea0d0.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/applications/function_calling",
+  "title": "Function Calling with LLMs | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/models/gemini",
+  "n": "Prompt Engineering Guide: Gemini",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/b1c6cdc0cb42.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/models/gemini",
+  "title": "Getting Started with Gemini | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/introduction/tips",
+  "n": "Prompt Engineering Guide: General tips for designing prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d06fbee4e363.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/introduction/tips",
+  "title": "General Tips for Designing Prompts | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/knowledge",
+  "n": "Prompt Engineering Guide: Generated knowledge prompting",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/56bd0317dc2f.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/knowledge",
+  "title": "Generated Knowledge Prompting | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/applications/coding",
+  "n": "Prompt Engineering Guide: Generating code",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/f7b33bec6adb.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/applications/coding",
+  "title": "Generating Code | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/applications/generating",
+  "n": "Prompt Engineering Guide: Generating data",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/069923e03fd0.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/applications/generating",
+  "title": "Generating Data | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/applications/synthetic_rag",
+  "n": "Prompt Engineering Guide: Synthetic data for RAG",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/c7410f67bd4b.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/applications/synthetic_rag",
+  "title": "Generating Synthetic Dataset for RAG | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/models/gpt-4",
+  "n": "Prompt Engineering Guide: GPT-4",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/0e4fb682a5aa.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/models/gpt-4",
+  "title": "GPT-4 | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/applications/workplace_casestudy",
+  "n": "Prompt Engineering Guide: Job classification case study",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/8ccd342745d1.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/applications/workplace_casestudy",
+  "title": "Graduate Job Classification Case Study | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/graph",
+  "n": "Prompt Engineering Guide: Graph prompting",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/8736c1910cb3.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/graph",
+  "title": "GraphPrompts | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/prompts/image-generation",
+  "n": "Prompt Engineering Guide: Image generation prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/10249b25b7a9.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/prompts/image-generation",
+  "title": "Image Generation | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/prompts/information-extraction",
+  "n": "Prompt Engineering Guide: Information extraction prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/b426dc05b29a.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/prompts/information-extraction",
+  "title": "Information Extraction with LLMs | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/introduction",
+  "n": "Prompt Engineering Guide: Introduction",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/012077f19361.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/introduction",
+  "title": "Introduction | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/models/llama",
+  "n": "Prompt Engineering Guide: LLaMA",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/3a80b00d476b.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/models/llama",
+  "title": "Llama | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/introduction/settings",
+  "n": "Prompt Engineering Guide: LLM settings",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/4aefe8ad6abe.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/introduction/settings",
+  "title": "LLM Settings | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/prompts/mathematics",
+  "n": "Prompt Engineering Guide: Mathematics prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/292d6508f9c9.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/prompts/mathematics",
+  "title": "Mathematical Understanding with LLMs | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/models/mistral-7b",
+  "n": "Prompt Engineering Guide: Mistral 7B",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/71995391b3ef.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/models/mistral-7b",
+  "title": "Mistral 7B LLM | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/models/mixtral",
+  "n": "Prompt Engineering Guide: Mixtral",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/72dfa935be24.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/models/mixtral",
+  "title": "Mixtral | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/models/collection",
+  "n": "Prompt Engineering Guide: Model collection",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/e5d1ef900e78.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/models/collection",
+  "title": "LLM Collection | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/models",
+  "n": "Prompt Engineering Guide: Model prompting guides",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/13e66a828e28.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/models",
+  "title": "Model Prompting Guides | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/multimodalcot",
+  "n": "Prompt Engineering Guide: Multimodal chain-of-thought",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/0c26d66d95d1.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/multimodalcot",
+  "title": "Multimodal CoT Prompting | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/notebooks",
+  "n": "Prompt Engineering Guide: Notebooks",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/b09d697dceb6.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/notebooks",
+  "title": "Prompt Engineering Notebooks | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/models/olmo",
+  "n": "Prompt Engineering Guide: OLMo",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/10f9512d1c08.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/models/olmo",
+  "title": "OLMo | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/papers",
+  "n": "Prompt Engineering Guide: Papers",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/5fb69592c36c.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/papers",
+  "title": "Papers | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/models/phi-2",
+  "n": "Prompt Engineering Guide: Phi-2",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/c98a73e7c64f.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/models/phi-2",
+  "title": "Phi-2 | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/pal",
+  "n": "Prompt Engineering Guide: Program-aided language models (PAL)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/54843394e5e6.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/pal",
+  "title": "PAL (Program-Aided Language Models) | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/prompt_chaining",
+  "n": "Prompt Engineering Guide: Prompt chaining",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/b3f724183511.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/prompt_chaining",
+  "title": "Prompt Chaining | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/introduction/elements",
+  "n": "Prompt Engineering Guide: Elements of a prompt",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/a3edb1719eea.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/introduction/elements",
+  "title": "Elements of a Prompt | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/prompts",
+  "n": "Prompt Engineering Guide: Prompt Hub",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/ab2cf2db8ad3.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/prompts",
+  "title": "Prompt Hub | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/prompts/question-answering",
+  "n": "Prompt Engineering Guide: Question answering prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/0206f635949a.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/prompts/question-answering",
+  "title": "Question Answering with LLMs | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/react",
+  "n": "Prompt Engineering Guide: ReAct prompting",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/9d24b765c133.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/react",
+  "title": "ReAct Prompting | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/prompts/reasoning",
+  "n": "Prompt Engineering Guide: Reasoning prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/f7f592136349.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/prompts/reasoning",
+  "title": "Reasoning with LLMs | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/rag",
+  "n": "Prompt Engineering Guide: Retrieval augmented generation (RAG)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/a686e132058b.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/rag",
+  "title": "Retrieval Augmented Generation (RAG) | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/risks",
+  "n": "Prompt Engineering Guide: Risks and misuses",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/94c4bac57d18.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/risks",
+  "title": "Risks & Misuses | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/consistency",
+  "n": "Prompt Engineering Guide: Self-consistency",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/e368c8e2b36c.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/consistency",
+  "title": "Self-Consistency | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/applications/generating_textbooks",
+  "n": "Prompt Engineering Guide: Generated dataset diversity",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/6dd5e2111954.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/applications/generating_textbooks",
+  "title": "Tackling Generated Datasets Diversity | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques",
+  "n": "Prompt Engineering Guide: Techniques",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/3e43eda369bc.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques",
+  "title": "Prompting Techniques | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/prompts/text-summarization",
+  "n": "Prompt Engineering Guide: Text summarization prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/9a93ea113788.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/prompts/text-summarization",
+  "title": "Text Summarization with LLMs | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/tools",
+  "n": "Prompt Engineering Guide: Tools and libraries",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/534007319637.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/tools",
+  "title": "Tools & Libraries | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/tot",
+  "n": "Prompt Engineering Guide: Tree of thoughts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/27b79792e1b3.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/tot",
+  "title": "Tree of Thoughts (ToT) | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/prompts/truthfulness",
+  "n": "Prompt Engineering Guide: Truthfulness prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/60562f388614.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/prompts/truthfulness",
+  "title": "Truthfulness in LLMs | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://www.promptingguide.ai/techniques/zeroshot",
+  "n": "Prompt Engineering Guide: Zero-shot prompting",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/0edc8ef7f3af.webp",
+  "http": 200,
+  "final": "https://www.promptingguide.ai/techniques/zeroshot",
+  "title": "Zero-Shot Prompting | Prompt Engineering Guide"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pyqt6-eeg-processing-cursorrules-prompt-file.mdc",
+  "n": "PyQt6 (EEG Processing)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/11b6ecfdd56d.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pyqt6-eeg-processing-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/pyqt6-eeg-processing-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Git"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pyspark-etl-best-practices-cursorrules-prompt-file.mdc",
+  "n": "PySpark ETL Best Practices",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/447e2b3237d8.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pyspark-etl-best-practices-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/pyspark-etl-best-practices-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-django-best-practices-cursorrules-prompt-fi.mdc",
+  "n": "Python (Django Best Practices)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/4aa24cdebff9.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-django-best-practices-cursorrules-prompt-fi.mdc",
+  "title": "awesome-cursorrules/rules/python-django-best-practices-cursorrules-prompt-fi.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-fastapi-best-practices-cursorrules-prompt-f.mdc",
+  "n": "Python (FastAPI Best Practices)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/3a42b78b3ad4.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-fastapi-best-practices-cursorrules-prompt-f.mdc",
+  "title": "awesome-cursorrules/rules/python-fastapi-best-practices-cursorrules-prompt-f.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/fastapi-production-architecture-cursorrules-prompt-file.mdc",
+  "n": "Python (FastAPI Production Architecture)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/47b55a771277.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/fastapi-production-architecture-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/fastapi-production-architecture-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursor"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-fastapi-scalable-api-cursorrules-prompt-fil.mdc",
+  "n": "Python (FastAPI Scalable API)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/40d86b37059d.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-fastapi-scalable-api-cursorrules-prompt-fil.mdc",
+  "title": "awesome-cursorrules/rules/python-fastapi-scalable-api-cursorrules-prompt-fil.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/py-fast-api.mdc",
+  "n": "Python (FastAPI)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/a84cf915e87b.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/py-fast-api.mdc",
+  "title": "awesome-cursorrules/rules/py-fast-api.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-flask-json-guide-cursorrules-prompt-file.mdc",
+  "n": "Python (Flask JSON Guide)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/0a4b4130e6c4.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-flask-json-guide-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/python-flask-json-guide-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-github-setup-cursorrules-prompt-file.mdc",
+  "n": "Python (GitHub Setup)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/996257315a81.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-github-setup-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/python-github-setup-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitH"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-312-fastapi-best-practices-cursorrules-prom.mdc",
+  "n": "Python 3.12 (FastAPI Best Practices)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/68f439d210e5.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-312-fastapi-best-practices-cursorrules-prom.mdc",
+  "title": "awesome-cursorrules/rules/python-312-fastapi-best-practices-cursorrules-prom.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-cursorrules-prompt-file-best-practices.mdc",
+  "n": "Python Best Practices",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d95c6c1e20f0.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-cursorrules-prompt-file-best-practices.mdc",
+  "title": "awesome-cursorrules/rules/python-cursorrules-prompt-file-best-practices.mdc at main · PatrickJS/awesome-cursorrules · Gi"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-containerization-cursorrules-prompt-file.mdc",
+  "n": "Python Containerization",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/f3bd680c5d72.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-containerization-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/python-containerization-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-developer-cursorrules-prompt-file.mdc",
+  "n": "Python Developer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/e68aa8a021ec.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-developer-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/python-developer-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-llm-ml-workflow-cursorrules-prompt-file.mdc",
+  "n": "Python LLM & ML Workflow",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/77ba529c1c04.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-llm-ml-workflow-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/python-llm-ml-workflow-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · G"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-projects-guide-cursorrules-prompt-file.mdc",
+  "n": "Python Projects Guide",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/ff72a26cfadf.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python-projects-guide-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/python-projects-guide-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Gi"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python--typescript-guide-cursorrules-prompt-file.mdc",
+  "n": "Python/TypeScript Guide",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/031f698bd8f1.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/python--typescript-guide-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/python--typescript-guide-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules ·"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pytorch-scikit-learn-cursorrules-prompt-file.mdc",
+  "n": "PyTorch (scikit-learn)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/56fc9e187384.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/pytorch-scikit-learn-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/pytorch-scikit-learn-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Git"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/qa-bug-report-cursorrules-prompt-file.mdc",
+  "n": "QA Bug Report",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/897ee9dafbad.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/qa-bug-report-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/qa-bug-report-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/qwik-basic-cursorrules-prompt-file.mdc",
+  "n": "Qwik (Basic Setup with TypeScript and Vite)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/3fba8d97db9e.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/qwik-basic-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/qwik-basic-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/qwik-tailwind-cursorrules-prompt-file.mdc",
+  "n": "Qwik (with Tailwind CSS)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/750528c404d7.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/qwik-tailwind-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/qwik-tailwind-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/r-cursorrules-prompt-file-best-practices.mdc",
+  "n": "R Best Practices",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d0ef355dfb3c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/r-cursorrules-prompt-file-best-practices.mdc",
+  "title": "awesome-cursorrules/rules/r-cursorrules-prompt-file-best-practices.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/rails-cursorrules-prompt-file.mdc",
+  "n": "Rails 8 (Basic Setup)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/a82683357683.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/rails-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/rails-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-chakra-ui-cursorrules-prompt-file.mdc",
+  "n": "React (Chakra UI)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/9955b4bce714.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-chakra-ui-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/react-chakra-ui-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-formengine-ai-form-builder-cursorrules-prompt-file.mdc",
+  "n": "React (FormEngine AI Form Builder)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/1641691609e0.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-formengine-ai-form-builder-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/react-formengine-ai-form-builder-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-curso"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-mobx-cursorrules-prompt-file.mdc",
+  "n": "React (MobX)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/365880ddef05.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-mobx-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/react-mobx-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-nextjs-ui-development-cursorrules-prompt-fil.mdc",
+  "n": "React (Next.js UI Development)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d995d0c0363c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-nextjs-ui-development-cursorrules-prompt-fil.mdc",
+  "title": "awesome-cursorrules/rules/react-nextjs-ui-development-cursorrules-prompt-fil.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-query-cursorrules-prompt-file.mdc",
+  "n": "React (React Query)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/9234d14cdcd6.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-query-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/react-query-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-redux-typescript-cursorrules-prompt-file.mdc",
+  "n": "React (Redux, TypeScript)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/6afa0f2d6f2c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-redux-typescript-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/react-redux-typescript-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · G"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-styled-components-cursorrules-prompt-file.mdc",
+  "n": "React (Styled Components)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/8f36788b4a8c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-styled-components-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/react-styled-components-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-tanstack-router-query-cursorrules-prompt-file.mdc",
+  "n": "React (TanStack Router + Query)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/5d15b24ca310.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-tanstack-router-query-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/react-tanstack-router-query-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrule"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-typescript-nextjs-nodejs-cursorrules-prompt-.mdc",
+  "n": "React (TypeScript, Next.js, Node.js)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/0136ebb55a9a.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-typescript-nextjs-nodejs-cursorrules-prompt-.mdc",
+  "title": "awesome-cursorrules/rules/react-typescript-nextjs-nodejs-cursorrules-prompt-.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-typescript-symfony-cursorrules-prompt-file.mdc",
+  "n": "React (TypeScript, Symfony)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/cb76536801e9.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-typescript-symfony-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/react-typescript-symfony-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules ·"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-zustand-cursorrules-prompt-file.mdc",
+  "n": "React (Zustand)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/3fe1f8b1dc0b.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-zustand-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/react-zustand-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-components-creation-cursorrules-prompt-file.mdc",
+  "n": "React Components Creation",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/980b513c454d.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-components-creation-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/react-components-creation-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-native-expo-cursorrules-prompt-file.mdc",
+  "n": "React Native Expo",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/87b653323f29.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-native-expo-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/react-native-expo-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-router-v7.mdc",
+  "n": "React Router v7",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/2b517919259c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/react-router-v7.mdc",
+  "title": "awesome-cursorrules/rules/react-router-v7.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/readme-best-practices-cursorrules-prompt-file.mdc",
+  "n": "README Best Practices",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/f8c0b74f0245.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/readme-best-practices-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/readme-best-practices-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Gi"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/ros-ros2.mdc",
+  "n": "ROS / ROS2",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/7dae76b8c9ce.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/ros-ros2.mdc",
+  "title": "awesome-cursorrules/rules/ros-ros2.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/rtl-right-to-left-i18n-cursorrules-prompt-file.mdc",
+  "n": "RTL / Right-to-Left (i18n, Tailwind, React Native)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/e8402e190c32.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/rtl-right-to-left-i18n-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/rtl-right-to-left-i18n-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · G"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/rust-general.mdc",
+  "n": "Rust",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d275dc19c26c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/rust-general.mdc",
+  "title": "awesome-cursorrules/rules/rust-general.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/salesforce-apex-cursorrules-prompt-file.mdc",
+  "n": "Salesforce (Apex)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/bc735ca1d6fb.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/salesforce-apex-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/salesforce-apex-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/semiotic-react-dataviz-cursorrules-prompt-file.mdc",
+  "n": "Semiotic (React, D3, Data Visualization)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/527aa03b056c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/semiotic-react-dataviz-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/semiotic-react-dataviz-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · G"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/shopify-theme-dev-liquid.mdc",
+  "n": "Shopify Theme (Liquid, JavaScript, CSS)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/a271103465ef.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/shopify-theme-dev-liquid.mdc",
+  "title": "awesome-cursorrules/rules/shopify-theme-dev-liquid.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/lecture/Prompt-Engineering-Lecture-Elvis.pdf",
+  "n": "Prompt Engineering lecture slides (PDF)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/62f6ddeb47b7.webp",
+  "http": 200,
+  "final": "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/lecture/Prompt-Engineering-Lecture-Elvis.pdf",
+  "title": "Prompt-Engineering-Guide/lecture/Prompt-Engineering-Lecture-Elvis.pdf at main · dair-ai/Prompt-Engineering-Guide · GitHu"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/snowflake-cortex-ai-cursorrules-prompt-file.mdc",
+  "n": "Snowflake Cortex AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/2a3f65bc5531.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/snowflake-cortex-ai-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/snowflake-cortex-ai-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitH"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/snowflake-data-engineering-cursorrules-prompt-file.mdc",
+  "n": "Snowflake Data Engineering",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/8ac3e7b9d4ac.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/snowflake-data-engineering-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/snowflake-data-engineering-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/snowflake-snowpark-dbt-cursorrules-prompt-file.mdc",
+  "n": "Snowflake Snowpark Python & dbt",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/49eb150d0bfc.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/snowflake-snowpark-dbt-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/snowflake-snowpark-dbt-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · G"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solana-wallet-aware.mdc",
+  "n": "Solana Wallet-Aware Coding",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/8365fa5e58fe.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solana-wallet-aware.mdc",
+  "title": "awesome-cursorrules/rules/solana-wallet-aware.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidjs-basic-cursorrules-prompt-file.mdc",
+  "n": "Solid.js (Basic Setup)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/0a8cfb4a1e2d.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidjs-basic-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/solidjs-basic-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidjs-tailwind-cursorrules-prompt-file.mdc",
+  "n": "Solid.js (Tailwind CSS)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/725abc691d92.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidjs-tailwind-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/solidjs-tailwind-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidjs-typescript-cursorrules-prompt-file.mdc",
+  "n": "Solid.js (TypeScript)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/12b079e481bb.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidjs-typescript-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/solidjs-typescript-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHu"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidity-foundry-cursorrules-prompt-file.mdc",
+  "n": "Solidity (Foundry)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/2581458a8bdb.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidity-foundry-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/solidity-foundry-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidity-hardhat-cursorrules-prompt-file.mdc",
+  "n": "Solidity (Hardhat)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/ef78ff9f2a21.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidity-hardhat-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/solidity-hardhat-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidity-react-blockchain-apps-cursorrules-prompt-.mdc",
+  "n": "Solidity (React Blockchain Apps)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/1740a68ca805.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/solidity-react-blockchain-apps-cursorrules-prompt-.mdc",
+  "title": "awesome-cursorrules/rules/solidity-react-blockchain-apps-cursorrules-prompt-.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://prompts.chat/kids",
+  "n": "Prompting for Kids (prompts.chat)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/cd2bf0a963ac.webp",
+  "http": 200,
+  "final": "https://prompts.chat/kids",
+  "title": "Prompting for Kids: Learn to Talk to AI | prompts.chat"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/svelte-5-vs-svelte-4-cursorrules-prompt-file.mdc",
+  "n": "Svelte 5 vs Svelte 4",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/e1bae24f2ad5.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/svelte-5-vs-svelte-4-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/svelte-5-vs-svelte-4-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Git"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/sveltekit-restful-api-tailwind-css-cursorrules-pro.mdc",
+  "n": "SvelteKit (RESTful API, Tailwind CSS)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/47de26151715.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/sveltekit-restful-api-tailwind-css-cursorrules-pro.mdc",
+  "title": "awesome-cursorrules/rules/sveltekit-restful-api-tailwind-css-cursorrules-pro.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/sveltekit-tailwindcss-typescript-cursorrules-promp.mdc",
+  "n": "SvelteKit (Tailwind CSS, TypeScript)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/2ace897e3426.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/sveltekit-tailwindcss-typescript-cursorrules-promp.mdc",
+  "title": "awesome-cursorrules/rules/sveltekit-tailwindcss-typescript-cursorrules-promp.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/sveltekit-typescript-guide-cursorrules-prompt-file.mdc",
+  "n": "SvelteKit (TypeScript Guide)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/9bc805521139.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/sveltekit-typescript-guide-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/sveltekit-typescript-guide-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/swiftui-guidelines-cursorrules-prompt-file.mdc",
+  "n": "SwiftUI Guidelines",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/0e744c4d8be2.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/swiftui-guidelines-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/swiftui-guidelines-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHu"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tailwind-react-firebase-cursorrules-prompt-file.mdc",
+  "n": "Tailwind (React, Firebase)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/ae3dd697c98e.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tailwind-react-firebase-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/tailwind-react-firebase-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tailwind-shadcn-ui-integration-cursorrules-prompt-.mdc",
+  "n": "Tailwind (shadcn/ui Integration)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/18a60f7f8f99.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tailwind-shadcn-ui-integration-cursorrules-prompt-.mdc",
+  "title": "awesome-cursorrules/rules/tailwind-shadcn-ui-integration-cursorrules-prompt-.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tailwind-css-nextjs-guide-cursorrules-prompt-file.mdc",
+  "n": "Tailwind CSS (Next.js Guide)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/823334073bbb.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tailwind-css-nextjs-guide-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/tailwind-css-nextjs-guide-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tanstack-query-v5-cursorrules-prompt-file.mdc",
+  "n": "TanStack Query v5",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/1588252ef95e.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tanstack-query-v5-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/tanstack-query-v5-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tanstack-router-react-cursorrules-prompt-file.mdc",
+  "n": "TanStack Router (React)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/6be4d86b5e1d.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tanstack-router-react-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/tanstack-router-react-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Gi"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tanstack-start-cursorrules-prompt-file.mdc",
+  "n": "TanStack Start",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/092da6816bf9.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tanstack-start-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/tanstack-start-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tauri-svelte-typescript-guide-cursorrules-prompt-f.mdc",
+  "n": "Tauri (Svelte, TypeScript Guide)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/2d090b80aa99.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tauri-svelte-typescript-guide-cursorrules-prompt-f.mdc",
+  "title": "awesome-cursorrules/rules/tauri-svelte-typescript-guide-cursorrules-prompt-f.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tensorflow-deep-learning.mdc",
+  "n": "TensorFlow and Deep Learning",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/e86c764c2197.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/tensorflow-deep-learning.mdc",
+  "title": "awesome-cursorrules/rules/tensorflow-deep-learning.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/testrail-test-case-cursorrules-prompt-file.mdc",
+  "n": "TestRail Test Case",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/df2134ed3b85.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/testrail-test-case-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/testrail-test-case-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHu"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/toss-style-design-system.mdc",
+  "n": "Toss-Style Design System",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/7bb12ad6bc81.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/toss-style-design-system.mdc",
+  "title": "awesome-cursorrules/rules/toss-style-design-system.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-axios-cursorrules-prompt-file.mdc",
+  "n": "TypeScript (Axios)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/772154cdb0d4.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-axios-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/typescript-axios-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-clasp-cursorrules-prompt-file.mdc",
+  "n": "TypeScript (Clasp App Script)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/56c9ec695dc4.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-clasp-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/typescript-clasp-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-expo-jest-detox-cursorrules-prompt-file.mdc",
+  "n": "TypeScript (Expo, Jest, Detox)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/b36862d3bbe3.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-expo-jest-detox-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/typescript-expo-jest-detox-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-llm-tech-stack-cursorrules-prompt-file.mdc",
+  "n": "TypeScript (LLM Tech Stack)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/b107a12aecdc.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-llm-tech-stack-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/typescript-llm-tech-stack-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nestjs-anti-hallucination-cursorrules-prompt-file.mdc",
+  "n": "TypeScript (NestJS Anti-Hallucination)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/761767d55988.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nestjs-anti-hallucination-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/nestjs-anti-hallucination-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nestjs-best-practices-cursorrules-promp.mdc",
+  "n": "TypeScript (NestJS Best Practices)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/3c8aa450209b.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nestjs-best-practices-cursorrules-promp.mdc",
+  "title": "awesome-cursorrules/rules/typescript-nestjs-best-practices-cursorrules-promp.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nextjs-cursorrules-prompt-file.mdc",
+  "n": "TypeScript (Next.js)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/6bfd802642f4.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nextjs-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/typescript-nextjs-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nextjs-react-cursorrules-prompt-file.mdc",
+  "n": "TypeScript (Next.js, React)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/44644863382b.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nextjs-react-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/typescript-nextjs-react-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nextjs-react-tailwind-supabase-cursorru.mdc",
+  "n": "TypeScript (Next.js, React, Tailwind, Supabase)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/2402f2819d8b.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nextjs-react-tailwind-supabase-cursorru.mdc",
+  "title": "awesome-cursorrules/rules/typescript-nextjs-react-tailwind-supabase-cursorru.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nextjs-supabase-cursorrules-prompt-file.mdc",
+  "n": "TypeScript (Next.js, Supabase)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/ef33c3187ae6.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nextjs-supabase-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/typescript-nextjs-supabase-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nodejs-nextjs-app-cursorrules-prompt-fi.mdc",
+  "n": "TypeScript (Node.js, Next.js App)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/0f15bde0d90d.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nodejs-nextjs-app-cursorrules-prompt-fi.mdc",
+  "title": "awesome-cursorrules/rules/typescript-nodejs-nextjs-app-cursorrules-prompt-fi.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nodejs-nextjs-ai-cursorrules-prompt-fil.mdc",
+  "n": "TypeScript (Node.js, Next.js, AI)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/5138aeb9a00f.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nodejs-nextjs-ai-cursorrules-prompt-fil.mdc",
+  "title": "awesome-cursorrules/rules/typescript-nodejs-nextjs-ai-cursorrules-prompt-fil.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nodejs-nextjs-react-ui-css-cursorrules-.mdc",
+  "n": "TypeScript (Node.js, Next.js, React, UI, CSS)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/ccd7179e65a7.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nodejs-nextjs-react-ui-css-cursorrules-.mdc",
+  "title": "awesome-cursorrules/rules/typescript-nodejs-nextjs-react-ui-css-cursorrules-.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nodejs-react-vite-cursorrules-prompt-fi.mdc",
+  "n": "TypeScript (Node.js, React, Vite)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/2c3ea74c766e.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-nodejs-react-vite-cursorrules-prompt-fi.mdc",
+  "title": "awesome-cursorrules/rules/typescript-nodejs-react-vite-cursorrules-prompt-fi.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-react-cursorrules-prompt-file.mdc",
+  "n": "TypeScript (React)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/1fabae165bfd.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-react-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/typescript-react-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-react-nextjs-cloudflare-cursorrules-pro.mdc",
+  "n": "TypeScript (React, Next.js, Cloudflare)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/06cc4bd84373.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-react-nextjs-cloudflare-cursorrules-pro.mdc",
+  "title": "awesome-cursorrules/rules/typescript-react-nextjs-cloudflare-cursorrules-pro.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-react-nextui-supabase-cursorrules-promp.mdc",
+  "n": "TypeScript (React, NextUI, Supabase)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/398e34b0d604.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-react-nextui-supabase-cursorrules-promp.mdc",
+  "title": "awesome-cursorrules/rules/typescript-react-nextui-supabase-cursorrules-promp.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-shadcn-ui-nextjs-cursorrules-prompt-fil.mdc",
+  "n": "TypeScript (shadcn/ui, Next.js)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/54d46f42d840.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-shadcn-ui-nextjs-cursorrules-prompt-fil.mdc",
+  "title": "awesome-cursorrules/rules/typescript-shadcn-ui-nextjs-cursorrules-prompt-fil.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-vite-tailwind-cursorrules-prompt-file.mdc",
+  "n": "TypeScript (Vite, Tailwind)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/25f7571a3e32.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-vite-tailwind-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/typescript-vite-tailwind-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules ·"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-vuejs-cursorrules-prompt-file.mdc",
+  "n": "TypeScript (Vue.js)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/0edc9568d12e.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-vuejs-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/typescript-vuejs-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-.mdc",
+  "n": "TypeScript (Zod, Tailwind, Next.js)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/1c5abc122e96.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-.mdc",
+  "title": "awesome-cursorrules/rules/typescript-zod-tailwind-nextjs-cursorrules-prompt-.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-code-convention-cursorrules-prompt-file.mdc",
+  "n": "TypeScript Code Convention",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/bbc095a9b8a8.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typescript-code-convention-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/typescript-code-convention-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typo3cms-extension-cursorrules-prompt-file.mdc",
+  "n": "TYPO3 CMS Extension",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/92802f13ff80.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/typo3cms-extension-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/typo3cms-extension-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHu"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/uikit-guidelines-cursorrules-prompt-file.mdc",
+  "n": "UIKit Guidelines",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/972e3ca6eace.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/uikit-guidelines-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/uikit-guidelines-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/unity-cursor-ai-c-cursorrules-prompt-file.mdc",
+  "n": "Unity (C#)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/b7db6fcd0174.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/unity-cursor-ai-c-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/unity-cursor-ai-c-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vercel-deployment-cursorrules-prompt-file.mdc",
+  "n": "Vercel",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/4735e98aee8c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vercel-deployment-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/vercel-deployment-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://raw.githubusercontent.com/f/prompts.chat/main/PROMPTS.md",
+  "n": "Awesome ChatGPT Prompts: full list (PROMPTS.md)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d6573c0e8040.webp",
+  "http": 200,
+  "final": "https://raw.githubusercontent.com/f/prompts.chat/main/PROMPTS.md",
+  "title": ""
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vitest-unit-testing-cursorrules-prompt-file.mdc",
+  "n": "Vitest Unit Testing",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/d2e03f79e6b1.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vitest-unit-testing-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/vitest-unit-testing-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitH"
+ },
+ {
+  "u": "https://code.visualstudio.com/docs/copilot/copilot-customization",
+  "n": "VS Code: customizing AI agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/6e7de8fa1390.webp",
+  "http": 200,
+  "final": "https://code.visualstudio.com/docs/agent-customization/overview",
+  "title": "Customize agents for your workflow"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vscode-extension-dev-typescript-cursorrules-prompt-file.mdc",
+  "n": "VSCode Extension (Electron/TypeScript)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/5f78d115e36d.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vscode-extension-dev-typescript-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/vscode-extension-dev-typescript-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursor"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue-pinia-cursorrules-prompt-file.mdc",
+  "n": "Vue (Pinia)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/2f7af10c191f.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue-pinia-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/vue-pinia-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue3-composition-api-cursorrules-prompt-file.mdc",
+  "n": "Vue 3 (Composition API)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/876b462e8aa5.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue3-composition-api-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/vue3-composition-api-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Git"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue-3-nuxt-3-development-cursorrules-prompt-file.mdc",
+  "n": "Vue 3 (Nuxt 3 Development)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/377489b79085.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue-3-nuxt-3-development-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/vue-3-nuxt-3-development-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules ·"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file.mdc",
+  "n": "Vue 3 (Nuxt 3, TypeScript)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/9f4aae520d26.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/vue-3-nuxt-3-typescript-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · "
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue-claude-stack.mdc",
+  "n": "Vue/Nuxt Full AI Stack",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/f0f7ae216d8c.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/vue-claude-stack.mdc",
+  "title": "awesome-cursorrules/rules/vue-claude-stack.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/web-app-optimization-cursorrules-prompt-file.mdc",
+  "n": "Web App Optimization",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/05aca41b9f48.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/web-app-optimization-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/web-app-optimization-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · Git"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/webassembly-z80-cellular-automata-cursorrules-prom.mdc",
+  "n": "WebAssembly (Z80 Cellular Automata)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/572e8d77efc5.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/webassembly-z80-cellular-automata-cursorrules-prom.mdc",
+  "title": "awesome-cursorrules/rules/webassembly-z80-cellular-automata-cursorrules-prom.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt.mdc",
+  "n": "WordPress (macOS)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/f5fd0d13ea03.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt.mdc",
+  "title": "awesome-cursorrules/rules/cursorrules-cursor-ai-wordpress-draft-macos-prompt.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-.mdc",
+  "n": "WordPress (PHP, Guzzle, Gutenberg)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/1082f02a6622.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-.mdc",
+  "title": "awesome-cursorrules/rules/wordpress-php-guzzle-gutenberg-cursorrules-prompt-.mdc at main · PatrickJS/awesome-cursorrules"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/wordpress-claude-stack.mdc",
+  "n": "WordPress Full AI Stack",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/cc81fd7abb45.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/wordpress-claude-stack.mdc",
+  "title": "awesome-cursorrules/rules/wordpress-claude-stack.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/xray-test-case-cursorrules-prompt-file.mdc",
+  "n": "Xray Test Case",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/prompts-instructions/784248a6b2d4.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/xray-test-case-cursorrules-prompt-file.mdc",
+  "title": "awesome-cursorrules/rules/xray-test-case-cursorrules-prompt-file.mdc at main · PatrickJS/awesome-cursorrules · GitHub"
+ }
+]
