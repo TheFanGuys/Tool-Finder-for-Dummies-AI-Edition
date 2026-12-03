@@ -1,0 +1,77 @@
+name: Capture real page screenshots for cards
+# Screenshots run on 6 runners in parallel; a final job merges them into deep-library.json.
+on:
+  push:
+    branches: [card-rewrite]
+    paths:
+      - content/previews/REQUEST.txt
+      - .github/workflows/capture-previews.yml
+  workflow_dispatch:
+    inputs:
+      retry:
+        description: Retry links that failed before
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: capture-previews
+  cancel-in-progress: false
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install browser
+        run: |
+          pip install playwright pillow
+          python -m playwright install --with-deps chromium
+      - name: Screenshot this share of the links
+        run: |
+          mapfile -t CATS < <(grep -v '^\s*$' content/previews/REQUEST.txt)
+          python -u scripts/ai/capture_previews.py "${CATS[@]}" --shard=${{ matrix.shard }}/6 ${{ inputs.retry && '--retry' || '' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-${{ matrix.shard }}
+          path: |
+            assets/previews/
+            content/previews/*.shard-*.json
+          if-no-files-found: ignore
+  merge:
+    needs: capture
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/shards
+      - name: Combine shards into the catalog
+        run: |
+          pip install playwright pillow
+          for d in /tmp/shards/*/; do
+            [ -d "$d/assets/previews" ] && cp -rn "$d/assets/previews/." assets/previews/ || true
+            [ -d "$d/content/previews" ] && cp "$d"/content/previews/*.shard-*.json content/previews/ 2>/dev/null || true
+          done
+          mapfile -t CATS < <(grep -v '^\s*$' content/previews/REQUEST.txt)
+          python -u scripts/ai/capture_previews.py "${CATS[@]}" --merge
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/previews content/previews deep-library.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Add real page screenshots to cards"
+          git pull --rebase origin card-rewrite && git push
