@@ -1,0 +1,27 @@
+name: Screenshot engine smoke test
+on:
+  push:
+    branches: [screenshot-engine-test]
+    paths: ['.github/workflows/screenshot-engine-test.yml', 'scripts/capture_catalog.py', 'scripts/test_capture_catalog.py']
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r scripts/requirements-capture.txt
+      - run: python -m playwright install --with-deps chromium
+      - name: Test isolated public sources
+        run: python scripts/test_capture_catalog.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshot-smoke-results
+          path: /tmp/tool-finder-smoke/
