@@ -1,0 +1,632 @@
+[
+ {
+  "u": "https://github.com/AstrBotDevs/AstrBot",
+  "n": "AstrBot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/1739a2341816.webp",
+  "http": 200,
+  "final": "https://github.com/AstrBotDevs/AstrBot",
+  "title": "GitHub - AstrBotDevs/AstrBot: AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plu"
+ },
+ {
+  "u": "https://github.com/feature-engine/feature_engine",
+  "n": "feature-engine",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/ae210c4ec1c3.webp",
+  "http": 200,
+  "final": "https://github.com/feature-engine/feature_engine",
+  "title": "GitHub - feature-engine/feature_engine: Feature engineering and selection open-source Python library compatible with skl"
+ },
+ {
+  "u": "https://ipulseai.com?utm_source=awesome-python&utm_medium=sponsorship&utm_campaign=sponsor&utm_content=readme",
+  "n": "iPulse AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/462284e1d21d.webp",
+  "http": 200,
+  "final": "https://ipulseai.com/?utm_source=awesome-python&utm_medium=sponsorship&utm_campaign=sponsor&utm_content=readme",
+  "title": "AI Investment Research & Global Market Forecasts | iPulse AI"
+ },
+ {
+  "u": "https://github.com/mlflow/mlflow",
+  "n": "mlflow",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/76bc22047c36.webp",
+  "http": 200,
+  "final": "https://github.com/mlflow/mlflow",
+  "title": "GitHub - mlflow/mlflow: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of"
+ },
+ {
+  "u": "https://github.com/prompt-toolkit/ptpython",
+  "n": "ptpython",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/1f4c1db18bdf.webp",
+  "http": 200,
+  "final": "https://github.com/prompt-toolkit/ptpython",
+  "title": "GitHub - prompt-toolkit/ptpython: A better Python REPL · GitHub"
+ },
+ {
+  "u": "https://github.com/getsentry/skills",
+  "n": "sentry-skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/74b180bc69fd.webp",
+  "http": 200,
+  "final": "https://github.com/getsentry/skills",
+  "title": "GitHub - getsentry/skills: Agent Skills used by the Sentry team for development. · GitHub"
+ },
+ {
+  "u": "https://github.com/wshobson/agents",
+  "n": "wshobson-agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/30905c3403f9.webp",
+  "http": 200,
+  "final": "https://github.com/wshobson/agents",
+  "title": "GitHub - wshobson/agents: Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravit"
+ },
+ {
+  "u": "https://github.com/catboost/catboost",
+  "n": "catboost",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/8bbfc29cae01.webp",
+  "http": 200,
+  "final": "https://github.com/catboost/catboost",
+  "title": "GitHub - catboost/catboost: A fast, scalable, high performance Gradient Boosting on Decision Trees library, used for ran"
+ },
+ {
+  "u": "https://github.com/voxel51/fiftyone",
+  "n": "fiftyone",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/381bc90c8b76.webp",
+  "http": 200,
+  "final": "https://github.com/voxel51/fiftyone",
+  "title": "GitHub - voxel51/fiftyone: Refine high-quality datasets and visual AI models · GitHub"
+ },
+ {
+  "u": "https://github.com/jax-ml/jax",
+  "n": "jax",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/69776c795530.webp",
+  "http": 200,
+  "final": "https://github.com/jax-ml/jax",
+  "title": "GitHub - jax-ml/jax: Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and "
+ },
+ {
+  "u": "https://github.com/ml-explore/mlx-lm",
+  "n": "mlx-lm",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/f5ca58ac8fbf.webp",
+  "http": 200,
+  "final": "https://github.com/ml-explore/mlx-lm",
+  "title": "GitHub - ml-explore/mlx-lm: Run LLMs with MLX · GitHub"
+ },
+ {
+  "u": "https://github.com/pydantic/monty",
+  "n": "pydantic-monty",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/1b46258de128.webp",
+  "http": 200,
+  "final": "https://github.com/pydantic/monty",
+  "title": "GitHub - pydantic/monty: A secure Python sandbox, written in Rust, for code written by AI. · GitHub"
+ },
+ {
+  "u": "https://github.com/sktime/sktime",
+  "n": "sktime",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/59c517f5ec1d.webp",
+  "http": 200,
+  "final": "https://github.com/sktime/sktime",
+  "title": "GitHub - sktime/sktime: A unified framework for machine learning with time series · GitHub"
+ },
+ {
+  "u": "https://github.com/dmlc/xgboost",
+  "n": "xgboost",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/080119c6e7e1.webp",
+  "http": 200,
+  "final": "https://github.com/dmlc/xgboost",
+  "title": "GitHub - dmlc/xgboost: Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, "
+ },
+ {
+  "u": "https://github.com/chroma-core/chroma",
+  "n": "chromadb",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/6c5b4f8bfd89.webp",
+  "http": 200,
+  "final": "https://github.com/chroma-core/chroma",
+  "title": "GitHub - chroma-core/chroma: Search infrastructure for AI · GitHub"
+ },
+ {
+  "u": "https://github.com/modelscope/FunASR",
+  "n": "funasr",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/cfc63700b750.webp",
+  "http": 200,
+  "final": "https://github.com/modelscope/FunASR",
+  "title": "GitHub - modelscope/FunASR: Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuat"
+ },
+ {
+  "u": "https://github.com/keras-team/keras",
+  "n": "keras",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/32565f2b0226.webp",
+  "http": 200,
+  "final": "https://github.com/keras-team/keras",
+  "title": "GitHub - keras-team/keras: Deep Learning for humans · GitHub"
+ },
+ {
+  "u": "https://github.com/ollama/ollama-python",
+  "n": "ollama",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/abb3497edcfd.webp",
+  "http": 200,
+  "final": "https://github.com/ollama/ollama-python",
+  "title": "GitHub - ollama/ollama-python: Ollama Python library · GitHub"
+ },
+ {
+  "u": "https://github.com/madmaze/pytesseract",
+  "n": "pytesseract",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/1186b7a783ec.webp",
+  "http": 200,
+  "final": "https://github.com/madmaze/pytesseract",
+  "title": "GitHub - madmaze/pytesseract: A Python wrapper for Google Tesseract · GitHub"
+ },
+ {
+  "u": "https://github.com/DLR-RM/stable-baselines3",
+  "n": "stable-baselines3",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/56381feed0f4.webp",
+  "http": 200,
+  "final": "https://github.com/DLR-RM/stable-baselines3",
+  "title": "GitHub - DLR-RM/stable-baselines3: PyTorch version of Stable Baselines, reliable implementations of reinforcement learni"
+ },
+ {
+  "u": "https://github.com/alibaba/zvec",
+  "n": "zvec",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/6807ae24c99a.webp",
+  "http": 200,
+  "final": "https://github.com/alibaba/zvec",
+  "title": "GitHub - alibaba/zvec: A lightweight, lightning-fast, in-process vector database · GitHub"
+ },
+ {
+  "u": "https://github.com/anthropics/claude-agent-sdk-python",
+  "n": "claude-agent-sdk",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/e683190d6932.webp",
+  "http": 200,
+  "final": "https://github.com/anthropics/claude-agent-sdk-python",
+  "title": "GitHub - anthropics/claude-agent-sdk-python · GitHub"
+ },
+ {
+  "u": "https://github.com/google/adk-python",
+  "n": "google-adk",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/4ba15d27de59.webp",
+  "http": 200,
+  "final": "https://github.com/google/adk-python",
+  "title": "GitHub - google/adk-python: An open-source, code-first Python toolkit for building, evaluating, and deploying sophistica"
+ },
+ {
+  "u": "https://github.com/kornia/kornia",
+  "n": "kornia",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/4df6ae2fbdfd.webp",
+  "http": 200,
+  "final": "https://github.com/kornia/kornia",
+  "title": "GitHub - kornia/kornia: 🐍 Geometric Computer Vision Library for Spatial AI · GitHub"
+ },
+ {
+  "u": "https://github.com/openai/openai-agents-python",
+  "n": "openai-agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/a1e2c5f2d56a.webp",
+  "http": 200,
+  "final": "https://github.com/openai/openai-agents-python",
+  "title": "GitHub - openai/openai-agents-python: A lightweight, powerful framework for multi-agent workflows · GitHub"
+ },
+ {
+  "u": "https://github.com/pytorch/pytorch",
+  "n": "pytorch",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/2150853287a4.webp",
+  "http": 200,
+  "final": "https://github.com/pytorch/pytorch",
+  "title": "GitHub - pytorch/pytorch: Tensors and Dynamic neural networks in Python with strong GPU acceleration · GitHub"
+ },
+ {
+  "u": "https://github.com/Nixtla/statsforecast",
+  "n": "statsforecast",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/6ab60e4f6cba.webp",
+  "http": 200,
+  "final": "https://github.com/Nixtla/statsforecast",
+  "title": "GitHub - Nixtla/statsforecast: Lightning ⚡️ fast forecasting with statistical and econometric models. · GitHub"
+ },
+ {
+  "u": "https://github.com/deepseek-ai/DeepInfer",
+  "n": "deepinfer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/79e072c52849.webp",
+  "http": 200,
+  "final": "https://github.com/deepseek-ai/DeepInfer",
+  "title": "GitHub - deepseek-ai/DeepInfer: DeepInfer: High-performance, large-scale inference framework for DeepSeek models · GitHu"
+ },
+ {
+  "u": "https://github.com/gradio-app/gradio",
+  "n": "gradio",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/082c3f5e4d1d.webp",
+  "http": 200,
+  "final": "https://github.com/gradio-app/gradio",
+  "title": "GitHub - gradio-app/gradio: Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work!"
+ },
+ {
+  "u": "https://github.com/lancedb/lancedb",
+  "n": "lancedb",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/abae94308d8d.webp",
+  "http": 200,
+  "final": "https://github.com/lancedb/lancedb",
+  "title": "GitHub - lancedb/lancedb: Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less."
+ },
+ {
+  "u": "https://github.com/openbq-org/OpenBB",
+  "n": "openbb",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/53bc12e9013f.webp",
+  "http": 200,
+  "final": "https://github.com/openbq-org/OpenBB",
+  "title": "GitHub - openbq-org/OpenBB: Open Data Platform for analysts, quants and AI agents. · GitHub"
+ },
+ {
+  "u": "https://github.com/Lightning-AI/pytorch-lightning",
+  "n": "pytorch-lightning",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/12e93aa9424a.webp",
+  "http": 200,
+  "final": "https://github.com/Lightning-AI/pytorch-lightning",
+  "title": "GitHub - Lightning-AI/pytorch-lightning: Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code"
+ },
+ {
+  "u": "https://talkpython.fm/",
+  "n": "Talk Python To Me",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/3c1741b34b94.webp",
+  "http": 200,
+  "final": "https://talkpython.fm/",
+  "title": "Talk Python To Me: Python, Data Science & AI Podcast"
+ },
+ {
+  "u": "https://github.com/huggingface/diffusers",
+  "n": "diffusers",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/3882fa211c10.webp",
+  "http": 200,
+  "final": "https://github.com/huggingface/diffusers",
+  "title": "GitHub - huggingface/diffusers: 🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in"
+ },
+ {
+  "u": "https://github.com/pndurette/gTTS",
+  "n": "gTTS",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/7555e51921f5.webp",
+  "http": 200,
+  "final": "https://github.com/pndurette/gTTS",
+  "title": "GitHub - pndurette/gTTS: Python library and CLI tool to interface with Google Translate's text-to-speech API · GitHub"
+ },
+ {
+  "u": "https://github.com/langchain-ai/langgraph",
+  "n": "langgraph",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/f46ea0410157.webp",
+  "http": 200,
+  "final": "https://github.com/langchain-ai/langgraph",
+  "title": "GitHub - langchain-ai/langgraph: Build resilient agents. · GitHub"
+ },
+ {
+  "u": "https://github.com/opencv/opencv-python",
+  "n": "opencv-python",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/8e4eeda50cdf.webp",
+  "http": 200,
+  "final": "https://github.com/opencv/opencv-python",
+  "title": "GitHub - opencv/opencv-python: Automated CI toolchain to produce precompiled opencv-python, opencv-python-headless, open"
+ },
+ {
+  "u": "https://github.com/ray-project/ray",
+  "n": "ray",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/c50e39f1741e.webp",
+  "http": 200,
+  "final": "https://github.com/ray-project/ray",
+  "title": "GitHub - ray-project/ray: Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Librar"
+ },
+ {
+  "u": "https://github.com/tensorflow/tensorflow",
+  "n": "tensorflow",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/5c006a9f253f.webp",
+  "http": 200,
+  "final": "https://github.com/tensorflow/tensorflow",
+  "title": "GitHub - tensorflow/tensorflow: An Open Source Machine Learning Framework for Everyone · GitHub"
+ },
+ {
+  "u": "https://github.com/vintasoftware/django-ai-plugins",
+  "n": "django-ai-plugins",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/58c8c9072443.webp",
+  "http": 200,
+  "final": "https://github.com/vintasoftware/django-ai-plugins",
+  "title": "GitHub - vintasoftware/django-ai-plugins: A collection of AI Skills specialized in Django Backend development · GitHub"
+ },
+ {
+  "u": "https://github.com/Farama-Foundation/Gymnasium",
+  "n": "gymnasium",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/8983b7dbf2da.webp",
+  "http": 200,
+  "final": "https://github.com/Farama-Foundation/Gymnasium",
+  "title": "GitHub - Farama-Foundation/Gymnasium: A standard API for single-agent reinforcement learning environments, with popular "
+ },
+ {
+  "u": "https://github.com/lightgbm-org/LightGBM",
+  "n": "lightgbm",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/e1b39d0f6acb.webp",
+  "http": 200,
+  "final": "https://github.com/lightgbm-org/LightGBM",
+  "title": "GitHub - lightgbm-org/LightGBM: A fast, distributed, high performance gradient boosting (GBT, GBDT, GBRT, GBM or MART) f"
+ },
+ {
+  "u": "https://github.com/optuna/optuna",
+  "n": "optuna",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/d51e15e82b09.webp",
+  "http": 200,
+  "final": "https://github.com/optuna/optuna",
+  "title": "GitHub - optuna/optuna: A hyperparameter optimization framework · GitHub"
+ },
+ {
+  "u": "https://github.com/rdkit/rdkit",
+  "n": "rdkit",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/0df93a544c70.webp",
+  "http": 200,
+  "final": "https://github.com/rdkit/rdkit",
+  "title": "GitHub - rdkit/rdkit: The official sources for the RDKit library · GitHub"
+ },
+ {
+  "u": "https://github.com/google-research/timesfm",
+  "n": "timesfm",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/28dd3b77bf23.webp",
+  "http": 200,
+  "final": "https://github.com/google-research/timesfm",
+  "title": "GitHub - google-research/timesfm: TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model de"
+ },
+ {
+  "u": "https://github.com/JaidedAI/EasyOCR",
+  "n": "easyocr",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/fb843fc81645.webp",
+  "http": 200,
+  "final": "https://github.com/JaidedAI/EasyOCR",
+  "title": "GitHub - JaidedAI/EasyOCR: Ready-to-use OCR with 80+ supported languages and all popular writing scripts including Latin"
+ },
+ {
+  "u": "https://github.com/hyperopt/hyperopt",
+  "n": "hyperopt",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/45ccb4321230.webp",
+  "http": 200,
+  "final": "https://github.com/hyperopt/hyperopt",
+  "title": "GitHub - hyperopt/hyperopt: Distributed Asynchronous Hyperparameter Optimization in Python · GitHub"
+ },
+ {
+  "u": "https://github.com/abetlen/llama-cpp-python",
+  "n": "llama-cpp-python",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/6240fc787a6d.webp",
+  "http": 200,
+  "final": "https://github.com/abetlen/llama-cpp-python",
+  "title": "GitHub - abetlen/llama-cpp-python: Python bindings for llama.cpp · GitHub"
+ },
+ {
+  "u": "https://github.com/PaddlePaddle/PaddleOCR",
+  "n": "paddleocr",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/e16b03a4b4d1.webp",
+  "http": 200,
+  "final": "https://github.com/PaddlePaddle/PaddleOCR",
+  "title": "GitHub - PaddlePaddle/PaddleOCR: Turn any PDF or image document into structured data for your AI. A powerful, lightweigh"
+ },
+ {
+  "u": "https://github.com/scikit-learn/scikit-learn",
+  "n": "scikit-learn",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/80c37ff58f78.webp",
+  "http": 200,
+  "final": "https://github.com/scikit-learn/scikit-learn",
+  "title": "GitHub - scikit-learn/scikit-learn: scikit-learn: machine learning in Python · GitHub"
+ },
+ {
+  "u": "https://github.com/huggingface/transformers",
+  "n": "transformers",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/9a589f3bdb96.webp",
+  "http": 200,
+  "final": "https://github.com/huggingface/transformers",
+  "title": "GitHub - huggingface/transformers: 🤗 Transformers: the model-definition framework for state-of-the-art machine learning "
+ },
+ {
+  "u": "https://github.com/SYSTRAN/faster-whisper",
+  "n": "faster-whisper",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/366536e70a14.webp",
+  "http": 200,
+  "final": "https://github.com/SYSTRAN/faster-whisper",
+  "title": "GitHub - SYSTRAN/faster-whisper: Faster Whisper transcription with CTranslate2 · GitHub"
+ },
+ {
+  "u": "https://github.com/scikit-learn-contrib/imbalanced-learn",
+  "n": "imbalanced-learn",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/5f0fc2b5c6f1.webp",
+  "http": 200,
+  "final": "https://github.com/scikit-learn-contrib/imbalanced-learn",
+  "title": "GitHub - scikit-learn-contrib/imbalanced-learn: A Python Package to Tackle the Curse of Imbalanced Datasets in Machine L"
+ },
+ {
+  "u": "https://github.com/modelcontextprotocol/python-sdk",
+  "n": "mcp",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/efa0486eba9f.webp",
+  "http": 200,
+  "final": "https://github.com/modelcontextprotocol/python-sdk",
+  "title": "GitHub - modelcontextprotocol/python-sdk: The official Python SDK for Model Context Protocol servers and clients · GitHu"
+ },
+ {
+  "u": "https://github.com/huggingface/peft",
+  "n": "peft",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/09ff9103f439.webp",
+  "http": 200,
+  "final": "https://github.com/huggingface/peft",
+  "title": "GitHub - huggingface/peft: 🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning. · GitHub"
+ },
+ {
+  "u": "https://github.com/semantica-agi/semantica",
+  "n": "semantica",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/e9333d9b0441.webp",
+  "http": 200,
+  "final": "https://github.com/semantica-agi/semantica",
+  "title": "GitHub - semantica-agi/semantica: Graph-Native Semantic Layer for Trustworthy Enterprise AI · GitHub"
+ },
+ {
+  "u": "https://github.com/huggingface/trl",
+  "n": "trl",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/30c3b11f0ae7.webp",
+  "http": 200,
+  "final": "https://github.com/huggingface/trl",
+  "title": "GitHub - huggingface/trl: Train transformer language models with reinforcement learning. · GitHub"
+ },
+ {
+  "u": "https://github.com/PrefectHQ/fastmcp",
+  "n": "fastmcp",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/cb8da5cee1d5.webp",
+  "http": 200,
+  "final": "https://github.com/PrefectHQ/fastmcp",
+  "title": "GitHub - PrefectHQ/fastmcp: 🚀 The fast, Pythonic way to build MCP servers and clients. · GitHub"
+ },
+ {
+  "u": "https://github.com/567-labs/instructor",
+  "n": "instructor",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/bb8ae1b5dd1f.webp",
+  "http": 200,
+  "final": "https://github.com/567-labs/instructor",
+  "title": "GitHub - 567-labs/instructor: structured outputs for llms · GitHub"
+ },
+ {
+  "u": "https://github.com/mem0ai/mem0",
+  "n": "mem0",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/b861bbe9f074.webp",
+  "http": 200,
+  "final": "https://github.com/mem0ai/mem0",
+  "title": "GitHub - mem0ai/mem0: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context tha"
+ },
+ {
+  "u": "https://github.com/meta/prophet",
+  "n": "prophet",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/db0756375293.webp",
+  "http": 200,
+  "final": "https://github.com/meta/prophet",
+  "title": "GitHub - meta/prophet: Tool for producing high quality forecasts for time series data that has multiple seasonality with"
+ },
+ {
+  "u": "https://github.com/huggingface/sentence-transformers",
+  "n": "sentence-transformers",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/6e0970acfd6e.webp",
+  "http": 200,
+  "final": "https://github.com/huggingface/sentence-transformers",
+  "title": "GitHub - huggingface/sentence-transformers: State-of-the-Art Embeddings, Retrieval, and Reranking · GitHub"
+ },
+ {
+  "u": "https://github.com/ultralytics/ultralytics",
+  "n": "ultralytics",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/python/b1a965c8f463.webp",
+  "http": 200,
+  "final": "https://github.com/ultralytics/ultralytics",
+  "title": "GitHub - ultralytics/ultralytics: Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, "
+ }
+]

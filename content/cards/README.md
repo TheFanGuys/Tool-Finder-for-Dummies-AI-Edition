@@ -16,10 +16,13 @@ Cards are written by hand (no AI API key), one category at a time, from the real
 | Category | Links | Status |
 | --- | ---: | --- |
 | Prompts & instructions | 306 | Done: 299 rewritten (3 moved to better categories), 7 removed; 294 real screenshots |
-| AI tools & LLM apps | 1,523 | Cards 1–139 written (not yet applied); 1,222 screenshots |
+| AI tools & LLM apps | 1,523 | Cards 1–204 written; ~1,200 screenshots |
 | Everything else | ~8,150 | Not started |
 
 ## Screenshots
 List categories in `content/previews/REQUEST.txt` and push. The "Capture real page screenshots" workflow opens each
 link in a real browser, saves a WebP to `assets/previews/<category>/`, sets the card's `i` field, and logs every
 outcome in `content/previews/<category>.json` with contact sheets for review. Run it again with "retry" to retry failures.
+
+## Screenshot status (Dec 3, 2026)
+9,400+ of 9,941 cards have a real screenshot. Parked, for-sale, gambling, shut-down and login-only pages are filtered out (`flag_hijacked.py`).

@@ -1,0 +1,303 @@
+[
+ {
+  "u": "https://anubis.techaro.lol/",
+  "n": "Anubis",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/3068bc669e81.webp",
+  "http": 200,
+  "final": "https://anubis.techaro.lol/",
+  "title": "Making sure you're not a bot!"
+ },
+ {
+  "u": "https://lingarr.com",
+  "n": "Lingarr",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/a4a2be3b93e9.webp",
+  "http": 200,
+  "final": "https://lingarr.com/",
+  "title": "Lingarr"
+ },
+ {
+  "u": "https://docs.openreader.richardr.dev/",
+  "n": "OpenReader",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/e6d0392489bf.webp",
+  "http": 200,
+  "final": "https://docs.openreader.richardr.dev/",
+  "title": "Introduction | OpenReader Docs"
+ },
+ {
+  "u": "https://github.com/KincaidYang/whois",
+  "n": "whois",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/a7d1fa3b37fb.webp",
+  "http": 200,
+  "final": "https://github.com/KincaidYang/whois",
+  "title": "GitHub - KincaidYang/whois: Self-hosted WHOIS/RDAP API and MCP server for domains, IPv4/IPv6, CIDRs and ASNs. · GitHub"
+ },
+ {
+  "u": "https://blinko.space/",
+  "n": "Blinko",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/c12523902880.webp",
+  "http": 200,
+  "final": "https://blinko.space/en",
+  "title": "Blinko Cloud — AI Notes & Personal Blogging"
+ },
+ {
+  "u": "https://litlyx.com",
+  "n": "Litlyx",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/bba1d7e81a35.webp",
+  "http": 200,
+  "final": "https://litlyx.com/",
+  "title": "Litlyx · European Privacy-First Web Analytics"
+ },
+ {
+  "u": "https://orca-q.com",
+  "n": "OrcaQ",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/575b94ad9392.webp",
+  "http": 200,
+  "final": "https://orca-q.com/",
+  "title": "Orcaq — The open source Next Generation database client"
+ },
+ {
+  "u": "https://feeds.fun/",
+  "n": "Feeds Fun",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/cf11071d6270.webp",
+  "http": 200,
+  "final": "https://feeds.fun/",
+  "title": "Feeds Fun"
+ },
+ {
+  "u": "https://llmkube.com",
+  "n": "LLMKube",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/c9ec57dea713.webp",
+  "http": 200,
+  "final": "https://llmkube.com/",
+  "title": "LLMKube - Run models on your own hardware with Kubernetes"
+ },
+ {
+  "u": "https://paca-ai.org",
+  "n": "Paca",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/561cfb46dd20.webp",
+  "http": 200,
+  "final": "https://paca-ai.org/",
+  "title": "Paca — Free, Open-Source AI Project Management for Scrum Teams"
+ },
+ {
+  "u": "https://frigate.video/",
+  "n": "Frigate",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/bd05cc011bd3.webp",
+  "http": 200,
+  "final": "https://frigate.video/",
+  "title": "Frigate NVR"
+ },
+ {
+  "u": "https://localess.org/home",
+  "n": "Localess",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/02b995ae590e.webp",
+  "http": 200,
+  "final": "https://localess.org/home/",
+  "title": "Home | Localess"
+ },
+ {
+  "u": "https://photoprism.org",
+  "n": "PhotoPrism",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to photoprism.app"
+ },
+ {
+  "u": "https://gomodel.enterpilot.io/",
+  "n": "GoModel",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/d67c17247bc5.webp",
+  "http": 200,
+  "final": "https://gomodel.enterpilot.io/",
+  "title": "GoModel - AI Gateway in Go and MCP proxy"
+ },
+ {
+  "u": "https://github.com/neonwatty/meme-search",
+  "n": "Meme Search",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/8ecf0fab800d.webp",
+  "http": 200,
+  "final": "https://github.com/meme-search/meme-search",
+  "title": "GitHub - meme-search/meme-search: The open source Meme Search Engine and Finder. Free and built to self-host locally wit"
+ },
+ {
+  "u": "https://receiptwrangler.io",
+  "n": "Receipt Wrangler",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/8237058896c8.webp",
+  "http": 200,
+  "final": "https://receiptwrangler.io/",
+  "title": "Documentation | Receipt Wrangler"
+ },
+ {
+  "u": "https://home-gallery.org",
+  "n": "HomeGallery",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/9d4120ac9f19.webp",
+  "http": 200,
+  "final": "https://home-gallery.org/",
+  "title": "HomeGallery Documentation"
+ },
+ {
+  "u": "https://netron.app/",
+  "n": "Netron",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page shows almost no content"
+ },
+ {
+  "u": "https://relaticle.com",
+  "n": "Relaticle",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/a80e31ec41e1.webp",
+  "http": 200,
+  "final": "https://relaticle.com/",
+  "title": "Relaticle - Open-Source AI CRM for Claude and ChatGPT"
+ },
+ {
+  "u": "https://imgcompress.karimzouine.com",
+  "n": "ImgCompress",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/7ab33f6171df.webp",
+  "http": 200,
+  "final": "https://imgcompress.karimzouine.com/",
+  "title": "ImgCompress - Private Image Compression for Docker"
+ },
+ {
+  "u": "https://www.notediscovery.com/",
+  "n": "NoteDiscovery",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/15ed4225b738.webp",
+  "http": 200,
+  "final": "https://www.notediscovery.com/",
+  "title": "NoteDiscovery - Your Self-Hosted Knowledge Base"
+ },
+ {
+  "u": "https://saltcorn.com/",
+  "n": "Saltcorn",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/b26adc9d5b5a.webp",
+  "http": 200,
+  "final": "https://saltcorn.com/",
+  "title": "Saltcorn — Build custom apps around your own data"
+ },
+ {
+  "u": "https://karakeep.app/",
+  "n": "Karakeep",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to karakeep.com"
+ },
+ {
+  "u": "https://traceapps.github.io/docs/",
+  "n": "NutriTrace",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/72005efb3988.webp",
+  "http": 200,
+  "final": "https://traceapps.github.io/docs/",
+  "title": "TraceApps Documentation"
+ },
+ {
+  "u": "https://waf.uusec.com/",
+  "n": "UUSEC WAF",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/379e4f778f7d.webp",
+  "http": 200,
+  "final": "https://waf.uusec.com/#/",
+  "title": "UUSEC WAF"
+ },
+ {
+  "u": "https://khoj.dev/",
+  "n": "Khoj",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/8c1785b14329.webp",
+  "http": 200,
+  "final": "https://khoj.dev/",
+  "title": "Khoj - AI for Humans"
+ },
+ {
+  "u": "https://onyx.app",
+  "n": "Onyx Community Edition",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/f211fa05d6f5.webp",
+  "http": 200,
+  "final": "https://onyx.app/",
+  "title": "Onyx AI | Open Source Enterprise Search & AI Assistant"
+ },
+ {
+  "u": "https://github.com/ItzCrazyKns/Vane",
+  "n": "Vane",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/387a4f6b5217.webp",
+  "http": 200,
+  "final": "https://github.com/ItzCrazyKns/Vane",
+  "title": "GitHub - ItzCrazyKns/Vane: Vane is an AI-powered answering engine. · GitHub"
+ },
+ {
+  "u": "https://libredb.org",
+  "n": "LibreDB Studio",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/c782c81a8ed3.webp",
+  "http": 200,
+  "final": "https://libredb.org/",
+  "title": "LibreDB Studio — The database editor that deploys next to your data."
+ },
+ {
+  "u": "https://openwebui.com",
+  "n": "Open-WebUI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/a9e2b1476e86.webp",
+  "http": 200,
+  "final": "https://openwebui.com/",
+  "title": "Open WebUI: Self-Hosted AI Platform"
+ },
+ {
+  "u": "https://viseron.netlify.app/",
+  "n": "Viseron",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/self-hosted-apps/21b1fbace18d.webp",
+  "http": 200,
+  "final": "https://viseron.netlify.app/",
+  "title": "Homepage | Viseron"
+ }
+]

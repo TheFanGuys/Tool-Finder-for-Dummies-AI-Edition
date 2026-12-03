@@ -28,5 +28,15 @@
   "u": "https://summara.io/",
   "keep": false,
   "why": "Domain now hosts an unrelated gambling-prediction site."
+ },
+ {
+  "u": "http://gaugan.org/gaugan2/",
+  "keep": false,
+  "why": "Domain is parked (ParkLogic placeholder page); the demo is gone."
+ },
+ {
+  "u": "https://godly.ai",
+  "keep": false,
+  "why": "The product says it has been sunset."
  }
 ]

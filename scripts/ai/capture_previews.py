@@ -25,18 +25,22 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[2]
 CHALLENGE = re.compile(r"just a moment|attention required|access denied|verify you are human|are you a robot|"
                        r"checking your browser|captcha|page not found|404 not found|403 forbidden|"
-                       r"sign in to continue|log in to continue|enable javascript and cookies", re.I)
+                       r"sign in to continue|log in to continue|log in or sign up|enable javascript and cookies", re.I)
 
 
 # Signs that a domain expired and now shows something unrelated: gambling, adult, parked or for-sale pages.
 STRONG = re.compile(r"\bcasino|slot online|\bjudi\b|togel|\bgacor\b|bocoran|paito|prediksi|game b[aà]i|"
                     r"domain (is )?for sale|buy this domain|this domain (may be|is) for sale|domain name like this|"
-                    r"registered at namecheap|for sale \| spaceship|hugedomains|parked free|sportsbook|\bporn|\bxxx\b", re.I)
+                    r"registered at namecheap|for sale \| spaceship|hugedomains|parked free|sportsbook|\bporn|\bxxx\b|"
+                    r"parklogic|this page has been created by|has been sunset|has been shut ?down|is shutting down|"
+                    r"we(?:'ve| have) shut down|no longer (?:available|maintained|accepting new)|has been discontinued", re.I)
 WEAK = re.compile(r"^(coming soon|launching soon|under construction|website coming soon)\b|\bslots?\b|\bbetting\b", re.I)
 
 
 def looks_hijacked(url, title, body):
     title, body = (title or "").strip(), (body or "").strip()
+    if host(url) in ("github.com", "huggingface.co", "arxiv.org", "amazon.com", "raw.githubusercontent.com"):
+        return False  # big platforms can't be parked or taken over; their titles just repeat the project name
     if STRONG.search(title) or STRONG.search(body[:1500]):
         return True
     if WEAK.search(title):

@@ -1,0 +1,360 @@
+[
+ {
+  "u": "https://www.iconfinder.com/",
+  "n": "Iconfinder",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://chinesecoloratlas.com/resources/free",
+  "n": "Chinese Color Atlas",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/1c68ee01f789.webp",
+  "http": 200,
+  "final": "https://chinesecoloratlas.com/resources/free",
+  "title": "Free Chinese Traditional Color Tokens and Samples | Chinese Color Atlas"
+ },
+ {
+  "u": "https://generated.photos/",
+  "n": "Generated Photos",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/4aaeb951a4b1.webp",
+  "http": 200,
+  "final": "https://generated.photos/",
+  "title": "Generated Photos | Unique, worry-free model photos"
+ },
+ {
+  "u": "https://playcode.io/",
+  "n": "PlayCode",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/4730afa06679.webp",
+  "http": 200,
+  "final": "https://playcode.io/",
+  "title": "Playcode | Build and Run Websites & Apps with AI"
+ },
+ {
+  "u": "https://codequest.work/generator/bg-remover/",
+  "n": "AI Background Remover",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/39426205cd31.webp",
+  "http": 200,
+  "final": "https://codequest.work/generator/bg-remover/",
+  "title": "背景透過をブラウザで【無料】AIが人物・商品を自動切り抜き・アップロード不要"
+ },
+ {
+  "u": "https://colordrop.io/",
+  "n": "ColorDrop",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/ee75f5f73e6a.webp",
+  "http": 200,
+  "final": "https://colordrop.io/",
+  "title": "Color Palettes with Hex Codes - ColorDrop"
+ },
+ {
+  "u": "https://huemint.com/",
+  "n": "Huemint",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/3f8d3628f62e.webp",
+  "http": 200,
+  "final": "https://huemint.com/",
+  "title": "Huemint - AI color palette generator"
+ },
+ {
+  "u": "https://pngfree.ai/",
+  "n": "PNGFree.ai",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: Timeout 35000ms exceeded."
+ },
+ {
+  "u": "https://ailab.packscena.com/tools/image-compressor",
+  "n": "AI Lab Basic Image Compressor",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/431db145fc81.webp",
+  "http": 200,
+  "final": "https://ailab.packscena.com/tools/image-compressor",
+  "title": "图片压缩 · AI Lab"
+ },
+ {
+  "u": "http://colormind.io",
+  "n": "Colormind.io",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/74494210d488.webp",
+  "http": 200,
+  "final": "http://colormind.io/",
+  "title": "Colormind - the AI powered color palette generator"
+ },
+ {
+  "u": "http://www.hugeinc.com/",
+  "n": "HUGE",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/dc58149cec68.webp",
+  "http": 200,
+  "final": "https://www.hugeinc.com/",
+  "title": "Huge."
+ },
+ {
+  "u": "https://polyglyph.io/",
+  "n": "PolyGlyph",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/d71602598233.webp",
+  "http": 200,
+  "final": "https://polyglyph.io/",
+  "title": "PolyGlyph — Prompt to Vector"
+ },
+ {
+  "u": "https://ailogocollection.com/",
+  "n": "AI Logo Collection",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/e1363caa90dd.webp",
+  "http": 200,
+  "final": "https://ailogocollection.com/",
+  "title": "Free AI Company Logo Collection — 369+ SVG & PNG Downloads | ChatGPT, Claude, Gemini"
+ },
+ {
+  "u": "https://daub.dev/",
+  "n": "DAUB",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/4d2d18ebab00.webp",
+  "http": 200,
+  "final": "https://daub.dev/",
+  "title": "DAUB — CSS component library for AI | 91 components, 21 themes"
+ },
+ {
+  "u": "https://imageresizeai.com/",
+  "n": "Image Resize AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/9ea6eca3bc17.webp",
+  "http": 200,
+  "final": "https://imageresizeai.com/",
+  "title": "AI Image Resizer - Resize Images Online Free | ImageResizeAI"
+ },
+ {
+  "u": "https://sfxmint.com/sets/ui-soft",
+  "n": "SFXMint",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/3d3fc8cfcb33.webp",
+  "http": 200,
+  "final": "https://sfxmint.com/sets/ui-soft",
+  "title": "Soft UI Sound Effects Pack – Free CC0 WAV & MP3 | SFXMint"
+ },
+ {
+  "u": "https://artboardlab.com/tools/",
+  "n": "ArtboardLab",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/ce65dd8e5b0e.webp",
+  "http": 200,
+  "final": "https://artboardlab.com/tools/",
+  "title": "All Tools — ArtboardLab"
+ },
+ {
+  "u": "http://deathtothestockphoto.com/",
+  "n": "Death to Stock",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/9bfb0e201005.webp",
+  "http": 200,
+  "final": "https://www.deathtothestockphoto.com/",
+  "title": "Authentic Stock Photos & Video Membership | Death to Stock"
+ },
+ {
+  "u": "https://imggen.ai/",
+  "n": "ImgGen.Ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/fe370abf7b67.webp",
+  "http": 200,
+  "final": "https://imggen.ai/en/",
+  "title": "AI Image Generator Free Online — Text to Image | ImgGen AI"
+ },
+ {
+  "u": "https://toolsnova.net/",
+  "n": "ToolsNova",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/cb680d5a9eef.webp",
+  "http": 200,
+  "final": "https://toolsnova.net/",
+  "title": "ToolsNova — 155+ Free Browser Tools & 200+ AI Prompts | No Signup"
+ },
+ {
+  "u": "https://github.com/bryfeng/artspo",
+  "n": "Artspo",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/8e87c06b6cc2.webp",
+  "http": 200,
+  "final": "https://github.com/bryfeng/artspo",
+  "title": "GitHub - bryfeng/artspo: Chrome extension + agent skill: clip websites, measure their palette, type and motion into plai"
+ },
+ {
+  "u": "https://devdojo.com/",
+  "n": "DevDojo",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/5636b0b3ef7d.webp",
+  "http": 200,
+  "final": "https://devdojo.com/",
+  "title": "DevDojo — The AI Website Builder for Developers"
+ },
+ {
+  "u": "https://infogram.com/",
+  "n": "Infogram",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/1725939eb6ce.webp",
+  "http": 200,
+  "final": "https://infogram.com/",
+  "title": "Turn Data Into Interactive Stories | Infogram"
+ },
+ {
+  "u": "https://unblurimage.ai/",
+  "n": "Unblurimage.Ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/355bd468a897.webp",
+  "http": 200,
+  "final": "https://unblurimage.ai/",
+  "title": "Unblur Image: Remove Photo Blur Online for Free"
+ },
+ {
+  "u": "https://www.blobmaker.app/",
+  "n": "Blobmaker",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/dfffc383d249.webp",
+  "http": 200,
+  "final": "https://www.blobmaker.app/",
+  "title": "Blobmaker - Make organic SVG shapes for your next design"
+ },
+ {
+  "u": "https://enigmaeasel.com",
+  "n": "EnigmaEasel",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/4b4f0abc44d3.webp",
+  "http": 200,
+  "final": "https://enigmaeasel.com/",
+  "title": "EnigmaEasel | Offline Digital Planner HTML Apps and Spreadsheets"
+ },
+ {
+  "u": "http://khroma.co/",
+  "n": "Khroma",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/70afd765c0d8.webp",
+  "http": 200,
+  "final": "https://www.khroma.co/",
+  "title": "Khroma - AI Color Tool for Designers | Discover and Save Color Palettes"
+ },
+ {
+  "u": "https://visactor.io/vmind",
+  "n": "VMind",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/598cdd5269e4.webp",
+  "http": 200,
+  "final": "https://visactor.io/skills",
+  "title": "Visactor Skills"
+ },
+ {
+  "u": "https://budgetpixel.com/background-music",
+  "n": "BudgetPixel Background Music",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/03aea216e2b9.webp",
+  "http": 200,
+  "final": "https://budgetpixel.com/background-music",
+  "title": "Free Background Music — Royalty-Free WAV & MP3 Downloads | BudgetPixel"
+ },
+ {
+  "u": "https://diagram-generator.com/",
+  "n": "Free AI Diagram Generator",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/2c4c12fb8937.webp",
+  "http": 200,
+  "final": "https://diagram-generator.com/",
+  "title": "Free AI Diagram Generator | Create Diagrams Online"
+ },
+ {
+  "u": "https://logomakr.com/",
+  "n": "Logo Maker",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/9489801a791c.webp",
+  "http": 200,
+  "final": "https://logomakr.com/",
+  "title": "Free Custom Logo Maker | 100% Original | LogoMakr"
+ },
+ {
+  "u": "https://budgetpixel.com/images",
+  "n": "BudgetPixel Free Images",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/d35f63a9c6bd.webp",
+  "http": 200,
+  "final": "https://budgetpixel.com/images",
+  "title": "Free Images — Royalty-Free Stock Photos & Illustrations | BudgetPixel"
+ },
+ {
+  "u": "https://freeiconshop.com/",
+  "n": "Free Icon Shop",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/9c661c882e35.webp",
+  "http": 200,
+  "final": "https://freeiconshop.com/",
+  "title": "HK LOTTO | Keluaran Data Hongkong Lotto 4D Malam Ini Tercepat & Resmi"
+ },
+ {
+  "u": "https://github.com/l-portet/pagepatch-free-hero",
+  "n": "PagePatch Free Hero Example",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/c13c84ec8a58.webp",
+  "http": 200,
+  "final": "https://github.com/l-portet/pagepatch-free-hero",
+  "title": "GitHub - l-portet/pagepatch-free-hero: Free AI-generated HTML/CSS hero example with before-and-after pages and five expl"
+ },
+ {
+  "u": "https://budgetpixel.com/sfx",
+  "n": "BudgetPixel Sound Effects",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/design-resources/7ba5c32b355b.webp",
+  "http": 200,
+  "final": "https://budgetpixel.com/sfx",
+  "title": "Free Sound Effects — Royalty-Free WAV & MP3 Downloads | BudgetPixel"
+ },
+ {
+  "u": "https://www.usegalileo.ai/",
+  "n": "Galileo AI",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to stitch.google.com"
+ },
+ {
+  "u": "https://www.pixlr.com/",
+  "n": "Pixlr",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Screenshot is mostly blank"
+ }
+]

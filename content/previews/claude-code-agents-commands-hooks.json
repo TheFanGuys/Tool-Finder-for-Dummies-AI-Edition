@@ -1,0 +1,2429 @@
+[
+ {
+  "u": "https://github.com/taskade/mcp",
+  "n": "taskade",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/6430f82b58b4.webp",
+  "http": 200,
+  "final": "https://github.com/taskade/mcp",
+  "title": "GitHub - taskade/mcp: 🤖 Official Taskade MCP server and agent plugin. Connect Claude, Cursor, Codex and other MCP client"
+ },
+ {
+  "u": "https://github.com/grooverLab/fable",
+  "n": "fable",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/bbce6158fa8f.webp",
+  "http": 200,
+  "final": "https://github.com/grooverLab/fable",
+  "title": "GitHub - grooverLab/fable: High-fidelity transcript memory for Claude Code — index every session, recall byte-identical,"
+ },
+ {
+  "u": "https://github.com/Piebald-AI/tweakcc",
+  "n": "tweakcc",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b60f27ebc061.webp",
+  "http": 200,
+  "final": "https://github.com/Piebald-AI/tweakcc",
+  "title": "GitHub - Piebald-AI/tweakcc: Customize Claude Code's system prompts, create custom toolsets, input pattern highlighters,"
+ },
+ {
+  "u": "https://github.com/Taiizor/agents-md-cookbook",
+  "n": "agents-md-cookbook",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/991ac1b55d69.webp",
+  "http": 200,
+  "final": "https://github.com/Taiizor/agents-md-cookbook",
+  "title": "GitHub - Taiizor/agents-md-cookbook: The tested, tool-agnostic AGENTS.md kit — verified templates, a CI linter, and migr"
+ },
+ {
+  "u": "https://github.com/DevinoSolutions/anotifier-for-claude-codex-cursor",
+  "n": "anotifier",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/9dc4871c257a.webp",
+  "http": 200,
+  "final": "https://github.com/DevinoSolutions/anotifier-for-claude-codex-cursor",
+  "title": "GitHub - DevinoSolutions/anotifier-for-claude-codex-cursor: Desktop & phone notifications for AI coding agents (Claude C"
+ },
+ {
+  "u": "https://github.com/elithril/blender-kiln",
+  "n": "blender-kiln",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/fcc5b3de1efc.webp",
+  "http": 200,
+  "final": "https://github.com/elithril/blender-kiln",
+  "title": "GitHub - elithril/blender-kiln: Claude Code plugin: describe an object or show a photo, and Claude builds a clean 3D mod"
+ },
+ {
+  "u": "https://github.com/Ventuss-OvO/cc-costline",
+  "n": "cc-costline",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/681a226db0c5.webp",
+  "http": 200,
+  "final": "https://github.com/Ventuss-OvO/cc-costline",
+  "title": "GitHub - Ventuss-OvO/cc-costline: Enhanced statusline for Claude Code — see your 7d/30d spend at a glance · GitHub"
+ },
+ {
+  "u": "https://github.com/lis186/ccxray",
+  "n": "ccxray",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/8071948100fd.webp",
+  "http": 200,
+  "final": "https://github.com/lis186/ccxray",
+  "title": "GitHub - lis186/ccxray: X-ray vision for AI agent sessions — a transparent HTTP proxy and dashboard for Claude Code · Gi"
+ },
+ {
+  "u": "https://nikiforovall.blog/claude-code-rules/",
+  "n": "Claude Code Handbook",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/e7fd5e0b8c54.webp",
+  "http": 200,
+  "final": "https://nikiforovall.blog/claude-code-rules/",
+  "title": "Claude Code Handbook"
+ },
+ {
+  "u": "https://github.com/anthropics/claude-code-security-review",
+  "n": "Claude Code Security Review",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/755b966889b8.webp",
+  "http": 200,
+  "final": "https://github.com/anthropics/claude-code-security-review",
+  "title": "GitHub - anthropics/claude-code-security-review: An AI-powered security review GitHub Action using Claude to analyze cod"
+ },
+ {
+  "u": "https://github.com/gmr/claude-status",
+  "n": "Claude Status",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/0b090118db61.webp",
+  "http": 200,
+  "final": "https://github.com/gmr/claude-status",
+  "title": "GitHub - gmr/claude-status: macOS Menu Bar + Desktop Widget for Claude Code Session Monitoring · GitHub"
+ },
+ {
+  "u": "https://github.com/1160054/claude-code-zsh-completion",
+  "n": "claude-code-zsh-completion",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b696f79de94f.webp",
+  "http": 200,
+  "final": "https://github.com/1160054/claude-code-zsh-completion",
+  "title": "GitHub - 1160054/claude-code-zsh-completion: Zsh completion for the Claude Code CLI: press TAB to see every command and "
+ },
+ {
+  "u": "https://github.com/leeguooooo/claude-code-usage-bar",
+  "n": "claude-statusbar",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/e76700a6747b.webp",
+  "http": 200,
+  "final": "https://github.com/leeguooooo/claude-code-usage-bar",
+  "title": "GitHub - leeguooooo/claude-code-usage-bar: Lightweight Claude Code statusLine: 5h/7d rate-limit usage, reset countdowns,"
+ },
+ {
+  "u": "https://github.com/dshakes/compass",
+  "n": "compass",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/bc3be5babf92.webp",
+  "http": 200,
+  "final": "https://github.com/dshakes/compass",
+  "title": "GitHub - dshakes/compass: 🧭 Let your coding agent off the leash — not off the rails. Guardrails, a hard budget cap & a s"
+ },
+ {
+  "u": "https://github.com/SawyerHood/dev-browser",
+  "n": "Dev Browser",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/5413a10c7da8.webp",
+  "http": 200,
+  "final": "https://github.com/SawyerHood/dev-browser",
+  "title": "GitHub - SawyerHood/dev-browser: A Claude Skill to give your agent the ability to use a web browser · GitHub"
+ },
+ {
+  "u": "https://github.com/mrtooher/fable-mode",
+  "n": "fable-mode",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/64ab28b24dbc.webp",
+  "http": 200,
+  "final": "https://github.com/mrtooher/fable-mode",
+  "title": "GitHub - mrtooher/fable-mode: A Claude skill that activates Fable-style agentic behavior: explicit multi-stage planning,"
+ },
+ {
+  "u": "https://github.com/safedep/gryph",
+  "n": "Gryph",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/5c551251cd82.webp",
+  "http": 200,
+  "final": "https://github.com/safedep/gryph",
+  "title": "GitHub - safedep/gryph: Security layer for AI coding agents. Works with Claude Code, Cursor, Windsurf, Gemini CLI, OpenC"
+ },
+ {
+  "u": "https://github.com/ngmeyer/librarian-mcp",
+  "n": "Librarian",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/bb02117c21c3.webp",
+  "http": 200,
+  "final": "https://github.com/ngmeyer/librarian-mcp",
+  "title": "GitHub - ngmeyer/librarian-mcp: The Karpathy LLM Wiki pattern, productionized. MCP server that gives Claude a librarian "
+ },
+ {
+  "u": "https://github.com/disler/claude-code-hooks-multi-agent-observability",
+  "n": "Multi-Agent Observability",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/8558599fe12d.webp",
+  "http": 200,
+  "final": "https://github.com/disler/claude-code-hooks-multi-agent-observability",
+  "title": "GitHub - disler/claude-code-hooks-multi-agent-observability: Real-time monitoring for Claude Code agents through simple "
+ },
+ {
+  "u": "https://github.com/mvschwarz/openrig",
+  "n": "OpenRig",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b32771b7cbd0.webp",
+  "http": 200,
+  "final": "https://github.com/mvschwarz/openrig",
+  "title": "GitHub - mvschwarz/openrig: Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles"
+ },
+ {
+  "u": "https://github.com/NahumLitvin/prismantis",
+  "n": "prismantis",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/78b39298dc52.webp",
+  "http": 200,
+  "final": "https://github.com/NahumLitvin/prismantis",
+  "title": "GitHub - NahumLitvin/prismantis: Colorful, themeable Claude Code replies: tables, code, diagrams, charts and tool rows i"
+ },
+ {
+  "u": "https://github.com/prassanna-ravishankar/repowire",
+  "n": "Repowire",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/c3f0484004c5.webp",
+  "http": 200,
+  "final": "https://github.com/prassanna-ravishankar/repowire",
+  "title": "GitHub - prassanna-ravishankar/repowire: May the agents talk. Connect Claude Code, Opencode, Codex, Pi across projects, "
+ },
+ {
+  "u": "https://github.com/skills-lock/skil-lock",
+  "n": "SkilLock",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/c389917a7aa0.webp",
+  "http": 200,
+  "final": "https://github.com/skills-lock/skil-lock",
+  "title": "GitHub - skills-lock/skil-lock: Pin AI Skill behavior. Block unapproved drift in CI. See exactly what changed in every P"
+ },
+ {
+  "u": "https://github.com/TevvvB/termagitchi",
+  "n": "TermaGITchi",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/7ba4bb209d47.webp",
+  "http": 200,
+  "final": "https://github.com/TevvvB/termagitchi",
+  "title": "GitHub - TevvvB/termagitchi: A creature for every git worktree, living in your coding agent's status line. Deterministic"
+ },
+ {
+  "u": "https://github.com/jasonm4130/wattop",
+  "n": "wattop",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/1975fefeafbe.webp",
+  "http": 200,
+  "final": "https://github.com/jasonm4130/wattop",
+  "title": "GitHub - jasonm4130/wattop: Terminal monitor for Apple Silicon Macs: Claude Code & Codex sessions, subagents, tokens/s a"
+ },
+ {
+  "u": "https://github.com/ccf/agentcairn",
+  "n": "agentcairn",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/c854a3e1aa65.webp",
+  "http": 200,
+  "final": "https://github.com/ccf/agentcairn",
+  "title": "GitHub - ccf/agentcairn: Long-term, cross-project memory for AI coding agents. Your own Obsidian vault as the source of "
+ },
+ {
+  "u": "https://github.com/Wolfe-Jam/faf-cli",
+  "n": "faf-cli",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b2a25eaadbf6.webp",
+  "http": 200,
+  "final": "https://github.com/Wolfe-Jam/faf-cli",
+  "title": "GitHub - Wolfe-Jam/faf-cli: The context every AI coding agent reads — authors AGENTS.md, CLAUDE.md, GEMINI.md & .cursorr"
+ },
+ {
+  "u": "https://claude.com/blog/a-field-guide-to-claude-fable-finding-your-unknowns",
+  "n": "A Field Guide to Claude Fable 5",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b25a47366a60.webp",
+  "http": 200,
+  "final": "https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns",
+  "title": "A field guide to Claude Fable 5: Finding your unknowns | Claude by Anthropic"
+ },
+ {
+  "u": "https://github.com/simple10/agents-observe",
+  "n": "agents-observe",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/9bb175c80b2e.webp",
+  "http": 200,
+  "final": "https://github.com/simple10/agents-observe",
+  "title": "GitHub - simple10/agents-observe: Real-time observability of claude code sessions & multi-agents. · GitHub"
+ },
+ {
+  "u": "https://github.com/EthanY33/atelier",
+  "n": "atelier",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/fd0bacf2570d.webp",
+  "http": 200,
+  "final": "https://github.com/EthanY33/atelier",
+  "title": "GitHub - EthanY33/atelier: Claude Code plugin, listed in awesome-claude-code. One brand.json drives tokens, social cards"
+ },
+ {
+  "u": "https://github.com/mennanov/blockwatch",
+  "n": "BlockWatch",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/e905d9a01c26.webp",
+  "http": 200,
+  "final": "https://github.com/mennanov/blockwatch",
+  "title": "GitHub - mennanov/blockwatch: Cross-file drift checker. Keeps code, configs, and docs in sync deterministically. Support"
+ },
+ {
+  "u": "https://github.com/akin-ozer/cc-devops-skills",
+  "n": "cc-devops-skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/f3f79e0d2265.webp",
+  "http": 200,
+  "final": "https://github.com/akin-ozer/cc-devops-skills",
+  "title": "GitHub - akin-ozer/cc-devops-skills: DevOps skills for Claude Code and Codex. · GitHub"
+ },
+ {
+  "u": "https://github.com/Ovich/charrette",
+  "n": "Charrette",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/82bfb8b49cf5.webp",
+  "http": 200,
+  "final": "https://github.com/Ovich/swarmstorm",
+  "title": "GitHub - Ovich/swarmstorm: Multi-agent orchestration for Claude Code, Codex and Cursor: parallel coding agents that sett"
+ },
+ {
+  "u": "https://github.com/Chachamaru127/claude-code-harness",
+  "n": "Claude Code Harness",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/626104bedb52.webp",
+  "http": 200,
+  "final": "https://github.com/Chachamaru127/claude-code-harness",
+  "title": "GitHub - Chachamaru127/claude-code-harness: Claude Code Dedicated Development Harness - Achieving High-Quality Developme"
+ },
+ {
+  "u": "https://github.com/Piebald-AI/claude-code-system-prompts",
+  "n": "Claude Code System Prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/c734b8548f72.webp",
+  "http": 200,
+  "final": "https://github.com/Piebald-AI/claude-code-system-prompts",
+  "title": "GitHub - Piebald-AI/claude-code-system-prompts: All parts of Claude Code's system prompt, builtin tool descriptions, sub"
+ },
+ {
+  "u": "https://github.com/andrewroxby/claude-style-patch",
+  "n": "Claude Style Patch",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/8520ce4789fd.webp",
+  "http": 200,
+  "final": "https://github.com/andrewroxby/claude-style-patch",
+  "title": "GitHub - andrewroxby/claude-style-patch: A drop-in CLAUDE.md style section that changes how Claude writes prose. · GitHu"
+ },
+ {
+  "u": "https://github.com/egorfedorov/claude-context-optimizer",
+  "n": "claude-context-optimizer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/7457fada9890.webp",
+  "http": 200,
+  "final": "https://github.com/egorfedorov/claude-context-optimizer",
+  "title": "GitHub - egorfedorov/claude-context-optimizer: Claude Code plugin that tracks token usage, identifies wasted context, an"
+ },
+ {
+  "u": "https://github.com/tddworks/ClaudeBar",
+  "n": "ClaudeBar",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/5e0bc4a13410.webp",
+  "http": 200,
+  "final": "https://github.com/tddworks/ClaudeBar",
+  "title": "GitHub - tddworks/ClaudeBar: A macOS menu bar application that monitors AI coding assistant usage quotas. Keep track of "
+ },
+ {
+  "u": "https://github.com/EveryInc/compound-engineering-plugin",
+  "n": "Compound Engineering Plugin",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/95ef99bc0dbb.webp",
+  "http": 200,
+  "final": "https://github.com/EveryInc/compound-engineering-plugin",
+  "title": "GitHub - EveryInc/compound-engineering-plugin: Official Compound Engineering plugin for Claude Code, Codex, Cursor, and "
+ },
+ {
+  "u": "https://github.com/cathrynlavery/diagram-design",
+  "n": "Diagram Design",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/14f321c49518.webp",
+  "http": 200,
+  "final": "https://github.com/cathrynlavery/diagram-design",
+  "title": "GitHub - cathrynlavery/diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory "
+ },
+ {
+  "u": "https://github.com/disler/fixing-smartass-opus-5",
+  "n": "Fixing Opus 5",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/aff7551a62ec.webp",
+  "http": 200,
+  "final": "https://github.com/disler/fixing-smartass-opus-5",
+  "title": "GitHub - disler/fixing-smartass-opus-5: Lean how ONE system prompt turns Opus 5 from a 'load-bearing' smartass into a pr"
+ },
+ {
+  "u": "https://github.com/garrytan/gstack",
+  "n": "gstack",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b22ad9f6b573.webp",
+  "http": 200,
+  "final": "https://github.com/garrytan/gstack",
+  "title": "GitHub - garrytan/gstack: Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that ca"
+ },
+ {
+  "u": "https://github.com/gilles-g/localpr",
+  "n": "localpr",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/69be26dcab72.webp",
+  "http": 200,
+  "final": "https://github.com/gilles-g/localpr",
+  "title": "GitHub - gilles-g/localpr: Claude Code plugin: review a local git diff in a pull-request-style page, comment on lines, a"
+ },
+ {
+  "u": "https://github.com/pedrohcgs/claude-code-my-workflow",
+  "n": "My Claude Code Setup",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/4846ec9fd4af.webp",
+  "http": 200,
+  "final": "https://github.com/pedrohcgs/claude-code-my-workflow",
+  "title": "GitHub - pedrohcgs/claude-code-my-workflow: A ready-to-fork Claude Code template for academic research — papers, data an"
+ },
+ {
+  "u": "https://github.com/Continuum-AI-Corp/OrcaReplay",
+  "n": "OrcaReplay",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/003de7da5fa7.webp",
+  "http": 200,
+  "final": "https://github.com/Continuum-AI-Corp/OrcaReplay",
+  "title": "GitHub - Continuum-AI-Corp/OrcaReplay: OrcaReplay — Time travel for AI agents. Record, replay, fork, and debug any agent"
+ },
+ {
+  "u": "https://github.com/harperreed/dotfiles/tree/master/.claude/commands",
+  "n": "Project Workflow System",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/edbf1c2cff38.webp",
+  "http": 200,
+  "final": "https://github.com/harperreed/dotfiles/tree/master/.claude/commands",
+  "title": "dotfiles/.claude/commands at master · harperreed/dotfiles · GitHub"
+ },
+ {
+  "u": "https://github.com/SummerRiversound/review-inbox",
+  "n": "Review Inbox",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/99eaa7a7b5e6.webp",
+  "http": 200,
+  "final": "https://github.com/SummerRiversound/review-inbox",
+  "title": "GitHub - SummerRiversound/review-inbox: Claude Code mod: PRs waiting for your review, each summarized in plain language,"
+ },
+ {
+  "u": "https://github.com/NVIDIA/SkillSpector",
+  "n": "SkillSpector",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/e30f8dee0b0b.webp",
+  "http": 200,
+  "final": "https://github.com/NVIDIA/SkillSpector",
+  "title": "GitHub - NVIDIA/SkillSpector: Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security"
+ },
+ {
+  "u": "https://github.com/ClaytonFarr/ralph-playbook",
+  "n": "The Ralph Playbook",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/cd521f275094.webp",
+  "http": 200,
+  "final": "https://github.com/ClaytonFarr/ralph-playbook",
+  "title": "GitHub - ClaytonFarr/ralph-playbook: A comprehensive guide to running autonomous AI coding loops using Geoff Huntley's R"
+ },
+ {
+  "u": "https://github.com/Rich627/whatsapp-claude-plugin",
+  "n": "WhatsApp Channel Plugin",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/fb29bf0a639a.webp",
+  "http": 200,
+  "final": "https://github.com/Rich627/whatsapp-claude-plugin",
+  "title": "GitHub - Rich627/whatsapp-claude-plugin: Claude Code WhatsApp channel plugin — run AI directly from WhatsApp, voice tran"
+ },
+ {
+  "u": "https://www.anthropic.com/research/building-effective-agents",
+  "n": "Building Effective Agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/deb334f0ed5b.webp",
+  "http": 200,
+  "final": "https://www.anthropic.com/research/building-effective-agents",
+  "title": "Building effective AI agents \\ Anthropic"
+ },
+ {
+  "u": "https://github.com/huggingface/funes",
+  "n": "funes",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/59654b0c871a.webp",
+  "http": 200,
+  "final": "https://github.com/huggingface/funes",
+  "title": "GitHub - huggingface/funes: Durable, searchable memory of your past agent sessions. · GitHub"
+ },
+ {
+  "u": "https://github.com/ayoubben18/ab-method",
+  "n": "AB Method",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b1def1a8cab7.webp",
+  "http": 200,
+  "final": "https://github.com/ayoubben18/ab-method",
+  "title": "GitHub - ayoubben18/ab-method: A software factory for Claude Code and Codex. · GitHub"
+ },
+ {
+  "u": "https://github.com/avifenesh/agentsys",
+  "n": "AgentSys",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/f0653dc143c4.webp",
+  "http": 200,
+  "final": "https://github.com/agent-sh/agentsys",
+  "title": "GitHub - agent-sh/agentsys: AI writes code. This automates everything else · 24 plugins · 49 agents · 44 skills · for Cl"
+ },
+ {
+  "u": "https://github.com/agentrhq/authsome",
+  "n": "authsome",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/23fd0cb4c57f.webp",
+  "http": 200,
+  "final": "https://github.com/agentrhq/authsome",
+  "title": "GitHub - agentrhq/authsome: Credential gateway for AI agents. Log in once via Oauth2 or API Key. Every agent stays authe"
+ },
+ {
+  "u": "https://github.com/Li-Evan/Bloom",
+  "n": "Bloom",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/de625d159d4e.webp",
+  "http": 200,
+  "final": "https://github.com/Li-Evan/BloomTutor",
+  "title": "GitHub - Li-Evan/BloomTutor: Open-source AI tutor for personalized learning: Socratic, adaptive lessons to learn anythin"
+ },
+ {
+  "u": "https://github.com/labzink/cc-probeline",
+  "n": "cc-probeline",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/dd4cfb76c5d0.webp",
+  "http": 200,
+  "final": "https://github.com/labzink/cc-probeline",
+  "title": "GitHub - labzink/cc-probeline: See where it leaks, stop paying for it — a live Claude Code status line that prices every"
+ },
+ {
+  "u": "https://github.com/EndeavorYen/chrome-cdp-ex",
+  "n": "chrome-cdp-ex",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/859d2086de1b.webp",
+  "http": 200,
+  "final": "https://github.com/EndeavorYen/chrome-cdp-ex",
+  "title": "GitHub - EndeavorYen/chrome-cdp-ex: Attach a coding agent to the Chrome/Edge/Electron tab you already have open. Cookies"
+ },
+ {
+  "u": "https://github.com/aannoo/claude-hook-comms",
+  "n": "Claude Code Hook Comms (HCOM)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/0a9250b72bf9.webp",
+  "http": 200,
+  "final": "https://github.com/aannoo/hcom",
+  "title": "GitHub - aannoo/hcom: Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravi"
+ },
+ {
+  "u": "https://github.com/OneRedOak/claude-code-workflows",
+  "n": "Claude Code Workflows",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/9cc583b21dcf.webp",
+  "http": 200,
+  "final": "https://github.com/OneRedOak/claude-code-workflows",
+  "title": "GitHub - OneRedOak/claude-code-workflows: The best workflows and configurations I've developed, having heavily used Clau"
+ },
+ {
+  "u": "https://github.com/anneschuth/claude-threads",
+  "n": "Claude Threads",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/0efb9b513014.webp",
+  "http": 200,
+  "final": "https://github.com/anneschuth/claude-threads",
+  "title": "GitHub - anneschuth/claude-threads: Think of it as screen-sharing for AI pair programming, but everyone can type. · GitH"
+ },
+ {
+  "u": "https://github.com/sverrirsig/claude-control",
+  "n": "claude-control",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/7415f9822fa0.webp",
+  "http": 200,
+  "final": "https://github.com/sverrirsig/claude-control",
+  "title": "GitHub - sverrirsig/claude-control: macOS desktop dashboard for monitoring and managing multiple Claude Code sessions · "
+ },
+ {
+  "u": "https://github.com/ctoth/claudio",
+  "n": "Claudio",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/f920f7aaf024.webp",
+  "http": 200,
+  "final": "https://github.com/ctoth/claudio",
+  "title": "GitHub - ctoth/claudio: Hook-based audio feedback for Claude Code and OpenAI Codex CLI · GitHub"
+ },
+ {
+  "u": "https://github.com/databricks-solutions/consort",
+  "n": "Consort",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/2513a0b4c57e.webp",
+  "http": 200,
+  "final": "https://github.com/databricks-solutions/consort",
+  "title": "GitHub - databricks-solutions/consort: Consort keeps AI-written code clean and correct: a coordinated ensemble of role a"
+ },
+ {
+  "u": "https://github.com/vimalk78/dictate",
+  "n": "dictate",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/080f647d5ae0.webp",
+  "http": 200,
+  "final": "https://github.com/vimalk78/dictate",
+  "title": "GitHub - vimalk78/dictate: Talk to Claude Code instead of typing — on Linux. Local voice-to-text using Whisper, no cloud"
+ },
+ {
+  "u": "https://github.com/SFKislev/Flue",
+  "n": "Flue",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/a7508a200fdf.webp",
+  "http": 200,
+  "final": "https://github.com/SFKislev/Flue",
+  "title": "GitHub - SFKislev/Flue: Let agents control many desktop software directly from the cli, with one pip install, and no MCP"
+ },
+ {
+  "u": "https://github.com/slopus/happy",
+  "n": "Happy Coder",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/896cc865d4e5.webp",
+  "http": 200,
+  "final": "https://github.com/slopus/happy",
+  "title": "GitHub - slopus/happy: Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you al"
+ },
+ {
+  "u": "https://github.com/sorkila/lockpaw",
+  "n": "Lockpaw",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/351e42b72b0e.webp",
+  "http": 200,
+  "final": "https://github.com/sorkila/lockpaw",
+  "title": "GitHub - sorkila/lockpaw: Cover your Mac's screen with a hotkey while AI agents keep running, even with the lid closed. "
+ },
+ {
+  "u": "https://github.com/haabe/mycelium",
+  "n": "Mycelium",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/d27d4467e9ac.webp",
+  "http": 200,
+  "final": "https://github.com/haabe/mycelium",
+  "title": "GitHub - haabe/mycelium: Prevent wasting time building the wrong thing. A plugin that keeps you and your AI coding agent"
+ },
+ {
+  "u": "https://github.com/s3onghyun/otelcol-doctor",
+  "n": "otelcol-doctor",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/5e873152f5fc.webp",
+  "http": 200,
+  "final": "https://github.com/s3onghyun/otelcol-doctor",
+  "title": "GitHub - s3onghyun/otelcol-doctor: A Claude Code skill that writes, fixes, and validates OpenTelemetry Collector configs"
+ },
+ {
+  "u": "https://github.com/michael-denyer/pstack-claude",
+  "n": "pstack-claude",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/26c664897667.webp",
+  "http": 200,
+  "final": "https://github.com/michael-denyer/pstack-claude",
+  "title": "GitHub - michael-denyer/pstack-claude: Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, K"
+ },
+ {
+  "u": "https://github.com/tony/claude-code-riper-5",
+  "n": "RIPER Workflow",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/dc4e5b148083.webp",
+  "http": 200,
+  "final": "https://github.com/tony/claude-code-riper-5",
+  "title": "GitHub - tony/claude-code-riper-5: Claude Code (Sub-agent, Custom Commands) for RIPER-5 · GitHub"
+ },
+ {
+  "u": "https://github.com/rixinhahaha/snip",
+  "n": "Snip",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/582904723305.webp",
+  "http": 200,
+  "final": "https://github.com/rixinhahaha/snip",
+  "title": "GitHub - rixinhahaha/snip: The visual communication layer between humans and AI agents. Capture, annotate, render diagra"
+ },
+ {
+  "u": "https://github.com/LiveNL/tmux-claude-status-tabs",
+  "n": "tmux-claude-status-tabs",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/ac3a02571bc6.webp",
+  "http": 200,
+  "final": "https://github.com/LiveNL/tmux-claude-status-tabs",
+  "title": "GitHub - LiveNL/tmux-claude-status-tabs: Every Claude Code session's state, live in your tmux tab bar — animated, event-"
+ },
+ {
+  "u": "https://www.humanlayer.dev/blog/writing-a-good-claude-md",
+  "n": "Writing a Good CLAUDE.md",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/2fad0803242d.webp",
+  "http": 200,
+  "final": "https://www.humanlayer.dev/blog/writing-a-good-claude-md",
+  "title": "Writing a good CLAUDE.md | HumanLayer Blog"
+ },
+ {
+  "u": "https://github.com/BetaBots-LLC/callimachus",
+  "n": "Callimachus",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/047ad0da7a4c.webp",
+  "http": 200,
+  "final": "https://github.com/BetaBots-LLC/callimachus",
+  "title": "GitHub - BetaBots-LLC/callimachus: One local, searchable index of your AI coding-agent history Claude Code, Codex, Curso"
+ },
+ {
+  "u": "https://github.com/ypollak2/llm-router",
+  "n": "llm-router",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/c9fbc3821b1d.webp",
+  "http": 200,
+  "final": "https://github.com/ypollak2/llm-router",
+  "title": "GitHub - ypollak2/llm-router: Universal LLM router for AI coding tools. Works with Claude Code, Cursor, Codex, Gemini CL"
+ },
+ {
+  "u": "https://github.com/bill10/agent-007",
+  "n": "Agent 007",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/4462fcd6af75.webp",
+  "http": 200,
+  "final": "https://github.com/bill10/agent-007",
+  "title": "GitHub - bill10/agent-007: From web terminals for your coding agents to a self-running agent company: Claude Code and Co"
+ },
+ {
+  "u": "https://github.com/mishanefedov/agentwatch",
+  "n": "AgentWatch",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/bc8114120595.webp",
+  "http": 200,
+  "final": "https://github.com/mishanefedov/agentwatch",
+  "title": "GitHub - mishanefedov/agentwatch: Local-only observability for AI agents on your machine. One timeline across coding and"
+ },
+ {
+  "u": "https://github.com/conorbronsdon/avoid-ai-writing",
+  "n": "Avoid AI Writing",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/a66ab760f90c.webp",
+  "http": 200,
+  "final": "https://github.com/conorbronsdon/avoid-ai-writing",
+  "title": "GitHub - conorbronsdon/avoid-ai-writing: Skill that audits and rewrites content to remove AI writing patterns. Use it wi"
+ },
+ {
+  "u": "https://github.com/robertguss/claude-skills",
+  "n": "Book Factory",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/9c6a0dcf9807.webp",
+  "http": 200,
+  "final": "https://github.com/robertguss/claude-code-toolkit",
+  "title": "GitHub - robertguss/claude-code-toolkit: A collection of custom skills that extend Claude's capabilities with specialize"
+ },
+ {
+  "u": "https://github.com/patakuti/cc-semaphore",
+  "n": "cc-semaphore",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/27a9eb8af9ee.webp",
+  "http": 200,
+  "final": "https://github.com/patakuti/cc-semaphore",
+  "title": "GitHub - patakuti/cc-semaphore: Claude Code session monitor: running/waiting/idle at a glance across parallel sessions ·"
+ },
+ {
+  "u": "https://github.com/Imolatte/claude-cli-telegram",
+  "n": "Claude CLI ↔ Telegram",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/f7f885744fbd.webp",
+  "http": 200,
+  "final": "https://github.com/Imolatte/claude-cli-telegram",
+  "title": "GitHub - Imolatte/claude-cli-telegram: Turn your Mac/Linux into a remote Claude Code terminal via Telegram. Spawns real "
+ },
+ {
+  "u": "https://hidekazu-konishi.com/entry/claude_code_hooks_complete_guide.html",
+  "n": "Claude Code Hooks: Complete Guide",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b143b120070b.webp",
+  "http": 200,
+  "final": "https://hidekazu-konishi.com/entry/claude_code_hooks_complete_guide.html",
+  "title": "Claude Code Hooks Complete Guide - Deterministic Enforcement Across the Tool Lifecycle | hidekazu-konishi.com"
+ },
+ {
+  "u": "https://github.com/wesammustafa/Claude-Code-Everything-You-Need-to-Know",
+  "n": "Claude Code: Everything You Need to Know",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/2d9ee74558a2.webp",
+  "http": 200,
+  "final": "https://github.com/wesammustafa/Claude-Code-Quest",
+  "title": "GitHub - wesammustafa/Claude-Code-Quest: Claude Code guide in three levels, Beginner to Advanced: hands-on lessons with "
+ },
+ {
+  "u": "https://github.com/gwittebolle/claude-carbon",
+  "n": "claude-carbon",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/9564692b44fb.webp",
+  "http": 200,
+  "final": "https://github.com/gwittebolle/claude-carbon",
+  "title": "GitHub - gwittebolle/claude-carbon: Track the carbon footprint of your Claude Code sessions, in the terminal and the Cla"
+ },
+ {
+  "u": "https://github.com/phiat/claude-esp",
+  "n": "claude-esp",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/46a70de9bccf.webp",
+  "http": 200,
+  "final": "https://github.com/phiat/claude-esp",
+  "title": "GitHub - phiat/claude-esp: Stream Claude Code's hidden output (thinking, tool calls, subagents) to a separate terminal i"
+ },
+ {
+  "u": "https://github.com/fabioconcina/claumon",
+  "n": "Claumon",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b1704e0567d8.webp",
+  "http": 200,
+  "final": "https://github.com/fabioconcina/claumon",
+  "title": "GitHub - fabioconcina/claumon: Claude Code dashboard: see where your limits are headed before you hit them. Calibrated u"
+ },
+ {
+  "u": "https://github.com/NeoLabHQ/context-engineering-kit",
+  "n": "Context Engineering Kit",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/e2e70ddc725d.webp",
+  "http": 200,
+  "final": "https://github.com/NeoLabHQ/context-engineering-kit",
+  "title": "GitHub - NeoLabHQ/context-engineering-kit: Hand-crafted Claude Code Skills focused on improving agent results quality. C"
+ },
+ {
+  "u": "https://github.com/ldayton/Dippy",
+  "n": "Dippy",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/d0a2f0ea0c75.webp",
+  "http": 200,
+  "final": "https://github.com/ldayton/Dippy",
+  "title": "GitHub - ldayton/Dippy: 🐤 Less permission fatigue, more momentum. Dippy knows what’s safe to run and keeps Claude on tra"
+ },
+ {
+  "u": "https://github.com/SergKam/FlyCrys",
+  "n": "FlyCrys",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/c1163b9ac159.webp",
+  "http": 200,
+  "final": "https://github.com/SergKam/FlyCrys",
+  "title": "GitHub - SergKam/FlyCrys: Native Linux GUI for Claude Code agents. Rust + GTK4. Fast, light, no Electron. · GitHub"
+ },
+ {
+  "u": "https://github.com/revfactory/harness",
+  "n": "Harness",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/14d2771cf750.webp",
+  "http": 200,
+  "final": "https://github.com/revfactory/harness",
+  "title": "GitHub - revfactory/harness: A meta-skill that designs domain-specific agent teams, defines specialized agents, and gene"
+ },
+ {
+  "u": "https://github.com/neonwatty/logo-designer-skill",
+  "n": "Logo Designer Skill",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/1bbbf64d0609.webp",
+  "http": 200,
+  "final": "https://github.com/neonwatty/logo-designer-skill",
+  "title": "GitHub - neonwatty/logo-designer-skill: An agent skill for creating and refining SVG logos through guided exploration an"
+ },
+ {
+  "u": "https://github.com/glacierphonk/naming",
+  "n": "naming",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/63174bbb4ed6.webp",
+  "http": 200,
+  "final": "https://github.com/glacierphonk/naming",
+  "title": "GitHub - glacierphonk/naming: Claude Code skill for naming products, SaaS, and brands. Metaphor-driven naming that avoid"
+ },
+ {
+  "u": "https://github.com/EricAndrechek/Pacer",
+  "n": "Pacer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/6d11a1e8a5ef.webp",
+  "http": 200,
+  "final": "https://github.com/EricAndrechek/Pacer",
+  "title": "GitHub - EricAndrechek/Pacer: Native macOS app for tracking Claude Code usage — tokens, cost, rate-limit pacing, per-pro"
+ },
+ {
+  "u": "https://github.com/degordonstech/pwa2play",
+  "n": "pwa2play",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/e36472be461b.webp",
+  "http": 200,
+  "final": "https://github.com/degordonstech/pwa2play",
+  "title": "GitHub - degordonstech/pwa2play: Package a PWA into a signed, Play-Store-ready Android app bundle. A Claude Code plugin."
+ },
+ {
+  "u": "https://github.com/dyoshikawa/rulesync",
+  "n": "Rulesync",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/4e9170b3550b.webp",
+  "http": 200,
+  "final": "https://github.com/dyoshikawa/rulesync",
+  "title": "GitHub - dyoshikawa/rulesync: A Utility CLI for AI Coding Agents · GitHub"
+ },
+ {
+  "u": "https://github.com/sotthang/so-agentbar",
+  "n": "so-agentbar",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/1bbd7eba3b39.webp",
+  "http": 200,
+  "final": "https://github.com/sotthang/so-agentbar",
+  "title": "GitHub - sotthang/so-agentbar: macOS menu bar app that monitors your active Claude Code agent sessions in real-time · Gi"
+ },
+ {
+  "u": "https://github.com/glittercowboy/taches-cc-resources",
+  "n": "TÂCHES Claude Code Resources",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/e38dbb8b823b.webp",
+  "http": 200,
+  "final": "https://github.com/glittercowboy/taches-cc-resources",
+  "title": "GitHub - glittercowboy/taches-cc-resources: A collection of my favorite custom Claude Code resources to make life easier"
+ },
+ {
+  "u": "https://github.com/renezander030/capcut-cli",
+  "n": "capcut-cli",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/ac1f16dd6668.webp",
+  "http": 200,
+  "final": "https://github.com/renezander030/capcut-cli",
+  "title": "GitHub - renezander030/capcut-cli: Independent, unofficial CLI to edit CapCut and JianYing (剪映) projects — subtitles, ti"
+ },
+ {
+  "u": "https://github.com/roomi-fields/notebooklm-mcp",
+  "n": "NotebookLM MCP",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/096c7963b1d2.webp",
+  "http": 200,
+  "final": "https://github.com/roomi-fields/gemini-notebook-mcp",
+  "title": "GitHub - roomi-fields/gemini-notebook-mcp: Google Gemini Notebook (formerly NotebookLM) over MCP + a local HTTP REST API"
+ },
+ {
+  "u": "https://github.com/WenyuChiou/agent-collab-skills",
+  "n": "Agent Collab Skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/10fbc619bda1.webp",
+  "http": 200,
+  "final": "https://github.com/WenyuChiou/agent-collab-skills",
+  "title": "GitHub - WenyuChiou/agent-collab-skills: Provider-neutral multi-agent collaboration skills (task splitter, context budge"
+ },
+ {
+  "u": "https://github.com/agent-sh/agnix",
+  "n": "agnix",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/2c3c60c29553.webp",
+  "http": 200,
+  "final": "https://github.com/agent-sh/agnix",
+  "title": "GitHub - agent-sh/agnix: The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, h"
+ },
+ {
+  "u": "https://github.com/karanb192/awesome-claude-code-mods",
+  "n": "Awesome Claude Code Mods",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/5f8b12b678cd.webp",
+  "http": 200,
+  "final": "https://github.com/karanb192/awesome-claude-code-mods",
+  "title": "GitHub - karanb192/awesome-claude-code-mods: 9,500+ Claude Code mods, with what each one can access before you install i"
+ },
+ {
+  "u": "https://github.com/nickelsec/bough",
+  "n": "bough",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/9a5ed8adcb29.webp",
+  "http": 200,
+  "final": "https://github.com/nickelsec/bough",
+  "title": "GitHub - nickelsec/bough: Claude Code, Codex and Pi write down everything you do. bough draws it and prices it: a day, t"
+ },
+ {
+  "u": "https://github.com/zihenghe04/CCDash",
+  "n": "CCDash",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/6c6036028051.webp",
+  "http": 200,
+  "final": "https://github.com/zihenghe04/CCDash",
+  "title": "GitHub - zihenghe04/CCDash: Open-source unified usage dashboard for Claude — track tokens, quota, costs across Claude Co"
+ },
+ {
+  "u": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor",
+  "n": "Claude Code Agent Monitor",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b2349e066c45.webp",
+  "http": 200,
+  "final": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor",
+  "title": "GitHub - hoangsonww/Claude-Code-Agent-Monitor: 🚀 A real-time monitoring dashboard for Claude Code & Codex, built with SQ"
+ },
+ {
+  "u": "https://github.com/diet103/claude-code-infrastructure-showcase",
+  "n": "Claude Code Infrastructure Showcase",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/6093ae019343.webp",
+  "http": 200,
+  "final": "https://github.com/diet103/claude-code-infrastructure-showcase",
+  "title": "GitHub - diet103/claude-code-infrastructure-showcase: Examples of my Claude Code infrastructure with skill auto-activati"
+ },
+ {
+  "u": "https://github.com/maxritter/claude-codepro",
+  "n": "Claude CodePro",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/769666e87516.webp",
+  "http": 200,
+  "final": "https://github.com/maxritter/qualitylayer",
+  "title": "GitHub - maxritter/qualitylayer: Plan, implement and verify software with your favorite coding agents. Work in the App o"
+ },
+ {
+  "u": "https://github.com/ferrumclaudepilgrim/claude-code-android",
+  "n": "claude-code-android",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/7f4ffbef9058.webp",
+  "http": 200,
+  "final": "https://github.com/ferrumclaudepilgrim/claude-code-android",
+  "title": "GitHub - ferrumclaudepilgrim/claude-code-android: Run Claude Code natively on Android via Termux or AVF (Android Virtual"
+ },
+ {
+  "u": "https://github.com/luongnv89/claude-howto",
+  "n": "claude-howto",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/619b3cfc3ac9.webp",
+  "http": 200,
+  "final": "https://github.com/luongnv89/claude-howto",
+  "title": "GitHub - luongnv89/claude-howto: A visual, example-driven guide to Claude Code — from basic concepts to advanced agents,"
+ },
+ {
+  "u": "https://github.com/rullerzhou-afk/clawd-on-desk",
+  "n": "Clawd on Desk",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/381aa03c3386.webp",
+  "http": 200,
+  "final": "https://github.com/rullerzhou-afk/clawd-on-desk",
+  "title": "GitHub - rullerzhou-afk/clawd-on-desk: A pixel desktop pet that watches Claude Code, Codex, Cursor & other AI coding age"
+ },
+ {
+  "u": "https://github.com/gethrbr/context-tax",
+  "n": "context-tax",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/950c213b301b.webp",
+  "http": 200,
+  "final": "https://github.com/gethrbr/context-tax",
+  "title": "GitHub - gethrbr/context-tax: What Claude Code sends on every turn before you type a word: what it costs, which of it yo"
+ },
+ {
+  "u": "https://github.com/VILA-Lab/Dive-into-Claude-Code",
+  "n": "Dive into Claude Code",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/4cf1d4fe4ce1.webp",
+  "http": 200,
+  "final": "https://github.com/VILA-Lab/Dive-into-Claude-Code",
+  "title": "GitHub - VILA-Lab/Dive-into-Claude-Code: A Systematic Analysis and Discussion of Claude Code for Designing Today's and F"
+ },
+ {
+  "u": "https://github.com/jeffallan/claude-skills",
+  "n": "Fullstack Dev Skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/27200e89cdfe.webp",
+  "http": 200,
+  "final": "https://github.com/jeffallan/claude-skills",
+  "title": "GitHub - Jeffallan/claude-skills: 71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your exper"
+ },
+ {
+  "u": "https://github.com/activeloopai/hivemind",
+  "n": "Hivemind",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/a25b0476b1eb.webp",
+  "http": 200,
+  "final": "https://github.com/activeloopai/hivemind",
+  "title": "GitHub - activeloopai/hivemind: Hivemind turns your traces into reusable skills across agents · GitHub"
+ },
+ {
+  "u": "https://github.com/katspaugh/machine",
+  "n": "machine",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/7854b32cf8d1.webp",
+  "http": 200,
+  "final": "https://github.com/katspaugh/machine",
+  "title": "GitHub - katspaugh/machine: One isolated Lima VM per GitHub project — sandboxed Claude Code/Codex, Docker, Node, signed "
+ },
+ {
+  "u": "https://github.com/tsmztech/napkin-to-blueprint",
+  "n": "napkin-to-blueprint",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/c4ee9fa76a40.webp",
+  "http": 200,
+  "final": "https://github.com/tsmztech/napkin-to-blueprint",
+  "title": "GitHub - tsmztech/napkin-to-blueprint: Turn a raw idea into a build-ready product blueprint inside your AI coding agent."
+ },
+ {
+  "u": "https://github.com/vaporif/parry-guard",
+  "n": "Parry-guard",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/c9af59d153f7.webp",
+  "http": 200,
+  "final": "https://github.com/vaporif/parry-guard",
+  "title": "GitHub - vaporif/parry-guard: Prompt injection scanner for AI coding tools (Claude Code / Codex / etc). Runs DeBERTa/Lla"
+ },
+ {
+  "u": "https://github.com/TakaGoto/rag-learning-academy",
+  "n": "RAG Learning Academy",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/e20cca048d1c.webp",
+  "http": 200,
+  "final": "https://github.com/TakaGoto/rag-learning-academy",
+  "title": "GitHub - TakaGoto/rag-learning-academy: A structured, multi-agent Claude Code learning environment for mastering Retriev"
+ },
+ {
+  "u": "https://github.com/Zandereins/schliff",
+  "n": "Schliff",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/dd5682263fe6.webp",
+  "http": 200,
+  "final": "https://github.com/Zandereins/schliff",
+  "title": "GitHub - Zandereins/schliff: Deterministic quality scorer for AI agent instruction files — 8-dimension scoring with secu"
+ },
+ {
+  "u": "https://github.com/zakariagharzouli/sparda",
+  "n": "SPARDA",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/da2d611dd9d6.webp",
+  "http": 200,
+  "final": "https://github.com/zakariagharzouli/sparda",
+  "title": "GitHub - zakariagharzouli/sparda: AI writes. SPARDA proves. A deterministic, offline gate that catches when an AI edit r"
+ },
+ {
+  "u": "https://github.com/educlopez/ui-craft",
+  "n": "UI Craft",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/4f86f4745865.webp",
+  "http": 200,
+  "final": "https://github.com/educlopez/ui-craft",
+  "title": "GitHub - educlopez/ui-craft: Design engineering system for AI coding agents — ship UI with craft-level quality. Install "
+ },
+ {
+  "u": "https://github.com/0-AI-UG/cate",
+  "n": "Cate",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/fae46e7d4264.webp",
+  "http": 200,
+  "final": "https://github.com/0-AI-UG/cate",
+  "title": "GitHub - 0-AI-UG/cate: An infinite zoomable canvas for coding. Editor, terminal, and browser panels in a spatial workspa"
+ },
+ {
+  "u": "https://github.com/costajohnt/oss-autopilot",
+  "n": "OSS Autopilot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/664edf704e6b.webp",
+  "http": 200,
+  "final": "https://github.com/costajohnt/oss-autopilot",
+  "title": "GitHub - costajohnt/oss-autopilot: Claude Code plugin: AI-powered autopilot for managing open source contributions. Trac"
+ },
+ {
+  "u": "https://github.com/JeongJaeSoon/agent-guard",
+  "n": "Agent Guard",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/5baab2f2e9b0.webp",
+  "http": 200,
+  "final": "https://github.com/JeongJaeSoon/agent-guard",
+  "title": "GitHub - JeongJaeSoon/agent-guard: Real-time secret-leak guardrails for AI coding agents (Claude Code, Codex), Git hooks"
+ },
+ {
+  "u": "https://github.com/WenyuChiou/ai-research-skills",
+  "n": "AI Research Skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/d478f22a9ac5.webp",
+  "http": 200,
+  "final": "https://github.com/WenyuChiou/ai-research-skills",
+  "title": "GitHub - WenyuChiou/ai-research-skills: Universal SKILL.md catalog for research workflows: literature review, research d"
+ },
+ {
+  "u": "https://github.com/snwfdhmp/awesome-ralph",
+  "n": "awesome-ralph",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/d0ea992d44cb.webp",
+  "http": 200,
+  "final": "https://github.com/snwfdhmp/awesome-ralph",
+  "title": "GitHub - snwfdhmp/awesome-ralph: A curated list of resources about Ralph, the AI coding technique that runs AI coding ag"
+ },
+ {
+  "u": "https://github.com/stacklok/brood-box",
+  "n": "Brood Box",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/c34dda89a55b.webp",
+  "http": 200,
+  "final": "https://github.com/stacklok/brood-box",
+  "title": "GitHub - stacklok/brood-box: CLI tool for running coding agents inside hardware-isolated microVMs · GitHub"
+ },
+ {
+  "u": "https://github.com/Haleclipse/CCometixLine",
+  "n": "CCometixLine",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/9802f5ce33b9.webp",
+  "http": 200,
+  "final": "https://github.com/Haleclipse/CCometixLine",
+  "title": "GitHub - Haleclipse/CCometixLine: Claude Code statusline tool written in Rust · GitHub"
+ },
+ {
+  "u": "https://github.com/undeadlist/claude-code-agents",
+  "n": "Claude Code Agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/88f1249a39a0.webp",
+  "http": 200,
+  "final": "https://github.com/undeadlist/claude-code-agents",
+  "title": "GitHub - undeadlist/claude-code-agents: Claude Code Agents Prompt templates for Claude Code's subagent system. Run paral"
+ },
+ {
+  "u": "https://github.com/ColeMurray/claude-code-otel",
+  "n": "Claude Code Observability Stack",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/f7e72c3946fb.webp",
+  "http": 200,
+  "final": "https://github.com/ColeMurray/claude-code-otel",
+  "title": "GitHub - ColeMurray/claude-code-otel: A comprehensive observability solution for monitoring Claude Code usage, performan"
+ },
+ {
+  "u": "https://github.com/fcakyon/claude-codex-settings",
+  "n": "Claude Codex Settings",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/22d379f44159.webp",
+  "http": 200,
+  "final": "https://github.com/fcakyon/claude-codex-settings",
+  "title": "GitHub - fcakyon/claude-codex-settings: Battle-tested Claude Code, OpenAI Codex, Cursor configs, plugins, hooks and agen"
+ },
+ {
+  "u": "https://github.com/costiash/claude-code-docs",
+  "n": "claude-code-docs",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/fe305ed284e1.webp",
+  "http": 200,
+  "final": "https://github.com/costiash/claude-code-docs",
+  "title": "GitHub - costiash/claude-code-docs: Always-current official Claude docs inside Claude Code. A 3 MB metadata plugin: live"
+ },
+ {
+  "u": "https://github.com/MuhammadTalhaMT/claude-intercom",
+  "n": "claude-intercom",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/58789d5f9e77.webp",
+  "http": 200,
+  "final": "https://github.com/MuhammadTalhaMT/claude-intercom",
+  "title": "GitHub - MuhammadTalhaMT/claude-intercom: Two-way communication bridge between Claude Code sessions using the Channels A"
+ },
+ {
+  "u": "https://github.com/cleatdev/cleat",
+  "n": "Cleat",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/12eeb4eabfde.webp",
+  "http": 200,
+  "final": "https://github.com/cleatdev/cleat",
+  "title": "GitHub - cleatdev/cleat: Claude Code with permissions off, in one Docker box per project. Install anything, leave it run"
+ },
+ {
+  "u": "https://github.com/cooklang/cooklang-skills",
+  "n": "Cooklang skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/4767929bb234.webp",
+  "http": 200,
+  "final": "https://github.com/cooklang/cooklang-skills",
+  "title": "GitHub - cooklang/cooklang-skills: Cooklang plugin for AI agents: 14 skills + the Cook MCP server. Claude Code plugin, C"
+ },
+ {
+  "u": "https://github.com/zircote/workflows-plugin",
+  "n": "Dynamic Workflow Design Patterns",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/1a66ae3f8113.webp",
+  "http": 200,
+  "final": "https://github.com/zircote/workflows-plugin",
+  "title": "GitHub - zircote/workflows-plugin: Claude Code plugin: consistent orchestration patterns for the Workflow tool (dynamic "
+ },
+ {
+  "u": "https://github.com/disler/fusion-harness",
+  "n": "Fusion Harness",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/e9e71c493675.webp",
+  "http": 200,
+  "final": "https://github.com/disler/fusion-harness",
+  "title": "GitHub - disler/fusion-harness: Combine Your Compute · GitHub"
+ },
+ {
+  "u": "https://code.claude.com/docs/en/how-claude-code-works",
+  "n": "How Claude Code Works",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/04cf921d10c6.webp",
+  "http": 200,
+  "final": "https://code.claude.com/docs/en/how-claude-code-works",
+  "title": "How Claude Code works - Claude Code Docs"
+ },
+ {
+  "u": "https://github.com/jungjaehoon-lifegamez/MAMA",
+  "n": "MAMA",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/991538fc6716.webp",
+  "http": 200,
+  "final": "https://github.com/jungjaehoon-lifegamez/MAMA",
+  "title": "GitHub - jungjaehoon-lifegamez/MAMA: Local-first operating memory for AI coding agents - Claude Code, Codex, and any MCP"
+ },
+ {
+  "u": "https://github.com/netresearch/claude-code-marketplace",
+  "n": "Netresearch Agentic Skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/1af5cffec3d2.webp",
+  "http": 200,
+  "final": "https://github.com/netresearch/claude-code-marketplace",
+  "title": "GitHub - netresearch/claude-code-marketplace: Curated Agent Skills collection for AI-assisted development. Open standard"
+ },
+ {
+  "u": "https://github.com/sathish316/pied-piper/",
+  "n": "pied-piper",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/1b1f207248b8.webp",
+  "http": 200,
+  "final": "https://github.com/sathish316/pied-piper/",
+  "title": "GitHub - sathish316/pied-piper: Pied Piper is a team of AI SubAgents that can autonomously/semi-autonomously work on lon"
+ },
+ {
+  "u": "https://github.com/frankbria/ralph-claude-code",
+  "n": "Ralph for Claude Code",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/767356aa83e0.webp",
+  "http": 200,
+  "final": "https://github.com/frankbria/ralph-claude-code",
+  "title": "GitHub - frankbria/ralph-claude-code: Autonomous AI development loop for Claude Code with intelligent exit detection · G"
+ },
+ {
+  "u": "https://github.com/dvdsosa/scientific-writing-skills",
+  "n": "Scientific Writing Skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/55def36efe66.webp",
+  "http": 200,
+  "final": "https://github.com/dvdsosa/scientific-writing-skills",
+  "title": "GitHub - dvdsosa/scientific-writing-skills: Six Claude Agent Skills for scientific writing, distilled from Stanford's Wr"
+ },
+ {
+  "u": "https://claude.com/blog/steering-claude-code-skills-hooks-rules-subagents-and-more",
+  "n": "Steering Claude Code: Skills, Hooks, Rules, Subagents and More",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/5780f44af012.webp",
+  "http": 200,
+  "final": "https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more",
+  "title": "Steering Claude Code: when to use CLAUDE.md, skills, hooks, and subagents | Claude by Anthropic"
+ },
+ {
+  "u": "https://github.com/wei18/Upkeep",
+  "n": "Upkeep",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/70ae9391f274.webp",
+  "http": 200,
+  "final": "https://github.com/wei18/Upkeep",
+  "title": "GitHub - wei18/Upkeep: Upkeep — an AI audit crew for your repo. Catches docs/spec/asset drift with evidence; output-only"
+ },
+ {
+  "u": "https://github.com/nicedreamzapp/claude-code-local",
+  "n": "Claude Code Local",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/1720654495a9.webp",
+  "http": 200,
+  "final": "https://github.com/nicedreamzapp/claude-code-local",
+  "title": "GitHub - nicedreamzapp/claude-code-local: Hit your Claude Code usage limit? Keep going free and offline on a local model"
+ },
+ {
+  "u": "https://github.com/roampal-ai/roampal-core",
+  "n": "roampal-core",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/f4e6347a28ad.webp",
+  "http": 200,
+  "final": "https://github.com/roampal-ai/roampal-core",
+  "title": "GitHub - roampal-ai/roampal-core: Outcome-based persistent memory MCP server for Claude Code and OpenCode. Good advice p"
+ },
+ {
+  "u": "https://github.com/cvelasquez/agent-workbench",
+  "n": "Agent Workbench",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/fb9787b9c6f8.webp",
+  "http": 200,
+  "final": "https://github.com/cvelasquez/agent-workbench",
+  "title": "GitHub - cvelasquez/agent-workbench: One local UI for the Claude Code, Codex, OpenCode and Antigravity CLIs: tabs, brows"
+ },
+ {
+  "u": "https://github.com/stefanoginella/aicontainer",
+  "n": "aicontainer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/c5779184a6dc.webp",
+  "http": 200,
+  "final": "https://github.com/stefanoginella/aicontainer",
+  "title": "GitHub - stefanoginella/aicontainer: Sandboxed devcontainer for running Claude Code, Codex, and OpenCode in bypass / aut"
+ },
+ {
+  "u": "https://github.com/szymdzum/browser-debugger-cli",
+  "n": "bdg (Browser Debugger CLI)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/9464decdc423.webp",
+  "http": 200,
+  "final": "https://github.com/szymdzum/browser-debugger-cli",
+  "title": "GitHub - szymdzum/browser-debugger-cli: Let Claude Code and other coding agents drive and debug Chrome from the shell. D"
+ },
+ {
+  "u": "https://github.com/minchenlee/c9watch",
+  "n": "c9watch",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/4e374513aa6a.webp",
+  "http": 200,
+  "final": "https://github.com/minchenlee/c9watch",
+  "title": "GitHub - minchenlee/c9watch: Mac app and JSON CLI to monitor every Claude Code, Codex, Cursor Agent and Pi session on yo"
+ },
+ {
+  "u": "https://github.com/sirmalloc/ccstatusline",
+  "n": "ccstatusline",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/36ec774e0b74.webp",
+  "http": 200,
+  "final": "https://github.com/sirmalloc/ccstatusline",
+  "title": "GitHub - sirmalloc/ccstatusline: 🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, "
+ },
+ {
+  "u": "https://code.claude.com/docs/en/best-practices",
+  "n": "Claude Code Best Practices",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/fb8dc53be935.webp",
+  "http": 200,
+  "final": "https://code.claude.com/docs/en/best-practices",
+  "title": "Best practices for Claude Code - Claude Code Docs"
+ },
+ {
+  "u": "https://github.com/automazeio/ccpm",
+  "n": "Claude Code PM",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/4aecbe694203.webp",
+  "http": 200,
+  "final": "https://github.com/automazeio/ccpm",
+  "title": "GitHub - automazeio/ccpm: Project management skill system for Agents that uses GitHub Issues and Git worktrees for paral"
+ },
+ {
+  "u": "https://github.com/jarrodwatts/claude-hud",
+  "n": "Claude HUD",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/6930203c93d3.webp",
+  "http": 200,
+  "final": "https://github.com/jarrodwatts/claude-hud",
+  "title": "GitHub - jarrodwatts/claude-hud: A Claude Code plugin that shows what's happening - context usage, active tools, running"
+ },
+ {
+  "u": "https://github.com/kumamaki/Claude-Code-Personalities",
+  "n": "claude-code-personalities",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/eb519b2c23ac.webp",
+  "http": 200,
+  "final": "https://github.com/kumamaki/Claude-Code-Personalities",
+  "title": "GitHub - kumamaki/Claude-Code-Personalities: Dynamic Kaomoji personalities for Claude Code's statusline that change base"
+ },
+ {
+  "u": "https://github.com/AgriciDaniel/claude-obsidian",
+  "n": "claude-obsidian",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/9fcaf19ef896.webp",
+  "http": 200,
+  "final": "https://github.com/AgriciDaniel/claude-obsidian",
+  "title": "GitHub - AgriciDaniel/claude-obsidian: Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and C"
+ },
+ {
+  "u": "https://github.com/siteboon/claudecodeui",
+  "n": "CloudCLI (Claude Code UI)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/df0bcd07981b.webp",
+  "http": 200,
+  "final": "https://github.com/siteboon/claudecodeui",
+  "title": "GitHub - siteboon/claudecodeui: Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Cl"
+ },
+ {
+  "u": "https://github.com/ctxlint/Ctxlint",
+  "n": "Ctxlint",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/58e9008f196f.webp",
+  "http": 200,
+  "final": "https://github.com/ctxlint/Ctxlint",
+  "title": "GitHub - ctxlint/Ctxlint · GitHub"
+ },
+ {
+  "u": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+  "n": "Effective Context Engineering for AI Agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/42516bb95051.webp",
+  "http": 200,
+  "final": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+  "title": "Effective context engineering for AI agents \\ Anthropic"
+ },
+ {
+  "u": "https://github.com/Oldcircle/geo-sleuth",
+  "n": "geo-sleuth",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/9082ea4d357e.webp",
+  "http": 200,
+  "final": "https://github.com/Oldcircle/geo-sleuth",
+  "title": "GitHub - Oldcircle/geo-sleuth: An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation sky"
+ },
+ {
+  "u": "https://www.anthropic.com/engineering/multi-agent-research-system",
+  "n": "How We Built Our Multi-Agent Research System",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/37ed91c908e5.webp",
+  "http": 200,
+  "final": "https://www.anthropic.com/research/multi-agent-research-system",
+  "title": "How we built our multi-agent research system \\ Anthropic"
+ },
+ {
+  "u": "https://github.com/alexex1993/mcu-skills",
+  "n": "mcu-skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/2bfdbc0e1b05.webp",
+  "http": 200,
+  "final": "https://github.com/alexex1993/mcu-skills",
+  "title": "GitHub - alexex1993/mcu-skills: Claude Code skills for microcontrollers (MCU): STM32, ESP32, RP2040, nRF52840, AVR board"
+ },
+ {
+  "u": "https://github.com/nimbalyst/nimbalyst",
+  "n": "Nimbalyst",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/c8e95e1d0cdd.webp",
+  "http": 200,
+  "final": "https://github.com/nimbalyst/nimbalyst",
+  "title": "GitHub - nimbalyst/nimbalyst: Nimbalyst - The open-source visual workspace for Claude Code, Codex, and OpenCode. Run mul"
+ },
+ {
+  "u": "https://github.com/gowtham012/pinpoint",
+  "n": "Pinpoint",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/e3e433479836.webp",
+  "http": 200,
+  "final": "https://github.com/gowtham012/pinpoint",
+  "title": "GitHub - gowtham012/PinPoint: Click an element on your local dev site, write what should change, and your coding agent g"
+ },
+ {
+  "u": "https://github.com/muratcankoylan/ralph-wiggum-marketer",
+  "n": "Ralph Wiggum Marketer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/0ae3ddc5975e.webp",
+  "http": 200,
+  "final": "https://github.com/muratcankoylan/ralph-wiggum-marketer",
+  "title": "GitHub - muratcankoylan/ralph-wiggum-marketer: A Claude Code Plugin that provides an autonomous AI copywriter. · GitHub"
+ },
+ {
+  "u": "https://github.com/duqaXxX/seedeep",
+  "n": "seedeep",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/d0dcc0d6331b.webp",
+  "http": 200,
+  "final": "https://github.com/duqaXxX/seedeep",
+  "title": "GitHub - duqaXxX/seedeep: What Claude Code is doing between your prompt and its answer, drawn live from the logs it alre"
+ },
+ {
+  "u": "https://github.com/danjdewhurst/story-skills",
+  "n": "Story Skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/18e08a27b53c.webp",
+  "http": 200,
+  "final": "https://github.com/danjdewhurst/story-skills",
+  "title": "GitHub - danjdewhurst/story-skills: Agent Skills for end-to-end story writing in markdown, packaged as Codex and Claude "
+ },
+ {
+  "u": "https://github.com/elirantutia/vibeyard",
+  "n": "Vibeyard",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/c0e43cbc3df8.webp",
+  "http": 200,
+  "final": "https://github.com/elirantutia/vibeyard",
+  "title": "GitHub - elirantutia/vibeyard: The IDE built for AI coding agents. · GitHub"
+ },
+ {
+  "u": "https://github.com/larcane97/clausona",
+  "n": "clausona",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/d6cc335ae3d8.webp",
+  "http": 200,
+  "final": "https://github.com/larcane97/clausona",
+  "title": "GitHub - larcane97/clausona: Switch between Claude Code and Codex CLI accounts without logging out while keeping the sam"
+ },
+ {
+  "u": "https://github.com/masondelan/selvedge",
+  "n": "Selvedge",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/9f34567ac79f.webp",
+  "http": 200,
+  "final": "https://github.com/masondelan/selvedge",
+  "title": "GitHub - masondelan/selvedge: Persistent decision memory for AI agents: rationale, rejected approaches, and entity histo"
+ },
+ {
+  "u": "https://github.com/ThibautMelen/agentic-workflow-patterns",
+  "n": "Agentic Workflow Patterns",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/9b85053010fb.webp",
+  "http": 200,
+  "final": "https://github.com/ThibautMelen/agentic-ai-systems",
+  "title": "GitHub - ThibautMelen/agentic-ai-systems: Agentic AI explained with chickens 🐔 every pattern a runnable, CI-checked file"
+ },
+ {
+  "u": "https://github.com/agiletec-inc/airis-mcp-gateway",
+  "n": "airis-mcp-gateway",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/447f4f65506b.webp",
+  "http": 200,
+  "final": "https://github.com/agiletec-inc/airis-mcp-gateway",
+  "title": "GitHub - agiletec-inc/airis-mcp-gateway · GitHub"
+ },
+ {
+  "u": "https://github.com/iurykrieger/claude-bedrock",
+  "n": "Bedrock",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/5e43dc2ac365.webp",
+  "http": 200,
+  "final": "https://github.com/iurykrieger/claude-bedrock",
+  "title": "GitHub - iurykrieger/claude-bedrock: Second Brain automation for Obsidian vaults — entity management, ingestion, compres"
+ },
+ {
+  "u": "https://github.com/serpro69/capy",
+  "n": "capy",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/485252b0b079.webp",
+  "http": 200,
+  "final": "https://github.com/serpro69/capy",
+  "title": "GitHub - serpro69/capy: 🦫 Privacy-first virtualization layer for LLM context with MCP protocol for tool access. · GitHub"
+ },
+ {
+  "u": "https://github.com/stefanprodan/cctop",
+  "n": "cctop",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/f5f028f6d98b.webp",
+  "http": 200,
+  "final": "https://github.com/stefanprodan/cctop",
+  "title": "GitHub - stefanprodan/cctop: Live top-style monitor for Claude Code sessions · GitHub"
+ },
+ {
+  "u": "https://support.claude.com/en/articles/14553413-claude-code-cheatsheet",
+  "n": "Claude Code Cheatsheet",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b01cf040d9f1.webp",
+  "http": 200,
+  "final": "https://support.claude.com/en/articles/14553413-claude-code-cheatsheet",
+  "title": "Claude Code cheatsheet | Claude Help Center"
+ },
+ {
+  "u": "https://github.com/danielrosehill/Claude-Code-Repos-Index",
+  "n": "Claude Code Repos Index",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/8200f0eef583.webp",
+  "http": 200,
+  "final": "https://github.com/danielrosehill/Claude-Code-Projects-Index",
+  "title": "GitHub - danielrosehill/Claude-Code-Projects-Index: An index of my Claude Code related repos including a wide variety of"
+ },
+ {
+  "u": "https://github.com/lukaszraczylo/claude-mnemonic",
+  "n": "Claude Mnemonic",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b0dad9a712d8.webp",
+  "http": 200,
+  "final": "https://github.com/lukaszraczylo/claude-mnemonic",
+  "title": "GitHub - lukaszraczylo/claude-mnemonic: Memory management and retrieval for Claude Code · GitHub"
+ },
+ {
+  "u": "https://github.com/briansmith80/claude-code-status-bar",
+  "n": "claude-code-status-bar",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/e834d8142210.webp",
+  "http": 200,
+  "final": "https://github.com/briansmith80/claude-code-status-bar",
+  "title": "GitHub - briansmith80/claude-code-status-bar: Configurable status bar for Claude Code: usage limits with pacing markers,"
+ },
+ {
+  "u": "https://github.com/Owloops/claude-powerline",
+  "n": "claude-powerline",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/a89d79ea9da1.webp",
+  "http": 200,
+  "final": "https://github.com/Owloops/claude-powerline",
+  "title": "GitHub - Owloops/claude-powerline: Beautiful vim-style powerline for Claude Code · GitHub"
+ },
+ {
+  "u": "https://github.com/zarazhangrui/codebase-to-course",
+  "n": "Codebase to Course",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/00c565cb554c.webp",
+  "http": 200,
+  "final": "https://github.com/zarazhangrui/codebase-to-course",
+  "title": "GitHub - zarazhangrui/codebase-to-course: A Claude Code skill that turns any codebase into a beautiful, interactive sing"
+ },
+ {
+  "u": "https://github.com/rezored/cubicle-crew",
+  "n": "Cubicle Crew",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/850e333dfcc1.webp",
+  "http": 200,
+  "final": "https://github.com/rezored/cubicle-crew",
+  "title": "GitHub - rezored/cubicle-crew: Your Claude Code agents, living in a tiny pixel-art office. Desktop widget + browser app,"
+ },
+ {
+  "u": "https://aipatternbook.com",
+  "n": "Encyclopedia of Agentic Coding Patterns",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/922aba024d14.webp",
+  "http": 200,
+  "final": "https://aipatternbook.com/",
+  "title": "Encyclopedia of Agentic Coding Patterns"
+ },
+ {
+  "u": "https://github.com/muend/geoai-skills",
+  "n": "geoai-skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/92c4a85bc9e3.webp",
+  "http": 200,
+  "final": "https://github.com/muend/geoai-skills",
+  "title": "GitHub - muend/geoai-skills: Measured Agent Skills for geospatial AI — 18 skills that stop when the data cannot support "
+ },
+ {
+  "u": "https://github.com/i18next/i18next-cli",
+  "n": "i18next-localization",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/9f8dbacb888f.webp",
+  "http": 200,
+  "final": "https://github.com/i18next/i18next-cli",
+  "title": "GitHub - i18next/i18next-cli: A unified, high-performance i18next CLI. · GitHub"
+ },
+ {
+  "u": "https://github.com/oubakiou/mdxg-redline",
+  "n": "MDXG Redline",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b7833e3ee960.webp",
+  "http": 200,
+  "final": "https://github.com/oubakiou/mdxg-redline",
+  "title": "GitHub - oubakiou/mdxg-redline: Inline review tool for MDXG markdown — capture highlighted comments and export them as s"
+ },
+ {
+  "u": "https://github.com/node9-ai/node9-proxy",
+  "n": "Node9",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/773f3698628c.webp",
+  "http": 200,
+  "final": "https://github.com/node9-ai/node9-proxy",
+  "title": "GitHub - node9-ai/node9-proxy: Access control for AI agents. Set what Claude Code, Codex, Gemini, Cursor and any MCP ser"
+ },
+ {
+  "u": "https://github.com/backnotprop/plannotator",
+  "n": "Plannotator",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/09a3e479d01f.webp",
+  "http": 200,
+  "final": "https://github.com/backnotprop/plannotator",
+  "title": "GitHub - backnotprop/plannotator: The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate"
+ },
+ {
+  "u": "https://github.com/anthropics/claude-code/tree/main/plugins/ralph-wiggum",
+  "n": "Ralph Wiggum Plugin",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 404"
+ },
+ {
+  "u": "https://serpapi.com/awesome-claude-code-subagents",
+  "n": "SerpApi",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/3d9b52a3f472.webp",
+  "http": 200,
+  "final": "https://serpapi.com/?utm_source=VoltAgent-awesome-claude-code-subagents",
+  "title": "SerpApi: Google Search API"
+ },
+ {
+  "u": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+  "n": "SuperClaude",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/2f6a3219f7be.webp",
+  "http": 200,
+  "final": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
+  "title": "GitHub - SuperClaude-Org/SuperClaude_Framework: A configuration framework that enhances Claude Code with specialized com"
+ },
+ {
+  "u": "https://github.com/djolex999/vir",
+  "n": "vir",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/4a838e23f5e1.webp",
+  "http": 200,
+  "final": "https://github.com/djolex999/vir",
+  "title": "GitHub - djolex999/vir: Karpathy's LLM Wiki, built from your Claude Code sessions: a folder of markdown you own, Obsidia"
+ },
+ {
+  "u": "https://github.com/mensfeld/code-on-incus",
+  "n": "Code on Incus",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/f333025bc6c2.webp",
+  "http": 200,
+  "final": "https://github.com/coipond/coi",
+  "title": "GitHub - coipond/coi: Give the agent a machine. Just not yours. Each AI coding agent gets its own isolated machine with "
+ },
+ {
+  "u": "https://github.com/bitjaru/styleseed",
+  "n": "StyleSeed",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/f067f63d29d0.webp",
+  "http": 200,
+  "final": "https://github.com/bitjaru/styleseed",
+  "title": "GitHub - bitjaru/styleseed: Open-source design-method engine for Claude Code, Codex & Cursor. One agent skill with 22 in"
+ },
+ {
+  "u": "https://github.com/automatis-tools/agents-can-communicate",
+  "n": "Agents Can Communicate (ACC)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/f557056ed976.webp",
+  "http": 200,
+  "final": "https://github.com/automatis-tools/agents-can-communicate",
+  "title": "GitHub - automatis-tools/agents-can-communicate: Messages between AI coding sessions in different vendors' clients, such"
+ },
+ {
+  "u": "https://github.com/airutorg/airut",
+  "n": "Airut",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/ac1f22151bb6.webp",
+  "http": 200,
+  "final": "https://github.com/airutorg/airut",
+  "title": "GitHub - airutorg/airut: Airut is a system for running Claude Code tasks from email and Slack. It handles workspace prov"
+ },
+ {
+  "u": "https://github.com/tombii/better-ccflare",
+  "n": "better-ccflare",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/88bd7e300128.webp",
+  "http": 200,
+  "final": "https://github.com/tombii/better-ccflare",
+  "title": "GitHub - tombii/better-ccflare: The ultimate CC proxy · GitHub"
+ },
+ {
+  "u": "https://github.com/JuliusBrussee/caveman",
+  "n": "Caveman",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/3fa1090af0f1.webp",
+  "http": 200,
+  "final": "https://github.com/JuliusBrussee/caveman",
+  "title": "GitHub - JuliusBrussee/caveman: why use many token when few token do trick. Skill + local proxy for coding agents: short"
+ },
+ {
+  "u": "https://github.com/ccusage/ccusage",
+  "n": "ccusage",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/55da959328f7.webp",
+  "http": 200,
+  "final": "https://github.com/ccusage/ccusage",
+  "title": "GitHub - ccusage/ccusage: npx ccusage · GitHub"
+ },
+ {
+  "u": "https://github.com/anthropics/claude-code-action",
+  "n": "Claude Code GitHub Action",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/7773ad411618.webp",
+  "http": 200,
+  "final": "https://github.com/anthropics/claude-code-action",
+  "title": "GitHub - anthropics/claude-code-action · GitHub"
+ },
+ {
+  "u": "https://github.com/inoX-Network/claude-code-safety-guard",
+  "n": "Claude Code Safety Guard",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/1c39d15e73ce.webp",
+  "http": 200,
+  "final": "https://github.com/inoX-Network/claude-code-safety-guard",
+  "title": "GitHub - inoX-Network/claude-code-safety-guard: 3-level override system for Claude Code - prevents destructive system op"
+ },
+ {
+  "u": "https://github.com/shengyanlin/claude-overlay",
+  "n": "Claude Overlay",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/3128d8f9df6a.webp",
+  "http": 200,
+  "final": "https://github.com/shengyanlin/claude-overlay",
+  "title": "GitHub - shengyanlin/claude-overlay: A floating, screen-aware Claude Code chat for Windows - it reads your screen to ans"
+ },
+ {
+  "u": "https://github.com/pchalasani/claude-code-tools",
+  "n": "claude-code-tools",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/a4c4e21b0645.webp",
+  "http": 200,
+  "final": "https://github.com/pchalasani/claude-code-tools",
+  "title": "GitHub - pchalasani/claude-code-tools: Practical productivity tools for Claude Code, Codex-CLI, and similar CLI coding a"
+ },
+ {
+  "u": "https://github.com/es617/claude-replay",
+  "n": "claude-replay",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/202a6fc2f97b.webp",
+  "http": 200,
+  "final": "https://github.com/es617/claude-replay",
+  "title": "GitHub - es617/claude-replay: Convert AI coding agent sessions (Claude Code, Cursor, Codex, Gemini, OpenCode, Kimi Code,"
+ },
+ {
+  "u": "https://github.com/getagentseal/codeburn",
+  "n": "Codeburn",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/25514668e5a0.webp",
+  "http": 200,
+  "final": "https://github.com/getagentseal/codeburn",
+  "title": "GitHub - getagentseal/codeburn: Free, local tool to track AI coding token usage and cost across 37 tools and agents (Cla"
+ },
+ {
+  "u": "https://github.com/Barnett-Studios/cxpak",
+  "n": "cxpak",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/1444912bbd23.webp",
+  "http": 200,
+  "final": "https://github.com/Barnett-Studios/cxpak",
+  "title": "GitHub - Barnett-Studios/cxpak: Spends CPU cycles so you don't spend tokens. The LLM gets a briefing packet instead of a"
+ },
+ {
+  "u": "https://github.com/affaan-m/ECC",
+  "n": "Everything Claude Code (ECC)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/3429c7218e4f.webp",
+  "http": 200,
+  "final": "https://github.com/affaan-m/ECC",
+  "title": "GitHub - affaan-m/ECC: The agent harness performance optimization system. Skills, instincts, memory, security, and resea"
+ },
+ {
+  "u": "https://github.com/backstabslash/goccc",
+  "n": "goccc",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/1ed2ce17a16e.webp",
+  "http": 200,
+  "final": "https://github.com/backstabslash/goccc",
+  "title": "GitHub - backstabslash/goccc: Fast, zero-dependency cost calculator and customizable statusline for Claude Code. Single "
+ },
+ {
+  "u": "https://github.com/shareAI-lab/learn-claude-code",
+  "n": "Learn Claude Code",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/c44e27161b7e.webp",
+  "http": 200,
+  "final": "https://github.com/shareAI-lab/learn-claude-code",
+  "title": "GitHub - shareAI-lab/learn-claude-code: Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to "
+ },
+ {
+  "u": "https://github.com/modu-ai/moai-adk",
+  "n": "moai-adk",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/5deda0d80e5a.webp",
+  "http": 200,
+  "final": "https://github.com/modu-ai/moai-adk",
+  "title": "GitHub - modu-ai/moai-adk: Agentic development harness for Claude Code — SPEC-driven plan/run/sync, TRUST 5 quality gate"
+ },
+ {
+  "u": "https://github.com/savvasioakeim/OctoShell",
+  "n": "OctoShell",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/77872c3a2db0.webp",
+  "http": 200,
+  "final": "https://github.com/savvasioakeim/OctoShell",
+  "title": "GitHub - savvasioakeim/OctoShell: A desktop workspace for running coding agents on Windows and macOS. Each task gets its"
+ },
+ {
+  "u": "https://github.com/plur-ai/plur",
+  "n": "PLUR",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/d7058e8d5612.webp",
+  "http": 200,
+  "final": "https://github.com/plur-ai/plur",
+  "title": "GitHub - plur-ai/plur: Shared memory for AI agents · GitHub"
+ },
+ {
+  "u": "https://github.com/vkuprin/ralph-harness",
+  "n": "ralph-harness",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/d64e6b2974ed.webp",
+  "http": 200,
+  "final": "https://github.com/vkuprin/ralph-harness",
+  "title": "GitHub - vkuprin/ralph-harness: Runs Claude Code in a loop for days. Every iteration is a fresh claude -p, and a commit "
+ },
+ {
+  "u": "https://github.com/HeyRenan/showreel",
+  "n": "showreel",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/9a5742e237ad.webp",
+  "http": 200,
+  "final": "https://github.com/HeyRenan/showreel",
+  "title": "GitHub - HeyRenan/showreel: Claude Code plugin for visual docs — annotated screenshots, feature demos, flow walkthrough "
+ },
+ {
+  "u": "https://github.com/inhouseseo/superseo-skills",
+  "n": "SuperSEO Skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/0e72ba8bbbc7.webp",
+  "http": 200,
+  "final": "https://github.com/inhouseseo/superseo-skills",
+  "title": "GitHub - inhouseseo/superseo-skills: 11 Claude skills for SEO: page audits, linkbuilding, article writing, E-E-A-T audit"
+ },
+ {
+  "u": "https://github.com/nicobailon/visual-explainer",
+  "n": "visual-explainer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/bbfad29ce25e.webp",
+  "http": 200,
+  "final": "https://github.com/nicobailon/visual-explainer",
+  "title": "GitHub - nicobailon/visual-explainer: Agent skill that generates rich HTML pages or slide decks for diagrams, diff revie"
+ },
+ {
+  "u": "https://github.com/dagger/container-use",
+  "n": "Container Use",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/1f102a85d36b.webp",
+  "http": 200,
+  "final": "https://github.com/dagger/container-use",
+  "title": "GitHub - dagger/container-use: Development environments for coding agents. Enable multiple agents to work safely and ind"
+ },
+ {
+  "u": "https://github.com/mag123c/toktrack",
+  "n": "toktrack",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/de33b6b575d1.webp",
+  "http": 200,
+  "final": "https://github.com/mag123c/toktrack",
+  "title": "GitHub - mag123c/toktrack: Ultra-fast token & cost tracker for LLM Token Usage (e.g. Claude Code) · GitHub"
+ },
+ {
+  "u": "https://buy.polar.sh/polar_cl_yAj2XSCMpSY3vYTcoymlT102uGuJIAKgAI6134QYG9n",
+  "n": "agents Verified waitlist",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/144cb1e9cab8.webp",
+  "http": 200,
+  "final": "https://polar.sh/checkout/polar_c_WWTP7z6Bi2Hg5gJ8yV3blKMY399lvM55Zlvm03SMTE5",
+  "title": "Major 7 Apps | agents Verified waitlist"
+ },
+ {
+  "u": "https://github.com/multica-ai/andrej-karpathy-skills",
+  "n": "andrej-karpathy-skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b6773085f128.webp",
+  "http": 200,
+  "final": "https://github.com/multica-ai/andrej-karpathy-skills",
+  "title": "GitHub - multica-ai/andrej-karpathy-skills: A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej"
+ },
+ {
+  "u": "https://arps18.github.io/posts/claude-code-mastery",
+  "n": "Beyond the Prompt: Claude Code",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/1f01e3c3ecc4.webp",
+  "http": 200,
+  "final": "https://arps18.github.io/posts/claude-code-mastery/",
+  "title": "Beyond the Prompt: Claude Code | Arpan Patel"
+ },
+ {
+  "u": "https://github.com/lookfree/cc-harness",
+  "n": "CC Harness",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/ebd28f462f6c.webp",
+  "http": 200,
+  "final": "https://github.com/lookfree/cc-harness",
+  "title": "GitHub - lookfree/cc-harness: Desktop workbench for Claude Code — live subagent topology, token cost breakdown with dril"
+ },
+ {
+  "u": "https://github.com/educlopez/ccvitals",
+  "n": "ccvitals",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/467dc399ea6e.webp",
+  "http": 200,
+  "final": "https://github.com/educlopez/ccvitals",
+  "title": "GitHub - educlopez/ccvitals: The prettiest statusline for Claude Code — pure bash, never blocks your prompt. Usage quota"
+ },
+ {
+  "u": "https://github.com/zebbern/claude-code-guide",
+  "n": "Claude Code Guide",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/6b313b8f812e.webp",
+  "http": 200,
+  "final": "https://github.com/zebbern/claude-code-guide",
+  "title": "GitHub - zebbern/claude-code-guide: Claude Code Guide - Setup, Commands, workflows, agents, skills & tips-n-tricks from "
+ },
+ {
+  "u": "https://github.com/kenryu42/claude-code-safety-net",
+  "n": "Claude Code Safety Net",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/03f9522a2401.webp",
+  "http": 200,
+  "final": "https://github.com/kenryu42/cc-safety-net",
+  "title": "GitHub - kenryu42/cc-safety-net: A pre-execution guard for AI coding agents. It blocks destructive Git and file system c"
+ },
+ {
+  "u": "https://github.com/smtg-ai/claude-squad",
+  "n": "Claude Squad",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/91e14db81de7.webp",
+  "http": 200,
+  "final": "https://github.com/smtg-ai/claude-squad",
+  "title": "GitHub - smtg-ai/claude-squad: Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp. · GitHub"
+ },
+ {
+  "u": "https://github.com/congmnguyen/claude-code-wsl2-setup",
+  "n": "claude-code-wsl2-setup",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/adc49edd26e3.webp",
+  "http": 200,
+  "final": "https://github.com/congmnguyen/claude-code-wsl2-setup",
+  "title": "GitHub - congmnguyen/claude-code-wsl2-setup: Guides and scripts for Claude Code on WSL2: screenshot paste, Windows notif"
+ },
+ {
+  "u": "https://github.com/m1ckc3s/claude-status-bar",
+  "n": "claude-status-bar",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/cce4687d8fb9.webp",
+  "http": 200,
+  "final": "https://github.com/m1ckc3s/claude-status-bar",
+  "title": "GitHub - m1ckc3s/claude-status-bar: Menu bar status indicator for Claude Code · GitHub"
+ },
+ {
+  "u": "https://github.com/skills-directory/skill-codex",
+  "n": "Codex Skill",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/501ac9314546.webp",
+  "http": 200,
+  "final": "https://github.com/skills-directory/skill-codex",
+  "title": "GitHub - skills-directory/skill-codex: A claude code skill to delegate prompts to codex · GitHub"
+ },
+ {
+  "u": "https://github.com/dailydotdev/daily",
+  "n": "daily.dev",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/a3c13a30cd76.webp",
+  "http": 200,
+  "final": "https://github.com/dailydotdev/daily",
+  "title": "GitHub - dailydotdev/daily: daily.dev is the personalized developer news feed and community. Get the best tech content f"
+ },
+ {
+  "u": "https://github.com/LukeRenton/explore-claude-code",
+  "n": "explore-claude-code",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/efcfa77a8351.webp",
+  "http": 200,
+  "final": "https://github.com/LukeRenton/explore-claude-code",
+  "title": "GitHub - LukeRenton/explore-claude-code: Learn Claude Code by exploring it as it was designed - interactive IDE-style do"
+ },
+ {
+  "u": "https://github.com/Myr-Aya/GouvernAI-claude-code-plugin",
+  "n": "GouvernAI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/6584825843f8.webp",
+  "http": 200,
+  "final": "https://github.com/Myr-Aya/GouvernAI-claude-code-plugin",
+  "title": "GitHub - Myr-Aya/GouvernAI-claude-code-plugin: Runtime guardrails for Claude Code. Auto-approve what's safe, gate what's"
+ },
+ {
+  "u": "https://github.com/hluaguo/learn-faster-kit",
+  "n": "learn-faster-kit",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/279956d0c772.webp",
+  "http": 200,
+  "final": "https://github.com/hluaguo/learn-faster-kit",
+  "title": "GitHub - hluaguo/learn-faster-kit: AI-powered learning coach with spaced repetition with Claude Code - master any knowle"
+ },
+ {
+  "u": "https://github.com/AmadeusBio-ai/Molecular_Animation",
+  "n": "Molecular Animation",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/b7d05a906425.webp",
+  "http": 200,
+  "final": "https://github.com/AmadeusBio-ai/Molecular_Animation",
+  "title": "GitHub - AmadeusBio-ai/Molecular_Animation: Molecular and protein animation in Blender: an open-source Python pipeline t"
+ },
+ {
+  "u": "https://github.com/illusionaireal/oh-my-patent",
+  "n": "oh-my-patent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/1c3b42b974cb.webp",
+  "http": 200,
+  "final": "https://github.com/illusionaireal/oh-my-patent",
+  "title": "GitHub - illusionaireal/oh-my-patent: 🏛️ The patent plugin for AI coding agents — turn technical ideas into patent discl"
+ },
+ {
+  "u": "https://github.com/sara-star-quant/presence",
+  "n": "presence",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/325fcf979a98.webp",
+  "http": 200,
+  "final": "https://github.com/sara-star-quant/presence",
+  "title": "GitHub - sara-star-quant/presence: Per-repo memory, outcome telemetry, and a calibrated-confidence gate for Claude Code,"
+ },
+ {
+  "u": "https://github.com/mikeyobrien/ralph-orchestrator",
+  "n": "ralph-orchestrator",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/c6f85add525c.webp",
+  "http": 200,
+  "final": "https://github.com/mikeyobrien/ralph-orchestrator",
+  "title": "GitHub - mikeyobrien/ralph-orchestrator: An improved implementation of the Ralph Wiggum technique for autonomous AI agen"
+ },
+ {
+  "u": "https://github.com/cesarandreslopez/sidekick-for-claude-max",
+  "n": "Sidekick for Max",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/19a8db208b0e.webp",
+  "http": 200,
+  "final": "https://github.com/cesarandreslopez/sidekick-agent-hub",
+  "title": "GitHub - cesarandreslopez/sidekick-agent-hub: See what your AI coding agents are doing and what they cost. Live activity"
+ },
+ {
+  "u": "https://github.com/nizos/tdd-guard",
+  "n": "TDD Guard",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/227ff956f00c.webp",
+  "http": 200,
+  "final": "https://github.com/nizos/tdd-guard",
+  "title": "GitHub - nizos/tdd-guard: Automated TDD enforcement for Claude Code · GitHub"
+ },
+ {
+  "u": "https://github.com/Alisa0808/vox-director",
+  "n": "Vox director skill",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/claude-code-agents-commands-hooks/10ba905d1887.webp",
+  "http": 200,
+  "final": "https://github.com/Alisa0808/vox-director",
+  "title": "GitHub - Alisa0808/vox-director: Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated e"
+ }
+]
