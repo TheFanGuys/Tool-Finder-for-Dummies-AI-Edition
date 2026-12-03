@@ -15,6 +15,7 @@
   const cache = new Map();          // query text -> Map(url -> cosine)
   let pending = null, timer = 0;
 
+  const redraw = () => { if (typeof window.TFRedraw === 'function') window.TFRedraw(); };
   const statusEl = () => document.getElementById('aiStatus');
 
   function setStatus(state, text) {
@@ -34,7 +35,7 @@
     btn.onclick = () => {
       enabled = !enabled;
       try { localStorage.setItem(PREF_KEY, enabled ? 'on' : 'off'); } catch (e) {}
-      if (typeof draw === 'function') draw();
+      redraw();
       idle();
     };
     el.append(dot, msg, btn);
@@ -100,7 +101,7 @@
       const found = compute(text);
       pending = null;
       const ms = Math.max(1, Math.round(performance.now() - t0));
-      if (typeof draw === 'function') draw();
+      redraw();
       setStatus('ready', `AI search found ${found.size} close matches in ${ms} ms, right on your device.`);
     }, model ? 250 : 450);
   }
