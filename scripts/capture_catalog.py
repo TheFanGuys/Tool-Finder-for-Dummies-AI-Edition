@@ -80,7 +80,9 @@ def run(args):
             if p:
                 ev=evidence.get((row['name'],row['url'],row.get('preview')))
                 # Only explicitly selected, non-evidenced SVG placeholders may be replaced.
-                if ev or not getattr(args,'replace_svg',False) or p.suffix.lower()!='.svg' or row.get('previewKind')=='source' or 'actual source' in row.get('accessNote','').lower():
+                approved=getattr(args,'replace_paths',set())
+                eligible=(getattr(args,'replace_svg',False) and p.suffix.lower()=='.svg') or row.get('preview') in approved
+                if ev or not eligible or row.get('previewKind')=='source' or 'actual source' in row.get('accessNote','').lower() or 'actual screenshot' in row.get('accessNote','').lower():
                     save(k,{**base,'status':'preserved_verified' if ev else 'preserved_unverified','image':row['preview'],'reason':'Existing image retained; audit match' if ev else 'Existing image retained; provenance needs review'}); continue
             if old.get('status')=='captured' and (out/(k+'.webp')).is_file() and digest((out/(k+'.webp')).read_bytes())==old.get('sha256'): continue
             if old.get('status') in ('unavailable','duplicate') and not args.retry: continue
@@ -110,6 +112,7 @@ def run(args):
         browser.close()
     print(json.dumps({'attempted':count,'records':len(records),'statusCounts':{s:sum(v['status']==s for v in records.values()) for s in sorted({v['status'] for v in records.values()})}},indent=2))
 if __name__=='__main__':
-    p=argparse.ArgumentParser(); p.add_argument('--root',required=True); p.add_argument('--out',required=True); p.add_argument('--category',action='append'); p.add_argument('--limit',type=int,default=25); p.add_argument('--delay',type=float,default=3); p.add_argument('--distance',type=int,default=4); p.add_argument('--retry',action='store_true'); p.add_argument('--replace-svg',action='store_true'); p.add_argument('--include-expanded',action='store_true'); p.add_argument('--chrome'); a=p.parse_args();
+    p=argparse.ArgumentParser(); p.add_argument('--root',required=True); p.add_argument('--out',required=True); p.add_argument('--category',action='append'); p.add_argument('--limit',type=int,default=25); p.add_argument('--delay',type=float,default=3); p.add_argument('--distance',type=int,default=4); p.add_argument('--retry',action='store_true'); p.add_argument('--replace-svg',action='store_true'); p.add_argument('--include-expanded',action='store_true'); p.add_argument('--replace-list',type=Path); p.add_argument('--chrome'); a=p.parse_args();
     if a.limit<1 or a.delay<1 or not 0<=a.distance<=64: p.error('Invalid limit, delay or distance')
+    a.replace_paths=set(json.loads(a.replace_list.read_text())) if a.replace_list else set()
     run(a)
