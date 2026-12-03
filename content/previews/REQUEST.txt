@@ -1,1 +1,9 @@
-AI tools & LLM apps
+AI agents
+No-code / low-code
+Claude Code (agents, commands, hooks)
+Design resources
+Self-hosted apps
+Python
+Dev tools, APIs & lists
+Agent skills
+MCP servers
