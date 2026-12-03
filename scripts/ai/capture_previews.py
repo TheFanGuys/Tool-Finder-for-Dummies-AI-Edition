@@ -45,10 +45,10 @@ def same_site(a, b):
 def capture(page, url):
     resp = page.goto(url, wait_until="domcontentloaded", timeout=35000)
     try:
-        page.wait_for_load_state("networkidle", timeout=8000)
+        page.wait_for_load_state("networkidle", timeout=5000)
     except Exception:
         pass
-    page.wait_for_timeout(1200)
+    page.wait_for_timeout(800)
     status = resp.status if resp else 0
     final = page.url
     title = page.title() or ""
@@ -98,6 +98,8 @@ def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     retry = "--retry" in sys.argv
     limit = int(next((a.split("=")[1] for a in sys.argv if a.startswith("--limit=")), "100000"))
+    shard = next((a.split("=")[1] for a in sys.argv if a.startswith("--shard=")), None)  # "k/n": capture only, no catalog edits
+    merge = "--merge" in sys.argv  # fold shard reports into the catalog
     lib_path = ROOT / "deep-library.json"
     rows = json.loads(lib_path.read_text(encoding="utf-8"))
     for cat in args:
@@ -108,8 +110,24 @@ def main():
         rep_dir.mkdir(parents=True, exist_ok=True)
         rep_path = rep_dir / f"{cs}.json"
         report = {r["u"]: r for r in json.loads(rep_path.read_text())} if rep_path.exists() else {}
-        todo = [r for r in rows if r["c"] == cat and not r.get("i")
-                and (retry or report.get(r["u"], {}).get("status") != "failed")][:limit]
+        if merge:
+            for f in sorted(rep_dir.glob(f"{cs}.shard-*.json")):
+                for e in json.loads(f.read_text()):
+                    report[e["u"]] = e
+                f.unlink()
+            by_u = {r["u"]: r for r in rows}
+            for e in report.values():
+                if e["status"] == "captured" and e["u"] in by_u and (ROOT / e["image"]).is_file():
+                    by_u[e["u"]]["i"] = e["image"]
+            todo = []
+        else:
+            todo = None
+        if todo is None:
+            todo = [r for r in rows if r["c"] == cat and not r.get("i")
+                    and (retry or report.get(r["u"], {}).get("status") != "failed")][:limit]
+            if shard:
+                k, n = map(int, shard.split("/"))
+                todo = todo[k::n]
         print(f"{cat}: {len(todo)} to capture")
         hashes = {}
         with sync_playwright() as pw:
@@ -133,16 +151,22 @@ def main():
                     hashes[digest] = u
                     name = hashlib.sha1(u.encode()).hexdigest()[:12] + ".webp"
                     (img_dir / name).write_bytes(data)
-                    r["i"] = f"assets/previews/{cs}/{name}"
-                    entry.update(status="captured", image=r["i"], http=status, final=final, title=title[:120])
+                    if not shard:
+                        r["i"] = f"assets/previews/{cs}/{name}"
+                    entry.update(status="captured", image=f"assets/previews/{cs}/{name}", http=status, final=final, title=title[:120])
                 except Exception as e:
                     entry.update(status="failed", reason=str(e).splitlines()[0][:200])
                 finally:
                     page.close()
                 report[u] = entry
                 print(f"[{n}/{len(todo)}] {entry['status']:8} {u[:90]} {entry.get('reason', '')}")
-                time.sleep(0.6 if host(u) == "github.com" else 1.2)
+                time.sleep(0.5)
             browser.close()
+        if shard:
+            done = [report[r["u"]] for r in todo]
+            (rep_dir / f"{cs}.shard-{shard.split('/')[0]}.json").write_text(json.dumps(done, indent=1, ensure_ascii=False), encoding="utf-8")
+            print(f"shard {shard}: {sum(e['status'] == 'captured' for e in done)}/{len(done)} captured")
+            continue
         rep_path.write_text(json.dumps(list(report.values()), indent=1, ensure_ascii=False), encoding="utf-8")
         lib_path.write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
         got = [(r["n"], ROOT / r["i"]) for r in rows if r["c"] == cat and r.get("i", "").startswith("assets/previews/")]
