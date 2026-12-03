@@ -3523,11 +3523,12 @@
   "u": "https://chatgpt.com/gpts/editor",
   "n": "GPT Builder",
   "checked": "2026-12-03",
-  "status": "captured",
-  "image": "assets/previews/ai-tools-llm-apps/f523020f2163.webp",
+  "status": "failed",
+  "image": null,
   "http": 200,
   "final": "https://chatgpt.com/auth/login?next=%2Fgpts%2Feditor",
-  "title": "ChatGPT"
+  "title": "ChatGPT",
+  "reason": "Login page only (ChatGPT sign-in); no public page to show"
  },
  {
   "u": "https://magic-app-generator.wasp-lang.dev/",
