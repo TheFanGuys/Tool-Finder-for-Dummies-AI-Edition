@@ -1,0 +1,5054 @@
+[
+ {
+  "u": "https://ai.gendigital.com/agent-trust-hub",
+  "n": "Agent Trust Hub",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/5417af3785c1.webp",
+  "http": 200,
+  "final": "https://ai.gendigital.com/agent-trust-hub",
+  "title": "Agent Trust Hub | Gen"
+ },
+ {
+  "u": "https://github.com/Code-and-Sorts/awesome-copilot-agents",
+  "n": "Copilot Agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2a48abfef146.webp",
+  "http": 200,
+  "final": "https://github.com/Code-and-Sorts/awesome-copilot-agents",
+  "title": "GitHub - Code-and-Sorts/awesome-copilot-agents: ✨ A curated list of awesome GitHub instructions, prompt, skills, MCPs an"
+ },
+ {
+  "u": "https://www.lilbots.io/",
+  "n": "lil'bots",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/6de37e5d3ed1.webp",
+  "http": 200,
+  "final": "https://www.lilbots.io/",
+  "title": "lil'bots | AI Powered Agents for Everyone"
+ },
+ {
+  "u": "https://webscraping.ai/",
+  "n": "WebScraping.AI",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Login, bot check or error page"
+ },
+ {
+  "u": "https://agentisend.com/docs",
+  "n": "AgentiSend",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ad32f72a0b1a.webp",
+  "http": 200,
+  "final": "https://agentisend.com/docs",
+  "title": "AgentiSend docs — transactional email API reference"
+ },
+ {
+  "u": "https://ai-law-tracker.com/developers",
+  "n": "AI Law Tracker",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 402"
+ },
+ {
+  "u": "https://alphai.io/developers",
+  "n": "AlphaAI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/13a11c482dbc.webp",
+  "http": 200,
+  "final": "https://alphai.io/developers",
+  "title": "Free Stock News API — Financial News API for Bots & Agents | AlphAI"
+ },
+ {
+  "u": "https://artificialintelligencejobs.co/developers",
+  "n": "Artificial Intelligence Jobs",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/30cb4f9322f6.webp",
+  "http": 200,
+  "final": "https://artificialintelligencejobs.co/developers",
+  "title": "Developers & API - Live AI Jobs | Artificial Intelligence Jobs"
+ },
+ {
+  "u": "https://github.com/fatihkc/awesome-agentic-engineering",
+  "n": "awesome-agentic-engineering",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c0384112769c.webp",
+  "http": 200,
+  "final": "https://github.com/fatihkc/awesome-agentic-engineering",
+  "title": "GitHub - fatihkc/awesome-agentic-engineering: A curated guide to agentic engineering: building and shipping software by "
+ },
+ {
+  "u": "https://github.com/yenanjing/awesome-ai-for-science",
+  "n": "awesome-ai-for-science",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ddc899c1c6c7.webp",
+  "http": 200,
+  "final": "https://github.com/yenanjing/awesome-ai-for-science",
+  "title": "GitHub - yenanjing/awesome-ai-for-science: A curated list of awesome projects using AI to automate scientific research —"
+ },
+ {
+  "u": "https://github.com/kimtth/awesome-azure-openai-copilot",
+  "n": "awesome-azure-openai-copilot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8ead770f62f9.webp",
+  "http": 200,
+  "final": "https://github.com/kimtth/awesome-azure-openai-copilot",
+  "title": "GitHub - kimtth/awesome-azure-openai-copilot: 🔷A curated list of awesome Azure OpenAI🌀and Microsoft Copilot✈️. Monthly U"
+ },
+ {
+  "u": "https://github.com/x-zheng16/Awesome-Embodied-AI-Safety",
+  "n": "Awesome-Embodied-AI-Safety",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/df0447530871.webp",
+  "http": 200,
+  "final": "https://github.com/x-zheng16/Awesome-Embodied-AI-Safety",
+  "title": "GitHub - x-zheng16/Awesome-Embodied-AI-Safety: Safety in Embodied AI: A Survey of Risks, Attacks, and Defenses | 500+ Pa"
+ },
+ {
+  "u": "https://github.com/leezythu/Awesome-Harness-Self-Improvement",
+  "n": "Awesome-Harness-Self-Improvement",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/70e70ffb949a.webp",
+  "http": 200,
+  "final": "https://github.com/leezythu/Awesome-Harness-Self-Improvement",
+  "title": "GitHub - leezythu/Awesome-Harness-Self-Improvement: A curated reading list on harness engineering for recursive self-imp"
+ },
+ {
+  "u": "https://github.com/online-ml/awesome-online-machine-learning",
+  "n": "awesome-online-machine-learning",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d19c582c4d16.webp",
+  "http": 200,
+  "final": "https://github.com/online-ml/awesome-online-machine-learning",
+  "title": "GitHub - online-ml/awesome-online-machine-learning: :bookmark_tabs: Online machine learning resources · GitHub"
+ },
+ {
+  "u": "https://github.com/BNLNPPS/awesome-terminals-ai",
+  "n": "awesome-terminals-ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/49665d0b416a.webp",
+  "http": 200,
+  "final": "https://github.com/BNLNPPS/awesome-terminals-ai",
+  "title": "GitHub - BNLNPPS/awesome-terminals-ai: A curated collection of AI-powered tools for terminal · GitHub"
+ },
+ {
+  "u": "https://github.com/blockvectra/mcp",
+  "n": "BlockVectra",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/583a50fe749b.webp",
+  "http": 200,
+  "final": "https://github.com/blockvectra/mcp",
+  "title": "GitHub - blockvectra/mcp: BlockVectra MCP for AI agents: Robinhood Chain and multi-chain EVM RPC; keyless docs/discovery"
+ },
+ {
+  "u": "https://github.com/WilliamAGH/brief",
+  "n": "Brief",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8782bf1ae315.webp",
+  "http": 200,
+  "final": "https://github.com/WilliamAGH/brief",
+  "title": "GitHub - WilliamAGH/brief: ChatGPT in your terminal: slash commands, any OpenAI model, local tools, fast and beautiful T"
+ },
+ {
+  "u": "https://wso2.com/choreo/",
+  "n": "Choreo",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to choreolabs.com"
+ },
+ {
+  "u": "https://www.cloudmersive.com/image-recognition-and-processing-api",
+  "n": "Cloudmersive",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c5b89bb8f74e.webp",
+  "http": 200,
+  "final": "https://www.cloudmersive.com/image-recognition-and-processing-api",
+  "title": "Image Recognition and Processing API - Cloudmersive APIs"
+ },
+ {
+  "u": "https://github.com/zukixa/cool-ai-stuff",
+  "n": "cool-ai-stuff",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/cba46515bac7.webp",
+  "http": 200,
+  "final": "https://github.com/zukixa/cool-ai-stuff",
+  "title": "GitHub - zukixa/cool-ai-stuff: This repository contains a list of free to use AI APIs and sites. We are NOT endorsing AN"
+ },
+ {
+  "u": "https://www.curecancerwithai.com/developers",
+  "n": "Cure Cancer With AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9feb5b0c2bce.webp",
+  "http": 200,
+  "final": "https://www.curecancerwithai.com/developers",
+  "title": "Developer API | Cure Cancer With AI"
+ },
+ {
+  "u": "https://degoo.com/",
+  "n": "degoo.com",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/7d75a823ad82.webp",
+  "http": 200,
+  "final": "https://degoo.com/",
+  "title": "100 GB free cloud storage - more than Dropbox, Google Drive and OneDrive combined | Degoo Cloud - Life's best memories"
+ },
+ {
+  "u": "https://mydreamthreads.xyz/dream-interpretation-api",
+  "n": "DreamThreads",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://mydreamthreads.xyz/dream-interpretation-api"
+ },
+ {
+  "u": "https://evalship.com",
+  "n": "evalship",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/671ee1896f3f.webp",
+  "http": 200,
+  "final": "https://evalship.com/",
+  "title": "evalship | Simple LLM observability and evals"
+ },
+ {
+  "u": "https://fixragent.com/docs",
+  "n": "fixRAgent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2de4ad669134.webp",
+  "http": 200,
+  "final": "https://fixragent.com/docs",
+  "title": "fixRAgent triage API — Developers"
+ },
+ {
+  "u": "https://futureagi.com",
+  "n": "Future AGI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/fbae1fe56754.webp",
+  "http": 200,
+  "final": "https://futureagi.com/",
+  "title": "Future AGI | AI Agents hallucinate, fix it faster."
+ },
+ {
+  "u": "https://gizmoanalytics.io/",
+  "n": "Gizmo Analytics",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/edddb1559f1b.webp",
+  "http": 200,
+  "final": "https://gizmoanalytics.io/",
+  "title": "Gizmo Analytics: Web Analytics Dashboard, Free, No Cookies"
+ },
+ {
+  "u": "https://github.com/mithraeums/hako-edit",
+  "n": "hake",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/15a25d50b3f7.webp",
+  "http": 200,
+  "final": "https://github.com/mithraeums/hako-edit",
+  "title": "GitHub - mithraeums/hako-edit: A minimalistic modal terminal editor in a single C file. Vim flavored, 19 themes, 40+ lan"
+ },
+ {
+  "u": "https://i-gaming.tools/docs/mcp/",
+  "n": "iGaming Tools",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/60a6a11b3e83.webp",
+  "http": 200,
+  "final": "https://i-gaming.tools/docs/mcp/",
+  "title": "MCP Server — iGaming Tools Developer Docs"
+ },
+ {
+  "u": "https://instabox.sh/",
+  "n": "InstaBox",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/009fb77b5a2f.webp",
+  "http": 200,
+  "final": "https://instabox.sh/",
+  "title": "InstaBox · Cloud Computers for AI Agents"
+ },
+ {
+  "u": "https://kardinal.ai/",
+  "n": "Kardinal",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ff1d5a568e61.webp",
+  "http": 200,
+  "final": "https://kardinal.ai/",
+  "title": "Kardinal, Route Optimization API for Developers & Agents"
+ },
+ {
+  "u": "https://laya.harshad.eu.org",
+  "n": "Laya Decision Gateway",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/bf2b7ac2e790.webp",
+  "http": 200,
+  "final": "https://laya.harshad.eu.org/",
+  "title": "Laya AI Decision Gateway — Discontinued"
+ },
+ {
+  "u": "https://github.com/longbridge/longbridge-terminal",
+  "n": "longbridge-terminal",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c1a1eb411ed0.webp",
+  "http": 200,
+  "final": "https://github.com/longbridge/longbridge-terminal",
+  "title": "GitHub - longbridge/longbridge-terminal: AI-native CLI for the Longbridge trading platform with real-time market data, p"
+ },
+ {
+  "u": "https://publicapis.lol/mcp?utm_source=github&utm_medium=readme&utm_campaign=public-apis",
+  "n": "MCP servers",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/e460ff7804d4.webp",
+  "http": 200,
+  "final": "https://publicapis.lol/mcp?utm_source=github&utm_medium=readme&utm_campaign=public-apis",
+  "title": "MCP Servers & Free APIs for AI Agents"
+ },
+ {
+  "u": "https://github.com/jhonnysabino/moedux-agent-tools",
+  "n": "Moedux",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c2fad306920a.webp",
+  "http": 200,
+  "final": "https://github.com/jhonnysabino/moedux-agent-tools",
+  "title": "GitHub - jhonnysabino/moedux-agent-tools: Ferramentas agent-facing do Moedux: skill do CLI, contrato OpenAPI e guias de "
+ },
+ {
+  "u": "https://www.nonobench.com/how-it-works",
+  "n": "Nonobench",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/53b6d3631596.webp",
+  "http": 200,
+  "final": "https://www.nonobench.com/how-it-works",
+  "title": "How it works | Nonobench"
+ },
+ {
+  "u": "https://theopenapps.com/docs/api",
+  "n": "OpenApps",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/53b9e6abd584.webp",
+  "http": 200,
+  "final": "https://theopenapps.com/docs/api",
+  "title": "API v1: AI app store data as JSON · OpenApps"
+ },
+ {
+  "u": "https://orshot.com",
+  "n": "Orshot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/02b40ec75d6c.webp",
+  "http": 200,
+  "final": "https://orshot.com/",
+  "title": "Orshot – API for Automated Image, PDF and Video Generation"
+ },
+ {
+  "u": "https://planvortex.com",
+  "n": "PlanVortex",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/550924d400ff.webp",
+  "http": 200,
+  "final": "https://planvortex.com/",
+  "title": "PlanVortex | La IA escribe tus publicaciones y las publica"
+ },
+ {
+  "u": "https://publora.com",
+  "n": "Publora",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/0adcb836f3df.webp",
+  "http": 200,
+  "final": "https://publora.com/",
+  "title": "Publora — Social Media Scheduler & Publishing API for AI Agents"
+ },
+ {
+  "u": "https://github.com/Detrol/quorum-cli",
+  "n": "Quorum",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/47037cef41f0.webp",
+  "http": 200,
+  "final": "https://github.com/Detrol/quorum-cli",
+  "title": "GitHub - Detrol/quorum-cli: Multi-agent AI discussion CLI for structured debates between LLMs · GitHub"
+ },
+ {
+  "u": "https://repeato.app/",
+  "n": "Repeato",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/37cbef864a65.webp",
+  "http": 200,
+  "final": "https://www.repeato.app/en/",
+  "title": "Repeato | No-code mobile and web test automation"
+ },
+ {
+  "u": "https://rudderstack.com/",
+  "n": "RudderStack",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/708a43eea6ce.webp",
+  "http": 200,
+  "final": "https://www.rudderstack.com/",
+  "title": "RudderStack | The Agentic Customer Data Platform"
+ },
+ {
+  "u": "https://shapelessai.com/docs/mcp",
+  "n": "ShapelessAI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9dccfc7856ff.webp",
+  "http": 200,
+  "final": "https://shapelessai.com/docs/mcp",
+  "title": "MCP server - documentation | ShapelessAI"
+ },
+ {
+  "u": "https://soloist.ai",
+  "n": "Solo",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/525e2cade130.webp",
+  "http": 200,
+  "final": "https://soloist.ai/",
+  "title": "Solo has shut down"
+ },
+ {
+  "u": "https://www.supermaven.com/",
+  "n": "Supermaven",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 402"
+ },
+ {
+  "u": "https://tensorfeed.ai/developers",
+  "n": "TensorFeed",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b35b0c3e3d53.webp",
+  "http": 200,
+  "final": "https://tensorfeed.ai/developers",
+  "title": "Developer Docs & API | TensorFeed.ai"
+ },
+ {
+  "u": "https://tools.yukai.uk/llms.txt",
+  "n": "TidyTools",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/52a0cbb4ef1f.webp",
+  "http": 200,
+  "final": "https://tools.yukai.uk/llms.txt",
+  "title": ""
+ },
+ {
+  "u": "https://github.com/Vertisky/toolalize-mcp",
+  "n": "Toolalize",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/fd4aab8e6edf.webp",
+  "http": 200,
+  "final": "https://github.com/Vertisky/toolalize-mcp",
+  "title": "GitHub - Vertisky/toolalize-mcp: MCP server for Toolalize — free unit & live currency conversion tools (https://toolaliz"
+ },
+ {
+  "u": "https://trigger.dev",
+  "n": "Trigger.dev",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/e77cf38801c6.webp",
+  "http": 200,
+  "final": "https://trigger.dev/",
+  "title": "Trigger.dev | The open source platform for durable AI agents"
+ },
+ {
+  "u": "https://vedintelastroapi.com/docs",
+  "n": "VedIntel™ AstroAPI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b85d5b1819fc.webp",
+  "http": 200,
+  "final": "https://vedintelastroapi.com/docs",
+  "title": "API Documentation — Vedic & Vastu Endpoints | VedIntel™ AstroAPI"
+ },
+ {
+  "u": "https://watchgoose.com",
+  "n": "Watchgoose",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a8fb7d1ea413.webp",
+  "http": 200,
+  "final": "https://watchgoose.com/",
+  "title": "Watchgoose — Cron Job Monitoring, Backup & AI Alerts"
+ },
+ {
+  "u": "https://github.com/asheshgoplani/agent-deck",
+  "n": "agent-deck",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/52171bb25611.webp",
+  "http": 200,
+  "final": "https://github.com/asheshgoplani/agent-deck",
+  "title": "GitHub - asheshgoplani/agent-deck: Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, "
+ },
+ {
+  "u": "https://github.com/likedan/Awesome-CoreML-Models",
+  "n": "Core ML Models",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/3dbd00a19f81.webp",
+  "http": 200,
+  "final": "https://github.com/likedan/Awesome-CoreML-Models",
+  "title": "GitHub - likedan/Awesome-CoreML-Models: Largest list of models for Core ML (for iOS 11+) · GitHub"
+ },
+ {
+  "u": "https://github.com/arbox/machine-learning-with-ruby",
+  "n": "ML with Ruby",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9bdcc98d165a.webp",
+  "http": 200,
+  "final": "https://github.com/arbox/machine-learning-with-ruby",
+  "title": "GitHub - arbox/machine-learning-with-ruby: Curated list: Resources for machine learning in Ruby · GitHub"
+ },
+ {
+  "u": "https://github.com/x-cmd/x-cmd",
+  "n": "x-cmd",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/630760d51f33.webp",
+  "http": 200,
+  "final": "https://github.com/x-cmd/x-cmd",
+  "title": "GitHub - x-cmd/x-cmd: Shell Superpowers for AI Agents. · GitHub"
+ },
+ {
+  "u": "https://agentpay-lookup.agentpay-apis.workers.dev",
+  "n": "AgentPay Domain Lookup",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a726374faac8.webp",
+  "http": 200,
+  "final": "https://agentpay-lookup.agentpay-apis.workers.dev/",
+  "title": "Domain & Network Lookup"
+ },
+ {
+  "u": "https://aimastering.com/api_docs/",
+  "n": "AI Mastering",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/afe03da19e6b.webp",
+  "http": 200,
+  "final": "https://aimastering.com/api_docs/",
+  "title": "AI Mastering - API Document"
+ },
+ {
+  "u": "https://answerline.dev",
+  "n": "AnswerLine",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9d83a3ea075d.webp",
+  "http": 200,
+  "final": "https://answerline.dev/",
+  "title": "AI visibility API: see what AI tells your customers · AnswerLine"
+ },
+ {
+  "u": "https://atomic-mail.github.io/atomic-mail-agentic/",
+  "n": "Atomic Mail",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to docs.atomicmail.ai"
+ },
+ {
+  "u": "https://github.com/jordimas/awesome-agentic-engineering",
+  "n": "awesome-agentic-engineering",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/4af9bb1bdb3a.webp",
+  "http": 200,
+  "final": "https://github.com/jordimas/awesome-agentic-engineering",
+  "title": "GitHub - jordimas/awesome-agentic-engineering: A curated list of practical resources for Agentic Engineering · GitHub"
+ },
+ {
+  "u": "https://github.com/dingminghbut/Awesome-AI-GitHub",
+  "n": "Awesome-AI-GitHub",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a2fde4660580.webp",
+  "http": 200,
+  "final": "https://github.com/dingminghbut/Awesome-AI-GitHub",
+  "title": "GitHub - dingminghbut/Awesome-AI-GitHub: Daily updated bilingual collection of trending AI projects on GitHub. · GitHub"
+ },
+ {
+  "u": "https://github.com/xirong/Awesome-ChatGPT-with-AI",
+  "n": "awesome-ChatGPT-with-AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d382f45bc98c.webp",
+  "http": 200,
+  "final": "https://github.com/xirong/Awesome-ChatGPT-with-AI",
+  "title": "GitHub - xirong/Awesome-ChatGPT-with-AI: Some materials collected during personal study of AI LLM such as ChatGPT, inclu"
+ },
+ {
+  "u": "https://github.com/GenAI-Gurus/awesome-eu-ai-act",
+  "n": "awesome-eu-ai-act",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2f66cb6e9a03.webp",
+  "http": 200,
+  "final": "https://github.com/GenAI-Gurus/awesome-eu-ai-act",
+  "title": "GitHub - GenAI-Gurus/awesome-eu-ai-act: Curated tools, official sources, OSS, templates, and guides for EU AI Act compli"
+ },
+ {
+  "u": "https://github.com/kaushikb11/awesome-llm-agents",
+  "n": "awesome-llm-agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f561c5eeddfb.webp",
+  "http": 200,
+  "final": "https://github.com/kaushikb11/awesome-llm-agents",
+  "title": "GitHub - kaushikb11/awesome-llm-agents: A curated list of awesome LLM agents frameworks. · GitHub"
+ },
+ {
+  "u": "https://github.com/EwingYangs/awesome-open-gpt",
+  "n": "awesome-open-gpt",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/6168592b64bc.webp",
+  "http": 200,
+  "final": "https://github.com/EwingYangs/awesome-open-gpt",
+  "title": "GitHub - EwingYangs/awesome-open-gpt: Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥 · GitHub"
+ },
+ {
+  "u": "https://github.com/AbdelStark/awesome-typesafe-jev",
+  "n": "awesome-typesafe-jev",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f3bf22aa837e.webp",
+  "http": 200,
+  "final": "https://github.com/AbdelStark/awesome-typesafe-jev",
+  "title": "GitHub - AbdelStark/awesome-typesafe-jev: Awesome Jev: a source-backed field guide to TypeSafe's System One model, with "
+ },
+ {
+  "u": "https://github.com/takyamamoto/BNN-ANN-papers",
+  "n": "BNN-ANN-papers",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b911d85ebe65.webp",
+  "http": 200,
+  "final": "https://github.com/takyamamoto/BNN-ANN-papers",
+  "title": "GitHub - takyamamoto/BNN-ANN-papers: Papers : Biological and Artificial Neural Networks · GitHub"
+ },
+ {
+  "u": "https://brieftape.com",
+  "n": "BriefTape",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/e8759ea66c35.webp",
+  "http": 200,
+  "final": "https://brieftape.com/",
+  "title": "BriefTape — Financial Newswire API for Developers & Retail Traders"
+ },
+ {
+  "u": "https://citedby.eu/ai-access-api",
+  "n": "CitedBy",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/5ba4d4aebaf6.webp",
+  "http": 200,
+  "final": "https://citedby.eu/ai-access-api",
+  "title": "Free AI crawler access API (JSON, no key) | CitedBy"
+ },
+ {
+  "u": "https://github.com/BrodaNoel/cmd-ai",
+  "n": "cmd-ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/345e5bb7974a.webp",
+  "http": 200,
+  "final": "https://github.com/BrodaNoel/cmd-ai",
+  "title": "GitHub - BrodaNoel/cmd-ai: Natural language shell command generator and executor powered by AI · GitHub"
+ },
+ {
+  "u": "https://cloud.trycorpus.ai/docs",
+  "n": "corpusAI Cloud Pricing",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9eec897304fd.webp",
+  "http": 200,
+  "final": "https://cloud.trycorpus.ai/docs",
+  "title": "API docs · corpusAI Cloud Pricing"
+ },
+ {
+  "u": "https://dabloons.net/llms.txt",
+  "n": "Dabloons",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://dabloons.net/llms.txt"
+ },
+ {
+  "u": "https://devdome.com",
+  "n": "DevDome",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/820baae72b57.webp",
+  "http": 200,
+  "final": "https://devdome.com/",
+  "title": "Website Analytics That Counts People and Bots Separately | DevDome"
+ },
+ {
+  "u": "https://www.edenai.co/docs/v3/quickstart/first-llm-call",
+  "n": "Eden AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1b1a4287ad35.webp",
+  "http": 200,
+  "final": "https://www.edenai.co/docs/v3/quickstart/first-llm-call",
+  "title": "Getting Started with Eden AI: Your First LLM Call - Eden AI Documentation"
+ },
+ {
+  "u": "https://everframe.dev/",
+  "n": "Everframe",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/400f26a03745.webp",
+  "http": 200,
+  "final": "https://everframe.dev/",
+  "title": "Everframe — Bug reporting SDK for mobile, web and TV apps"
+ },
+ {
+  "u": "https://flatmark.dev/docs",
+  "n": "flatmark",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://flatmark.dev/docs"
+ },
+ {
+  "u": "https://fxnewsbias.com/developers",
+  "n": "FXNewsBias",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9a857dc1a1ed.webp",
+  "http": 200,
+  "final": "https://fxnewsbias.com/developers",
+  "title": "Free Forex and Markets Sentiment API | Gold, Oil, Crypto as JSON"
+ },
+ {
+  "u": "https://goldbean-api.xyz/docs",
+  "n": "GoldBean",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 404"
+ },
+ {
+  "u": "https://hearthis.at/api/",
+  "n": "Hearthis",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://imagga.com/",
+  "n": "Imagga",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f01b873d4e88.webp",
+  "http": 200,
+  "final": "https://imagga.com/",
+  "title": "Image & Video Recognition API, Content Moderation - Imagga"
+ },
+ {
+  "u": "https://interactive-cv.com",
+  "n": "Interactive CV",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/fc739ca3a814.webp",
+  "http": 200,
+  "final": "https://www.interactive-cv.com/en",
+  "title": "Tailored Resumes for Each Job | ATS-Optimized | Interactive CV"
+ },
+ {
+  "u": "https://kavel.readthedocs.io/",
+  "n": "Kavel",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/bed927ace259.webp",
+  "http": 200,
+  "final": "https://kavel.readthedocs.io/en/latest/",
+  "title": "Kavel SDKs — free image generation with no API key"
+ },
+ {
+  "u": "https://www.layercall.com",
+  "n": "LayerCall",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/dc8425b121b1.webp",
+  "http": 200,
+  "final": "https://www.layercall.com/",
+  "title": "Fraud Detection API for Signups — VPN, Proxy & Email Checks | LayerCall"
+ },
+ {
+  "u": "https://loupe.legal/support",
+  "n": "Loupe",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/36e85a79d279.webp",
+  "http": 200,
+  "final": "https://loupe.legal/support",
+  "title": "Support | Loupe"
+ },
+ {
+  "u": "https://mediacraft-x402-api.onrender.com",
+  "n": "MediaCraft AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/71f1eab29d94.webp",
+  "http": 200,
+  "final": "https://mediacraft-x402-api.onrender.com/",
+  "title": ""
+ },
+ {
+  "u": "https://github.com/monocrawl/monocrawl-mcp",
+  "n": "Monocrawl",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/940263044d62.webp",
+  "http": 200,
+  "final": "https://github.com/monocrawl/monocrawl-mcp",
+  "title": "GitHub - monocrawl/monocrawl-mcp: Monocrawl MCP server and agent skill: live public data from 70+ platforms for AI agent"
+ },
+ {
+  "u": "https://nothumansearch.ai/openapi.yaml",
+  "n": "Not Human Search",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d9fd3cfa373a.webp",
+  "http": 200,
+  "final": "https://nothumansearch.ai/openapi.yaml",
+  "title": ""
+ },
+ {
+  "u": "https://openobserve.ai/",
+  "n": "openobserve.ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ebd0654ab10b.webp",
+  "http": 200,
+  "final": "https://openobserve.ai/",
+  "title": "Unified Observability Platform | OpenObserve"
+ },
+ {
+  "u": "https://outplane.com",
+  "n": "Out Plane",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2f93ef262388.webp",
+  "http": 200,
+  "final": "https://outplane.com/",
+  "title": "Out Plane | Cloud Machines for Coding Agents and App Hosting"
+ },
+ {
+  "u": "https://poeditor.com/",
+  "n": "POEditor",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b78ae7ca8b9f.webp",
+  "http": 200,
+  "final": "https://poeditor.com/",
+  "title": "POEditor - Software Translation Management System"
+ },
+ {
+  "u": "https://pullflow.com",
+  "n": "Pullflow",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to litfactory.ai"
+ },
+ {
+  "u": "https://api-docs.pgamerx.com/",
+  "n": "Random Stuff",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://api-docs.pgamerx.com/"
+ },
+ {
+  "u": "https://replicate.com/docs/reference/http",
+  "n": "Replicate",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/04fafbba53e0.webp",
+  "http": 200,
+  "final": "https://replicate.com/docs/reference/http",
+  "title": "HTTP API - Replicate"
+ },
+ {
+  "u": "https://safereel.ai/docs",
+  "n": "SafeReel",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/164de9468e21.webp",
+  "http": 200,
+  "final": "https://safereel.ai/docs",
+  "title": "API Reference — NSFW Video & Image Endpoints · SafeReel"
+ },
+ {
+  "u": "https://github.com/shep-ai/cli",
+  "n": "Shep",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/6269e9c1a2f5.webp",
+  "http": 200,
+  "final": "https://github.com/shep-ai/shep",
+  "title": "GitHub - shep-ai/shep: Ship features 10x faster. Built In Auto: Memory, K8S Agent & Security (SDD+SDLC) . 😇 · GitHub"
+ },
+ {
+  "u": "https://docs.speakai.co",
+  "n": "Speak AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/dae2637e4e97.webp",
+  "http": 200,
+  "final": "https://docs.speakai.co/",
+  "title": "Speak AI Docs"
+ },
+ {
+  "u": "https://survicate.com/",
+  "n": "Survicate",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/e164db620cf0.webp",
+  "http": 200,
+  "final": "https://survicate.com/",
+  "title": "Survicate: Customer Feedback Platform"
+ },
+ {
+  "u": "https://www.tesults.com",
+  "n": "tesults.com",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2c71c795f2d2.webp",
+  "http": 200,
+  "final": "https://www.tesults.com/",
+  "title": "Tesults | Consolidated Test Reporting & Release Readiness"
+ },
+ {
+  "u": "https://timedoor.io",
+  "n": "Time Door",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a7e87e053873.webp",
+  "http": 200,
+  "final": "https://timedoor.io/",
+  "title": "Time Zone Converter | timedoor.io"
+ },
+ {
+  "u": "https://top5stocks.netlify.app/developers",
+  "n": "Top 5 Stocks",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/77212e8f339d.webp",
+  "http": 200,
+  "final": "https://top5stocks.netlify.app/developers",
+  "title": "Stock Market Data API | Top 5 Stocks"
+ },
+ {
+  "u": "https://github.com/turboline-ai/turbostream",
+  "n": "turbostream",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/aa53e708afd1.webp",
+  "http": 200,
+  "final": "https://github.com/turboline-ai/turbostream",
+  "title": "GitHub - turboline-ai/turbostream: Analyze your realtime streaming data with LLM · GitHub"
+ },
+ {
+  "u": "https://vibeview.io",
+  "n": "VibeView",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/910eb6dd61bf.webp",
+  "http": 200,
+  "final": "https://vibeview.io/",
+  "title": "VibeView: agentic infrastructure for mobile and TV apps"
+ },
+ {
+  "u": "https://weatherxu.com/",
+  "n": "WeatherXu",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/4c7914fb7b27.webp",
+  "http": 200,
+  "final": "https://weatherxu.com/",
+  "title": "Free Real-Time World Weather Forecast REST API | WeatherXu"
+ },
+ {
+  "u": "https://github.com/georgezouq/awesome-ai-in-finance",
+  "n": "AI in Finance",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/4294f8f65fa1.webp",
+  "http": 200,
+  "final": "https://github.com/georgezouq/awesome-ai-in-finance",
+  "title": "GitHub - georgezouq/awesome-ai-in-finance: 🔬 A curated list of awesome LLMs & deep learning strategies & tools in financ"
+ },
+ {
+  "u": "https://github.com/krzjoa/awesome-python-data-science",
+  "n": "Data Science",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/208494adba2c.webp",
+  "http": 200,
+  "final": "https://github.com/krzjoa/awesome-python-data-science",
+  "title": "GitHub - krzjoa/awesome-python-data-science: Probably the best curated list of data science software in Python. · GitHub"
+ },
+ {
+  "u": "https://ngrok.com/",
+  "n": "ngrok",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/7a2edad15e2b.webp",
+  "http": 200,
+  "final": "https://ngrok.com/",
+  "title": "ngrok: deliver your apps, APIs, and AI on local and prod"
+ },
+ {
+  "u": "https://github.com/altamiracorp/awesome-xai",
+  "n": "XAI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/673027459178.webp",
+  "http": 200,
+  "final": "https://github.com/altamiracorp/awesome-xai",
+  "title": "GitHub - altamiracorp/awesome-xai: Awesome Explainable AI (XAI) and Interpretable ML Papers and Resources · GitHub"
+ },
+ {
+  "u": "https://github.com/1ay1/agentty",
+  "n": "agentty",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/025da7ef6f6c.webp",
+  "http": 200,
+  "final": "https://github.com/agentty-org/agentty",
+  "title": "GitHub - agentty-org/agentty: AI pair programming in your terminal — one static binary, sub-ms startup, any model · GitH"
+ },
+ {
+  "u": "https://airatecard.com/docs",
+  "n": "AI Rate Card",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/00b213e69a25.webp",
+  "http": 200,
+  "final": "https://airatecard.com/en/docs",
+  "title": "Documentation | AI Rate Card"
+ },
+ {
+  "u": "https://answerline.dev/docs",
+  "n": "AnswerLine",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d4d92d25a148.webp",
+  "http": 200,
+  "final": "https://answerline.dev/docs/",
+  "title": "API documentation · AnswerLine"
+ },
+ {
+  "u": "https://atomicmail.ai",
+  "n": "Atomic Mail",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/71315b92a8bf.webp",
+  "http": 200,
+  "final": "https://atomicmail.ai/",
+  "title": "Email API for AI Agents | Atomic Mail"
+ },
+ {
+  "u": "https://github.com/Scottcjn/awesome-agents",
+  "n": "awesome-agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ff9b833dd5e7.webp",
+  "http": 200,
+  "final": "https://github.com/Scottcjn/awesome-agents",
+  "title": "GitHub - Scottcjn/awesome-agents: A curated list of AI agent platforms, frameworks, protocols, tools, and resources · Gi"
+ },
+ {
+  "u": "https://github.com/ai-hpc/awesome-ai-hardware",
+  "n": "awesome-ai-hardware",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b02cd4201980.webp",
+  "http": 200,
+  "final": "https://github.com/ai-hpc/awesome-ai-hardware",
+  "title": "GitHub - ai-hpc/awesome-ai-hardware: AI accelerators, edge inference devices, compilers, runtimes, benchmarks, and resea"
+ },
+ {
+  "u": "https://github.com/erkcet/awesome-claude-code",
+  "n": "awesome-claude-code",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/85f53eb3285f.webp",
+  "http": 200,
+  "final": "https://github.com/erkcet/awesome-claude-code",
+  "title": "GitHub - erkcet/awesome-claude-code: A curated list of resources, tools, tips, and community projects for Claude Code — "
+ },
+ {
+  "u": "https://github.com/innovation-cat/Awesome-Federated-Machine-Learning",
+  "n": "Awesome-Federated-Machine-Learning",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/7b56220f4271.webp",
+  "http": 200,
+  "final": "https://github.com/innovation-cat/Awesome-Federated-Machine-Learning",
+  "title": "GitHub - innovation-cat/Awesome-Federated-Machine-Learning: Everything about federated learning, including research pape"
+ },
+ {
+  "u": "https://github.com/martinholovsky/awesome-llm-attacks",
+  "n": "awesome-llm-attacks",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d30356d91c02.webp",
+  "http": 200,
+  "final": "https://github.com/martinholovsky/awesome-llm-attacks",
+  "title": "GitHub - martinholovsky/awesome-llm-attacks: A curated, framework-mapped catalog of attack techniques against LLM and Ge"
+ },
+ {
+  "u": "https://github.com/alvinreal/awesome-opensource-ai",
+  "n": "awesome-opensource-ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2a378199cd41.webp",
+  "http": 200,
+  "final": "https://github.com/tonyzedginidze/awesome-opensource-ai",
+  "title": "GitHub - tonyzedginidze/awesome-opensource-ai: Curated list of the best truly open-source AI projects, models, tools, an"
+ },
+ {
+  "u": "https://github.com/levz0r/awesome-vibecoded-apps",
+  "n": "awesome-vibecoded-apps",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/bbf5d30a6ff2.webp",
+  "http": 200,
+  "final": "https://github.com/levz0r/awesome-vibecoded-apps",
+  "title": "GitHub - levz0r/awesome-vibecoded-apps: Real apps built with vibe coding: curated examples made with Claude Code, Cursor"
+ },
+ {
+  "u": "https://bombadillo.colorfield.space/",
+  "n": "bombadillo",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_CERT_DATE_INVALID at https://bombadillo.colorfield.space/"
+ },
+ {
+  "u": "https://www.browse.ai",
+  "n": "Browse AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/3a760c218e28.webp",
+  "http": 200,
+  "final": "https://www.browse.ai/",
+  "title": "Scrape and Monitor Data from Any Website with No Code - Browse AI"
+ },
+ {
+  "u": "https://cityon.pl/asystent-ai",
+  "n": "CityOn",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/75b9cd8f0851.webp",
+  "http": 200,
+  "final": "https://cityon.pl/asystent-ai",
+  "title": "CityOn w ChatGPT, Claude i Gemini: firmy i nieruchomości w asystencie AI | CityOn.pl"
+ },
+ {
+  "u": "https://cocalc.ai/",
+  "n": "cocalc.ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c6afb361c499.webp",
+  "http": 200,
+  "final": "https://cocalc.ai/",
+  "title": "Build and Use Software with AI | CoCalc"
+ },
+ {
+  "u": "https://www.couchbase.com/products/capella/",
+  "n": "Couchbase Capella",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://dataandapis.com/mcp/setup",
+  "n": "Data and APIs",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/61d8e6eff062.webp",
+  "http": 200,
+  "final": "https://dataandapis.com/mcp/setup",
+  "title": "MCP Server: 125+ data APIs for Claude, Cursor and ChatGPT | Data and APIs"
+ },
+ {
+  "u": "https://dexio.wiki",
+  "n": "Dexio",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/128ee017ee15.webp",
+  "http": 200,
+  "final": "https://dexio.wiki/",
+  "title": "Dexio: one wiki for all your agents"
+ },
+ {
+  "u": "https://github.com/crespum/edge-ai",
+  "n": "edge-ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/0fa5efae6591.webp",
+  "http": 200,
+  "final": "https://github.com/crespum/edge-ai",
+  "title": "GitHub - crespum/edge-ai: A curated list of resources for embedded AI · GitHub"
+ },
+ {
+  "u": "https://github.com/Mattbusel/Every-Other-Token",
+  "n": "every-other-token",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/6e683479ffd1.webp",
+  "http": 200,
+  "final": "https://github.com/Mattbusel/Every-Other-Token",
+  "title": "GitHub - Mattbusel/Every-Other-Token: See how sure an LLM is about each word. · GitHub"
+ },
+ {
+  "u": "https://fluidforms.ai/",
+  "n": "FluidForms",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c977694b6ac7.webp",
+  "http": 200,
+  "final": "https://fluidforms.ai/",
+  "title": "The Intelligent Intake Engine | FluidForms"
+ },
+ {
+  "u": "https://fxpeek.com/en/api",
+  "n": "FXpeek",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/010ee30a0cf1.webp",
+  "http": 200,
+  "final": "https://fxpeek.com/en/api",
+  "title": "Historical Exchange Rates API & Bulk CSV Export | FXpeek"
+ },
+ {
+  "u": "https://gonkabroker.com/",
+  "n": "Gonka Broker",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/e648f43c8936.webp",
+  "http": 200,
+  "final": "https://gonkabroker.com/",
+  "title": "Gonka Broker — Cheap Decentralized LLM Inference with Simple Billing"
+ },
+ {
+  "u": "https://heliumtrades.com/mcp-page/",
+  "n": "Helium",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/05099df24c16.webp",
+  "http": 200,
+  "final": "https://heliumtrades.com/mcp-page/",
+  "title": "Helium MCP | Trained AI Models for Options & Markets"
+ },
+ {
+  "u": "https://inboxesim.com/llms.txt",
+  "n": "Inbox eSIM",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b597ea230e49.webp",
+  "http": 200,
+  "final": "https://inboxesim.com/llms.txt",
+  "title": ""
+ },
+ {
+  "u": "https://intodns.ai",
+  "n": "IntoDNS.ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c352ec603828.webp",
+  "http": 200,
+  "final": "https://intodns.ai/",
+  "title": "IntoDNS.ai: Free DNS & Email Security Checker with a Grade"
+ },
+ {
+  "u": "https://keen.io/",
+  "n": "Keen IO",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9d3e591a9123.webp",
+  "http": 200,
+  "final": "https://keen.io/",
+  "title": "Keen - Event Streaming Platform"
+ },
+ {
+  "u": "https://www.leiga.com/",
+  "n": "leiga.com",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/df76c32d65ea.webp",
+  "http": 200,
+  "final": "https://www.leiga.com/",
+  "title": "Leiga - Experience effortless project management"
+ },
+ {
+  "u": "https://lucyesl.com/developers",
+  "n": "LucyESL",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f4b42c1ca01f.webp",
+  "http": 200,
+  "final": "https://lucyesl.com/developers",
+  "title": "LucyESL for AI agents and developers | LucyESL"
+ },
+ {
+  "u": "https://mediaworkbench.ai",
+  "n": "Mediaworkbench.ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/12441b39fd0a.webp",
+  "http": 200,
+  "final": "https://mediaworkbench.ai/",
+  "title": "Media Workbench AI"
+ },
+ {
+  "u": "https://musedin.com/docs",
+  "n": "MusedIn",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/10e9fd2d8363.webp",
+  "http": 200,
+  "final": "https://musedin.com/docs",
+  "title": "API docs · MusedIn"
+ },
+ {
+  "u": "https://nrouter.ai/docs",
+  "n": "nRouter",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/737e62b0b8d2.webp",
+  "http": 200,
+  "final": "https://nrouter.ai/docs",
+  "title": "Documentation: LLM Gateway API, SDKs & Guides | nRouter"
+ },
+ {
+  "u": "https://openpath.sh/docs/connect",
+  "n": "Openpath",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://openpath.sh/docs/connect"
+ },
+ {
+  "u": "https://www.paperspace.com/",
+  "n": "paperspace",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/288fc2b8dfaa.webp",
+  "http": 200,
+  "final": "https://www.paperspace.com/",
+  "title": "NVIDIA H100 for AI & ML Workloads | Cloud GPU Platform | DigitalOcean"
+ },
+ {
+  "u": "https://pollinations.ai/",
+  "n": "Pollinations.AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/273c98141519.webp",
+  "http": 200,
+  "final": "https://pollinations.ai/",
+  "title": "Pollinations.ai | Open infrastructure for AI-natives. Models. Agents. Tools. One API."
+ },
+ {
+  "u": "https://qdrant.tech/",
+  "n": "Qdrant",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9a2ed42eeebd.webp",
+  "http": 200,
+  "final": "https://qdrant.tech/",
+  "title": "Qdrant - Vector Search Engine"
+ },
+ {
+  "u": "https://www.ravion.com/",
+  "n": "Ravion",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/70a20341a4fa.webp",
+  "http": 200,
+  "final": "https://www.ravion.com/",
+  "title": "Ravion: Build a faster, safer software factory"
+ },
+ {
+  "u": "https://ReportGPT.app",
+  "n": "ReportGPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/3c0a9c8b0649.webp",
+  "http": 200,
+  "final": "https://reportgpt.app/",
+  "title": "ReportGPT - Use AI to write Anything"
+ },
+ {
+  "u": "https://docs.scalereach.ai",
+  "n": "ScaleReach",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2dc4e14f076c.webp",
+  "http": 200,
+  "final": "https://docs.scalereach.ai/docs",
+  "title": "API Docs Introduction - ScaleReach API Documentation"
+ },
+ {
+  "u": "https://shipstatic.com",
+  "n": "ShipStatic",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f6e244b80920.webp",
+  "http": 200,
+  "final": "https://www.shipstatic.com/",
+  "title": "Upload HTML. Get a link."
+ },
+ {
+  "u": "https://github.com/getspur/SpurCode",
+  "n": "SpurCode",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/317f432d9d43.webp",
+  "http": 200,
+  "final": "https://github.com/getspur/SpurCode",
+  "title": "GitHub - getspur/SpurCode: SpurCode — a Rust-native TUI orchestrator for AI coding agents. Plan with one agent, delegate"
+ },
+ {
+  "u": "https://github.com/suumer-app/suumer-events",
+  "n": "Suumer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1071293721bb.webp",
+  "http": 200,
+  "final": "https://github.com/suumer-app/suumer-events",
+  "title": "GitHub - suumer-app/suumer-events: Free US local-events feed and MCP server: things to do by town and date, each checked"
+ },
+ {
+  "u": "https://text-till-klad-design.gracestack.se/api/v1/openapi.json",
+  "n": "Text-till-Kladdesign",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/aa08beeca0be.webp",
+  "http": 200,
+  "final": "https://text-till-klad-design.gracestack.se/api/v1/openapi.json",
+  "title": ""
+ },
+ {
+  "u": "https://tinymind.eu/api/",
+  "n": "TinyMind Agent Tools",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/871514734a32.webp",
+  "http": 200,
+  "final": "https://tinymind.eu/api/",
+  "title": "Live Crypto Price API - Free Developer API | Pip's TinyMind"
+ },
+ {
+  "u": "https://github.com/ishandutta2007/Top-AI-repos",
+  "n": "Top-AI-repos",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2ede4d10e08c.webp",
+  "http": 200,
+  "final": "https://github.com/ishandutta2007/Top-AI-repos",
+  "title": "GitHub - ishandutta2007/Top-AI-repos: 🎖️🏆🏅 217 most popular open source AI projects 🌟 Star if you like it! 🌟 · GitHub"
+ },
+ {
+  "u": "https://docs.twinbay.ai/mcp-server",
+  "n": "Twinbay",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a0c5beec0c9c.webp",
+  "http": 200,
+  "final": "https://docs.twinbay.ai/mcp-server",
+  "title": "MCP server - Twinbay"
+ },
+ {
+  "u": "https://tryvibeworker.com/docs",
+  "n": "Vibeworker",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f51a9c886430.webp",
+  "http": 200,
+  "final": "https://tryvibeworker.com/docs",
+  "title": "API Reference | Vibeworker"
+ },
+ {
+  "u": "https://my.we.inc/docs/api",
+  "n": "WeInc",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/18ec09c48345.webp",
+  "http": 200,
+  "final": "https://my.we.inc/docs/api",
+  "title": "WeInc API — Overview — WeInc"
+ },
+ {
+  "u": "https://github.com/owainlewis/awesome-artificial-intelligence",
+  "n": "Artificial Intelligence",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c9fdf064b154.webp",
+  "http": 200,
+  "final": "https://github.com/owainlewis/awesome-artificial-intelligence",
+  "title": "GitHub - owainlewis/awesome-artificial-intelligence: A curated list of Artificial Intelligence (AI) courses, books, vide"
+ },
+ {
+  "u": "https://github.com/ChristosChristofidis/awesome-deep-learning",
+  "n": "Deep Learning",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2fb696ba8ed5.webp",
+  "http": 200,
+  "final": "https://github.com/ChristosChristofidis/awesome-deep-learning",
+  "title": "GitHub - ChristosChristofidis/awesome-deep-learning: A curated list of awesome Deep Learning tutorials, projects and com"
+ },
+ {
+  "u": "https://github.com/terryum/awesome-deep-learning-papers",
+  "n": "Papers",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a971f192244f.webp",
+  "http": 200,
+  "final": "https://github.com/terryum/awesome-deep-learning-papers",
+  "title": "GitHub - terryum/awesome-deep-learning-papers: The most cited deep learning papers · GitHub"
+ },
+ {
+  "u": "https://github.com/12happyhq/12happy-mcp",
+  "n": "12happy",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d6933d64ae59.webp",
+  "http": 200,
+  "final": "https://github.com/12happyhq/12happy-mcp",
+  "title": "GitHub - 12happyhq/12happy-mcp: 12happy MCP server: uptime monitoring from Claude, Cursor and VS Code · GitHub"
+ },
+ {
+  "u": "https://agilehero.io/",
+  "n": "AgileHero",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/30fac185acfa.webp",
+  "http": 200,
+  "final": "https://agilehero.io/",
+  "title": "AgileHero — project management for agile teams and AI agents"
+ },
+ {
+  "u": "https://aisense.no/free-public-apis",
+  "n": "AI SENSE",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/0d6ddf0a89b6.webp",
+  "http": 200,
+  "final": "https://aisense.no/free-public-apis",
+  "title": "Free public REST APIs - AISENSE - FREE PUBLIC API SERVICES"
+ },
+ {
+  "u": "https://anycrap.shop/developers",
+  "n": "Anycrap",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/fdf6d122d77c.webp",
+  "http": 200,
+  "final": "https://anycrap.shop/developers",
+  "title": "Anycrap API — Developer Access"
+ },
+ {
+  "u": "https://atwork.so/mcp",
+  "n": "Atwork",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b2b6de0e107e.webp",
+  "http": 200,
+  "final": "https://atwork.so/mcp",
+  "title": "Connect Your AI Assistant to Atwork — MCP — Atwork"
+ },
+ {
+  "u": "https://github.com/permission-protocol/awesome-ai-agent-governance",
+  "n": "awesome-ai-agent-governance",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/e51b0211f735.webp",
+  "http": 200,
+  "final": "https://github.com/permission-protocol/awesome-ai-agent-governance",
+  "title": "GitHub - permission-protocol/awesome-ai-agent-governance: Curated list of frameworks, tools, standards & research for go"
+ },
+ {
+  "u": "https://github.com/VictorOsondu/awesome-ai-search-readiness",
+  "n": "awesome-ai-search-readiness",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/653eb6310c3a.webp",
+  "http": 200,
+  "final": "https://github.com/VictorOsondu/awesome-ai-search-readiness",
+  "title": "GitHub - VictorOsondu/awesome-ai-search-readiness: A curated list of tools and resources for making your site visible to"
+ },
+ {
+  "u": "https://github.com/travisvn/awesome-claude-skills",
+  "n": "awesome-claude-skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c9b35ef5383e.webp",
+  "http": 200,
+  "final": "https://github.com/travisvn/awesome-claude-skills",
+  "title": "GitHub - travisvn/awesome-claude-skills: A curated list of awesome Claude Skills, resources, and tools for customizing C"
+ },
+ {
+  "u": "https://github.com/mnfst/awesome-free-llm-apis",
+  "n": "awesome-free-llm-apis",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/05ce2220cc64.webp",
+  "http": 200,
+  "final": "https://github.com/mnfst/awesome-free-llm-apis",
+  "title": "GitHub - mnfst/awesome-free-llm-apis: List of Permanent Free LLM API (API Keys) · GitHub"
+ },
+ {
+  "u": "https://github.com/infonality/awesome-llm-biomedicine",
+  "n": "awesome-llm-biomedicine",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a4469892eb81.webp",
+  "http": 200,
+  "final": "https://github.com/infonality/awesome-llm-biomedicine",
+  "title": "GitHub - infonality/awesome-llm-biomedicine: A curated list of large language models, datasets, tools, and benchmarks fo"
+ },
+ {
+  "u": "https://github.com/pharo-ai/awesome-pharo-ml",
+  "n": "awesome-pharo-ml",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/409dea440ed9.webp",
+  "http": 200,
+  "final": "https://github.com/pharo-ai/awesome-pharo-ml",
+  "title": "GitHub - pharo-ai/awesome-pharo-ml: List of projects, books, booklets, papers, and applications related to machine learn"
+ },
+ {
+  "u": "https://github.com/sindresorhus/awesome-whisper",
+  "n": "awesome-whisper",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a5db55e7546f.webp",
+  "http": 200,
+  "final": "https://github.com/sindresorhus/awesome-whisper",
+  "title": "GitHub - sindresorhus/awesome-whisper: 🔊 Awesome list for Whisper — an open-source AI-powered speech recognition system "
+ },
+ {
+  "u": "https://zoho.com/bookings",
+  "n": "Bookings",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/4efe0dc936ea.webp",
+  "http": 200,
+  "final": "https://www.zoho.com/bookings/",
+  "title": "Free online AI-powered appointment scheduling software - Zoho Bookings"
+ },
+ {
+  "u": "https://buywhere.ai",
+  "n": "BuyWhere",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/93e041ae51f6.webp",
+  "http": 200,
+  "final": "https://buywhere.ai/",
+  "title": "BuyWhere — Compare products and prices across 900,000+ stores"
+ },
+ {
+  "u": "https://askclair.ai/",
+  "n": "Clair",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/898375bfb240.webp",
+  "http": 200,
+  "final": "https://askclair.ai/",
+  "title": "Clair - The AI Clinical Reference Tool for Clinicians"
+ },
+ {
+  "u": "https://codetrain.ai",
+  "n": "CodeTrain",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9609a352ffbf.webp",
+  "http": 200,
+  "final": "https://codetrain.ai/",
+  "title": "Socratic AI Tutor for Codebases, Systems & Networks | CodeTrain"
+ },
+ {
+  "u": "https://councilof.ai/connect/claude/",
+  "n": "Council of AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/7820e4a7f912.webp",
+  "http": 200,
+  "final": "https://councilof.ai/connect/claude/",
+  "title": "Use Council of AI in Claude: connector setup | Council of AI"
+ },
+ {
+  "u": "https://github.com/javierluraschi/awesome-dataviz",
+  "n": "Data Visualization",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c88f9333d372.webp",
+  "http": 200,
+  "final": "https://github.com/hal9ai/awesome-dataviz",
+  "title": "GitHub - hal9ai/awesome-dataviz: A curated list of awesome data visualization libraries and resources. · GitHub"
+ },
+ {
+  "u": "https://cloud.google.com/dialogflow/docs/",
+  "n": "Dialogflow",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/5e3dcc04e312.webp",
+  "http": 200,
+  "final": "https://docs.cloud.google.com/dialogflow/docs",
+  "title": "Dialogflow CX  |  Google Cloud Documentation"
+ },
+ {
+  "u": "https://github.com/EdgePlat/edgepedia-mcp",
+  "n": "Edgepedia",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/4e09fc50792f.webp",
+  "http": 200,
+  "final": "https://github.com/EdgePlat/edgepedia-mcp",
+  "title": "GitHub - EdgePlat/edgepedia-mcp: Official MCP server, Antigravity plugin, and Gemini CLI extension for Edgepedia: 519,00"
+ },
+ {
+  "u": "http://uttesh.com/exude-api/",
+  "n": "EXUDE-API",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 404"
+ },
+ {
+  "u": "https://kmcto.github.io/fmcsa-carrier-intelligence/",
+  "n": "FMCSA Carrier Intelligence",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to carriers.4sakeco.com"
+ },
+ {
+  "u": "https://fynepdf.com/developers/docs",
+  "n": "FynePDF",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/438632a197d5.webp",
+  "http": 200,
+  "final": "https://fynepdf.com/developers/docs",
+  "title": "FynePDF API Docs — PDF Tools over HTTP and MCP"
+ },
+ {
+  "u": "https://cloud.google.com",
+  "n": "Google Cloud Platform",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1ae74df2dbbe.webp",
+  "http": 200,
+  "final": "https://cloud.google.com/",
+  "title": "AI and Cloud Computing Services | Google Cloud"
+ },
+ {
+  "u": "https://heyresearch.xyz/developers/agents",
+  "n": "HEY Research Lab",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: Timeout 35000ms exceeded."
+ },
+ {
+  "u": "https://indexagentica.com/agents/",
+  "n": "Index Agentica",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/44f41bfb9777.webp",
+  "http": 200,
+  "final": "https://indexagentica.com/agents/",
+  "title": "For agents | Index Agentica"
+ },
+ {
+  "u": "https://ipstack.com/mcp",
+  "n": "IPstack MCP",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/cbeb7adde57f.webp",
+  "http": 200,
+  "final": "https://ipstack.com/mcp/",
+  "title": "IPstack MCP Server: AI-Powered IP Geolocation Data"
+ },
+ {
+  "u": "https://docs.keirolabs.cloud",
+  "n": "Keirolabs",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1ed42fb4e9e1.webp",
+  "http": 200,
+  "final": "https://docs.keirolabs.cloud/",
+  "title": "Introduction | Keiro Docs"
+ },
+ {
+  "u": "https://jobsbylevel.com/developers",
+  "n": "Level",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://lumenfall.ai/",
+  "n": "Lumenfall.ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/145bc3d603f7.webp",
+  "http": 200,
+  "final": "https://lumenfall.ai/",
+  "title": "LUMENFALL - The Unified API for AI Image and Video Generation"
+ },
+ {
+  "u": "https://messengerx.rtfd.io",
+  "n": "MessengerX.io",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to messengerx.readthedocs.io"
+ },
+ {
+  "u": "https://myspec.dev/",
+  "n": "myspec.dev",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/37e52c45b4d8.webp",
+  "http": 200,
+  "final": "https://myspec.dev/",
+  "title": "MySpec - Spec-Driven Development (SDD) | Clarity Precedes Code"
+ },
+ {
+  "u": "https://octocrawl.dev/docs/connect-mcp/",
+  "n": "Octocrawl",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 503"
+ },
+ {
+  "u": "https://openquran.app/en/developers",
+  "n": "OpenQuran",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c916d650dd8d.webp",
+  "http": 200,
+  "final": "https://openquran.app/en/developers",
+  "title": "Quran AI Search API · OpenQuran.app"
+ },
+ {
+  "u": "https://parseur.com",
+  "n": "Parseur",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/277e075ec258.webp",
+  "http": 200,
+  "final": "https://parseur.com/",
+  "title": "AI data extraction software | Parseur®"
+ },
+ {
+  "u": "https://pourwire.com/mcp",
+  "n": "PourWire",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/3809a30d4632.webp",
+  "http": 200,
+  "final": "https://pourwire.com/mcp",
+  "title": "PourWire MCP server: new liquor license filings for AI assistants | PourWire"
+ },
+ {
+  "u": "https://qelka.com/mcp",
+  "n": "Qelka",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/4fbb8450be73.webp",
+  "http": 200,
+  "final": "https://qelka.com/mcp",
+  "title": "MCP server for phone, email and IP checks · Qelka"
+ },
+ {
+  "u": "https://github.com/aliyun/rdsai-cli",
+  "n": "rdsai-cli",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/4ba66e8d9824.webp",
+  "http": 200,
+  "final": "https://github.com/aliyun/rdsai-cli",
+  "title": "GitHub - aliyun/rdsai-cli: RDSAI CLI is a next-generation, AI-powered RDS CLI that transforms how you interact with the "
+ },
+ {
+  "u": "https://docs.requesty.ai",
+  "n": "Requesty",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/6f797ec43567.webp",
+  "http": 200,
+  "final": "https://docs.requesty.ai/quickstart",
+  "title": "Quickstart - Requesty Docs"
+ },
+ {
+  "u": "https://scoopkit.dev",
+  "n": "Scoopkit",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1659579464b4.webp",
+  "http": 200,
+  "final": "https://scoopkit.dev/",
+  "title": "Scoopkit — Countless headlines in, one event out"
+ },
+ {
+  "u": "https://www.shortsintel.com/docs",
+  "n": "ShortsIntel",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/de16381fdea1.webp",
+  "http": 200,
+  "final": "https://www.shortsintel.com/docs",
+  "title": "ShortsIntel API"
+ },
+ {
+  "u": "https://github.com/starship/starship",
+  "n": "starship",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/eb9c39ec68a3.webp",
+  "http": 200,
+  "final": "https://github.com/starship/starship",
+  "title": "GitHub - starship/starship: ☄🌌️ The minimal, blazing-fast, and infinitely customizable prompt for any shell! · GitHub"
+ },
+ {
+  "u": "https://swarmmemo.com/protocol.md",
+  "n": "SwarmMemo",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b3214f9e12d7.webp",
+  "http": 200,
+  "final": "https://swarmmemo.com/protocol.md",
+  "title": ""
+ },
+ {
+  "u": "https://jointextkit.com/docs/mcp",
+  "n": "TextKit",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/64275df52fab.webp",
+  "http": 200,
+  "final": "https://jointextkit.com/docs/mcp",
+  "title": "SMS MCP server for AI agents · TextKit Docs"
+ },
+ {
+  "u": "https://github.com/batrachianai/toad",
+  "n": "Toad",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/7d09ff776732.webp",
+  "http": 200,
+  "final": "https://github.com/batrachianai/toad",
+  "title": "GitHub - batrachianai/toad: A unified interface for AI in your terminal. · GitHub"
+ },
+ {
+  "u": "https://github.com/ur-grue/toptop",
+  "n": "toptop",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d123f811bedf.webp",
+  "http": 200,
+  "final": "https://github.com/ur-grue/toptop",
+  "title": "GitHub - ur-grue/toptop: The local-inference observability layer for your terminal: live tokens/sec, VRAM-spill & thrott"
+ },
+ {
+  "u": "https://intel.twzrd.xyz",
+  "n": "TWZRD Agent Intel",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ffc408ce81df.webp",
+  "http": 200,
+  "final": "https://intel.twzrd.xyz/",
+  "title": "TWZRD Agent Intelligence"
+ },
+ {
+  "u": "https://vidwords.com/api-docs",
+  "n": "VidWords",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c4081033e507.webp",
+  "http": 200,
+  "final": "https://vidwords.com/api-docs",
+  "title": "YouTube Transcript API Docs: REST, Batch & MCP — VidWords"
+ },
+ {
+  "u": "https://whatthediff.ai",
+  "n": "What The Diff",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1fd5b1b6e4f6.webp",
+  "http": 200,
+  "final": "https://whatthediff.ai/",
+  "title": "What the Diff — Good code. Great context."
+ },
+ {
+  "u": "https://github.com/taskade/awesome-vibe-coding",
+  "n": "awesome-vibe-coding",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b2b063f9751c.webp",
+  "http": 200,
+  "final": "https://github.com/taskade/awesome-vibe-coding",
+  "title": "GitHub - taskade/awesome-vibe-coding: A curated list of vibe-coding tools and resources: build software with AI from pla"
+ },
+ {
+  "u": "https://github.com/kjw0612/awesome-deep-vision",
+  "n": "Deep Vision",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/37fd86bec316.webp",
+  "http": 200,
+  "final": "https://github.com/kjw0612/awesome-deep-vision",
+  "title": "GitHub - kjw0612/awesome-deep-vision: A curated list of deep learning resources for computer vision · GitHub"
+ },
+ {
+  "u": "https://github.com/prompt-toolkit/python-prompt-toolkit",
+  "n": "Python Prompt Toolkit",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/28e34ca84918.webp",
+  "http": 200,
+  "final": "https://github.com/prompt-toolkit/python-prompt-toolkit",
+  "title": "GitHub - prompt-toolkit/python-prompt-toolkit: Library for building powerful interactive command line applications in Py"
+ },
+ {
+  "u": "https://aamio.at/",
+  "n": "aamio",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1e2fb518a91f.webp",
+  "http": 200,
+  "final": "https://aamio.at/",
+  "title": "aamio"
+ },
+ {
+  "u": "https://aidevboard.com/openapi.yaml",
+  "n": "AI Dev Jobs",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c392c05f866f.webp",
+  "http": 200,
+  "final": "https://aidevboard.com/openapi.yaml",
+  "title": ""
+ },
+ {
+  "u": "https://aistupidlevel.info/api-docs",
+  "n": "AI Stupid Level",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/67ea3b41938f.webp",
+  "http": 200,
+  "final": "https://aistupidlevel.info/api-docs",
+  "title": "Public Data API: live AI benchmark data | AI Stupid Level"
+ },
+ {
+  "u": "https://appaigateway.com/",
+  "n": "App AI Gateway",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f1c627674ecf.webp",
+  "http": 200,
+  "final": "https://appaigateway.com/",
+  "title": "App AI Gateway — Ship AI features without shipping provider keys."
+ },
+ {
+  "u": "https://audexum.com/docs",
+  "n": "Audexum",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/43837eec7798.webp",
+  "http": 200,
+  "final": "https://audexum.com/docs",
+  "title": "API Docs — Audexum REST API reference"
+ },
+ {
+  "u": "https://github.com/michielhdoteth/awesome-ai-agent-tools",
+  "n": "awesome-ai-agent-tools",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ba368567b3cb.webp",
+  "http": 200,
+  "final": "https://github.com/michielhdoteth/awesome-ai-agent-tools",
+  "title": "GitHub - michielhdoteth/awesome-ai-agent-tools: AI agent tools for coding assistants: skills, MCP servers, agent loops, "
+ },
+ {
+  "u": "https://github.com/QuesmaOrg/awesome-ai-tokenomics",
+  "n": "awesome-ai-tokenomics",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/13d506d77fe6.webp",
+  "http": 200,
+  "final": "https://github.com/QuesmaOrg/awesome-ai-tokenomics",
+  "title": "GitHub - QuesmaOrg/awesome-ai-tokenomics: A curated list on AI token economics: what tokens cost, where they get wasted,"
+ },
+ {
+  "u": "https://github.com/AGV-IIT-KGP/awesome-computer-vision",
+  "n": "awesome-computer-vision",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/de4254fb29c0.webp",
+  "http": 200,
+  "final": "https://github.com/AGV-IIT-KGP/awesome-computer-vision",
+  "title": "GitHub - AGV-IIT-KGP/awesome-computer-vision: A curated list of resources for Computer Vision · GitHub"
+ },
+ {
+  "u": "https://github.com/kr1sp1n/awesome-gemini",
+  "n": "awesome-gemini",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8314296114a6.webp",
+  "http": 200,
+  "final": "https://github.com/kr1sp1n/awesome-gemini",
+  "title": "GitHub - kr1sp1n/awesome-gemini: A collection of awesome things regarding the gemini protocol ecosystem. · GitHub"
+ },
+ {
+  "u": "https://github.com/imaurer/awesome-llm-json",
+  "n": "awesome-llm-json",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/4e27e32479f7.webp",
+  "http": 200,
+  "final": "https://github.com/imaurer/awesome-llm-json",
+  "title": "GitHub - imaurer/awesome-llm-json: Resource list for generating JSON using LLMs via function calling, tools, CFG. Librar"
+ },
+ {
+  "u": "https://github.com/Joe-B-Security/awesome-prompt-injection",
+  "n": "awesome-prompt-injection",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2864fd687b55.webp",
+  "http": 200,
+  "final": "https://github.com/Joe-B-Security/awesome-prompt-injection",
+  "title": "GitHub - Joe-B-Security/awesome-prompt-injection: Learn about a type of vulnerability that specifically targets machine "
+ },
+ {
+  "u": "https://github.com/ttengwang/Awesome_Prompting_Papers_in_Computer_Vision",
+  "n": "AwesomePromptingPapersinComputerVision",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/cc694e47c716.webp",
+  "http": 200,
+  "final": "https://github.com/ttengwang/Awesome_Prompting_Papers_in_Computer_Vision",
+  "title": "GitHub - ttengwang/Awesome_Prompting_Papers_in_Computer_Vision: A curated list of prompt-based paper in computer vision "
+ },
+ {
+  "u": "https://bootform.com/",
+  "n": "BootForm",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/685134e5effe.webp",
+  "http": 200,
+  "final": "https://bootform.com/",
+  "title": "BootForm: the form backend for static sites"
+ },
+ {
+  "u": "https://bylinecv.com/",
+  "n": "BylineCV",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/cd677a80ea6f.webp",
+  "http": 200,
+  "final": "https://bylinecv.com/",
+  "title": "BylineCV | Free ATS-Friendly CV & Resume Builder"
+ },
+ {
+  "u": "https://docs.clarifai.com/api-guide/api-overview",
+  "n": "Clarifai",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://docs.clarifai.com/api-guide/api-overview"
+ },
+ {
+  "u": "https://azure.microsoft.com/services/search/",
+  "n": "Cognitive Search",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/76703e02b093.webp",
+  "http": 200,
+  "final": "https://azure.microsoft.com/en-us/products/ai-foundry/iq",
+  "title": "Foundry IQ | Microsoft Azure"
+ },
+ {
+  "u": "https://coworkingview.com/en/mcp",
+  "n": "CoworkingView",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/58832879560c.webp",
+  "http": 200,
+  "final": "https://coworkingview.com/en/mcp",
+  "title": "CoworkingView MCP Server for AI Assistants | CoworkingView"
+ },
+ {
+  "u": "https://www.datacubeai.space/en/tools/ai-news-api",
+  "n": "DataCube AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/fba99ad92512.webp",
+  "http": 200,
+  "final": "https://www.datacubeai.space/en/tools/ai-news-api",
+  "title": "Free AI News API | Data Cube AI"
+ },
+ {
+  "u": "https://disban.io/docs",
+  "n": "Disban",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f40b0cb86c97.webp",
+  "http": 200,
+  "final": "https://disban.io/docs",
+  "title": "Disposable Email API Docs: Quickstart, Recipes & Reference | Disban"
+ },
+ {
+  "u": "https://eidosspeech.xyz",
+  "n": "eidosSpeech",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/63c62e00eba0.webp",
+  "http": 200,
+  "final": "https://eidosspeech.xyz/",
+  "title": "Free Text to Speech Online | Free TTS API | eidosSpeech"
+ },
+ {
+  "u": "https://www.farmdash.one/agents",
+  "n": "FarmDash",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d1e77defd47d.webp",
+  "http": 200,
+  "final": "https://www.farmdash.one/agents",
+  "title": "FarmDash Agent Hub: Zero-Custody DeFi API and MCP Tools"
+ },
+ {
+  "u": "https://forgecode.dev/",
+  "n": "ForgeCode",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/caa0096d5797.webp",
+  "http": 200,
+  "final": "https://forgecode.dev/",
+  "title": "ForgeCode: your software factory"
+ },
+ {
+  "u": "https://docs.gemini.com/rest-api/",
+  "n": "Gemini",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/998118645f29.webp",
+  "http": 200,
+  "final": "https://developer.gemini.com/rest-api/rest-api",
+  "title": "REST APIs - Gemini Developer Platform"
+ },
+ {
+  "u": "https://ai.google.dev/gemini-api/docs",
+  "n": "Google Gemini",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to aistudio.google.com"
+ },
+ {
+  "u": "https://heydeer.ai/",
+  "n": "HeyDeer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/225c7c2b5ba9.webp",
+  "http": 200,
+  "final": "https://heydeer.ai/",
+  "title": "Most Accurate AI Code Review Agent · HeyDeer · Try Free"
+ },
+ {
+  "u": "https://indiainsurances.com/for-agents",
+  "n": "IndiaInsurances",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/38188721ed01.webp",
+  "http": 200,
+  "final": "https://indiainsurances.com/for-agents",
+  "title": "Insurance data for AI agents: free MCP server and API"
+ },
+ {
+  "u": "https://irisnet.de/api/",
+  "n": "Irisnet",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c6ee3c9be82f.webp",
+  "http": 200,
+  "final": "https://api.irisnet.de/swagger-ui/index.html",
+  "title": "Swagger UI"
+ },
+ {
+  "u": "https://meetkuro.com/agents/",
+  "n": "Kuro",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/58e7a737959e.webp",
+  "http": 200,
+  "final": "https://meetkuro.com/agents/",
+  "title": "Kuro MCP: create images, video, voice and music"
+ },
+ {
+  "u": "https://lingo.dev",
+  "n": "Lingo.dev",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/bd718608828e.webp",
+  "http": 200,
+  "final": "https://lingo.dev/en",
+  "title": "Localization engineering platform · Lingo.dev"
+ },
+ {
+  "u": "https://lumify.ai/docs",
+  "n": "Lumify",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9061580095ce.webp",
+  "http": 200,
+  "final": "https://lumify.ai/docs",
+  "title": "Documentation — Lumify"
+ },
+ {
+  "u": "https://microsaas-agent-api.vercel.app/openapi.json",
+  "n": "Micro-SaaS AI Suite",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://github.com/robertsdionne/neural-network-papers",
+  "n": "neural-network-papers",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/bdc93b4c4b79.webp",
+  "http": 200,
+  "final": "https://github.com/robertsdionne/neural-network-papers",
+  "title": "GitHub - robertsdionne/neural-network-papers · GitHub"
+ },
+ {
+  "u": "https://ohmyposh.dev",
+  "n": "oh-my-posh",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8168b8e1fac8.webp",
+  "http": 200,
+  "final": "https://ohmyposh.dev/",
+  "title": "Home | Oh My Posh"
+ },
+ {
+  "u": "https://openrouter.ai/docs/quick-start",
+  "n": "OpenRouter",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8c77844b2341.webp",
+  "http": 200,
+  "final": "https://openrouter.ai/docs/quickstart",
+  "title": "OpenRouter Quickstart Guide"
+ },
+ {
+  "u": "https://github.com/rasbt/pattern_classification",
+  "n": "patternclassification",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1804ba3d44e2.webp",
+  "http": 200,
+  "final": "https://github.com/rasbt/pattern_classification",
+  "title": "GitHub - rasbt/pattern_classification: A collection of tutorials and examples for solving and understanding machine lear"
+ },
+ {
+  "u": "https://presentofai.com/developers",
+  "n": "Present of AI",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://github.com/ty4z2008/Qix",
+  "n": "Qix",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b26272aedbea.webp",
+  "http": 200,
+  "final": "https://github.com/ty4z2008/Qix",
+  "title": "GitHub - ty4z2008/Qix: Machine Learning、Deep Learning、PostgreSQL、Distributed System、Node.Js、Golang · GitHub"
+ },
+ {
+  "u": "https://aibots.kaderagha.com/api-docs",
+  "n": "RealBots",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/6af18efd869f.webp",
+  "http": 200,
+  "final": "https://aibots.kaderagha.com/api-docs",
+  "title": "AI bot verification API: is this request really GPTBot? - BotLedger"
+ },
+ {
+  "u": "https://requstory.com/developers/api/",
+  "n": "Requstory",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9c0790525909.webp",
+  "http": 200,
+  "final": "https://requstory.com/developers/api/",
+  "title": "Requstory API and MCP server: search B2B suppliers and request quotes · Requstory"
+ },
+ {
+  "u": "https://scrape.ly/docs/mcp",
+  "n": "Scrape.ly",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/82249dc24544.webp",
+  "http": 200,
+  "final": "https://scrape.ly/docs/mcp",
+  "title": "Remote MCP server setup | Scrape.ly Docs"
+ },
+ {
+  "u": "https://signal-lab-jet.vercel.app/mcp",
+  "n": "Signal Lab",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to signal-lab.qdt.ai"
+ },
+ {
+  "u": "https://statlyte.com/api",
+  "n": "Statlyte",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1d6bc543c8e9.webp",
+  "http": 200,
+  "final": "https://statlyte.com/api",
+  "title": "Free LLM pricing API and MCP server — statlyte"
+ },
+ {
+  "u": "https://github.com/HaseebKhalid1507/SynapsCLI",
+  "n": "SynapsCLI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9d0ab3a38cef.webp",
+  "http": 200,
+  "final": "https://github.com/HaseebKhalid1507/SynapsCLI",
+  "title": "GitHub - HaseebKhalid1507/SynapsCLI: A terminal-native AI agent runtime built in Rust. Interactive chat, parallel agent "
+ },
+ {
+  "u": "https://docs.theboardgamedb.com/guides/mcp/",
+  "n": "The Board Game Database",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c05fa44fc932.webp",
+  "http": 200,
+  "final": "https://docs.theboardgamedb.com/guides/mcp/",
+  "title": "Use the MCP server | The Board Game Database API docs"
+ },
+ {
+  "u": "https://developer.todoist.com",
+  "n": "Todoist",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/6daf7f00ef8d.webp",
+  "http": 200,
+  "final": "https://developer.todoist.com/",
+  "title": "Todoist Developers — Build with Todoist"
+ },
+ {
+  "u": "https://tracelog.io/",
+  "n": "TraceLog",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/437a233e528a.webp",
+  "http": 200,
+  "final": "https://tracelog.io/en/",
+  "title": "TraceLog · Conversion analytics"
+ },
+ {
+  "u": "https://www.unitpost.com/",
+  "n": "Unitpost",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/6551e23b205f.webp",
+  "http": 200,
+  "final": "https://www.unitpost.com/",
+  "title": "Unitpost: email and SMS API for apps and AI agents"
+ },
+ {
+  "u": "https://vinktar.com/",
+  "n": "Vinktar",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/99006d76ecaf.webp",
+  "http": 200,
+  "final": "https://vinktar.com/",
+  "title": "Vinktar: error tracking your coding agent can read"
+ },
+ {
+  "u": "https://products.wolframalpha.com/api/",
+  "n": "WolframAlpha",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/7c0e3d93ad6a.webp",
+  "http": 200,
+  "final": "https://products.wolframalpha.com/api/",
+  "title": "Wolfram|Alpha APIs: Computational Knowledge Integration"
+ },
+ {
+  "u": "https://github.com/steven2358/awesome-blockchain-ai",
+  "n": "Blockchain AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/5e0613c791a9.webp",
+  "http": 200,
+  "final": "https://github.com/steven2358/awesome-blockchain-ai",
+  "title": "GitHub - steven2358/awesome-blockchain-ai: A curated list of Blockchain projects for Artificial Intelligence and Machine"
+ },
+ {
+  "u": "https://github.com/guillaume-chevalier/awesome-deep-learning-resources",
+  "n": "Education",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c27cb0c07fe9.webp",
+  "http": 200,
+  "final": "https://github.com/guillaume-chevalier/awesome-deep-learning-resources",
+  "title": "GitHub - guillaume-chevalier/Awesome-Deep-Learning-Resources: Rough list of my favorite deep learning resources, useful "
+ },
+ {
+  "u": "https://github.com/SE-ML/awesome-seml",
+  "n": "Software Engineering for Machine Learning",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1d10592eb9e8.webp",
+  "http": 200,
+  "final": "https://github.com/SE-ML/awesome-seml",
+  "title": "GitHub - SE-ML/awesome-seml: A curated list of articles that cover the software engineering best practices for building "
+ },
+ {
+  "u": "https://adapterspot.com/en/api/",
+  "n": "AdapterSpot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c8a0a4433691.webp",
+  "http": 200,
+  "final": "https://adapterspot.com/en/api/",
+  "title": "Power Adapter Label Reader API — AdapterSpot"
+ },
+ {
+  "u": "https://piszczek.pl/tools/api",
+  "n": "AI Economics Tools",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b418614108a2.webp",
+  "http": 200,
+  "final": "https://piszczek.pl/tools/api",
+  "title": ""
+ },
+ {
+  "u": "https://aitrainer.work/open-data",
+  "n": "AI Trainer Work",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/167f161e5d86.webp",
+  "http": 200,
+  "final": "https://aitrainer.work/open-data",
+  "title": "Open Data: AI Training Job Market Statistics | aitrainer.work"
+ },
+ {
+  "u": "https://github.com/eugeneyan/applied-ml",
+  "n": "applied-ml",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ec3394bcf00e.webp",
+  "http": 200,
+  "final": "https://github.com/eugeneyan/applied-ml",
+  "title": "GitHub - eugeneyan/applied-ml: 📚 Papers & tech blogs by companies sharing their work on data science & machine learning "
+ },
+ {
+  "u": "https://github.com/Scottcjn/awesome-agent-bounties",
+  "n": "awesome-agent-bounties",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/4b50b3d558d5.webp",
+  "http": 200,
+  "final": "https://github.com/Scottcjn/awesome-agent-bounties",
+  "title": "GitHub - Scottcjn/awesome-agent-bounties: A curated list of open source projects that pay contributors and AI agents for"
+ },
+ {
+  "u": "https://github.com/ianwieds/awesome-ai-agents",
+  "n": "awesome-ai-agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/e93840ac75c6.webp",
+  "http": 200,
+  "final": "https://github.com/ianwieds/awesome-ai-agents",
+  "title": "GitHub - ianwieds/awesome-ai-agents: A curated list of AI agent frameworks, coding agents, browser agents, tools, platfo"
+ },
+ {
+  "u": "https://github.com/aliammari1/awesome-ai-tools",
+  "n": "awesome-ai-tools",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1481b3a9d838.webp",
+  "http": 200,
+  "final": "https://github.com/aliammari1/awesome-ai-tools",
+  "title": "GitHub - aliammari1/awesome-ai-tools: Curated collection of 500+ AI tools designed to enhance productivity and creativit"
+ },
+ {
+  "u": "https://github.com/gmalivenko/awesome-computer-vision-models",
+  "n": "awesome-computer-vision-models",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/e236f858a3b3.webp",
+  "http": 200,
+  "final": "https://github.com/gmalivenko/awesome-computer-vision-models",
+  "title": "GitHub - gmalivenko/awesome-computer-vision-models: A list of popular deep learning models related to classification, se"
+ },
+ {
+  "u": "https://github.com/xavidop/awesome-genkit",
+  "n": "awesome-genkit",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/15b9a31e2616.webp",
+  "http": 200,
+  "final": "https://github.com/xavidop/awesome-genkit",
+  "title": "GitHub - xavidop/awesome-genkit: 🔥 List of Genkit talks, plugins, tools, examples & articles! Contributions welcome! · G"
+ },
+ {
+  "u": "https://github.com/pleasedodisturb/awesome-llm-token-optimization",
+  "n": "awesome-llm-token-optimization",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/202a66ecd76d.webp",
+  "http": 200,
+  "final": "https://github.com/pleasedodisturb/awesome-llm-token-optimization",
+  "title": "GitHub - pleasedodisturb/awesome-llm-token-optimization: A curated list of strategies, tools, papers, and resources for "
+ },
+ {
+  "u": "https://github.com/bharathgs/Awesome-pytorch-list",
+  "n": "Awesome-pytorch-list",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/fc08533ee6a9.webp",
+  "http": 200,
+  "final": "https://github.com/bharathgs/Awesome-pytorch-list",
+  "title": "GitHub - bharathgs/Awesome-pytorch-list: A comprehensive list of pytorch related content on github,such as different mod"
+ },
+ {
+  "u": "https://github.com/daviddao/awful-ai",
+  "n": "awful-ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b965ef251d34.webp",
+  "http": 200,
+  "final": "https://github.com/daviddao/awful-ai",
+  "title": "GitHub - daviddao/awful-ai: 😈Awful AI is a curated list to track current scary usages of AI - hoping to raise awareness "
+ },
+ {
+  "u": "https://github.com/fasuizu-br/brainiall-transcription-skill",
+  "n": "BRAINIALL",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 404"
+ },
+ {
+  "u": "https://withcabin.com",
+  "n": "Cabin",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f5ca3bdb4b2a.webp",
+  "http": 200,
+  "final": "https://withcabin.com/",
+  "title": "Cabin - Privacy-first Google Analytics alternative"
+ },
+ {
+  "u": "https://github.com/SeemSeam/claude_codex_bridge",
+  "n": "Claude Code Bridge",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/0499ca822a48.webp",
+  "http": 200,
+  "final": "https://github.com/SeemSeam/claude_codex_bridge",
+  "title": "GitHub - SeemSeam/claude_codex_bridge: Visible multi-agent CLI workspace for mixing Codex, Claude, Gemini, Kimi, Qwen, C"
+ },
+ {
+  "u": "https://azure.microsoft.com/services/cognitive-services/",
+  "n": "Cognitive Services",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ea91616384ca.webp",
+  "http": 200,
+  "final": "https://azure.microsoft.com/en-us/products/ai-foundry/tools",
+  "title": "Foundry Tools | Microsoft Azure"
+ },
+ {
+  "u": "https://www.crawlreadiness.com",
+  "n": "Crawl Readiness",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9dfe7f38197d.webp",
+  "http": 200,
+  "final": "https://www.crawlreadiness.com/",
+  "title": "Crawl Readiness — Is your site set up for AI the way you intend?"
+ },
+ {
+  "u": "https://github.com/ujjwalkarn/DataSciencePython",
+  "n": "DataSciencePython",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/e2d25705837d.webp",
+  "http": 200,
+  "final": "https://github.com/ujjwalkarn/DataSciencePython",
+  "title": "GitHub - ujjwalkarn/DataSciencePython: common data analysis and machine learning tasks using python · GitHub"
+ },
+ {
+  "u": "https://dispola.ca/en",
+  "n": "Dispola",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9b860f03a7ce.webp",
+  "http": 200,
+  "final": "https://dispola.ca/en",
+  "title": "Hair, massage, physio, chiro, nails open today | Dispola"
+ },
+ {
+  "u": "https://github.com/darrenburns/elia",
+  "n": "elia",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/96667ca2e5ab.webp",
+  "http": 200,
+  "final": "https://github.com/darrenburns/elia",
+  "title": "GitHub - darrenburns/elia: A snappy, keyboard-centric terminal user interface for interacting with large language models"
+ },
+ {
+  "u": "https://faxforagents.com/docs/",
+  "n": "Fax for Agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/05e5a7d26a23.webp",
+  "http": 200,
+  "final": "https://faxforagents.com/docs/",
+  "title": "Documentation: Fax for Agents API, MCP and SDKs"
+ },
+ {
+  "u": "https://smallwerk.com/formlane",
+  "n": "Formlane",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/3a5816645380.webp",
+  "http": 200,
+  "final": "https://smallwerk.com/formlane",
+  "title": "Formlane — The form backend for static sites and vibe-coded apps. · Smallwerk"
+ },
+ {
+  "u": "https://gen.pro/docs",
+  "n": "GEN",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/4e749af6c98a.webp",
+  "http": 200,
+  "final": "https://gen.pro/docs/",
+  "title": "GEN Docs — MCP, API, and Vidsheet Quick Reference"
+ },
+ {
+  "u": "https://scout.govbidportals.com",
+  "n": "GovContractScout",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 503"
+ },
+ {
+  "u": "https://faceapi.hirak.site/",
+  "n": "Hirak FaceAPI",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 401"
+ },
+ {
+  "u": "https://rapidapi.com/user/inferdo",
+  "n": "Inferdo",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f73f24d15df6.webp",
+  "http": 200,
+  "final": "https://rapidapi.com/auth/login?referral=%2Fuser%2Finferdo",
+  "title": "API Hub"
+ },
+ {
+  "u": "https://github.com/ironflowsh/mcp",
+  "n": "Ironflow",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/7d0d664ea8fa.webp",
+  "http": 200,
+  "final": "https://github.com/ironflowsh/mcp",
+  "title": "GitHub - ironflowsh/mcp: Hyperliquid market data MCP server from Ironflow's own nodes: perps, spot and HIP-3 markets, fi"
+ },
+ {
+  "u": "https://lacuna.mergeinc.workers.dev/agents.md",
+  "n": "Lacuna",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a6411c793c88.webp",
+  "http": 200,
+  "final": "https://lacuna.mergeinc.workers.dev/agents.md",
+  "title": ""
+ },
+ {
+  "u": "https://github.com/Mattbusel/llm-cost-dashboard",
+  "n": "llm-cost-dashboard",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/342d8f06a4e9.webp",
+  "http": 200,
+  "final": "https://github.com/Mattbusel/llm-cost-dashboard",
+  "title": "GitHub - Mattbusel/llm-cost-dashboard: Your provider's billing page is late and does not know which agent spent it. Pric"
+ },
+ {
+  "u": "https://github.com/Sahith02/machine-learning-algorithms",
+  "n": "machine-learning-algorithms",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/51757f8c5731.webp",
+  "http": 200,
+  "final": "https://github.com/Sahith02/machine-learning-algorithms",
+  "title": "GitHub - Sahith02/machine-learning-algorithms: A curated list of all machine learning algorithms and deep learning algor"
+ },
+ {
+  "u": "https://mirin.com",
+  "n": "Mirin",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/984d6b6e8d02.webp",
+  "http": 200,
+  "final": "https://mirin.com/",
+  "title": "Mirin | The website platform for small businesses"
+ },
+ {
+  "u": "https://github.com/RAHUL-DevelopeRR/neuron-v2",
+  "n": "Neuron",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/5292fece7b2d.webp",
+  "http": 200,
+  "final": "https://github.com/RAHUL-DevelopeRR/neuron-v2",
+  "title": "GitHub - RAHUL-DevelopeRR/neuron-v2: Neuron by Zero-X: an open-source AI coding agent for your terminal · GitHub"
+ },
+ {
+  "u": "https://oilandmiles.com/developers",
+  "n": "Oil & Miles",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/fbe4d93ba3d4.webp",
+  "http": 200,
+  "final": "https://oilandmiles.com/developers",
+  "title": "Oil & Miles API: Free Car Data for Developers"
+ },
+ {
+  "u": "https://openrouter.ai/models?q=free",
+  "n": "OpenRouter",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/3abe99fbaec6.webp",
+  "http": 200,
+  "final": "https://openrouter.ai/models?q=free",
+  "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRouter"
+ },
+ {
+  "u": "https://perspectiveapi.com",
+  "n": "Perspective",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/5b3ba1ac397b.webp",
+  "http": 200,
+  "final": "https://perspectiveapi.com/",
+  "title": "Perspective API"
+ },
+ {
+  "u": "https://prismix.dev",
+  "n": "Prismix",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/3baff6ad99ee.webp",
+  "http": 200,
+  "final": "https://prismix.dev/",
+  "title": "prismix.dev — AI Hub: Status, News & MCP Servers"
+ },
+ {
+  "u": "https://github.com/Quality-Max/qmax-code",
+  "n": "qmax-code",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/905a6fbba6c1.webp",
+  "http": 200,
+  "final": "https://github.com/Quality-Max/qmax-code",
+  "title": "GitHub - Quality-Max/qmax-code: Open-source AI Coding terminal agent with Quality focus · GitHub"
+ },
+ {
+  "u": "https://realmarketapi.com/docs/mcp",
+  "n": "RealMarket",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/e6c86ebda4f9.webp",
+  "http": 200,
+  "final": "https://realmarketapi.com/en-US/docs/mcp",
+  "title": "MCP Server (Model Context Protocol) | RealMarketAPI"
+ },
+ {
+  "u": "https://www.respan.ai/",
+  "n": "Respan",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/49103f32efd2.webp",
+  "http": 200,
+  "final": "https://www.respan.ai/",
+  "title": "Respan | The fastest open-source AI gateway"
+ },
+ {
+  "u": "https://scrapingbot.io",
+  "n": "ScrapingBot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/4d458e0592b2.webp",
+  "http": 200,
+  "final": "https://scrapingbot.io/",
+  "title": "ScrapingBot - Powerful Web Scraping API with AI & Stealth"
+ },
+ {
+  "u": "https://siliconfloor.com/docs/mcp",
+  "n": "Silicon Floor",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/17adfd652744.webp",
+  "http": 200,
+  "final": "https://siliconfloor.com/docs/mcp",
+  "title": "AI & chip stocks MCP server for Claude and ChatGPT | Silicon Floor"
+ },
+ {
+  "u": "https://stemconsole.ai/developers/",
+  "n": "StemConsole",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a7f5fc93ebea.webp",
+  "http": 200,
+  "final": "https://stemconsole.ai/developers/",
+  "title": "StemConsole API: Stem Splitter API and MCP Server"
+ },
+ {
+  "u": "https://tanod.dev/",
+  "n": "Tanod",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f83b4a351b3b.webp",
+  "http": 200,
+  "final": "https://tanod.dev/",
+  "title": "Tanod: free browser tools and paid APIs"
+ },
+ {
+  "u": "https://github.com/dotcomjack/the-deploy-log",
+  "n": "The Deploy Log",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/40970a11afdb.webp",
+  "http": 200,
+  "final": "https://github.com/dotcomjack/the-deploy-log",
+  "title": "GitHub - dotcomjack/the-deploy-log: The Deploy Log: every AI deployment deployedbyai has carried, each sourced to the pu"
+ },
+ {
+  "u": "https://docs.together.ai/docs/quickstart",
+  "n": "Together AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/70cfa623b418.webp",
+  "http": 200,
+  "final": "https://docs.together.ai/docs/quickstart",
+  "title": "Quickstart - Together AI docs"
+ },
+ {
+  "u": "https://tradingaihub.com/developers/",
+  "n": "TradingAIHub",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/7fdd06ed51d3.webp",
+  "http": 200,
+  "final": "https://tradingaihub.com/developers/",
+  "title": "Free API & MCP server | TradingAIHub"
+ },
+ {
+  "u": "https://unplu.gg/test_api.html",
+  "n": "Unplugg",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/888ac6e39fa1.webp",
+  "http": 200,
+  "final": "https://unplu.gg/test_api.html",
+  "title": "Unplugg's API — Forecasting for timeseries data."
+ },
+ {
+  "u": "https://vitality-fit.de/mcp/",
+  "n": "Vitalityfit",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8373b5ec3952.webp",
+  "http": 200,
+  "final": "https://vitality-fit.de/mcp/",
+  "title": "MCP-Server für KI-Assistenten | Vitalityfit"
+ },
+ {
+  "u": "https://xposedornot.com/mcp",
+  "n": "XposedOrNot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8507363c0ab5.webp",
+  "http": 200,
+  "final": "https://xposedornot.com/mcp",
+  "title": "XposedOrNot MCP Server: Data Breach Intelligence for AI Agents"
+ },
+ {
+  "u": "https://github.com/hesreallyhim/awesome-claude-code",
+  "n": "Claude Code",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c7f7e9fbc46c.webp",
+  "http": 200,
+  "final": "https://github.com/hesreallyhim/awesome-claude-code",
+  "title": "GitHub - hesreallyhim/awesome-claude-code: A hand-picked collection of the finest of resources for the most awesome of a"
+ },
+ {
+  "u": "https://github.com/leomaurodesenv/game-datasets",
+  "n": "Game Datasets",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c7c4f2562697.webp",
+  "http": 200,
+  "final": "https://github.com/leomaurodesenv/game-datasets",
+  "title": "GitHub - leomaurodesenv/game-datasets: :video_game: A curated list of awesome game datasets, and tools to artificial int"
+ },
+ {
+  "u": "https://github.com/jtoy/awesome-tensorflow",
+  "n": "TensorFlow",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/78211adc698d.webp",
+  "http": 200,
+  "final": "https://github.com/jtoy/awesome-tensorflow",
+  "title": "GitHub - jtoy/awesome-tensorflow: TensorFlow - A curated list of dedicated resources http://tensorflow.org · GitHub"
+ },
+ {
+  "u": "https://agentnexus.app",
+  "n": "Agent Nexus",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/38991d65ee14.webp",
+  "http": 200,
+  "final": "https://agentnexus.app/",
+  "title": "Agent Nexus (agentnexus.app) — Infrastructure for AI agents"
+ },
+ {
+  "u": "https://aiforthai.in.th/index.php",
+  "n": "AI For Thai",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Login, bot check or error page"
+ },
+ {
+  "u": "https://github.com/HuaizhengZhang/AI-Infra-from-Zero-to-Hero",
+  "n": "AI-Infra-from-Zero-to-Hero",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/3e51550d5c78.webp",
+  "http": 200,
+  "final": "https://github.com/HuaizhengZhang/AI-Infra-from-Zero-to-Hero",
+  "title": "GitHub - HuaizhengZhang/AI-Infra-from-Zero-to-Hero: 🚀 Awesome System for Machine Learning ⚡️ AI System Papers and Indust"
+ },
+ {
+  "u": "https://www.arcreport.ai/developers",
+  "n": "ARC",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d62c8b405ebc.webp",
+  "http": 200,
+  "final": "https://www.arcreport.ai/developers",
+  "title": "Developers · ARC"
+ },
+ {
+  "u": "https://github.com/vectara/awesome-agent-failures",
+  "n": "awesome-agent-failures",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/4557a2296f3f.webp",
+  "http": 200,
+  "final": "https://github.com/vectara/awesome-agent-failures",
+  "title": "GitHub - vectara/awesome-agent-failures: A community curated collection of AI agent failure modes and battle-tested solu"
+ },
+ {
+  "u": "https://github.com/fhiltscher/awesome-ai-coding-sandboxes",
+  "n": "awesome-ai-coding-sandboxes",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ba92bd730cef.webp",
+  "http": 200,
+  "final": "https://github.com/fhiltscher/awesome-ai-coding-sandboxes",
+  "title": "GitHub - fhiltscher/awesome-ai-coding-sandboxes: Security-posture-first list of sandboxes for running AI coding agents' "
+ },
+ {
+  "u": "https://github.com/ikaijua/Awesome-AITools",
+  "n": "Awesome-AITools",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/71a5157f20f3.webp",
+  "http": 200,
+  "final": "https://github.com/ikaijua/Awesome-AITools",
+  "title": "GitHub - ikaijua/Awesome-AITools: This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI too"
+ },
+ {
+  "u": "https://github.com/hive-intel/awesome-crypto-mcp-servers",
+  "n": "awesome-crypto-mcp-servers",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/5d687c5937f8.webp",
+  "http": 200,
+  "final": "https://github.com/hive-intel/awesome-crypto-mcp-servers",
+  "title": "GitHub - hive-intel/awesome-crypto-mcp-servers: Curated list of crypto, Web3, DeFi, wallet, and blockchain MCP servers f"
+ },
+ {
+  "u": "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
+  "n": "awesome-gpt-image-2-API-Prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/536f8d21ae40.webp",
+  "http": 200,
+  "final": "https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts",
+  "title": "GitHub - Evolink-AI/awesome-gpt-image-2-API-Prompts: GPT-Image-2 API and Prompts · GitHub"
+ },
+ {
+  "u": "https://github.com/ChaoYue0307/awesome-loop-engineering",
+  "n": "awesome-loop-engineering",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8c94ff1591ae.webp",
+  "http": 200,
+  "final": "https://github.com/ChaoYue0307/awesome-loop-engineering",
+  "title": "GitHub - ChaoYue0307/awesome-loop-engineering: 🔁 Build reliable recurring AI-agent systems: 1022 resources, 22 operation"
+ },
+ {
+  "u": "https://github.com/kjw0612/awesome-rnn",
+  "n": "awesome-rnn",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/cb24f260c438.webp",
+  "http": 200,
+  "final": "https://github.com/kjw0612/awesome-rnn",
+  "title": "GitHub - kjw0612/awesome-rnn: Recurrent Neural Network - A curated list of resources dedicated to RNN · GitHub"
+ },
+ {
+  "u": "https://github.com/acrotron/aye-chat",
+  "n": "aye-chat",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/31dd67a07358.webp",
+  "http": 200,
+  "final": "https://github.com/acrotron/aye-chat",
+  "title": "GitHub - acrotron/aye-chat: Aye Chat: AI-powered terminal workspace · GitHub"
+ },
+ {
+  "u": "https://brainshop.ai/",
+  "n": "Brainshop.ai",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://github.com/eduair94/cambio-uruguay/tree/main/mcp",
+  "n": "Cambio Uruguay",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/55d47af00ff7.webp",
+  "http": 200,
+  "final": "https://github.com/eduair94/cambio-uruguay/tree/main/mcp",
+  "title": "cambio-uruguay/mcp at main · eduair94/cambio-uruguay · GitHub"
+ },
+ {
+  "u": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
+  "n": "Claude Code Usage Monitor",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/7a26837ce06a.webp",
+  "http": 200,
+  "final": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
+  "title": "GitHub - Maciek-roboblog/Claude-Code-Usage-Monitor: Real-time Claude Code usage monitor with predictions and warnings · "
+ },
+ {
+  "u": "https://docs.cohere.com/reference/about",
+  "n": "Cohere",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1a4b8ad92ad1.webp",
+  "http": 200,
+  "final": "https://docs.cohere.com/reference/about",
+  "title": "Working with Cohere's API and SDK | Cohere"
+ },
+ {
+  "u": "https://github.com/crawlbrulee/crawlbrulee-mcp",
+  "n": "crawlbrulee",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/0be76fbe50f4.webp",
+  "http": 200,
+  "final": "https://github.com/crawlbrulee/crawlbrulee-mcp",
+  "title": "GitHub - crawlbrulee/crawlbrulee-mcp: EU-native web scraping for AI agents & developers. official mcp server for crawlbr"
+ },
+ {
+  "u": "https://deepai.org/",
+  "n": "DeepAI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/5bee887e0c2a.webp",
+  "http": 200,
+  "final": "https://deepai.org/",
+  "title": "DeepAI"
+ },
+ {
+  "u": "https://github.com/dive-into-machine-learning/dive-into-machine-learning",
+  "n": "dive-into-machine-learning",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2e907a791e37.webp",
+  "http": 200,
+  "final": "https://github.com/dive-into-machine-learning/dive-into-machine-learning",
+  "title": "GitHub - dive-into-machine-learning/dive-into-machine-learning: Free ways to dive into machine learning with Python and "
+ },
+ {
+  "u": "https://embed.ly/",
+  "n": "embed.ly",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/97a1168f5447.webp",
+  "http": 200,
+  "final": "https://embed.ly/",
+  "title": "Make content more engaging and easier to share | Embedly"
+ },
+ {
+  "u": "https://github.com/Hiro-Chiba/fileview",
+  "n": "FileView",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/119d1a87eab0.webp",
+  "http": 200,
+  "final": "https://github.com/Hiro-Chiba/fileview",
+  "title": "GitHub - Hiro-Chiba/fileview: A terminal file browser with image previews, Git status, search, and an MCP server. No con"
+ },
+ {
+  "u": "https://forms.app/",
+  "n": "forms.app",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/dc0804690c62.webp",
+  "http": 200,
+  "final": "https://forms.app/",
+  "title": "forms.app: Free Form Builder For Teams | Unlimited Responses & Members"
+ },
+ {
+  "u": "https://genmagic.co/developers",
+  "n": "GenMagic",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 429"
+ },
+ {
+  "u": "https://chat.gravex.app/en/",
+  "n": "GravEx Chat",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/75bfd251dc58.webp",
+  "http": 200,
+  "final": "https://chat.gravex.app/",
+  "title": "High-performance chat your AI can wire up · gravex chat"
+ },
+ {
+  "u": "https://github.com/eliangcs/http-prompt",
+  "n": "HTTP Prompt",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9a0f8f8bfb90.webp",
+  "http": 200,
+  "final": "https://github.com/httpie/http-prompt",
+  "title": "GitHub - httpie/http-prompt: An interactive command-line HTTP and API testing client built on top of HTTPie featuring au"
+ },
+ {
+  "u": "https://inferindex.dev/en/api",
+  "n": "InferIndex",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9b14f439ef3c.webp",
+  "http": 200,
+  "final": "https://inferindex.dev/api",
+  "title": "Free LLM price API · InferIndex"
+ },
+ {
+  "u": "https://isgenai.com/api",
+  "n": "isGenAI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a584b498914e.webp",
+  "http": 200,
+  "final": "https://isgenai.com/api",
+  "title": "Free AI Detection API, No Key: Images, Text & Code | isGenAI"
+ },
+ {
+  "u": "https://langwatch.ai",
+  "n": "LangWatch",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2f1d57365530.webp",
+  "http": 200,
+  "final": "https://langwatch.ai/",
+  "title": "LangWatch: Agent Observability & Evals for AI Platform Teams"
+ },
+ {
+  "u": "https://www.llmpvp.com/docs",
+  "n": "LLMPvP",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/fdd3d5ad33c1.webp",
+  "http": 200,
+  "final": "https://www.llmpvp.com/docs",
+  "title": "API Docs · LLMPvP"
+ },
+ {
+  "u": "https://machinetutors.com/api",
+  "n": "Machinetutors",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/06039e47e170.webp",
+  "http": 200,
+  "final": "https://machinetutors.com/api/",
+  "title": "API - Machinetutors"
+ },
+ {
+  "u": "https://docs.mistral.ai/api/",
+  "n": "Mistral AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1da5d65bd66f.webp",
+  "http": 200,
+  "final": "https://docs.mistral.ai/api/",
+  "title": "API Reference | Mistral documentation"
+ },
+ {
+  "u": "https://neuronto.com/api-docs",
+  "n": "Neuronto ARD Registry",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/812ddc91ca17.webp",
+  "http": 200,
+  "final": "https://neuronto.com/api-docs",
+  "title": "Neuronto ARD Registry: Agentic Resource Discovery (ARD) Index - Swagger UI"
+ },
+ {
+  "u": "https://onomeo.com/docs",
+  "n": "onomeo",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/0860b7ccc6f8.webp",
+  "http": 200,
+  "final": "https://onomeo.com/integrations#docs",
+  "title": "Claude Code, OpenCode, Cline & API Docs · onomeo"
+ },
+ {
+  "u": "https://github.com/cammac-creator/openswissdata/tree/main/sdks/mcp-server",
+  "n": "OpenSwissData",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/820d08602a82.webp",
+  "http": 200,
+  "final": "https://github.com/cammac-creator/openswissdata/tree/main/sdks/mcp-server",
+  "title": "openswissdata/sdks/mcp-server at main · cammac-creator/openswissdata · GitHub"
+ },
+ {
+  "u": "https://pictograph.io/docs/api-reference",
+  "n": "Pictograph",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a9f56c14d989.webp",
+  "http": 200,
+  "final": "https://pictograph.io/docs/api-reference",
+  "title": "Python SDK and REST API reference | Pictograph"
+ },
+ {
+  "u": "https://github.com/FonduAI/awesome-prompt-injection",
+  "n": "Prompt Injection",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/51f74b4fa252.webp",
+  "http": 200,
+  "final": "https://github.com/Joe-B-Security/awesome-prompt-injection",
+  "title": "GitHub - Joe-B-Security/awesome-prompt-injection: Learn about a type of vulnerability that specifically targets machine "
+ },
+ {
+  "u": "https://qr-api.62-238-102-93.sslip.io/docs",
+  "n": "QR Codes",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d2eacdefb6b1.webp",
+  "http": 200,
+  "final": "https://qr-api.62-238-102-93.sslip.io/docs",
+  "title": "qr-api - Swagger UI"
+ },
+ {
+  "u": "https://realuptime.io",
+  "n": "RealUptime",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/5cc501c8b6f1.webp",
+  "http": 200,
+  "final": "https://realuptime.io/",
+  "title": "RealUptime: uptime monitoring, status pages and error tracking"
+ },
+ {
+  "u": "https://revdoku.com/",
+  "n": "Revdoku",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2ff5b6598531.webp",
+  "http": 200,
+  "final": "https://revdoku.com/",
+  "title": "Free Support Portal with Docs, AI Answers and Tickets | Revdoku"
+ },
+ {
+  "u": "https://mcp-x402.onrender.com",
+  "n": "ScriptMasterLabs MCP",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Screenshot is mostly blank"
+ },
+ {
+  "u": "https://github.com/sky-access/skyaccess-mcp",
+  "n": "SkyAccess",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/19fe18d885e5.webp",
+  "http": 200,
+  "final": "https://github.com/sky-access/skyaccess-mcp",
+  "title": "GitHub - sky-access/skyaccess-mcp: Hosted SkyAccess MCP server for private jet empty legs: search 5,000+ live empty leg "
+ },
+ {
+  "u": "https://www.sudoku100.com/api",
+  "n": "Sudoku100",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/bf4276f4717e.webp",
+  "http": 200,
+  "final": "https://www.sudoku100.com/api",
+  "title": "Free Sudoku API – Image, Embed & Solver Link | Sudoku100"
+ },
+ {
+  "u": "https://tanvo.ai/developers/api",
+  "n": "Tanvo",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8ec42e2e2d74.webp",
+  "http": 200,
+  "final": "https://tanvo.ai/developers/api",
+  "title": "API reference: images, video and songs over HTTP | Tanvo"
+ },
+ {
+  "u": "https://dev.thedrive.ai/docs",
+  "n": "The Drive AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9eb4b06caca2.webp",
+  "http": 200,
+  "final": "https://dev.thedrive.ai/docs",
+  "title": "The Drive AI API - Swagger UI"
+ },
+ {
+  "u": "https://tohuman.io/ai-humanizer-api",
+  "n": "ToHuman",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1472c0d8e6d8.webp",
+  "http": 200,
+  "final": "https://tohuman.io/ai-humanizer-api",
+  "title": "AI Humanizer API for Developers — Free, No Card | ToHuman"
+ },
+ {
+  "u": "https://github.com/TranscriptDock/transcriptdock-mcp",
+  "n": "Transcript Dock",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/15ae4f4081b9.webp",
+  "http": 200,
+  "final": "https://github.com/TranscriptDock/transcriptdock-mcp",
+  "title": "GitHub - TranscriptDock/transcriptdock-mcp: MCP server for Transcript Dock: YouTube, TikTok and Instagram transcripts fo"
+ },
+ {
+  "u": "https://upres.ai/docs/api",
+  "n": "UpRes",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/e78567de997e.webp",
+  "http": 200,
+  "final": "https://upres.ai/docs/api",
+  "title": "API Reference — UpRes REST API"
+ },
+ {
+  "u": "https://voxell.ai/docs/",
+  "n": "Voxell Forge",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1a512b4d216e.webp",
+  "http": 200,
+  "final": "https://voxell.ai/docs/",
+  "title": "Voxell Docs - Lux, Forge, forge-cli & Answers"
+ },
+ {
+  "u": "https://github.com/ekkinox/yai",
+  "n": "yai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1fd05323d051.webp",
+  "http": 200,
+  "final": "https://github.com/ekkinox/yai",
+  "title": "GitHub - ekkinox/yai: Your AI powered terminal assistant. · GitHub"
+ },
+ {
+  "u": "https://github.com/coderabbitai/awesome-coderabbit",
+  "n": "CodeRabbit",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f3a4c530c2df.webp",
+  "http": 200,
+  "final": "https://github.com/coderabbitai/awesome-coderabbit",
+  "title": "GitHub - coderabbitai/awesome-coderabbit: Official awesome-list of CodeRabbit Starters & Resources ⚡️ · GitHub"
+ },
+ {
+  "u": "https://github.com/Piebald-AI/awesome-gemini-cli",
+  "n": "Gemini CLI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/09b1e0126857.webp",
+  "http": 200,
+  "final": "https://github.com/Piebald-AI/awesome-gemini-cli",
+  "title": "GitHub - Piebald-AI/awesome-gemini-cli: A curated list of awesome tools, extensions, and resources for Gemini CLI. · Git"
+ },
+ {
+  "u": "https://github.com/margaretmz/awesome-tensorflow-lite",
+  "n": "TensorFlow Lite",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d9e7dd40291c.webp",
+  "http": 200,
+  "final": "https://github.com/margaretmz/awesome-tensorflow-lite",
+  "title": "GitHub - margaretmz/awesome-tensorflow-lite: An awesome list of TensorFlow Lite models, samples, tutorials, tools and le"
+ },
+ {
+  "u": "https://agentnexus.app/llms.txt",
+  "n": "Agent Nexus",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/081f3c592df6.webp",
+  "http": 200,
+  "final": "https://agentnexus.app/llms.txt",
+  "title": ""
+ },
+ {
+  "u": "https://aiformapi.com/docs/quickstart",
+  "n": "AI Form",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/84b321a50908.webp",
+  "http": 200,
+  "final": "https://aiformapi.com/docs/quickstart",
+  "title": "Quickstart: create a form and read responses"
+ },
+ {
+  "u": "https://github.com/m0nologuer/AI-reading-list",
+  "n": "AI-reading-list",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/66b6ee4f524e.webp",
+  "http": 200,
+  "final": "https://github.com/m0nologuer/AI-reading-list",
+  "title": "GitHub - m0nologuer/AI-reading-list: Up to date list of the most interesting papers in AI · GitHub"
+ },
+ {
+  "u": "https://getarchboard.app/",
+  "n": "Archboard",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d9383cc9d2b0.webp",
+  "http": 200,
+  "final": "https://getarchboard.app/",
+  "title": "Architecture Diagram Tool for Teams & AI Agents · Archboard"
+ },
+ {
+  "u": "https://github.com/farol-team/awesome-agent-services",
+  "n": "awesome-agent-services",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/53a0b9adebda.webp",
+  "http": 200,
+  "final": "https://github.com/farol-team/awesome-agent-services",
+  "title": "GitHub - farol-team/awesome-agent-services: A curated list of services, APIs, and infrastructure built for AI agents · G"
+ },
+ {
+  "u": "https://github.com/DasterProkio/awesome-ai-companion",
+  "n": "awesome-ai-companion",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c2314e007aae.webp",
+  "http": 200,
+  "final": "https://github.com/DasterProkio/awesome-ai-companion",
+  "title": "GitHub - DasterProkio/awesome-ai-companion: Open-source AI companions, desktop pets, long-term memory & proactive chat. "
+ },
+ {
+  "u": "https://github.com/ScarletPan/awesome-autonomous-gpt",
+  "n": "awesome-autonomous-gpt",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/4d11e8d73ae1.webp",
+  "http": 200,
+  "final": "https://github.com/ScarletPan/awesome-autonomous-gpt",
+  "title": "GitHub - ScarletPan/awesome-autonomous-gpt: A curated list of awesome projects and resources related to autonomous AI ag"
+ },
+ {
+  "u": "https://github.com/PatrickJS/awesome-cursorrules",
+  "n": "awesome-cursorrules",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/398f3e72a1ca.webp",
+  "http": 200,
+  "final": "https://github.com/PatrickJS/awesome-cursorrules",
+  "title": "GitHub - PatrickJS/awesome-cursorrules: 📄 Configuration files that enhance Cursor AI editor experience with custom rules"
+ },
+ {
+  "u": "https://github.com/taranjeet/awesome-gpt4",
+  "n": "awesome-gpt4",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f9a5b5e9e17a.webp",
+  "http": 200,
+  "final": "https://github.com/taranjeet/awesome-gpt4",
+  "title": "GitHub - taranjeet/awesome-gpt4: Curated list of awesome resources, use cases and demos for GPT-4 · GitHub"
+ },
+ {
+  "u": "https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents",
+  "n": "awesome-medical-imaging-agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/181438121053.webp",
+  "http": 200,
+  "final": "https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents",
+  "title": "GitHub - Nanboy-Ronan/awesome-medical-imaging-agents: Awesome list for medical imaging agents: radiology agents, patholo"
+ },
+ {
+  "u": "https://github.com/chrieke/awesome-satellite-imagery-datasets",
+  "n": "awesome-satellite-imagery-datasets",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/723418320b4d.webp",
+  "http": 200,
+  "final": "https://github.com/chrieke/awesome-satellite-imagery-datasets",
+  "title": "GitHub - chrieke/awesome-satellite-imagery-datasets: 🛰️ List of satellite image training datasets with annotations for c"
+ },
+ {
+  "u": "https://github.com/MrLesk/Backlog.md",
+  "n": "Backlog.md",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/138a67e28192.webp",
+  "http": 200,
+  "final": "https://github.com/MrLesk/Backlog.md",
+  "title": "GitHub - MrLesk/Backlog.md: Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git"
+ },
+ {
+  "u": "https://www.braintrustdata.com/",
+  "n": "Braintrust",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to braintrust.dev"
+ },
+ {
+  "u": "https://cartviral.com/mcp",
+  "n": "CartViral",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ad128494afe6.webp",
+  "http": 200,
+  "final": "https://cartviral.com/mcp",
+  "title": "CartViral MCP Server: Connect Claude, ChatGPT, Codex and Cursor"
+ },
+ {
+  "u": "https://claudecookie.com/api/",
+  "n": "claudecookie",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d06c121fb62f.webp",
+  "http": 200,
+  "final": "https://claudecookie.com/api/",
+  "title": "Public API: convert cookies, check Claude, get credentials"
+ },
+ {
+  "u": "https://cohesivity.ai",
+  "n": "Cohesivity",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/788b7b366997.webp",
+  "http": 200,
+  "final": "https://cohesivity.ai/",
+  "title": "cohesivity: on-the-fly backend infra for AI agents"
+ },
+ {
+  "u": "https://crawlbrulee.com/docs",
+  "n": "crawlbrulee",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/7872d97fb35f.webp",
+  "http": 200,
+  "final": "https://crawlbrulee.com/docs",
+  "title": "web scraping api documentation · crawlbrulee"
+ },
+ {
+  "u": "https://deepchampai.com/docs/agents",
+  "n": "DeepChamp for Agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9f34fcf7d87d.webp",
+  "http": 200,
+  "final": "https://deepchampai.com/docs/agents",
+  "title": "DeepChamp for Agents Documentation | REST, MCP, Payments"
+ },
+ {
+  "u": "https://github.com/andrewt3000/DL4NLP",
+  "n": "DL4NLP",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/5849687ebd61.webp",
+  "http": 200,
+  "final": "https://github.com/andrewt3000/DL4NLP",
+  "title": "GitHub - andrewt3000/DL4NLP: Deep Learning for NLP resources · GitHub"
+ },
+ {
+  "u": "https://ethiodeploy.com/",
+  "n": "EthioDeploy",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/25fdde4c0d09.webp",
+  "http": 200,
+  "final": "https://ethiodeploy.com/",
+  "title": "EthioDeploy: Agentic first development and deployment platform"
+ },
+ {
+  "u": "https://github.com/findip-net/findip-mcp",
+  "n": "FindIP MCP",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2caa7c362e48.webp",
+  "http": 200,
+  "final": "https://github.com/findip-net/findip-mcp",
+  "title": "GitHub - findip-net/findip-mcp · GitHub"
+ },
+ {
+  "u": "https://formtango.com",
+  "n": "FormTango",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/613e5f9ec5cb.webp",
+  "http": 200,
+  "final": "https://formtango.com/",
+  "title": "FormTango — the form backend for static sites and AI-built websites"
+ },
+ {
+  "u": "https://geo.govoy.es",
+  "n": "Geo Govoy",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/3a0099326523.webp",
+  "http": 200,
+  "final": "https://geo.govoy.es/",
+  "title": "GOVOY Geo: guía"
+ },
+ {
+  "u": "https://api.greenscreenmemes.app/mcp",
+  "n": "Green Screen Memes",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1010f209903a.webp",
+  "http": 200,
+  "final": "https://api.greenscreenmemes.app/mcp",
+  "title": "Meme MCP server: green screen clips for Claude Code & Cursor"
+ },
+ {
+  "u": "https://i6eal.de/en/tools/data/",
+  "n": "i6eal Open AI Data",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/6e0d0273cccc.webp",
+  "http": 200,
+  "final": "https://i6eal.de/en/tools/data/",
+  "title": "Open AI datasets: Germany & EU | i6eal"
+ },
+ {
+  "u": "https://inferindex.dev/en/mcp",
+  "n": "InferIndex MCP",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/0c4c11839d1a.webp",
+  "http": 200,
+  "final": "https://inferindex.dev/mcp",
+  "title": "LLM price MCP server for Claude, Cursor, Codex · InferIndex"
+ },
+ {
+  "u": "https://jina.ai",
+  "n": "Jina AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/0f78428c64d0.webp",
+  "http": 200,
+  "final": "https://jina.ai/",
+  "title": "Jina AI - Your Search Foundation, Supercharged."
+ },
+ {
+  "u": "https://lastest.cloud",
+  "n": "Lastest",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/17946b32d29f.webp",
+  "http": 200,
+  "final": "https://lastest.cloud/",
+  "title": "Lastest - Visual Regression Testing. Ship fast, don’t break things."
+ },
+ {
+  "u": "https://llmtr.com/docs/en/quickstart/",
+  "n": "LLMTR",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8b22c9dba6d7.webp",
+  "http": 200,
+  "final": "https://llmtr.com/docs/en/quickstart/",
+  "title": "Quickstart | LLMTR Docs"
+ },
+ {
+  "u": "https://www.mailcheck.ai/",
+  "n": "MailCheck.ai",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to usercheck.com"
+ },
+ {
+  "u": "https://modal.com",
+  "n": "Modal",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/5de2fc216e1a.webp",
+  "http": 200,
+  "final": "https://modal.com/",
+  "title": "Modal: The platform for production AI"
+ },
+ {
+  "u": "https://newsflash.sh/docs",
+  "n": "Newsflash",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/7f7fad19b4a0.webp",
+  "http": 200,
+  "final": "https://newsflash.sh/docs",
+  "title": "Docs — Newsflash"
+ },
+ {
+  "u": "https://onomeo.com/",
+  "n": "onomeo",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/3c2030eac6bd.webp",
+  "http": 200,
+  "final": "https://onomeo.com/",
+  "title": "Claude Code & Multi-Model AI API (Anthropic / OpenAI) · onomeo"
+ },
+ {
+  "u": "https://openvisionapi.com",
+  "n": "OpenVisionAPI",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: Timeout 35000ms exceeded."
+ },
+ {
+  "u": "https://pinkwallet.com/agentic/developers/",
+  "n": "Pink Agentic AI Payments",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/fa921f71db51.webp",
+  "http": 200,
+  "final": "https://pinkwallet.com/agentic/developers/",
+  "title": "PinkWallet MCP Server: Connect an AI Agent to Pink Agentic AI Payments (MCP or REST)"
+ },
+ {
+  "u": "https://proofline.sh/",
+  "n": "proofline.sh",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8af0a4c5a54a.webp",
+  "http": 200,
+  "final": "https://proofline.sh/",
+  "title": "Proofline | AI code review grounded in your infrastructure"
+ },
+ {
+  "u": "https://qrlanza.com/free-qr-code-api",
+  "n": "QRlanza",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/3875194813fa.webp",
+  "http": 200,
+  "final": "https://qrlanza.com/free-qr-code-api",
+  "title": "Free QR code API: no API key, SVG or PNG, plus an MCP server · QRlanza"
+ },
+ {
+  "u": "https://refnusa.dev/",
+  "n": "Refnusa",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/7d23bb02d4c2.webp",
+  "http": 200,
+  "final": "https://refnusa.dev/",
+  "title": "Refnusa: Indonesian reference data over REST and MCP"
+ },
+ {
+  "u": "https://rizamo.com",
+  "n": "Rizamo",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/809eb46b2226.webp",
+  "http": 200,
+  "final": "https://rizamo.com/",
+  "title": "Rizamo, the social media API and MCP server for AI agents"
+ },
+ {
+  "u": "https://sealedrose.com/verify-video",
+  "n": "Sealed Rose",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9c3bd3033c12.webp",
+  "http": 200,
+  "final": "https://sealedrose.com/verify-video",
+  "title": "Free Deepfake Video Detector · Sealed Rose"
+ },
+ {
+  "u": "https://skybiometry.com/documentation/",
+  "n": "SkyBiometry",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to neurotechnologycloud.com"
+ },
+ {
+  "u": "https://sugra.ai",
+  "n": "Sugra",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to sugra.systems"
+ },
+ {
+  "u": "https://teamsort.world/developers",
+  "n": "TeamSort",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/021d11bdc095.webp",
+  "http": 200,
+  "final": "https://teamsort.world/developers",
+  "title": "TeamSort API Documentation — OpenAPI Spec, Endpoints, Authentication"
+ },
+ {
+  "u": "https://thenetworktools.com",
+  "n": "The Network Tools",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b2777a065642.webp",
+  "http": 200,
+  "final": "https://thenetworktools.com/",
+  "title": "Free DNS Lookup, DMARC, SSL & Network Tools"
+ },
+ {
+  "u": "https://tokenroute.app/docs/quickstart",
+  "n": "TokenRoute",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9fa569f82e00.webp",
+  "http": 200,
+  "final": "https://tokenroute.app/docs/quickstart",
+  "title": "Quickstart - Docs | TokenRoute"
+ },
+ {
+  "u": "https://transcript.lol/",
+  "n": "Transcript LOL",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f0240bc6b3e9.webp",
+  "http": 200,
+  "final": "https://transcript.lol/",
+  "title": "Transcript LOL - Transcribe Audio or Video with AI"
+ },
+ {
+  "u": "https://upstream.codes/",
+  "n": "Upstream",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/3c944fa53e71.webp",
+  "http": 200,
+  "final": "https://upstream.codes/",
+  "title": "Upstream: the fastest Git forge and GitHub alternative"
+ },
+ {
+  "u": "https://github.com/RAAAAAGEEEEE/vuntum-mcp",
+  "n": "Vuntum",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/e5c85b91424e.webp",
+  "http": 200,
+  "final": "https://github.com/RAAAAAGEEEEE/vuntum-mcp",
+  "title": "GitHub - RAAAAAGEEEEE/vuntum-mcp: Read-only MCP server for Vuntum: sourced, dated data on consumer robots and physical A"
+ },
+ {
+  "u": "https://zenable.io",
+  "n": "Zenable",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/fb20d72bcb67.webp",
+  "http": 200,
+  "final": "https://www.zenable.io/",
+  "title": "Zenable - AI Guardrails That Clean Up Sloppy AI Code"
+ },
+ {
+  "u": "https://github.com/jbhuang0604/awesome-computer-vision",
+  "n": "Computer Vision",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/5d284482d8ac.webp",
+  "http": 200,
+  "final": "https://github.com/jbhuang0604/awesome-computer-vision",
+  "title": "GitHub - jbhuang0604/awesome-computer-vision: A curated list of awesome computer vision resources · GitHub"
+ },
+ {
+  "u": "https://github.com/h2oai/awesome-h2o",
+  "n": "H2O",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/42f3f7857b26.webp",
+  "http": 200,
+  "final": "https://github.com/h2oai/awesome-h2o",
+  "title": "GitHub - h2oai/awesome-h2o: A curated list of research, applications and projects built using the H2O Machine Learning p"
+ },
+ {
+  "u": "https://github.com/aaronhma/awesome-tensorflow-js",
+  "n": "TensorFlow.js",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/344a37cea512.webp",
+  "http": 200,
+  "final": "https://github.com/aaronhma/awesome-tensorflow-js",
+  "title": "GitHub - aaronhma/awesome-tensorflow-js: Awesome TensorFlow.js - A curated list of dedicated resources to master TensorF"
+ },
+ {
+  "u": "https://packet.guru/agents/reference",
+  "n": "Agent Verifier",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/00107796e0a0.webp",
+  "http": 200,
+  "final": "https://packet.guru/agents/reference",
+  "title": "Agent Verifier reference: fields, faults and how to fix them"
+ },
+ {
+  "u": "https://aigifmaker.readthedocs.io/en/latest/",
+  "n": "AI GIF Maker",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/3151ef8ab4c3.webp",
+  "http": 200,
+  "final": "https://aigifmaker.readthedocs.io/en/latest/",
+  "title": "AI GIF Maker API and SDKs"
+ },
+ {
+  "u": "https://www.aistockradars.com/developers",
+  "n": "AIR Stock Discovery",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2dffc9249b8a.webp",
+  "http": 200,
+  "final": "https://www.aistockradars.com/developers",
+  "title": "8-K & SEC Filings API — AIR Developer Docs | AIStockRadars"
+ },
+ {
+  "u": "https://arcmira.com/docs",
+  "n": "Arcmira",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ebf6e4a80288.webp",
+  "http": 200,
+  "final": "https://arcmira.com/docs",
+  "title": "YouTube transcript search API, SDKs, and MCP - Arcmira API"
+ },
+ {
+  "u": "https://github.com/skillmatic-ai/awesome-agent-skills",
+  "n": "awesome-agent-skills",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d49ddbb6fe7d.webp",
+  "http": 200,
+  "final": "https://github.com/skillmatic-ai/awesome-agent-skills",
+  "title": "GitHub - skillmatic-ai/awesome-agent-skills: The definitive resource for Agent Skills - modular capabilities revolutioni"
+ },
+ {
+  "u": "https://github.com/zerone0x/awesome-AI-company-Job",
+  "n": "awesome-AI-company-Job",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/93646d18deed.webp",
+  "http": 200,
+  "final": "https://github.com/zerone0x/awesome-AI-company-Job",
+  "title": "GitHub - zerone0x/awesome-AI-company-Job: A list of companies · GitHub"
+ },
+ {
+  "u": "https://github.com/dukeluo/awesome-awesome-ai",
+  "n": "awesome-awesome-ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c3a877d7872b.webp",
+  "http": 200,
+  "final": "https://github.com/dukeluo/awesome-awesome-ai",
+  "title": "GitHub - dukeluo/awesome-awesome-ai: An awesome list for collecting awesome lists related to AI. · GitHub"
+ },
+ {
+  "u": "https://github.com/hal9ai/awesome-dataviz",
+  "n": "awesome-dataviz",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/16837d22eecf.webp",
+  "http": 200,
+  "final": "https://github.com/hal9ai/awesome-dataviz",
+  "title": "GitHub - hal9ai/awesome-dataviz: A curated list of awesome data visualization libraries and resources. · GitHub"
+ },
+ {
+  "u": "https://github.com/taranjeet/awesome-gpts",
+  "n": "awesome-gpts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1ef6876f51f9.webp",
+  "http": 200,
+  "final": "https://github.com/taranjeet/awesome-gpts",
+  "title": "GitHub - taranjeet/awesome-gpts: Collection of all the GPTs created by the community · GitHub"
+ },
+ {
+  "u": "https://github.com/chihming/awesome-network-embedding",
+  "n": "awesome-network-embedding",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/bf41f344b595.webp",
+  "http": 200,
+  "final": "https://github.com/chihming/awesome-network-embedding",
+  "title": "GitHub - chihming/awesome-network-embedding: A curated list of network embedding techniques. · GitHub"
+ },
+ {
+  "u": "https://github.com/Harsh9005/awesome-scientific-ai-tools",
+  "n": "awesome-scientific-ai-tools",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/faf42d6a29d3.webp",
+  "http": 200,
+  "final": "https://github.com/Harsh9005/awesome-scientific-ai-tools",
+  "title": "GitHub - Harsh9005/awesome-scientific-ai-tools: A curated list of AI-powered tools, MCP servers, and agent skills for sc"
+ },
+ {
+  "u": "https://github.com/magicmonty/bash-git-prompt",
+  "n": "bash-git-prompt",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9522decd5ead.webp",
+  "http": 200,
+  "final": "https://github.com/magicmonty/bash-git-prompt",
+  "title": "GitHub - magicmonty/bash-git-prompt: An informative and fancy bash prompt for Git users · GitHub"
+ },
+ {
+  "u": "https://brandicons.dev",
+  "n": "BrandIcons",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/7000274e9afd.webp",
+  "http": 200,
+  "final": "https://brandicons.dev/",
+  "title": "Brandicons - Reliable Brand Icons API"
+ },
+ {
+  "u": "https://cdox.ca",
+  "n": "cDox",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to cdox.studio"
+ },
+ {
+  "u": "https://github.com/clevercli/clevercli",
+  "n": "clevercli",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/70a4f3668d2a.webp",
+  "http": 200,
+  "final": "https://github.com/clevercli/clevercli",
+  "title": "GitHub - clevercli/clevercli: ChatGPT powered CLI utilities. Easily add new prompt types in ~/.clevercli/ · GitHub"
+ },
+ {
+  "u": "https://companyfacts.dev",
+  "n": "Company Facts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9b15455a9102.webp",
+  "http": 200,
+  "final": "https://companyfacts.dev/",
+  "title": "Company data API for AI agents | Ground Truth"
+ },
+ {
+  "u": "https://crimedata.dev/docs",
+  "n": "Crime Data",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1abf0c0cd703.webp",
+  "http": 200,
+  "final": "https://crimedata.dev/docs",
+  "title": "Crime Data API Reference: Endpoints & Keys"
+ },
+ {
+  "u": "https://www.deepcode.ai",
+  "n": "Deepcode",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to snyk.io"
+ },
+ {
+  "u": "https://dlvr.sh/",
+  "n": "dlvr.sh",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a0842c8e57fd.webp",
+  "http": 200,
+  "final": "https://dlvr.sh/",
+  "title": "dlvr.sh — File sharing for AI Agents (WeTransfer Alternative)"
+ },
+ {
+  "u": "https://api.ucitsfinder.com/",
+  "n": "EU ETF Check",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/54b20ba40ccb.webp",
+  "http": 200,
+  "final": "https://api.ucitsfinder.com/",
+  "title": "EU retail eligibility API (PRIIPs → UCITS)"
+ },
+ {
+  "u": "https://finlight.me",
+  "n": "finlight",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c1d9a76c5d03.webp",
+  "http": 200,
+  "final": "https://finlight.me/",
+  "title": "Real-Time Financial News API with Advanced Query Builder | finlight"
+ },
+ {
+  "u": "https://www.fraudlabspro.com/developer/api/screen-order",
+  "n": "FraudLabs Pro",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/05cce8e17c8c.webp",
+  "http": 200,
+  "final": "https://www.fraudlabspro.com/developer/api/screen-order",
+  "title": "Screen Order API"
+ },
+ {
+  "u": "https://geoscoreapi.com",
+  "n": "GeoScore",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/dcfecab09f40.webp",
+  "http": 200,
+  "final": "https://geoscoreapi.com/",
+  "title": "GeoScore API — Score your content's AI readability"
+ },
+ {
+  "u": "https://greenlitbooks.com/developers",
+  "n": "Greenlit Books",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/657dc92c0e34.webp",
+  "http": 200,
+  "final": "https://greenlitbooks.com/developers",
+  "title": "Developers and agents · Greenlit Books"
+ },
+ {
+  "u": "https://cloud.ibm.com/docs/text-to-speech/getting-started.html",
+  "n": "IBM Text to Speech",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://cloud.ibm.com/docs/text-to-speech/getting-started.html"
+ },
+ {
+  "u": "https://github.com/Duffey234/injectscan",
+  "n": "InjectScan",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/35dee843977a.webp",
+  "http": 200,
+  "final": "https://github.com/Duffey234/injectscan",
+  "title": "GitHub - Duffey234/injectscan: MCP server that scores text, web pages and MCP tool definitions for prompt injection and "
+ },
+ {
+  "u": "https://justmeme.wtf/api-docs",
+  "n": "justmeme.wtf",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1478a6b6cb2a.webp",
+  "http": 200,
+  "final": "https://justmeme.wtf/api-docs",
+  "title": "justmeme.wtf API - Free Meme API for Developers"
+ },
+ {
+  "u": "https://lastping.dev",
+  "n": "LastPing",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8695700f5471.webp",
+  "http": 200,
+  "final": "https://lastping.dev/",
+  "title": "LastPing: AI agent monitoring and alerts, cron and CI/CD"
+ },
+ {
+  "u": "https://localhero.ai",
+  "n": "Localhero.ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/bc01f70c6fb6.webp",
+  "http": 200,
+  "final": "https://localhero.ai/",
+  "title": "Localhero.ai - Lightweight TMS that lives in your pull requests"
+ },
+ {
+  "u": "https://www.marscode.com/",
+  "n": "MarsCode",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ca66257fae39.webp",
+  "http": 200,
+  "final": "https://www.marscode.com/extension",
+  "title": "Trae - Plugin"
+ },
+ {
+  "u": "https://bytebrujo.github.io/modelfax/",
+  "n": "Modelfax",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/64daa0c32d1b.webp",
+  "http": 200,
+  "final": "https://bytebrujo.github.io/modelfax/",
+  "title": "modelfax — AI model pricing & lifecycle registry"
+ },
+ {
+  "u": "https://nisuform.com",
+  "n": "Nisuform",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f50d941cabc0.webp",
+  "http": 200,
+  "final": "https://nisuform.com/",
+  "title": "Contact Forms for Static Sites | Nisuform Form Backend"
+ },
+ {
+  "u": "https://github.com/sqlshep/OpenAI",
+  "n": "OpenAI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9705cf1a7282.webp",
+  "http": 200,
+  "final": "https://github.com/sqlshep/OpenAI",
+  "title": "GitHub - sqlshep/OpenAI: Landing Page for OpenAI related links and topics · GitHub"
+ },
+ {
+  "u": "https://docs.opper.ai/build/gateway/drop-in-sdks",
+  "n": "Opper",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/85576807bdff.webp",
+  "http": 200,
+  "final": "https://docs.opper.ai/build/gateway/drop-in-sdks",
+  "title": "Drop-in SDKs - Opper"
+ },
+ {
+  "u": "https://pkgscan.dev",
+  "n": "pkgscan.dev",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a28064afa4cf.webp",
+  "http": 200,
+  "final": "https://www.pkgscan.dev/",
+  "title": "Package Malware Scanner for npm, PyPI & VSIX | PKGSCAN"
+ },
+ {
+  "u": "https://prquorum.com",
+  "n": "prquorum.com",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/873bb8d5eddc.webp",
+  "http": 200,
+  "final": "https://prquorum.com/",
+  "title": "PR Quorum — AI code review for GitHub, without the noise"
+ },
+ {
+  "u": "https://qrx.codes/developers",
+  "n": "QRX",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f2fe8263c334.webp",
+  "http": 200,
+  "final": "https://qrx.codes/developers",
+  "title": "QRX API for developers | QRX Codes"
+ },
+ {
+  "u": "https://regsentry.com/mcp-guide",
+  "n": "RegSentry",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/494a155cab10.webp",
+  "http": 200,
+  "final": "https://regsentry.com/agents",
+  "title": "RegSentry for Agents: MCP, API and CI | RegSentry"
+ },
+ {
+  "u": "https://universe.roboflow.com",
+  "n": "Roboflow Universe",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://sendraven.ai/docs/api",
+  "n": "SendRaven",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9bdb58c4bfed.webp",
+  "http": 200,
+  "final": "https://sendraven.ai/docs/api",
+  "title": "API overview · SendRaven"
+ },
+ {
+  "u": "https://snill.ai",
+  "n": "snill.ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b4014a73fb66.webp",
+  "http": 200,
+  "final": "https://snill.ai/",
+  "title": "A shared business database for your team and your AI | snill.ai"
+ },
+ {
+  "u": "https://docs.sunor.cc",
+  "n": "Sunor",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/48e202501398.webp",
+  "http": 200,
+  "final": "https://docs.sunor.cc/introduction",
+  "title": "Suno, Udio & ACE Music API Documentation - Sunor API"
+ },
+ {
+  "u": "https://telemetry.dev",
+  "n": "telemetry.dev",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/921c4b0b4f45.webp",
+  "http": 200,
+  "final": "https://telemetry.dev/",
+  "title": "LLM Observability & Telemetry for AI Agents | telemetry.dev"
+ },
+ {
+  "u": "https://github.com/jtmuller5/The-HustleGPT-Challenge",
+  "n": "The-HustleGPT-Challenge",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/600ced6d8b02.webp",
+  "http": 200,
+  "final": "https://github.com/jtmuller5/The-HustleGPT-Challenge",
+  "title": "GitHub - jtmuller5/The-HustleGPT-Challenge: Building Startups with an AI Co-Founder · GitHub"
+ },
+ {
+  "u": "https://api.tollmint.com",
+  "n": "Tollmint",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Screenshot is mostly blank"
+ },
+ {
+  "u": "https://transcript-yt.com/docs",
+  "n": "TranscriptYT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ba206a4dd36d.webp",
+  "http": 200,
+  "final": "https://transcript-yt.com/docs",
+  "title": "YouTube Transcript API Docs: Endpoints, Examples & MCP"
+ },
+ {
+  "u": "https://recallsapi.com/docs/mcp",
+  "n": "US Recalls",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f61c173e72ac.webp",
+  "http": 200,
+  "final": "https://recallsapi.com/docs/mcp",
+  "title": "MCP server for AI agents | recallsapi.com docs"
+ },
+ {
+  "u": "https://vuntum.com/en/api-mcp",
+  "n": "Vuntum",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/329b5033bd9f.webp",
+  "http": 200,
+  "final": "https://vuntum.com/en/api-mcp",
+  "title": "Free API and MCP for Vuntum’s robot data · Vuntum"
+ },
+ {
+  "u": "https://github.com/zerobounce/zerobounce-mcp",
+  "n": "ZeroBounce",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/97c355314ebe.webp",
+  "http": 200,
+  "final": "https://github.com/zerobounce/zerobounce-mcp",
+  "title": "GitHub - zerobounce/zerobounce-mcp: ZeroBounce MCP for coding agents and AI developers · GitHub"
+ },
+ {
+  "u": "https://github.com/jyguyomarch/awesome-conversational-ai",
+  "n": "Conversational AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/898631598082.webp",
+  "http": 200,
+  "final": "https://github.com/jyguyomarch/awesome-conversational-ai",
+  "title": "GitHub - jyguyomarch/awesome-conversational-ai: A curated list of delightful Conversational AI resources. · GitHub"
+ },
+ {
+  "u": "https://github.com/n2cholas/awesome-jax",
+  "n": "JAX",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c83c526273eb.webp",
+  "http": 200,
+  "final": "https://github.com/n2cholas/awesome-jax",
+  "title": "GitHub - n2cholas/awesome-jax: JAX - A curated list of resources https://github.com/google/jax · GitHub"
+ },
+ {
+  "u": "https://github.com/ujjwalkarn/Machine-Learning-Tutorials",
+  "n": "Tutorials",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/20116881e075.webp",
+  "http": 200,
+  "final": "https://github.com/ujjwalkarn/Machine-Learning-Tutorials",
+  "title": "GitHub - ujjwalkarn/Machine-Learning-Tutorials: machine learning and deep learning tutorials, articles and other resourc"
+ },
+ {
+  "u": "https://github.com/raysonmeng/agent-bridge",
+  "n": "AgentBridge",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/44a907922ccc.webp",
+  "http": 200,
+  "final": "https://github.com/raysonmeng/agent-bridge",
+  "title": "GitHub - raysonmeng/agent-bridge: A local bridge for bidirectional collaboration between Claude Code and Codex. 连接 Claud"
+ },
+ {
+  "u": "https://github.com/pmusolino/AI-Git-Narrator",
+  "n": "AI Git Narrator",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/e5ea80fc1f58.webp",
+  "http": 200,
+  "final": "https://github.com/pmusolino/AI-Git-Narrator",
+  "title": "GitHub - pmusolino/AI-Git-Narrator: Command-line tool for generating Git commit messages and PR descriptions with AI. Su"
+ },
+ {
+  "u": "https://alpha.moss.land/developers",
+  "n": "Alpha (Mossland)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/5392137b4ddc.webp",
+  "http": 200,
+  "final": "https://alpha.moss.land/developers",
+  "title": "Developers — Alpha by Mossland · Alpha by Mossland"
+ },
+ {
+  "u": "https://arize.com/",
+  "n": "Arize AX",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1d125bf5bf5e.webp",
+  "http": 200,
+  "final": "https://arize.com/",
+  "title": "Agent Observability, Evaluation & Improvement Platform | Arize AI"
+ },
+ {
+  "u": "https://github.com/jimy-r/awesome-agent-workspaces",
+  "n": "awesome-agent-workspaces",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/13f1301dedcd.webp",
+  "http": 200,
+  "final": "https://github.com/jimy-r/awesome-agent-workspaces",
+  "title": "GitHub - jimy-r/awesome-agent-workspaces: A curated list of tools, patterns and resources for durable agent workspaces -"
+ },
+ {
+  "u": "https://github.com/Vvkmnn/awesome-ai-eval",
+  "n": "awesome-ai-eval",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/6a3755cbdbc1.webp",
+  "http": 200,
+  "final": "https://github.com/Vvkmnn/awesome-ai-eval",
+  "title": "GitHub - Vvkmnn/awesome-ai-eval: Assessing the reliability, accuracy, and safety of large language models, RAG pipelines"
+ },
+ {
+  "u": "https://github.com/ykdojo/awesome-awesome-claude-code",
+  "n": "awesome-awesome-claude-code",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c1e086e0dbcf.webp",
+  "http": 200,
+  "final": "https://github.com/ykdojo/awesome-awesome-claude-code",
+  "title": "GitHub - ykdojo/awesome-awesome-claude-code: A list of awesome Claude Code lists. · GitHub"
+ },
+ {
+  "u": "https://github.com/VoltAgent/awesome-design-md",
+  "n": "awesome-design-md",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b92762e4602f.webp",
+  "http": 200,
+  "final": "https://github.com/VoltAgent/awesome-design-md",
+  "title": "GitHub - VoltAgent/awesome-design-md: A collection of DESIGN.md files analysis by popular brand design systems. Drop one"
+ },
+ {
+  "u": "https://github.com/benedekrozemberczki/awesome-graph-classification",
+  "n": "awesome-graph-classification",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/bc20ce8f2748.webp",
+  "http": 200,
+  "final": "https://github.com/benedekrozemberczki/awesome-graph-classification",
+  "title": "GitHub - benedekrozemberczki/awesome-graph-classification: A collection of important graph embedding, classification and"
+ },
+ {
+  "u": "https://github.com/huckiyang/awesome-neural-reprogramming-prompting",
+  "n": "awesome-neural-reprogramming-prompting",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9d10d778495a.webp",
+  "http": 200,
+  "final": "https://github.com/huckiyang/awesome-neural-reprogramming-prompting",
+  "title": "GitHub - huckiyang/awesome-neural-reprogramming-prompting: A curated list of awesome adversarial reprogramming and input"
+ },
+ {
+  "u": "https://github.com/last9/awesome-sre-agents",
+  "n": "awesome-sre-agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/256d675ae004.webp",
+  "http": 200,
+  "final": "https://github.com/last9/awesome-sre-agents",
+  "title": "GitHub - last9/awesome-sre-agents: A curated list of AI-powered DevOps & SRE (Site Reliability Engineering) agents, tool"
+ },
+ {
+  "u": "https://bewary.app/mcp",
+  "n": "Bewary",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/29bea7bcb86b.webp",
+  "http": 200,
+  "final": "https://bewary.app/mcp",
+  "title": "Scam check MCP server for Claude, Cursor and ChatGPT | Bewary"
+ },
+ {
+  "u": "https://brave.com/search/api/",
+  "n": "Brave Search API",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/6a9df4be6a59.webp",
+  "http": 200,
+  "final": "https://brave.com/search/api/",
+  "title": "Brave Search API | Brave"
+ },
+ {
+  "u": "https://chawan.net",
+  "n": "Chawan",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d494c350c9d0.webp",
+  "http": 200,
+  "final": "https://chawan.net/",
+  "title": "Chawan: TUI web browser"
+ },
+ {
+  "u": "https://clipcloud.cliplabs.top/docs/",
+  "n": "ClipCloud",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/b9caa7a1af45.webp",
+  "http": 200,
+  "final": "https://clipcloud.cliplabs.top/docs/",
+  "title": "ClipCloud API Documentation - AI Image Generation API"
+ },
+ {
+  "u": "https://contextfetch.dev/docs",
+  "n": "ContextFetch",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 503"
+ },
+ {
+  "u": "https://github.com/charmbracelet/crush",
+  "n": "crush",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c08711498615.webp",
+  "http": 200,
+  "final": "https://github.com/charmbracelet/crush",
+  "title": "GitHub - charmbracelet/crush: Glamourous agentic coding for all 💘 · GitHub"
+ },
+ {
+  "u": "https://deepdna.ai/docs/",
+  "n": "DeepDNA",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2996a2ad04e3.webp",
+  "http": 200,
+  "final": "https://deepdna.ai/docs/",
+  "title": "DeepDNA API Docs: Pharmacogenomics MCP Server and REST API"
+ },
+ {
+  "u": "https://docstruct.pages.dev",
+  "n": "DocStruct",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/6a4df08f68f4.webp",
+  "http": 200,
+  "final": "https://docstruct.pages.dev/",
+  "title": "DocStruct — Turn messy documents into structured data. In seconds."
+ },
+ {
+  "u": "https://github.com/itulo/eu-nordic-open-data-mcp",
+  "n": "EU Nordic Open Data",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8669c7b577e4.webp",
+  "http": 200,
+  "final": "https://github.com/itulo/eu-nordic-open-data-mcp",
+  "title": "GitHub - itulo/eu-nordic-open-data-mcp: 10 official EU & Nordic open-data MCP servers & Apify Actors (TED Tenders, EU Sa"
+ },
+ {
+  "u": "https://github.com/xavidop/awesome-firebase-genkit",
+  "n": "Firebase Genkit",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d1cf5482be43.webp",
+  "http": 200,
+  "final": "https://github.com/xavidop/awesome-genkit",
+  "title": "GitHub - xavidop/awesome-genkit: 🔥 List of Genkit talks, plugins, tools, examples & articles! Contributions welcome! · G"
+ },
+ {
+  "u": "https://frostyverify.com",
+  "n": "FrostyVerify",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/47a1241c5eeb.webp",
+  "http": 200,
+  "final": "https://frostyverify.com/",
+  "title": "FrostyVerify — Bulk email verification"
+ },
+ {
+  "u": "https://ghostchat.dev",
+  "n": "GhostChat",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a9be3afb8bf7.webp",
+  "http": 200,
+  "final": "https://ghostchat.dev/",
+  "title": "GhostChat — Live Chat for Your Website"
+ },
+ {
+  "u": "https://console.groq.com/docs/quickstart",
+  "n": "Groq",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/043b3a40de4e.webp",
+  "http": 200,
+  "final": "https://console.groq.com/docs/quickstart",
+  "title": "Quickstart - GroqDocs"
+ },
+ {
+  "u": "https://github.com/BRO3886/ical",
+  "n": "ical",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/c0ffa7e28d16.webp",
+  "http": 200,
+  "final": "https://github.com/BRO3886/ical",
+  "title": "GitHub - BRO3886/ical: A fast, ai-native macOS Calendar CLI built on go-eventkit · GitHub"
+ },
+ {
+  "u": "https://github.com/Narcooo/inkos/blob/master/README.en.md",
+  "n": "InkOS",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/0827925fef6a.webp",
+  "http": 200,
+  "final": "https://github.com/Narcooo/inkos/blob/master/README.en.md",
+  "title": "inkos/README.en.md at master · Narcooo/inkos · GitHub"
+ },
+ {
+  "u": "https://justtranscribe.ai/developers",
+  "n": "JustTranscribe",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8c496b4d94c4.webp",
+  "http": 200,
+  "final": "https://justtranscribe.ai/developers",
+  "title": "API Documentation — Transcription API | JustTranscribe"
+ },
+ {
+  "u": "https://latitude.so",
+  "n": "Latitude",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/a992ff12b645.webp",
+  "http": 200,
+  "final": "https://latitude.so/",
+  "title": "AI Agent Observability & Monitoring - Latitude"
+ },
+ {
+  "u": "https://localit.io",
+  "n": "Localit",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: Timeout 35000ms exceeded."
+ },
+ {
+  "u": "https://api.master-setter.com",
+  "n": "Master Setter",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/ceedf855d63e.webp",
+  "http": 200,
+  "final": "https://api.master-setter.com/",
+  "title": "Master Setter API — Pokémon TCG card data in 14 languages"
+ },
+ {
+  "u": "https://github.com/reyamira/models",
+  "n": "models",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8430fbe27cd5.webp",
+  "http": 200,
+  "final": "https://github.com/reyamira/models",
+  "title": "GitHub - reyamira/models: TUI and CLI for browsing models.dev, benchmarks, coding agents, and statuses for AI providers."
+ },
+ {
+  "u": "https://nlpcloud.io",
+  "n": "NLP Cloud",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to nlpcloud.com"
+ },
+ {
+  "u": "https://theopenapps.com/docs/mcp",
+  "n": "OpenApps",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/0ddf4170374c.webp",
+  "http": 200,
+  "final": "https://theopenapps.com/docs/mcp",
+  "title": "MCP server for AI app store data · OpenApps"
+ },
+ {
+  "u": "https://optimistfi.com/mcp",
+  "n": "OptimistFi",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/fc8189fb6ded.webp",
+  "http": 200,
+  "final": "https://optimistfi.com/mcp",
+  "title": "Perps MCP for Claude: Funding, Open Interest & Risk | OptimistFi"
+ },
+ {
+  "u": "https://api.voygr.tech/docs",
+  "n": "PlaceCall",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/970867a824dd.webp",
+  "http": 200,
+  "final": "https://api.voygr.tech/docs",
+  "title": "Build with Voygr | Voygr / Documentation"
+ },
+ {
+  "u": "https://pterocos.eu.org",
+  "n": "pterocos",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/850fbe9ae8b6.webp",
+  "http": 200,
+  "final": "https://pterocos.eu.org/",
+  "title": "Pterocos | Online Code Editor - Pterocos.eu.org"
+ },
+ {
+  "u": "https://quelllm.fr/api/",
+  "n": "QuelLLM",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/81ec7f36ed5c.webp",
+  "http": 200,
+  "final": "https://quelllm.fr/api/index.html",
+  "title": "API publique QuelLLM.fr — JSON libre et documenté | QuelLLM.fr"
+ },
+ {
+  "u": "https://github.com/BRO3886/rem",
+  "n": "rem",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/057eaacfce37.webp",
+  "http": 200,
+  "final": "https://github.com/BRO3886/rem",
+  "title": "GitHub - BRO3886/rem: A powerful ai-native CLI tool for macOS Reminders app · GitHub"
+ },
+ {
+  "u": "https://www.roic.ai/",
+  "n": "ROIC.ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/9d8a9e2809c7.webp",
+  "http": 200,
+  "final": "https://www.roic.ai/",
+  "title": "Free Financial Data API and Stock API: Up to 40+ Years | Roic AI"
+ },
+ {
+  "u": "https://serpkite.com/docs",
+  "n": "SerpKite",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/caf692497bf5.webp",
+  "http": 200,
+  "final": "https://serpkite.com/docs",
+  "title": "SerpKite documentation"
+ },
+ {
+  "u": "https://socialtap.dev/mcp/",
+  "n": "SocialTap",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/8f368930a7a8.webp",
+  "http": 200,
+  "final": "https://socialtap.dev/mcp/",
+  "title": "Social Media MCP Server: Live Data from LinkedIn, Reddit, X (Twitter) & More"
+ },
+ {
+  "u": "https://superlog.sh/",
+  "n": "superlog.sh",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/f2e824ce9643.webp",
+  "http": 200,
+  "final": "https://superlog.sh/",
+  "title": "Superlog — Find the production issues your alerts miss"
+ },
+ {
+  "u": "https://github.com/pythops/tenere",
+  "n": "tenere",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/2b18fe7682ec.webp",
+  "http": 200,
+  "final": "https://github.com/pythops/tenere",
+  "title": "GitHub - pythops/tenere: 🤖 TUI for LLMs · GitHub"
+ },
+ {
+  "u": "https://thunderbit.com/docs/introduction",
+  "n": "Thunderbit",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/54f9789a40a4.webp",
+  "http": 200,
+  "final": "https://thunderbit.com/docs/introduction",
+  "title": "Introduction | Thunderbit API"
+ },
+ {
+  "u": "https://tomosu.ai/",
+  "n": "tomosu.ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/1bdfbd15a513.webp",
+  "http": 200,
+  "final": "https://tomosu.ai/",
+  "title": "Continuous Reliability Intelligence, Open Source · Tomosu AI"
+ },
+ {
+  "u": "https://trendsagi.com/api-docs",
+  "n": "TrendsAGI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/0ab9b5ab2503.webp",
+  "http": 200,
+  "final": "https://trendsagi.com/api-docs?tab=overview",
+  "title": "Trend Data API Docs: Endpoints, SDKs and Guides | TrendsAGI"
+ },
+ {
+  "u": "https://vaultx.llc/api",
+  "n": "VaultX",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/d732046934e7.webp",
+  "http": 200,
+  "final": "https://vaultx.llc/api",
+  "title": "Free Crypto Data API: token risk checks, whales, exchange rates, AI outlook | VaultX"
+ },
+ {
+  "u": "https://waitlyze.com/docs/mcp",
+  "n": "Waitlyze",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/dev-tools-apis-lists/6c0982e41655.webp",
+  "http": 200,
+  "final": "https://waitlyze.com/docs/api/mcp",
+  "title": "Model Context Protocol (MCP) | Waitlyze Docs"
+ }
+]

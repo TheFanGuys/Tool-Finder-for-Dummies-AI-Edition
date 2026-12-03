@@ -1,0 +1,16 @@
+[
+ {
+  "u": "https://claude.ai/marketplace",
+  "n": "Skills Marketplace",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Login, bot check or error page"
+ },
+ {
+  "u": "https://medium.com/@yossifqassim/weaponizing-claude-code-skills-from-5-5-to-remote-shell-a14af2d109c9",
+  "n": "Weaponizing Claude Code Skills",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ }
+]

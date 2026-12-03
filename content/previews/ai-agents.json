@@ -1,0 +1,3987 @@
+[
+ {
+  "u": "https://github.com/busabase/busabase",
+  "n": "busabase/busabase",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c59fbbdc6693.webp",
+  "http": 200,
+  "final": "https://github.com/busabase/busabase",
+  "title": "GitHub - busabase/busabase: Open-source database & workspace for AI agents — structured data, durable knowledge, reusabl"
+ },
+ {
+  "u": "https://github.com/mochow13/keen-code",
+  "n": "Keen Code",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/8f87525702c7.webp",
+  "http": 200,
+  "final": "https://github.com/mochow13/keen-code",
+  "title": "GitHub - mochow13/keen-code: A context-aware terminal-based coding agent written in Go. Supports multiple-providers, MCP"
+ },
+ {
+  "u": "https://arxiv.org/abs/2303.17580",
+  "n": "2303.17580",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/57a6127f412a.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2303.17580",
+  "title": "[2303.17580] HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face"
+ },
+ {
+  "u": "https://github.com/crewAIInc/crewAI",
+  "n": "CrewAI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/ab9a1738edf6.webp",
+  "http": 200,
+  "final": "https://github.com/crewAIInc/crewAI",
+  "title": "GitHub - crewAIInc/crewAI: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative in"
+ },
+ {
+  "u": "https://github.com/GreyhavenHQ/greywall",
+  "n": "Greywall",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0a6195ca06a7.webp",
+  "http": 200,
+  "final": "https://github.com/GreyhavenHQ/greywall",
+  "title": "GitHub - GreyhavenHQ/greywall: Container-free, deny-by-default sandbox for AI coding agents. Kernel-enforced filesystem,"
+ },
+ {
+  "u": "https://github.com/xlang-ai/OpenAgents",
+  "n": "OpenAgents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/93b536b1514b.webp",
+  "http": 200,
+  "final": "https://github.com/xlang-ai/OpenAgents",
+  "title": "GitHub - xlang-ai/OpenAgents: [COLM 2024] OpenAgents: An Open Platform for Language Agents in the Wild · GitHub"
+ },
+ {
+  "u": "https://github.com/MineDojo/Voyager",
+  "n": "Voyager",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/ea250f9f9e9b.webp",
+  "http": 200,
+  "final": "https://github.com/MineDojo/Voyager",
+  "title": "GitHub - MineDojo/Voyager: An Open-Ended Embodied Agent with Large Language Models · GitHub"
+ },
+ {
+  "u": "https://arxiv.org/abs/2309.17277",
+  "n": "2309.17277",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/068d70d5965c.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2309.17277",
+  "title": "[2309.17277] Suspicion-Agent: Playing Imperfect Information Games with Theory of Mind Aware GPT-4"
+ },
+ {
+  "u": "https://github.com/neurocult/agency",
+  "n": "Agency",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/e071a2ab380d.webp",
+  "http": 200,
+  "final": "https://github.com/neurocult/agency",
+  "title": "GitHub - neurocult/agency: 🕵️‍♂️ Library designed for developers eager to explore the potential of Large Language Models"
+ },
+ {
+  "u": "https://github.com/kayba-ai/agentic-context-engine",
+  "n": "Agentic Context Engine",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/b882240d3d2b.webp",
+  "http": 200,
+  "final": "https://github.com/kayba-ai/agentic-context-engine",
+  "title": "GitHub - kayba-ai/agentic-context-engine: 🧠 Make your agents learn from experience. Now available as a hosted solution a"
+ },
+ {
+  "u": "https://arxiv.org/abs/2308.10848",
+  "n": "AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/50725b34f020.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2308.10848",
+  "title": "[2308.10848] AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors"
+ },
+ {
+  "u": "https://github.com/AlysisAi/AlysisCode",
+  "n": "Alysis Code",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/34c45b45c91a.webp",
+  "http": 200,
+  "final": "https://github.com/AlysisAi/AlysisCode",
+  "title": "GitHub - AlysisAi/AlysisCode: Alysis AI — one desktop app for building software with Alysis Code, creating documents wit"
+ },
+ {
+  "u": "https://github.com/AutomatosAI/automatos-ai",
+  "n": "Automatos AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/05cc7695b44b.webp",
+  "http": 200,
+  "final": "https://github.com/AutomatosAI/automatos-ai",
+  "title": "GitHub - AutomatosAI/automatos-ai: The open-source AI Operating System — run a workforce of AI agents on your own machin"
+ },
+ {
+  "u": "https://e2b.dev/blog/ai-agents-in-2024?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "n": "Blog post: What Ismail from Superagent and other developers predict for the future of AI Agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/715e318f129b.webp",
+  "http": 200,
+  "final": "https://e2b.dev/resources/ai-agents-in-2024?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "title": "AI Agents in 2024 | E2B"
+ },
+ {
+  "u": "https://github.com/sbusso/claudeclaw",
+  "n": "ClaudeClaw",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/bcdc6bc23837.webp",
+  "http": 200,
+  "final": "https://github.com/sbusso/claudeclaw",
+  "title": "GitHub - sbusso/claudeclaw: Use Claude to orchestrate agents like OpenClaw · GitHub"
+ },
+ {
+  "u": "https://github.com/openonion/connectonion",
+  "n": "ConnectOnion",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/fe81a11485fb.webp",
+  "http": 200,
+  "final": "https://github.com/openonion/connectonion",
+  "title": "GitHub - openonion/connectonion: CLI is all you need. The agent CLI harness. · GitHub"
+ },
+ {
+  "u": "https://github.com/ruc-datalab/DeepAnalyze",
+  "n": "DeepAnalyze",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/a8ee6303af0c.webp",
+  "http": 200,
+  "final": "https://github.com/ruc-datalab/DeepAnalyze",
+  "title": "GitHub - ruc-datalab/DeepAnalyze: DeepAnalyze is the first agentic LLM for autonomous data science. 🎈你的AI数据分析师，自动分析大量数据，"
+ },
+ {
+  "u": "https://docs.gumloop.com/getting-started/introduction",
+  "n": "Documentation",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/8b1e85b64fd7.webp",
+  "http": 200,
+  "final": "https://docs.gumloop.com/",
+  "title": "Welcome to Gumloop"
+ },
+ {
+  "u": "https://github.com/firecrawl/firecrawl",
+  "n": "Firecrawl",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2c7b3111701b.webp",
+  "http": 200,
+  "final": "https://github.com/firecrawl/firecrawl",
+  "title": "GitHub - firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag"
+ },
+ {
+  "u": "https://github.com/aiwaves-cn/agents",
+  "n": "GitHub Repository",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5f436ca2ad4d.webp",
+  "http": 200,
+  "final": "https://github.com/aiwaves-cn/agents",
+  "title": "GitHub - aiwaves-cn/agents: An Open-source Framework for Data-centric, Self-evolving Autonomous Language Agents · GitHub"
+ },
+ {
+  "u": "https://github.com/h5i-dev/h5i",
+  "n": "h5i",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f21c4dda294e.webp",
+  "http": 200,
+  "final": "https://github.com/h5i-dev/h5i",
+  "title": "GitHub - h5i-dev/h5i: A Rust framework for building and formally verifying applications across servers, embedded devices"
+ },
+ {
+  "u": "https://e2b.dev/blog/about-deployment-evaluation-and-testing-of-agents-with-sully-omar-the-ceo-of-cognosys-ai?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "n": "Interview: About deployment, evaluation, and testing of agents with Sully Omar, the CEO of Cognosys AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/3af6ab3f4f74.webp",
+  "http": 200,
+  "final": "https://e2b.dev/resources/about-deployment-evaluation-and-testing-of-agents-with-sully-omar-the-ceo-of-cognosys-ai?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "title": "About deployment, evaluation, and testing of agents with Sully Omar, the CEO of Cognosys AI | E2B"
+ },
+ {
+  "u": "https://github.com/proficientai/js",
+  "n": "js",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/b6a59b3ddab6.webp",
+  "http": 200,
+  "final": "https://github.com/proficientai/js",
+  "title": "GitHub - proficientai/js: The TypeScript/JavaScript monorepo for Proficient AI · GitHub"
+ },
+ {
+  "u": "https://github.com/LazyAGI/LazyMind",
+  "n": "LazyMind",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/e610c4033237.webp",
+  "http": 200,
+  "final": "https://github.com/LazyAGI/LazyMind",
+  "title": "GitHub - LazyAGI/LazyMind: An AI Skill Runtime for knowledge-intensive work which makes everything under your control. ·"
+ },
+ {
+  "u": "https://github.com/baidu-baige/LoongFlow",
+  "n": "LoongFlow",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2055f00ebb6b.webp",
+  "http": 200,
+  "final": "https://github.com/baidu-baige/LoongFlow",
+  "title": "GitHub - baidu-baige/LoongFlow: LoongFlow is an expert-grade Agent framework for Loop Engineering. Through a Plan-Execut"
+ },
+ {
+  "u": "https://github.com/mateaix/mateclaw",
+  "n": "MateClaw",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2d9192d95cfb.webp",
+  "http": 200,
+  "final": "https://github.com/mateaix/mateclaw",
+  "title": "GitHub - mateaix/mateclaw: 🤖 MateClaw — Your second brain with Multi-Agent Orchestration, MCP Protocol, Skills & Memory,"
+ },
+ {
+  "u": "https://github.com/fainir/most-capable-agent-system-prompt",
+  "n": "Most Capable Agent System Prompt",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/b118c10ec40d.webp",
+  "http": 200,
+  "final": "https://github.com/fainir/most-capable-agent-system-prompt",
+  "title": "GitHub - fainir/most-capable-agent-system-prompt: A copy-paste system prompt that has your coding agent (Claude Code, Co"
+ },
+ {
+  "u": "https://github.com/open-multi-agent/open-multi-agent",
+  "n": "Open Multi-Agent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0cb35a41a3fe.webp",
+  "http": 200,
+  "final": "https://github.com/open-multi-agent/open-multi-agent",
+  "title": "GitHub - open-multi-agent/open-multi-agent: Self-hosted TypeScript agent runtime with durable approvals and verifiable r"
+ },
+ {
+  "u": "https://github.com/jarrycyx/openlens-ai",
+  "n": "OpenLens AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/dbc6ab80de9e.webp",
+  "http": 200,
+  "final": "https://github.com/jarrycyx/openlens-ai",
+  "title": "GitHub - jarrycyx/openlens-ai: OpenLens AI: A Fully Autonomous Multimodal Research Agent｜ OpenLens AI：全自主多模态科研智能体 · GitH"
+ },
+ {
+  "u": "https://arxiv.org/abs/2308.00352",
+  "n": "Paper - MetaGPT: Meta Programming for Multi-Agent Collaborative Framework",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/114f0867bd55.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2308.00352",
+  "title": "[2308.00352] MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework"
+ },
+ {
+  "u": "https://www.airkit.ai",
+  "n": "Profile of the company",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://github.com/samugit83/redamon",
+  "n": "RedAmon",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/73e440f85ed9.webp",
+  "http": 200,
+  "final": "https://github.com/samugit83/redamon",
+  "title": "GitHub - samugit83/redamon: Open-source, self-hosted AI penetration testing framework: maps your attack surface into a g"
+ },
+ {
+  "u": "https://github.com/flepied/second-brain-agent",
+  "n": "Second Brain AI Agent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5bde98d76db6.webp",
+  "http": 200,
+  "final": "https://github.com/flepied/second-brain-agent",
+  "title": "GitHub - flepied/second-brain-agent: 🧠 Second Brain AI agent · GitHub"
+ },
+ {
+  "u": "https://github.com/stakpak/agent",
+  "n": "Stakpak",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/90ae753999c0.webp",
+  "http": 200,
+  "final": "https://github.com/stakpak/agent",
+  "title": "GitHub - stakpak/agent: Ship your code, on autopilot. An open source agent that lives on your machines 24/7 and keeps yo"
+ },
+ {
+  "u": "https://github.com/swarmclawai/swarmclaw",
+  "n": "SwarmClaw",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2bcc8983061d.webp",
+  "http": 200,
+  "final": "https://github.com/swarmclawai/swarmclaw",
+  "title": "GitHub - swarmclawai/swarmclaw: Open-source self-hosted AI agent runtime and multi-agent framework for autonomous agent "
+ },
+ {
+  "u": "https://github.com/Balanov/uncut",
+  "n": "UNCUT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2591bdc40799.webp",
+  "http": 200,
+  "final": "https://github.com/Balanov/uncut",
+  "title": "GitHub - Balanov/uncut: The lossless, headless coding agent harness. One 7 MB static binary, four tools, plain stdin/std"
+ },
+ {
+  "u": "https://evo.ninja/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to expireddomains.com"
+ },
+ {
+  "u": "https://askpandi.com/ask",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/6619229a2aba.webp",
+  "http": 200,
+  "final": "https://askpandi.com/ask",
+  "title": "Pandi - Stay curious."
+ },
+ {
+  "u": "https://docketai.net/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f5d95a1a306e.webp",
+  "http": 200,
+  "final": "https://docketai.net/",
+  "title": "DocketAI"
+ },
+ {
+  "u": "https://q-bot.suchica.com/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f9ceafd04d8e.webp",
+  "http": 200,
+  "final": "https://q-bot.suchica.com/",
+  "title": "Home - Q, ChatGPT for Slack"
+ },
+ {
+  "u": "https://www.ycombinator.com/companies/tusk",
+  "n": "Y-combinator company",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/9f6a7dfa4425.webp",
+  "http": 200,
+  "final": "https://www.ycombinator.com/companies/tusk",
+  "title": "Tusk: AI agent that generates unit and integration tests | Y Combinator"
+ },
+ {
+  "u": "https://github.com/career-ops-hq/career-ops",
+  "n": "career-ops-hq/career-ops",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0f638e8a8f10.webp",
+  "http": 200,
+  "final": "https://github.com/career-ops-hq/career-ops",
+  "title": "GitHub - career-ops-hq/career-ops: Open-source AI job search agent and job finder: scan job boards, score each job 1-5 a"
+ },
+ {
+  "u": "https://github.com/geekan/MetaGPT",
+  "n": "MetaGPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/38aa1bfe3c94.webp",
+  "http": 200,
+  "final": "https://github.com/FoundationAgents/MetaGPT",
+  "title": "GitHub - FoundationAgents/MetaGPT: 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Prog"
+ },
+ {
+  "u": "https://github.com/actionbook/actionbook",
+  "n": "Actionbook",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/355c110e44c3.webp",
+  "http": 200,
+  "final": "https://github.com/actionbook/actionbook",
+  "title": "GitHub - actionbook/actionbook: Let your AI agent get the sources behind logins and paywalls. · GitHub"
+ },
+ {
+  "u": "https://www.cursor.so/",
+  "n": "cursor.so",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to cursor.com"
+ },
+ {
+  "u": "https://github.com/deepset-ai/haystack",
+  "n": "Haystack",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/4d49979d8c8f.webp",
+  "http": 200,
+  "final": "https://github.com/deepset-ai/haystack",
+  "title": "GitHub - deepset-ai/haystack: Open-source AI orchestration framework for building context-engineered, production-ready L"
+ },
+ {
+  "u": "https://github.com/agiresearch/OpenAGI",
+  "n": "OpenAGI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/20685bea557e.webp",
+  "http": 200,
+  "final": "https://github.com/agiresearch/OpenAGI",
+  "title": "GitHub - agiresearch/OpenAGI: OpenAGI: When LLM Meets Domain Experts · GitHub"
+ },
+ {
+  "u": "https://marketplace.visualstudio.com/items?itemName=blinky.blinky",
+  "n": "VSCode Extension",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/48ccdf926b83.webp",
+  "http": 200,
+  "final": "https://marketplace.visualstudio.com/items?itemName=blinky.blinky",
+  "title": "Blinky: AI Debugging Agent - Visual Studio Marketplace"
+ },
+ {
+  "u": "https://arxiv.org/abs/2310.08560",
+  "n": "2310.08560",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/a7bf3f1e1865.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2310.08560",
+  "title": "[2310.08560] MemGPT: Towards LLMs as Operating Systems"
+ },
+ {
+  "u": "https://github.com/VRSEN/agency-swarm",
+  "n": "agency-swarm",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/3e534003a323.webp",
+  "http": 200,
+  "final": "https://github.com/VRSEN/agency-swarm",
+  "title": "GitHub - VRSEN/agency-swarm: Reliable Multi-Agent Orchestration Framework · GitHub"
+ },
+ {
+  "u": "https://github.com/vstorm-co/agenticos",
+  "n": "AgenticOS",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1e9e8b1e72e8.webp",
+  "http": 200,
+  "final": "https://github.com/vstorm-co/agenticos",
+  "title": "GitHub - vstorm-co/agenticos: Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and"
+ },
+ {
+  "u": "https://github.com/Josh-XT/AGiXT",
+  "n": "AGiXT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/8dc34444ba2b.webp",
+  "http": 200,
+  "final": "https://github.com/Josh-XT/AGiXT",
+  "title": "GitHub - Josh-XT/AGiXT: AGiXT is a dynamic AI Agent Automation Platform that seamlessly orchestrates instruction managem"
+ },
+ {
+  "u": "https://github.com/mixpeek/amux",
+  "n": "amux",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/b8fa1d425b6c.webp",
+  "http": 200,
+  "final": "https://github.com/mixpeek/amux",
+  "title": "GitHub - mixpeek/amux: The agent control plane: run Claude Code, Codex and Gemini CLI agents in parallel with a shared t"
+ },
+ {
+  "u": "https://github.com/antvis/AVA",
+  "n": "AVA",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/18223b51a858.webp",
+  "http": 200,
+  "final": "https://github.com/antvis/AVA",
+  "title": "GitHub - antvis/AVA: 👾 AI-native Visual Analytics framework build for agents. · GitHub"
+ },
+ {
+  "u": "https://github.com/BloopAI/bloop",
+  "n": "bloop",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2e53899b15cf.webp",
+  "http": 200,
+  "final": "https://github.com/BloopAI/bloop",
+  "title": "GitHub - BloopAI/bloop: bloop is a fast code search engine written in Rust. · GitHub"
+ },
+ {
+  "u": "https://github.com/vivekchand/clawmetry",
+  "n": "ClawMetry",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0a409b4e5541.webp",
+  "http": 200,
+  "final": "https://github.com/vivekchand/clawmetry",
+  "title": "GitHub - vivekchand/clawmetry: Observability and governance for digital agents and physical AI. Monitor Claude Code, Cod"
+ },
+ {
+  "u": "https://github.com/cordum-io/cordum",
+  "n": "Cordum",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/dff8de5a6092.webp",
+  "http": 200,
+  "final": "https://github.com/cordum-io/cordum",
+  "title": "GitHub - cordum-io/cordum: The action firewall for AI agents. Enforce policy and human approval before risky tool calls,"
+ },
+ {
+  "u": "https://github.com/entropy-research/Devon",
+  "n": "Devon",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0b8aa2a350f9.webp",
+  "http": 200,
+  "final": "https://github.com/entropy-research/Devon",
+  "title": "GitHub - entropy-research/Devon: Devon: An open-source pair programmer · GitHub"
+ },
+ {
+  "u": "https://docs.proficientai.com",
+  "n": "Documentation",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/658cb256dab0.webp",
+  "http": 200,
+  "final": "https://docs.proficientai.com/intro",
+  "title": "Introduction - Proficient AI Documentation"
+ },
+ {
+  "u": "https://docs.fixie.ai/",
+  "n": "Fixie Developer Portal",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to ultravox.ai"
+ },
+ {
+  "u": "https://github.com/krohling/bondai",
+  "n": "Github Repository",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/711c68f2f9ca.webp",
+  "http": 200,
+  "final": "https://github.com/krohling/bondai",
+  "title": "GitHub - krohling/bondai: BondAI is an open-source tool for developing AI Agent Systems. BondAI handles the implementati"
+ },
+ {
+  "u": "https://github.com/happier-dev/happier",
+  "n": "Happier",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/d83e7282a2f2.webp",
+  "http": 200,
+  "final": "https://github.com/happier-dev/happier",
+  "title": "GitHub - happier-dev/happier: Web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor"
+ },
+ {
+  "u": "https://e2b.dev/blog/david-zhang-from-aomni-gives-his-view-on-ai-agents?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "n": "Interview: David Zhang from Aomni gives his view agents' reliability, debugging and orchestration",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/bcaeb1d80b32.webp",
+  "http": 200,
+  "final": "https://e2b.dev/resources/david-zhang-from-aomni-gives-his-view-agents-reliability-debugging-and-orchestration?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "title": "David Zhang from Aomni gives his view agents' reliability, debugging and orchestration | E2B"
+ },
+ {
+  "u": "https://github.com/LambdaTest/kane-cli",
+  "n": "Kane CLI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f94a5e8b53b8.webp",
+  "http": 200,
+  "final": "https://github.com/LambdaTest/kane-cli",
+  "title": "GitHub - LambdaTest/kane-cli: Kane CLI by TestMu AI (Formerly LambdaTest) · GitHub"
+ },
+ {
+  "u": "https://github.com/letta-ai/letta",
+  "n": "Letta",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/6b1a549ca10d.webp",
+  "http": 200,
+  "final": "https://github.com/letta-ai/letta",
+  "title": "GitHub - letta-ai/letta: Platform for stateful agents: AI with advanced memory that can learn and self-improve over time"
+ },
+ {
+  "u": "https://github.com/Lumiwealth/lumibot",
+  "n": "LumiBot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c5ee20415b2e.webp",
+  "http": 200,
+  "final": "https://github.com/Lumiwealth/lumibot",
+  "title": "GitHub - Lumiwealth/lumibot: Python trading framework with AI agents that actually place the trade. Backtest, paper and "
+ },
+ {
+  "u": "https://smol.ai/",
+  "n": "Meme",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/415e4a43cfea.webp",
+  "http": 200,
+  "final": "https://smol.ai/",
+  "title": "Smol AI — Humans and agents live in chat with files"
+ },
+ {
+  "u": "https://grouplens.org/datasets/movielens/1m/",
+  "n": "MovieLens-1M",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5b4d1d6e914d.webp",
+  "http": 200,
+  "final": "https://grouplens.org/datasets/movielens/1m/",
+  "title": "MovieLens 1M Dataset | GroupLens"
+ },
+ {
+  "u": "https://github.com/KillianLucas/open-interpreter",
+  "n": "open-interpreter",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f4f9a40b5e42.webp",
+  "http": 200,
+  "final": "https://github.com/openinterpreter/openinterpreter",
+  "title": "GitHub - openinterpreter/openinterpreter: A coding agent for open models like Kimi K3.1 and GLM 5.3 · GitHub"
+ },
+ {
+  "u": "https://github.com/Fzkuji/OpenProgram",
+  "n": "OpenProgram",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/e9cdcf2e1499.webp",
+  "http": 200,
+  "final": "https://github.com/Fzkuji/OpenProgram",
+  "title": "GitHub - Fzkuji/OpenProgram: Self-Programming Agent Harness. Build Any Program with LLMs—from Workflows and mini Apps to"
+ },
+ {
+  "u": "https://arxiv.org/abs/2305.16291",
+  "n": "Paper - Voyager: An Open-Ended Embodied Agent with Large Language Models",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1977ace3e0de.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2305.16291",
+  "title": "[2305.16291] Voyager: An Open-Ended Embodied Agent with Large Language Models"
+ },
+ {
+  "u": "https://huggingface.co/spaces/cr7-gjx/Suspicion-Agent-Demo",
+  "n": "Project demo",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Screenshot is mostly blank"
+ },
+ {
+  "u": "https://github.com/mertkayacs/reevesagents",
+  "n": "ReevesAgents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/d254f6ba2832.webp",
+  "http": 200,
+  "final": "https://github.com/mertkayacs/reevesagents",
+  "title": "GitHub - mertkayacs/reevesagents: Run Claude Code, Codex, Kimi, OpenCode, Hermes and 20 other coding agents side by side"
+ },
+ {
+  "u": "https://e2b.dev/ai-agents?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "n": "See this list in web UI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/20e950564175.webp",
+  "http": 200,
+  "final": "https://e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "title": "E2B | The Enterprise AI Agent Cloud"
+ },
+ {
+  "u": "https://github.com/smaramwbc/statewave",
+  "n": "Statewave",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/30eac4cb49b8.webp",
+  "http": 200,
+  "final": "https://github.com/smaramwbc/statewave",
+  "title": "GitHub - smaramwbc/statewave: Open-source memory runtime for AI agents — reproducible, provenance-tagged context bundles"
+ },
+ {
+  "u": "https://github.com/kyegomez/swarms",
+  "n": "Swarms Framework",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/df14e0f70124.webp",
+  "http": 200,
+  "final": "https://github.com/kyegomez/swarms",
+  "title": "GitHub - kyegomez/swarms: The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai · GitHub"
+ },
+ {
+  "u": "https://github.com/upsonic/upsonic",
+  "n": "Upsonic",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/3f908019cbf8.webp",
+  "http": 200,
+  "final": "https://github.com/upsonic/upsonic",
+  "title": "GitHub - Upsonic/Upsonic: Build autonomous AI agents in Python. · GitHub"
+ },
+ {
+  "u": "https://fastagency.ai/latest/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/d6ffcb5e3319.webp",
+  "http": 200,
+  "final": "https://fastagency.ai/latest/",
+  "title": "FastAgency - FastAgency"
+ },
+ {
+  "u": "https://www.askyourdatabase.com/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c5d4a1131903.webp",
+  "http": 200,
+  "final": "https://www.askyourdatabase.com/",
+  "title": "AskYourDatabase — Chat with Your SQL Database Using AI"
+ },
+ {
+  "u": "https://dosu.dev/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/72739a182a29.webp",
+  "http": 200,
+  "final": "https://dosu.dev/",
+  "title": "Dosu: The Agent Productivity Platform"
+ },
+ {
+  "u": "https://rebyte.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5cceabea0413.webp",
+  "http": 200,
+  "final": "https://rebyte.ai/",
+  "title": "Durable Harness API for AI Agents — rebyte.ai"
+ },
+ {
+  "u": "https://www.ycombinator.com/companies/manaflow",
+  "n": "YCombinator",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c9dbafd6e754.webp",
+  "http": 200,
+  "final": "https://www.ycombinator.com/companies/cmux",
+  "title": "cmux: Open source applied AI lab building next-gen devtools | Y Combinator"
+ },
+ {
+  "u": "https://wind.surf/prompts-chat",
+  "n": "Devin Desktop",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to devin.ai"
+ },
+ {
+  "u": "https://github.com/anomalyco/opencode",
+  "n": "OpenCode",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/adbef724cb27.webp",
+  "http": 200,
+  "final": "https://github.com/anomalyco/opencode",
+  "title": "GitHub - anomalyco/opencode: The open source coding agent. · GitHub"
+ },
+ {
+  "u": "https://github.com/tetsuo-ai/agenc-core",
+  "n": "AgenC Core",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/cf8c71dda47d.webp",
+  "http": 200,
+  "final": "https://github.com/tetsuo-ai/agenc-core",
+  "title": "GitHub - tetsuo-ai/agenc-core: Our goal is to multiply model capability per dollar of inference. AgenC is an open source"
+ },
+ {
+  "u": "https://github.com/Technion-Kishony-lab/data-to-paper",
+  "n": "data-to-paper",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0ed67116a56b.webp",
+  "http": 200,
+  "final": "https://github.com/Technion-Kishony-lab/data-to-paper",
+  "title": "GitHub - Technion-Kishony-lab/data-to-paper: data-to-paper: Backward-traceable AI-driven scientific research · GitHub"
+ },
+ {
+  "u": "https://github.com/nousresearch/hermes-agent",
+  "n": "Hermes Agent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/679704dff7f1.webp",
+  "http": 200,
+  "final": "https://github.com/nousresearch/hermes-agent",
+  "title": "GitHub - NousResearch/hermes-agent: The agent that grows with you · GitHub"
+ },
+ {
+  "u": "https://github.com/OpenHands/OpenHands",
+  "n": "OpenHands",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/a44248e361e3.webp",
+  "http": 200,
+  "final": "https://github.com/OpenHands/OpenHands",
+  "title": "GitHub - OpenHands/OpenHands: 🙌 OpenHands: AI-Driven Development · GitHub"
+ },
+ {
+  "u": "https://www.camel-ai.org/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/550273d4e660.webp",
+  "http": 200,
+  "final": "https://www.camel-ai.org/",
+  "title": "CAMEL-AI | Finding the Scaling Laws of Agents | CAMEL-AI"
+ },
+ {
+  "u": "https://arxiv.org/abs/2310.10108",
+  "n": "2310.10108",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/bfff18b3e2e4.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2310.10108",
+  "title": "[2310.10108] On Generative Agents in Recommendation"
+ },
+ {
+  "u": "https://github.com/Atoll92/agent-standup",
+  "n": "Agent Standup",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/ba18f94341bd.webp",
+  "http": 200,
+  "final": "https://github.com/Atoll92/agent-standup",
+  "title": "GitHub - Atoll92/agent-standup: Your Claude Code, Codex and Mistral Vibe sessions as a live, animated team call: who is "
+ },
+ {
+  "u": "https://github.com/mikekelly/AgentK",
+  "n": "AgentK",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/34ab3387c37c.webp",
+  "http": 200,
+  "final": "https://github.com/mikekelly/AgentK",
+  "title": "GitHub - mikekelly/AgentK: An autoagentic AGI that is self-evolving and modular. · GitHub"
+ },
+ {
+  "u": "https://www.heightsplatform.com/features/ai",
+  "n": "AI Features",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/4b9b068a7b1b.webp",
+  "http": 200,
+  "final": "https://www.heightsplatform.com/features/ai",
+  "title": "Heights AI 3 - AI for Creators | Heights Platform"
+ },
+ {
+  "u": "https://github.com/gy15901580825/Argus",
+  "n": "Argus",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/d853889ff974.webp",
+  "http": 200,
+  "final": "https://github.com/gy15901580825/Argus",
+  "title": "GitHub - gy15901580825/Argus: Open-source red-team testing for AI agents. 335 bundled probes with OWASP LLM Top 10, MITR"
+ },
+ {
+  "u": "https://github.com/pgalko/BambooAI",
+  "n": "BambooAI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1472a08aea95.webp",
+  "http": 200,
+  "final": "https://github.com/pgalko/BambooAI",
+  "title": "GitHub - pgalko/BambooAI: AI-powered data analysis workbench built for transparency, reproducibility and user control. I"
+ },
+ {
+  "u": "https://github.com/botpress/botpress",
+  "n": "Botpress",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/361cf2832ad1.webp",
+  "http": 200,
+  "final": "https://github.com/botpress/botpress",
+  "title": "GitHub - botpress/botpress: The open-source hub to build & deploy GPT/LLM Agents ⚡️ · GitHub"
+ },
+ {
+  "u": "https://github.com/cline/cline",
+  "n": "Cline",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/4537a5e836ce.webp",
+  "http": 200,
+  "final": "https://github.com/cline/cline",
+  "title": "GitHub - cline/cline: Autonomous coding agent as an SDK, IDE extension, or CLI assistant. · GitHub"
+ },
+ {
+  "u": "https://github.com/sopaco/cortex-mem",
+  "n": "Cortex Memory",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/8a8694a76a7a.webp",
+  "http": 200,
+  "final": "https://github.com/sopaco/cortex-mem",
+  "title": "GitHub - sopaco/cortex-mem: 🧠 The production-ready cognitive foundation for autonomous systems such as Embodied-AI and O"
+ },
+ {
+  "u": "https://github.com/exmergo/dex",
+  "n": "Dex",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/b4cb7714e501.webp",
+  "http": 200,
+  "final": "https://github.com/exmergo/dex",
+  "title": "GitHub - exmergo/dex: Dex lets your agent build your analytics. · GitHub"
+ },
+ {
+  "u": "https://github.com/dust-tt/dust",
+  "n": "Dust",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 404"
+ },
+ {
+  "u": "https://github.com/FlowiseAI/Flowise",
+  "n": "Flowise",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/03d820d32d98.webp",
+  "http": 200,
+  "final": "https://github.com/FlowiseAI/Flowise",
+  "title": "GitHub - FlowiseAI/Flowise: Build AI Agents, Visually · GitHub"
+ },
+ {
+  "u": "https://github.com/yeagerai/yeagerai-agent/?utm_source=awesome-ai-agents",
+  "n": "GitHub Repository",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/9ceb28b690ac.webp",
+  "http": 200,
+  "final": "https://github.com/genlayerlabs/yeagerai-agent?utm_source=awesome-ai-agents",
+  "title": "GitHub - genlayerlabs/yeagerai-agent · GitHub"
+ },
+ {
+  "u": "https://docs.xeol.io/bumpgen/home",
+  "n": "home",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/fae2ee7b2b3d.webp",
+  "http": 200,
+  "final": "https://docs.xeol.io/bumpgen/home",
+  "title": "Introduction - Xeol"
+ },
+ {
+  "u": "https://e2b.dev/blog/discussing-agents-challenges-with-ismail-pelaseyed-the-founder-of-superagent?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "n": "Interview: Discussing agents' tracing, observability, and debugging with Ismail Pelaseyed, the founder of Superagent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/b38ca27878ee.webp",
+  "http": 200,
+  "final": "https://e2b.dev/resources/discussing-agents-challenges-with-ismail-pelaseyed-the-founder-of-superagent?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "title": "Discussing agents' tracing, observability, and debugging with Ismail Pelaseyed, the founder of Superagent | E2B"
+ },
+ {
+  "u": "https://github.com/Leeroo-AI/kapso",
+  "n": "Kapso",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 404"
+ },
+ {
+  "u": "http://lev.la/",
+  "n": "Lev Chizhov",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/659819ee7bfb.webp",
+  "http": 200,
+  "final": "https://lev.la/",
+  "title": "Lev Chizhov"
+ },
+ {
+  "u": "https://github.com/Doriandarko/maestro",
+  "n": "Maestro",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/510fb26936cd.webp",
+  "http": 200,
+  "final": "https://github.com/Doriandarko/maestro",
+  "title": "GitHub - Doriandarko/maestro: A framework for Claude Opus to intelligently orchestrate subagents. · GitHub"
+ },
+ {
+  "u": "https://www.memfree.me",
+  "n": "memfree.me",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0fab4fa3f74e.webp",
+  "http": 200,
+  "final": "https://www.memfree.me/",
+  "title": "MemFree: Free Hybrid AI Search"
+ },
+ {
+  "u": "https://github.com/qybaihe/mu",
+  "n": "mu",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c617e97f34b1.webp",
+  "http": 200,
+  "final": "https://github.com/qybaihe/mu",
+  "title": "GitHub - qybaihe/mu: mu (μ): most of what a coding agent decides isn't code. mu hands 40 kinds of yes/no calls to a smal"
+ },
+ {
+  "u": "https://github.com/vectara/open-rag-eval",
+  "n": "Open-RAG-Eval",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c6f7226d6bfc.webp",
+  "http": 200,
+  "final": "https://github.com/vectara/open-rag-eval",
+  "title": "GitHub - vectara/open-rag-eval: RAG evaluation without the need for \"golden answers\" · GitHub"
+ },
+ {
+  "u": "https://github.com/orbi-build/orbi",
+  "n": "Orbi",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f26010d4c50f.webp",
+  "http": 200,
+  "final": "https://github.com/orbi-build/orbi",
+  "title": "GitHub - orbi-build/orbi: Open-source (AGPL-3.0), self-hostable lights-out software factory for the agent era: label a G"
+ },
+ {
+  "u": "https://github.com/paperclipai/paperclip",
+  "n": "Paperclip",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0c600aca3176.webp",
+  "http": 200,
+  "final": "https://github.com/paperclipai/paperclip",
+  "title": "GitHub - paperclipai/paperclip: The open-source app everyone uses to manage agents at work · GitHub"
+ },
+ {
+  "u": "https://composable-models.github.io/llm_debate/",
+  "n": "Project page",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/9d4d35955d72.webp",
+  "http": 200,
+  "final": "https://composable-models.github.io/llm_debate/",
+  "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate"
+ },
+ {
+  "u": "https://replit.com/@YoheiNakajima",
+  "n": "Replit",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/817236cefe88.webp",
+  "http": 200,
+  "final": "https://replit.com/login?source=root-profile&goto=%2F%40YoheiNakajima",
+  "title": "Log In - Replit"
+ },
+ {
+  "u": "https://github.com/OthersideAI/self-operating-computer",
+  "n": "self-operating-computer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/841667e8a303.webp",
+  "http": 200,
+  "final": "https://github.com/OthersideAI/self-operating-computer",
+  "title": "GitHub - OthersideAI/self-operating-computer: A framework to enable a multimodal model to operate a computer. · GitHub"
+ },
+ {
+  "u": "https://github.com/dualverse-ai/station",
+  "n": "Station",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/d0963544a921.webp",
+  "http": 200,
+  "final": "https://github.com/dualverse-ai/station",
+  "title": "GitHub - dualverse-ai/station: The Station is an open-world multi-agent environment where AI agents pursue autonomous sc"
+ },
+ {
+  "u": "https://www.gumloop.com/templates",
+  "n": "Templates",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/fa91288dec3e.webp",
+  "http": 200,
+  "final": "https://www.gumloop.com/use-cases",
+  "title": "AI agent use cases: Marketing, sales, ops, & more | Gumloop"
+ },
+ {
+  "u": "https://julius.ai/use_cases",
+  "n": "Use cases",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/fbab29b56154.webp",
+  "http": 200,
+  "final": "https://julius.ai/use-cases",
+  "title": "Use Cases | Julius AI"
+ },
+ {
+  "u": "https://llmstack.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/8f7f07d5ad69.webp",
+  "http": 200,
+  "final": "https://llmstack.ai/",
+  "title": "LLMStack | AI Agents in Minutes | No-code AI App Builder | LLMStack"
+ },
+ {
+  "u": "https://www.bardeen.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/339cee8f951f.webp",
+  "http": 200,
+  "final": "https://www.bardeen.ai/",
+  "title": "Bardeen: Find and reach leads no one else can."
+ },
+ {
+  "u": "https://duckie.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/7e3f905022c4.webp",
+  "http": 200,
+  "final": "https://duckie.ai/",
+  "title": "Duckie - AI Support Agents"
+ },
+ {
+  "u": "https://www.thinkchain.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/d3e6eb289835.webp",
+  "http": 200,
+  "final": "https://www.thinkchain.ai/",
+  "title": "ThinkChain.ai - Bridging the Gap Between AI and Humans"
+ },
+ {
+  "u": "https://www.ycombinator.com/companies/second",
+  "n": "YCombinator",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/7bd2d4d36114.webp",
+  "http": 200,
+  "final": "https://www.ycombinator.com/companies/second",
+  "title": "Second: AI-Native Enterprise Codebase Maintenance | Y Combinator"
+ },
+ {
+  "u": "https://taskade.com/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/7d7d27919f10.webp",
+  "http": 200,
+  "final": "https://www.taskade.com/",
+  "title": "AI Apps, Agents, Workflows & Task Management | Taskade"
+ },
+ {
+  "u": "https://github.com/plandex-ai/plandex",
+  "n": "Plandex",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f3975b5b23ff.webp",
+  "http": 200,
+  "final": "https://github.com/plandex-ai/plandex",
+  "title": "GitHub - plandex-ai/plandex: Open source AI coding agent. Designed for large projects and real world tasks. · GitHub"
+ },
+ {
+  "u": "https://github.com/vostride/agent-qa",
+  "n": "agent-qa",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c0de927d36d7.webp",
+  "http": 200,
+  "final": "https://github.com/vostride/agent-qa",
+  "title": "GitHub - vostride/agent-qa: Open-source self-improving QA agent for software teams. A test harness with memory. Write te"
+ },
+ {
+  "u": "https://github.com/melih-unsal/DemoGPT",
+  "n": "DemoGPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/feb249fe9365.webp",
+  "http": 200,
+  "final": "https://github.com/melih-unsal/DemoGPT",
+  "title": "GitHub - melih-unsal/DemoGPT: 🤖 Create agentic apps in a second with your prompts. Everything you need to create an LLM "
+ },
+ {
+  "u": "https://github.com/aden-hive/hive",
+  "n": "Hive",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/bbeb94754828.webp",
+  "http": 200,
+  "final": "https://github.com/aden-hive/hive",
+  "title": "GitHub - aden-hive/hive: Multi-Agent Harness for Production AI · GitHub"
+ },
+ {
+  "u": "https://github.com/volcengine/OpenViking",
+  "n": "OpenViking",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/22094f39633a.webp",
+  "http": 200,
+  "final": "https://github.com/volcengine/OpenViking",
+  "title": "GitHub - volcengine/OpenViking: Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skil"
+ },
+ {
+  "u": "https://www.chatarena.org/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to linkf7fire138.com"
+ },
+ {
+  "u": "https://arxiv.org/abs/2310.10634",
+  "n": "2310.10634",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/7bd4c6e1337d.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2310.10634",
+  "title": "[2310.10634] OpenAgents: An Open Platform for Language Agents in the Wild"
+ },
+ {
+  "u": "https://github.com/desplega-ai/agent-swarm",
+  "n": "Agent Swarm",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/8801bcf2dea3.webp",
+  "http": 200,
+  "final": "https://github.com/desplega-ai/agent-swarm",
+  "title": "GitHub - desplega-ai/agent-swarm: Your Company Agentic Operating System · GitHub"
+ },
+ {
+  "u": "https://github.com/agentlas-ai/Agentlas-OS",
+  "n": "Agentlas-OS",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0e157a0d5e85.webp",
+  "http": 200,
+  "final": "https://github.com/agentlas-ai/Agentlas-OS",
+  "title": "GitHub - agentlas-ai/Agentlas-OS: The Open-Source AI Agent OS inspired by OpenAI Dots, Meta Muse, OpenClaw, Hermes & Mem"
+ },
+ {
+  "u": "https://github.com/SakanaAI/AI-Scientist",
+  "n": "AI Scientist",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/adc9a9172cd6.webp",
+  "http": 200,
+  "final": "https://github.com/SakanaAI/AI-Scientist",
+  "title": "GitHub - SakanaAI/AI-Scientist: The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery 🧑‍🔬 · GitHub"
+ },
+ {
+  "u": "https://github.com/Arize-ai/phoenix",
+  "n": "Arize-Phoenix",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/d34532e6a0f6.webp",
+  "http": 200,
+  "final": "https://github.com/Arize-ai/phoenix",
+  "title": "GitHub - Arize-ai/phoenix: AI Observability & Evaluation · GitHub"
+ },
+ {
+  "u": "https://github.com/0xpayne/gpt-migrate",
+  "n": "benchmarks",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f5523949488a.webp",
+  "http": 200,
+  "final": "https://github.com/joshpxyne/gpt-migrate",
+  "title": "GitHub - joshpxyne/gpt-migrate: Easily migrate your codebase from one framework or language to another. · GitHub"
+ },
+ {
+  "u": "https://github.com/ghorbelhamdi/buddy-android",
+  "n": "Buddy",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/612b629abe3c.webp",
+  "http": 200,
+  "final": "https://github.com/ghorbelhamdi/buddy-android",
+  "title": "GitHub - ghorbelhamdi/buddy-android: Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (An"
+ },
+ {
+  "u": "https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "n": "Code Interpreter SDK",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/6bd61385f323.webp",
+  "http": 200,
+  "final": "https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "title": "E2B Documentation - E2B Docs"
+ },
+ {
+  "u": "https://github.com/joaomdmoura/crewai",
+  "n": "crewai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/12775a78bf83.webp",
+  "http": 200,
+  "final": "https://github.com/crewAIInc/crewAI",
+  "title": "GitHub - crewAIInc/crewAI: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative in"
+ },
+ {
+  "u": "https://hub.docker.com/r/krohling/bondai",
+  "n": "Docker Image",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/6622a7af9a1f.webp",
+  "http": 200,
+  "final": "https://hub.docker.com/r/krohling/bondai",
+  "title": "krohling/bondai - Docker Image"
+ },
+ {
+  "u": "https://github.com/e2b-dev/e2b-cookbook",
+  "n": "E2B Cookbook",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5dc775fb00ca.webp",
+  "http": 200,
+  "final": "https://github.com/e2b-dev/e2b-cookbook",
+  "title": "GitHub - e2b-dev/e2b-cookbook: Examples of using E2B · GitHub"
+ },
+ {
+  "u": "https://github.com/plasma-ai/fractal",
+  "n": "fractal",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/88ea8a72c451.webp",
+  "http": 200,
+  "final": "https://github.com/plasma-ai/fractal",
+  "title": "GitHub - plasma-ai/fractal: Hierarchical agent loops with recursive self-organization. · GitHub"
+ },
+ {
+  "u": "https://github.com/gobii-ai/gobii-platform",
+  "n": "Gobii",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/aa7419e934d7.webp",
+  "http": 200,
+  "final": "https://github.com/gobii-ai/gobii-platform",
+  "title": "GitHub - gobii-ai/gobii-platform: Your easy to use, always-on AI workforce 👾 · GitHub"
+ },
+ {
+  "u": "https://huggingface.co/spaces/AgentVerse/agentVerse",
+  "n": "Hugging Face",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Screenshot is mostly blank"
+ },
+ {
+  "u": "https://e2b.dev/blog/sweep-founders-share-learnings-from-building-an-ai-coding-assistant?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "n": "Interview: Sweep founders share learnings from building an AI coding assistant",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/80467a88ff2c.webp",
+  "http": 200,
+  "final": "https://e2b.dev/resources/sweep-founders-share-learnings-from-building-an-ai-coding-assistant?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "title": "Sweep Founders Share Learnings from Building an AI Coding Assistant | E2B"
+ },
+ {
+  "u": "https://kaveenk.com/",
+  "n": "Kaveen Kumarasinghe - founder of GPT Discord - website",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/ce5b08156b83.webp",
+  "http": 200,
+  "final": "https://kaveenk.com/",
+  "title": "Kaveen Kumarasinghe | Software Engineer"
+ },
+ {
+  "u": "https://github.com/jgouviergmail/LIA-Assistant",
+  "n": "LIA",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/652526ed743a.webp",
+  "http": 200,
+  "final": "https://github.com/jgouviergmail/LIA-Assistant",
+  "title": "GitHub - jgouviergmail/LIA-Assistant: Smart multi-agent conversational assistant with LangGraph orchestration, Human-in-"
+ },
+ {
+  "u": "https://github.com/RunMaestro/Maestro",
+  "n": "Maestro",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/78268a7494bb.webp",
+  "http": 200,
+  "final": "https://github.com/RunMaestro/Maestro",
+  "title": "GitHub - RunMaestro/Maestro: Agent Orchestration Command Center · GitHub"
+ },
+ {
+  "u": "https://github.com/SLEEPYBQ/MemoSync",
+  "n": "MemoSync",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/624387aec7d6.webp",
+  "http": 200,
+  "final": "https://github.com/SLEEPYBQ/MemoSync",
+  "title": "GitHub - SLEEPYBQ/MemoSync: Co-manage memory with your coding agent across sessions. A local workbench for Claude Code, "
+ },
+ {
+  "u": "https://github.com/steamship-core/langchain-production-starter",
+  "n": "Multi-Modal LangChain agents in Production",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1874a5cac8ed.webp",
+  "http": 200,
+  "final": "https://github.com/steamship-core/langchain-production-starter",
+  "title": "GitHub - steamship-core/langchain-production-starter: Deploy LangChain Agents and connect them to Telegram · GitHub"
+ },
+ {
+  "u": "https://github.com/the-open-agent/openagent",
+  "n": "OpenAgent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c6bf1670a294.webp",
+  "http": 200,
+  "final": "https://github.com/the-open-agent/openagent",
+  "title": "GitHub - the-open-agent/openagent: ⚡️next-generation personal AI assistant powered by LLM, RAG and agent loops, supporti"
+ },
+ {
+  "u": "https://github.com/echoVic/orca-agent",
+  "n": "Orca",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/ef3b1f8df72d.webp",
+  "http": 200,
+  "final": "https://github.com/echoVic/orca-agent",
+  "title": "GitHub - echoVic/orca-agent: Orca Agent — a DeepSeek-native terminal coding agent · GitHub"
+ },
+ {
+  "u": "https://github.com/pezzolabs/pezzo",
+  "n": "pezzo",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5b36c49e539c.webp",
+  "http": 200,
+  "final": "https://github.com/pezzolabs/pezzo",
+  "title": "GitHub - pezzolabs/pezzo: 🕹️ Open-source, developer-first LLMOps platform designed to streamline prompt design, version "
+ },
+ {
+  "u": "https://prometh.ai",
+  "n": "prometh.ai",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to cognee.ai"
+ },
+ {
+  "u": "https://github.com/OpenBMB/RepoAgent",
+  "n": "RepoAgent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/847fc905d7f4.webp",
+  "http": 200,
+  "final": "https://github.com/OpenBMB/RepoAgent",
+  "title": "GitHub - OpenBMB/RepoAgent: An LLM-powered repository agent designed to assist developers and teams in generating docume"
+ },
+ {
+  "u": "https://github.com/RYOITABASHI/Shelly",
+  "n": "Shelly",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1c9361a696a1.webp",
+  "http": 200,
+  "final": "https://github.com/RYOITABASHI/Shelly",
+  "title": "GitHub - RYOITABASHI/Shelly: AI terminal and agent runtime for Android — Codex and Claude Code on the phone, with an app"
+ },
+ {
+  "u": "https://github.com/stanford-oval/storm",
+  "n": "Storm",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/683889d4c23c.webp",
+  "http": 200,
+  "final": "https://github.com/stanford-oval/storm",
+  "title": "GitHub - stanford-oval/storm: An LLM-powered knowledge curation system that researches a topic and generates a full-leng"
+ },
+ {
+  "u": "https://github.com/tenuo-ai/tenuo",
+  "n": "Tenuo",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/dbc384fa8aff.webp",
+  "http": 200,
+  "final": "https://github.com/tenuo-ai/tenuo",
+  "title": "GitHub - tenuo-ai/tenuo: Task-scoped authorization for AI agents. Cryptographic warrants constrain tools and arguments, "
+ },
+ {
+  "u": "https://github.com/vanna-ai/vanna",
+  "n": "vanna",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/9276348ea3f8.webp",
+  "http": 200,
+  "final": "https://github.com/vanna-ai/vanna",
+  "title": "GitHub - vanna-ai/vanna: 🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via LLMs using Agentic Retriev"
+ },
+ {
+  "u": "https://openinterpreter.com/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/04d0f12b85a0.webp",
+  "http": 200,
+  "final": "https://www.openinterpreter.com/",
+  "title": "Open Interpreter | Coding agent for open models"
+ },
+ {
+  "u": "https://beam.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/9b0a938bd2bc.webp",
+  "http": 200,
+  "final": "https://beam.ai/",
+  "title": "Leading Platform for Agentic Automation & AI Agents | Beam AI"
+ },
+ {
+  "u": "https://www.graphlit.com/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2e3f4f74a04f.webp",
+  "http": 200,
+  "final": "https://www.graphlit.com/",
+  "title": "Graphlit — Context layer for AI agents"
+ },
+ {
+  "u": "https://testdriver.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/e9982785354c.webp",
+  "http": 200,
+  "final": "https://testdriver.ai/",
+  "title": "Evaluate AI Agents in Real Desktop Environments | TestDriver"
+ },
+ {
+  "u": "https://www.ycombinator.com/companies/duckie-ai",
+  "n": "YCombinator profile",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/3de032910070.webp",
+  "http": 200,
+  "final": "https://www.ycombinator.com/companies/duckie",
+  "title": "Duckie: Build AI Support Agents in Minutes | Y Combinator"
+ },
+ {
+  "u": "https://github.com/stanfordnlp/dspy",
+  "n": "DSPy",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/e6f38ed51797.webp",
+  "http": 200,
+  "final": "https://github.com/stanfordnlp/dspy",
+  "title": "GitHub - stanfordnlp/dspy: DSPy: The framework for programming—not prompting—language models · GitHub"
+ },
+ {
+  "u": "https://github.com/MervinPraison/PraisonAI",
+  "n": "PraisonAI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/63376e688091.webp",
+  "http": 200,
+  "final": "https://github.com/MervinPraison/PraisonAI",
+  "title": "GitHub - MervinPraison/PraisonAI: Private AI agents for highly regulated teams, and for anyone who wants AI on their own"
+ },
+ {
+  "u": "https://github.com/reworkd/AgentGPT",
+  "n": "AgentGPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f007b77f4012.webp",
+  "http": 200,
+  "final": "https://github.com/reworkd/AgentGPT",
+  "title": "GitHub - reworkd/AgentGPT: 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser. · GitHub"
+ },
+ {
+  "u": "https://github.com/codeintegrity-ai/mutahunter?tab=readme-ov-file",
+  "n": "Documentation",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/b61e6ee01750.webp",
+  "http": 200,
+  "final": "https://github.com/codeintegrity-ai/mutahunter?tab=readme-ov-file",
+  "title": "GitHub - codeintegrity-ai/mutahunter: Open Source, Language Agnostic Mutation Testing · GitHub"
+ },
+ {
+  "u": "https://github.com/langchain-ai/langchain",
+  "n": "LangChain",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2f4fb6238fa8.webp",
+  "http": 200,
+  "final": "https://github.com/langchain-ai/langchain",
+  "title": "GitHub - langchain-ai/langchain: The agent engineering platform. · GitHub"
+ },
+ {
+  "u": "https://github.com/zylon-ai/private-gpt",
+  "n": "Private GPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/51f34e4c0e8c.webp",
+  "http": 200,
+  "final": "https://github.com/zylon-ai/private-gpt",
+  "title": "GitHub - zylon-ai/private-gpt: Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, "
+ },
+ {
+  "u": "https://vanna.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/b0e5fb626acc.webp",
+  "http": 200,
+  "final": "https://vanna.ai/",
+  "title": "Vanna 2.0 – Build Agents Your Users Can Actually Use"
+ },
+ {
+  "u": "https://arxiv.org/abs/2402.07939",
+  "n": "2402.07939",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f502392c0257.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2402.07939",
+  "title": "[2402.07939] UFO: A UI-Focused Agent for Windows OS Interaction"
+ },
+ {
+  "u": "https://github.com/777genius/agent-teams-ai",
+  "n": "Agent Teams AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/b01231565a22.webp",
+  "http": 200,
+  "final": "https://github.com/777genius/agent-teams-ai",
+  "title": "GitHub - 777genius/agent-teams-ai: You're the boss, agents are your team. They handle tasks on their own, message each o"
+ },
+ {
+  "u": "https://github.com/jbexta/AgentPilot",
+  "n": "AgentPilot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/a175bfef62e4.webp",
+  "http": 200,
+  "final": "https://github.com/jbexta/AgentPilot",
+  "title": "GitHub - jbexta/AgentPilot: A versatile workflow automation platform to create, organize, and execute AI workflows, from"
+ },
+ {
+  "u": "https://gpt3demo.com/apps/ai-legion",
+  "n": "ai-legion",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/35c0d1f5ced2.webp",
+  "http": 200,
+  "final": "https://gpt3demo.com/apps/ai-legion",
+  "title": "AI Legion | Discover AI use cases"
+ },
+ {
+  "u": "https://tech.eu/2023/11/17/ai-startup-artisan-raises-23m-to-develop-human-like-digital-workers/",
+  "n": "Article",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://pypi.org/project/blackboxai/",
+  "n": "Blackbox AI Code Interpreter in terminal",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5f7ea41fe910.webp",
+  "http": 200,
+  "final": "https://pypi.org/project/blackboxai/",
+  "title": "blackboxai · PyPI"
+ },
+ {
+  "u": "https://github.com/xeol-io/bumpgen",
+  "n": "bumpgen",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/d37b931776a9.webp",
+  "http": 200,
+  "final": "https://github.com/xeol-io/bumpgen",
+  "title": "GitHub - xeol-io/bumpgen: bumpgen is an AI agent that upgrades npm packages · GitHub"
+ },
+ {
+  "u": "https://github.com/Agent-Field/CodeAF",
+  "n": "CodeAF",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5cb7af6ae56a.webp",
+  "http": 200,
+  "final": "https://github.com/Agent-Field/CodeAF",
+  "title": "GitHub - Agent-Field/CodeAF: Open-Source Software factory for Open Models · GitHub"
+ },
+ {
+  "u": "https://github.com/stevehuang0115/crewly",
+  "n": "Crewly",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/a0f653418ca3.webp",
+  "http": 200,
+  "final": "https://github.com/stevehuang0115/crewly",
+  "title": "GitHub - stevehuang0115/crewly: Build a team of Claude Code / Codex-CLI / Gemini-CLI for your work · GitHub"
+ },
+ {
+  "u": "https://vanna.ai/docs/",
+  "n": "docs",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c24f8c157634.webp",
+  "http": 200,
+  "final": "https://vanna.ai/docs",
+  "title": "Documentation - Vanna AI"
+ },
+ {
+  "u": "https://github.com/eidolon-ai/eidolon",
+  "n": "eidolon",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/218424f3c9cf.webp",
+  "http": 200,
+  "final": "https://github.com/eidolon-ai/eidolon",
+  "title": "GitHub - eidolon-ai/eidolon: The first AI Agent Server, Eidolon is a pluggable Agent SDK and enterprise ready, deploymen"
+ },
+ {
+  "u": "https://platform.openai.com/docs/guides/gpt/function-calling",
+  "n": "function-calling",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/7b800660f9e2.webp",
+  "http": 200,
+  "final": "https://developers.openai.com/api/docs/guides/function-calling?api-mode=responses",
+  "title": "Function calling | OpenAI API"
+ },
+ {
+  "u": "https://github.com/FOLLGAD/Godmode-GPT",
+  "n": "Godmode-GPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f0c0677e1b75.webp",
+  "http": 200,
+  "final": "https://github.com/FOLLGAD/godmode",
+  "title": "GitHub - FOLLGAD/godmode: Godmode.space. Reached one million users in 3 months · GitHub"
+ },
+ {
+  "u": "https://huggingface.co/camel-ai",
+  "n": "Hugging face datasets",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/305df68d29a0.webp",
+  "http": 200,
+  "final": "https://huggingface.co/camel-ai",
+  "title": "camel-ai (CAMEL-AI.org)"
+ },
+ {
+  "u": "https://github.com/feder-cr/invisible_playwright",
+  "n": "invisible-playwright",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Login, bot check or error page"
+ },
+ {
+  "u": "https://github.com/kubestellar/console",
+  "n": "KubeStellar Console",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/a122a116761c.webp",
+  "http": 200,
+  "final": "https://github.com/kubestellar/console",
+  "title": "GitHub - kubestellar/console: World's first fully integrated and fully Automated Kubernetes management and orchestration"
+ },
+ {
+  "u": "https://github.com/yeagerai/yeagerai-agent/blob/main/LICENSE/?utm_source=awesome-ai-agents",
+  "n": "License: MIT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/51c2314eaffe.webp",
+  "http": 200,
+  "final": "https://github.com/genlayerlabs/yeagerai-agent/blob/main/LICENSE?utm_source=awesome-ai-agents",
+  "title": "yeagerai-agent/LICENSE at main · genlayerlabs/yeagerai-agent · GitHub"
+ },
+ {
+  "u": "https://github.com/josstei/maestro-orchestrate",
+  "n": "Maestro Orchestrate",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/18864d7d666c.webp",
+  "http": 200,
+  "final": "https://github.com/josstei/maestro-orchestrate",
+  "title": "GitHub - josstei/maestro-orchestrate: Multi-agent orchestration platform for Gemini CLI, Claude Code, Codex, and Qwen Co"
+ },
+ {
+  "u": "https://www.mentat.codes/",
+  "n": "mentat.codes",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1a5ad9ff1003.webp",
+  "http": 200,
+  "final": "https://mentat.codes/",
+  "title": "mentat.codes: KI-Guide für Tools, Vergleiche und Prompts"
+ },
+ {
+  "u": "https://github.com/HKUDS/nanobot",
+  "n": "nanobot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/3595eaeb7443.webp",
+  "http": 200,
+  "final": "https://github.com/HKUDS/nanobot",
+  "title": "GitHub - HKUDS/nanobot: Your lightweight open-source personal agent. · GitHub"
+ },
+ {
+  "u": "https://github.com/GCWing/OpenBitFun",
+  "n": "OpenBitFun",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/303cb5748c2a.webp",
+  "http": 200,
+  "final": "https://github.com/openBitFun/OpenBitFun",
+  "title": "GitHub - openBitFun/OpenBitFun: OpenBitFun combines a high-performance agent runtime written in Rust with a polished des"
+ },
+ {
+  "u": "https://github.com/OrchestratorInc/agent-orchestrator",
+  "n": "Orchestrator",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/b111224d42c0.webp",
+  "http": 200,
+  "final": "https://github.com/OrchestratorInc/agent-orchestrator",
+  "title": "GitHub - OrchestratorInc/agent-orchestrator: Plan, run and supervise fleets of agents from task to merged PR. Desktop (m"
+ },
+ {
+  "u": "https://github.com/pilot-protocol/pilotprotocol",
+  "n": "Pilot Protocol",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/27a79d2ac3ad.webp",
+  "http": 200,
+  "final": "https://github.com/pilot-protocol/pilotprotocol",
+  "title": "GitHub - pilot-protocol/pilotprotocol: Pilot Protocol: The Internet of Agents · GitHub"
+ },
+ {
+  "u": "https://github.com/chakkaradeep/pyCodeAGI",
+  "n": "PyCodeAGI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/19f74dbcdec3.webp",
+  "http": 200,
+  "final": "https://github.com/chakkaradeep/pyCodeAGI",
+  "title": "GitHub - chakkaradeep/pyCodeAGI · GitHub"
+ },
+ {
+  "u": "https://github.com/Yifan-Song793/RestGPT",
+  "n": "RestGPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/400d9f6c98d3.webp",
+  "http": 200,
+  "final": "https://github.com/Yifan-Song793/RestGPT",
+  "title": "GitHub - Yifan-Song793/RestGPT: An LLM-based autonomous agent controlling real-world applications via RESTful APIs · Git"
+ },
+ {
+  "u": "https://github.com/RikyZ90/ShibaClaw",
+  "n": "ShibaClaw",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/464d49bb9d90.webp",
+  "http": 200,
+  "final": "https://github.com/RikyZ90/ShibaClaw",
+  "title": "GitHub - RikyZ90/ShibaClaw: Self-hosted personal AI agent with a WebUI, memory, tools, MCP, sub-agents and automations. "
+ },
+ {
+  "u": "https://github.com/strands-agents/harness-sdk",
+  "n": "Strands Agents SDK",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/955cd0128b0d.webp",
+  "http": 200,
+  "final": "https://github.com/strands-agents/harness-sdk",
+  "title": "GitHub - strands-agents/harness-sdk: Build an agent harness and control it end-to-end. Open-source SDK for production AI"
+ },
+ {
+  "u": "https://github.com/jina-ai/thinkgpt",
+  "n": "ThinkGPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/8c8bebad6998.webp",
+  "http": 200,
+  "final": "https://github.com/jina-ai/thinkgpt",
+  "title": "GitHub - jina-ai/thinkgpt: Agent techniques to augment your LLM and push it beyong its limits · GitHub"
+ },
+ {
+  "u": "https://www.swebench.com/",
+  "n": "varies",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/cf42ebe435fb.webp",
+  "http": 200,
+  "final": "https://www.swebench.com/",
+  "title": "SWE-bench Leaderboards"
+ },
+ {
+  "u": "https://w3gpt.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Login, bot check or error page"
+ },
+ {
+  "u": "https://www.blackbox.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/257ef974bf81.webp",
+  "http": 200,
+  "final": "https://www.blackbox.ai/",
+  "title": "Blackbox: Secure AI infrastructure, training to inference"
+ },
+ {
+  "u": "https://www.imean.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/68c90fea2217.webp",
+  "http": 200,
+  "final": "https://www.imean.ai/",
+  "title": "iMean AI: AI Trip Planner | Flights, Hotels & Travel Ideas"
+ },
+ {
+  "u": "https://usetusk.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/bd07c7362026.webp",
+  "http": 200,
+  "final": "https://www.usetusk.ai/",
+  "title": "AI Testing Platform | API, Unit & Integration Testing - Tusk"
+ },
+ {
+  "u": "https://github.com/the-open-engine/zeroshot",
+  "n": "zeroshot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/acbb1455f094.webp",
+  "http": 200,
+  "final": "https://github.com/the-open-engine/zeroshot",
+  "title": "GitHub - the-open-engine/zeroshot: The software factory factory. Build your own software factory for Claude Code, Codex "
+ },
+ {
+  "u": "https://github.com/yoheinakajima/babyagi",
+  "n": "BabyAGI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/629bdd5305d8.webp",
+  "http": 200,
+  "final": "https://github.com/yoheinakajima/babyagi",
+  "title": "GitHub - yoheinakajima/babyagi · GitHub"
+ },
+ {
+  "u": "https://github.com/imartinez/privateGPT",
+  "n": "privateGPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/cc0ef62a4f9b.webp",
+  "http": 200,
+  "final": "https://github.com/zylon-ai/private-gpt",
+  "title": "GitHub - zylon-ai/private-gpt: Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, "
+ },
+ {
+  "u": "https://agentgpt.reworkd.ai/",
+  "n": "agentgpt.reworkd.ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/fcfd560b45dd.webp",
+  "http": 200,
+  "final": "https://agentgpt.reworkd.ai/",
+  "title": "AgentGPT"
+ },
+ {
+  "u": "https://github.com/e2b-dev/e2b",
+  "n": "e2b",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/a55be19392e0.webp",
+  "http": 200,
+  "final": "https://github.com/e2b-dev/e2b",
+  "title": "GitHub - e2b-dev/E2B: Open-source, secure environment with real-world tools for enterprise-grade agents. · GitHub"
+ },
+ {
+  "u": "https://github.com/run-llama/llama_index",
+  "n": "LlamaIndex",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/cc411a4bfcc9.webp",
+  "http": 200,
+  "final": "https://github.com/run-llama/llama_index",
+  "title": "GitHub - run-llama/llama_index: LlamaIndex is the document processing platform for AI · GitHub"
+ },
+ {
+  "u": "https://github.com/steel-dev/steel-browser",
+  "n": "Steel Browser",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/427a478167cf.webp",
+  "http": 200,
+  "final": "https://github.com/steel-dev/steel-browser",
+  "title": "GitHub - steel-dev/steel-browser: 🔥 Open Source Browser API for AI Agents & Apps. Steel Browser is a batteries-included "
+ },
+ {
+  "u": "https://v0.dev/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to v0.app"
+ },
+ {
+  "u": "https://github.com/5dive-ai/5dive",
+  "n": "5dive",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/38f4de092e3c.webp",
+  "http": 200,
+  "final": "https://github.com/5dive-ai/5dive",
+  "title": "GitHub - 5dive-ai/5dive: Run your own AI team from your phone. Claude Code, Codex and more on your own server: shared ta"
+ },
+ {
+  "u": "https://github.com/YoanWai/agent-manager",
+  "n": "agent-manager",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/4d1d0e2bfaff.webp",
+  "http": 200,
+  "final": "https://github.com/wainmann/agent-manager",
+  "title": "GitHub - wainmann/agent-manager: Terminal multiplexer for AI coding agents. Run Claude Code, Codex, OpenCode, Gemini CLI"
+ },
+ {
+  "u": "https://github.com/tjmlabs/AgentRun",
+  "n": "AgentRun",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/e675ff205729.webp",
+  "http": 200,
+  "final": "https://github.com/tjmlabs/AgentRun",
+  "title": "GitHub - tjmlabs/AgentRun: The easiest, and fastest way to run AI-generated Python code safely · GitHub"
+ },
+ {
+  "u": "https://github.com/WecoAI/aideml",
+  "n": "AIDE",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5528942c9950.webp",
+  "http": 200,
+  "final": "https://github.com/WecoAI/aideml",
+  "title": "GitHub - WecoAI/aideml: AIDE: an LLM agent for machine learning engineering - the research Weco grew out of. Referenced "
+ },
+ {
+  "u": "https://venturebeat.com/ai/hyperwrite-unveils-breakthrough-ai-agent-that-can-surf-the-web-like-a-human/",
+  "n": "Article",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0cb9325536df.webp",
+  "http": 200,
+  "final": "https://venturebeat.com/ai/hyperwrite-unveils-breakthrough-ai-agent-that-can-surf-the-web-like-a-human",
+  "title": "HyperWrite unveils breakthrough AI agent that can surf the web like a human | VentureBeat"
+ },
+ {
+  "u": "https://github.com/orgexyz/BlockAGI",
+  "n": "BlockAGI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/86eb874e1d14.webp",
+  "http": 200,
+  "final": "https://github.com/orgexyz/BlockAGI",
+  "title": "GitHub - orgexyz/BlockAGI: Your Self-Hosted, Hackable Research Agent Inspired by AutoGPT · GitHub"
+ },
+ {
+  "u": "https://github.com/camel-ai/camel",
+  "n": "camel",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/dc298a351ecb.webp",
+  "http": 200,
+  "final": "https://github.com/camel-ai/camel",
+  "title": "GitHub - camel-ai/camel: 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https"
+ },
+ {
+  "u": "https://github.com/AlmanacCode/codealmanac",
+  "n": "CodeAlmanac",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f2bb27ac99ee.webp",
+  "http": 200,
+  "final": "https://github.com/AlmanacCode/codealmanac",
+  "title": "GitHub - AlmanacCode/codealmanac: A codebase wiki for AI coding agents. Captures what the code can't say: decisions, flo"
+ },
+ {
+  "u": "https://github.com/aakashadesara/ctop",
+  "n": "ctop",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/9b3199f6acde.webp",
+  "http": 200,
+  "final": "https://github.com/aakashadesara/ctop",
+  "title": "GitHub - aakashadesara/ctop: CTOP - Interactive Process Viewer for AI Coding Agents · GitHub"
+ },
+ {
+  "u": "https://docs.ellipsis.dev",
+  "n": "docs.ellipsis.dev",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/bcef3d87d9f9.webp",
+  "http": 200,
+  "final": "https://www.ellipsis.dev/docs",
+  "title": "Getting started | Ellipsis Docs"
+ },
+ {
+  "u": "https://github.com/yuanzui0728/enclave",
+  "n": "Enclave",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/6819da9dcc67.webp",
+  "http": 200,
+  "final": "https://github.com/yuanzui0728/enclave",
+  "title": "GitHub - yuanzui0728/Enclave: Your own AI-powered virtual world. 一个属于你的 AI 虚拟世界 。AI companionship.AI陪伴。AI Socializing.AI"
+ },
+ {
+  "u": "https://github.com/future-agi/future-agi",
+  "n": "Future AGI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/4ff2ea89060b.webp",
+  "http": 200,
+  "final": "https://github.com/future-agi/future-agi",
+  "title": "GitHub - future-agi/future-agi: Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI age"
+ },
+ {
+  "u": "https://github.com/assafelovic/gpt-researcher",
+  "n": "GPT Researcher",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/9f7b4e02c061.webp",
+  "http": 200,
+  "final": "https://github.com/assafelovic/gpt-researcher",
+  "title": "GitHub - assafelovic/gpt-researcher: An autonomous agent that conducts deep research on any data using any LLM providers"
+ },
+ {
+  "u": "https://huggingface.co/spaces/melihunsal/demogpt",
+  "n": "Hugging Face Space",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Screenshot is mostly blank"
+ },
+ {
+  "u": "https://github.com/iwe-org/iwe",
+  "n": "IWE",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/cb3112f4f25a.webp",
+  "http": 200,
+  "final": "https://github.com/iwe-org/iwe",
+  "title": "GitHub - iwe-org/iwe: Markdown knowledge graph — LSP for your editor, CLI + MCP memory for your AI agents · GitHub"
+ },
+ {
+  "u": "https://github.com/alexsergivan/kwant",
+  "n": "kwant",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c9e5b529f17c.webp",
+  "http": 200,
+  "final": "https://github.com/alexsergivan/kwant",
+  "title": "GitHub - alexsergivan/kwant: Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoff"
+ },
+ {
+  "u": "https://github.com/Maximilian-Winter/llama-cpp-agent",
+  "n": "LLama Cpp Agent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/b925c904ffa3.webp",
+  "http": 200,
+  "final": "https://github.com/Maximilian-Winter/llama-cpp-agent",
+  "title": "GitHub - Maximilian-Winter/llama-cpp-agent: The llama-cpp-agent framework is a tool designed for easy interaction with L"
+ },
+ {
+  "u": "https://github.com/Oneirocom/Magick",
+  "n": "Magick",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/fa080ff3067a.webp",
+  "http": 200,
+  "final": "https://github.com/Oneirocom/Magick",
+  "title": "GitHub - Oneirocom/Magick: Magick is a cutting-edge toolkit for a new kind of AI builder. Make Magick with us! · GitHub"
+ },
+ {
+  "u": "https://github.com/aymenfurter/microagents",
+  "n": "MicroAgent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/94dd6c43980c.webp",
+  "http": 200,
+  "final": "https://github.com/aymenfurter/microagents",
+  "title": "GitHub - aymenfurter/microagents: Self-improving Agents · GitHub"
+ },
+ {
+  "u": "https://github.com/nanobrowser/nanobrowser",
+  "n": "Nanobrowser",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/dbfa35aba082.webp",
+  "http": 200,
+  "final": "https://github.com/nanobrowser/nanobrowser",
+  "title": "GitHub - nanobrowser/nanobrowser: Open-source AI agent for web automation. Use your real, logged-in browser to automate "
+ },
+ {
+  "u": "https://github.com/openclaw/openclaw",
+  "n": "OpenClaw",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c6fd25b449cf.webp",
+  "http": 200,
+  "final": "https://github.com/openclaw/openclaw",
+  "title": "GitHub - openclaw/openclaw: The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 · GitHub"
+ },
+ {
+  "u": "https://github.com/ordewell/ordewell",
+  "n": "Ordewell",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/ce5601e55584.webp",
+  "http": 200,
+  "final": "https://github.com/ordewell/ordewell",
+  "title": "GitHub - ordewell/ordewell: Open source agent orchestrator. One goal becomes an editable plan of tasks that run in paral"
+ },
+ {
+  "u": "https://github.com/pipecat-ai/pipecat",
+  "n": "Pipecat",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5e0445a5b86a.webp",
+  "http": 200,
+  "final": "https://github.com/pipecat-ai/pipecat",
+  "title": "GitHub - pipecat-ai/pipecat: Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Dai"
+ },
+ {
+  "u": "https://github.com/vstorm-co/pydantic-deepagents",
+  "n": "Pydantic Deep Agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1486b955623a.webp",
+  "http": 200,
+  "final": "https://github.com/vstorm-co/pydantic-deepagents",
+  "title": "GitHub - vstorm-co/pydantic-deepagents: Open-source, self-hosted Claude Code - a terminal AI assistant and the Python fr"
+ },
+ {
+  "u": "https://github.com/Kirill89/reviewcerberus",
+  "n": "ReviewCerberus",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f31a00b12827.webp",
+  "http": 200,
+  "final": "https://github.com/Kirill89/reviewcerberus",
+  "title": "GitHub - Kirill89/reviewcerberus: AI-powered code review tool that analyzes git branch differences and generates compreh"
+ },
+ {
+  "u": "https://github.com/litanlitudan/skyagi",
+  "n": "SkyAGI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1f2c979a952b.webp",
+  "http": 200,
+  "final": "https://github.com/litanlitudan/skyagi",
+  "title": "GitHub - litanlitudan/skyagi: SkyAGI: Emerging human-behavior simulation capability in LLM · GitHub"
+ },
+ {
+  "u": "https://forms.gle/UXQFCogLYrPFvfoUA",
+  "n": "Submit new product here",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to docs.google.com"
+ },
+ {
+  "u": "https://sweep-ai.notion.site/Tricks-for-prompting-Sweep-3124d090f42e42a6a53618eaa88cdbf1",
+  "n": "Tricks for prompting Sweep",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2bcd2b4ddc84.webp",
+  "http": 200,
+  "final": "https://sweep-ai.notion.site/Tricks-for-prompting-Sweep-3124d090f42e42a6a53618eaa88cdbf1",
+  "title": "Tricks for prompting Sweep"
+ },
+ {
+  "u": "https://github.com/vectara/py-vectara-agentic",
+  "n": "Vectara-agentic",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c153466fef7f.webp",
+  "http": 200,
+  "final": "https://github.com/vectara/py-vectara-agentic",
+  "title": "GitHub - vectara/py-vectara-agentic: A python library for creating AI assistants with Vectara, using Agentic RAG · GitHu"
+ },
+ {
+  "u": "https://www.getwren.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/6c0c03697100.webp",
+  "http": 200,
+  "final": "https://www.getwren.ai/",
+  "title": "Wren AI: The Governed GenBI Data Agent for Teams & AI Agents"
+ },
+ {
+  "u": "https://butternut.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f780af3a6e9d.webp",
+  "http": 200,
+  "final": "https://www.butternut.ai/",
+  "title": "Best AI Website Builder for Small Business | Free & Easy | Butternut.ai"
+ },
+ {
+  "u": "https://heyjuno.co/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/bfd7ca677a2a.webp",
+  "http": 200,
+  "final": "https://www.heyjuno.co/",
+  "title": "Hey Juno · AI Customer Interviews and Qualitative Research"
+ },
+ {
+  "u": "https://zapier.com/central",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1b525a2bef3a.webp",
+  "http": 200,
+  "final": "https://zapier.com/agents",
+  "title": "Build AI teammates with Zapier Agents"
+ },
+ {
+  "u": "https://github.com/ZIZKA-AI-SL/ZizkaDB",
+  "n": "ZizkaDB",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/6eb527003a1c.webp",
+  "http": 200,
+  "final": "https://github.com/ZIZKA-AI-SL/ZizkaDB",
+  "title": "GitHub - ZIZKA-AI-SL/ZizkaDB: Audit trail database for AI agents in regulated industries. Every decision linked to its c"
+ },
+ {
+  "u": "https://github.com/hpcaitech/ColossalAI",
+  "n": "Colossal-AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/ef4800e1dac7.webp",
+  "http": 200,
+  "final": "https://github.com/hpcaitech/ColossalAI",
+  "title": "GitHub - hpcaitech/ColossalAI: Making large AI models cheaper, faster and more accessible · GitHub"
+ },
+ {
+  "u": "https://github.com/microsoft/semantic-kernel",
+  "n": "Semantic Kernel",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/4cc9e7f97bfe.webp",
+  "http": 200,
+  "final": "https://github.com/microsoft/semantic-kernel",
+  "title": "GitHub - microsoft/semantic-kernel: Integrate cutting-edge LLM technology quickly and easily into your apps · GitHub"
+ },
+ {
+  "u": "https://github.com/Significant-Gravitas/Auto-GPT/?utm_source=awesome-ai-agents",
+  "n": "Auto-GPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/06dbafa6f3a8.webp",
+  "http": 200,
+  "final": "https://github.com/Significant-Gravitas/AutoGPT?utm_source=awesome-ai-agents",
+  "title": "GitHub - Significant-Gravitas/AutoGPT: AutoGPT gives you a team of AI experts for research, content, sales, and operatio"
+ },
+ {
+  "u": "https://github.com/onehumanbeing/esp32-iphone-agent",
+  "n": "ESP32 iPhone Agent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/a1097dcd46a9.webp",
+  "http": 200,
+  "final": "https://github.com/onehumanbeing/esp32-iphone-agent",
+  "title": "GitHub - onehumanbeing/esp32-iphone-agent: Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, U"
+ },
+ {
+  "u": "https://github.com/mpaepper/llm_agents",
+  "n": "llm_agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2753eec1a04f.webp",
+  "http": 200,
+  "final": "https://github.com/mpaepper/llm_agents",
+  "title": "GitHub - mpaepper/llm_agents: Build agents which are controlled by LLMs · GitHub"
+ },
+ {
+  "u": "https://github.com/openai/swarm",
+  "n": "Swarm",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/6d1a298b7916.webp",
+  "http": 200,
+  "final": "https://github.com/openai/swarm",
+  "title": "GitHub - openai/swarm: Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by Open"
+ },
+ {
+  "u": "https://help.nurgo-software.com/collection/148-brainsoup",
+  "n": "148-brainsoup",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/3634bede1162.webp",
+  "http": 200,
+  "final": "https://help.nurgo-software.com/collection/148-brainsoup",
+  "title": "BrainSoup - Nurgo Software Knowledge Base"
+ },
+ {
+  "u": "https://github.com/shuxiachai/academic-commercialization-agent",
+  "n": "Academic Commercialization Agent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/38aa9d24d0b9.webp",
+  "http": 200,
+  "final": "https://github.com/shuxiachai/academic-commercialization-agent",
+  "title": "GitHub - shuxiachai/academic-commercialization-agent: AI multi-agent tool that turns research papers into cited commerci"
+ },
+ {
+  "u": "https://github.com/agenticenv/agent-sdk-go",
+  "n": "agent-sdk-go",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/7c01fbe2fdfa.webp",
+  "http": 200,
+  "final": "https://github.com/agenticenv/agent-sdk-go",
+  "title": "GitHub - agenticenv/agent-sdk-go: Durable execution framework for AI agents in Go. Keeps agent state, tool calls, and ex"
+ },
+ {
+  "u": "https://github.com/agentscope-ai/agentscope",
+  "n": "AgentScope",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0c225b4f567f.webp",
+  "http": 200,
+  "final": "https://github.com/agentscope-ai/agentscope",
+  "title": "GitHub - agentscope-ai/agentscope: Build and run agents you can see, understand and trust. · GitHub"
+ },
+ {
+  "u": "https://github.com/Aider-AI/aider",
+  "n": "Aider",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/7182f3ec7c37.webp",
+  "http": 200,
+  "final": "https://github.com/Aider-AI/aider",
+  "title": "GitHub - Aider-AI/aider: aider is AI pair programming in your terminal · GitHub"
+ },
+ {
+  "u": "https://arxiv.org/abs/2404.17605",
+  "n": "arXiv preprint",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/ae72968c5dc1.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2404.17605",
+  "title": "[2404.17605] Autonomous LLM-driven research from data to human-verifiable research papers"
+ },
+ {
+  "u": "https://www.paepper.com/blog/posts/intelligent-agents-guided-by-llms/",
+  "n": "Blog",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/94849997ca12.webp",
+  "http": 200,
+  "final": "https://www.paepper.com/blog/posts/intelligent-agents-guided-by-llms/",
+  "title": "Intelligent agents guided by LLMs :: Read. Hack. Learn. Repeat. — This blog features state of the art applications in ma"
+ },
+ {
+  "u": "https://github.com/caura-ai/caura",
+  "n": "Caura",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/606bede15550.webp",
+  "http": 200,
+  "final": "https://github.com/caura-ai/caura",
+  "title": "GitHub - caura-ai/caura: Caura (formerly MemClaw) — governed shared memory for AI agent fleets. Multi-agent, multi-tenan"
+ },
+ {
+  "u": "https://github.com/codefuse-ai/codefuse-chatbot",
+  "n": "codefuse-chatbot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/3bea4f2e8bd9.webp",
+  "http": 200,
+  "final": "https://github.com/codefuse-ai/codefuse-chatbot",
+  "title": "GitHub - codefuse-ai/codefuse-chatbot: An intelligent assistant serving the entire software development lifecycle, power"
+ },
+ {
+  "u": "https://github.com/cuga-project/cuga-agent",
+  "n": "CUGA",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2a29d22b694d.webp",
+  "http": 200,
+  "final": "https://github.com/cuga-project/cuga-agent",
+  "title": "GitHub - cuga-project/cuga-agent: CUGA is an open-source generalist agent harness for the enterprise, supporting complex"
+ },
+ {
+  "u": "https://www.memfree.me/docs",
+  "n": "Documentation",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/e07d239a1f7e.webp",
+  "http": 200,
+  "final": "https://www.memfree.me/docs",
+  "title": "Docs · MemFree"
+ },
+ {
+  "u": "https://github.com/theguysudo/ENZO",
+  "n": "ENZO",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2e3bdb14fda2.webp",
+  "http": 200,
+  "final": "https://github.com/theguysudo/ENZO",
+  "title": "GitHub - theguysudo/ENZO: Self-hosted AI workspace with agents, skills, and tools (Gmail, Calendar) that runs entirely o"
+ },
+ {
+  "u": "https://huggingface.co/spaces/cr7-gjx/Suspicion-Agent-Data-Visualization",
+  "n": "Game data replay",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Screenshot is mostly blank"
+ },
+ {
+  "u": "https://gpt-migrate.com/",
+  "n": "gpt-migrate.com",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/707feaf283de.webp",
+  "http": 200,
+  "final": "https://gpt-migrate.com/",
+  "title": "GPT-Migrate"
+ },
+ {
+  "u": "https://github.com/jordan-gibbs/hyperresearch",
+  "n": "hyperresearch",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/734b186ea6e1.webp",
+  "http": 200,
+  "final": "https://github.com/jordan-gibbs/hyperresearch",
+  "title": "GitHub - jordan-gibbs/hyperresearch: Convert Claude Code or Codex into the most intelligent Deep Research Agent. Collect"
+ },
+ {
+  "u": "https://github.com/kreneskyp/ix",
+  "n": "ix",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c2f696c0787f.webp",
+  "http": 200,
+  "final": "https://github.com/kreneskyp/ix",
+  "title": "GitHub - kreneskyp/ix: Autonomous GPT-4 agent platform · GitHub"
+ },
+ {
+  "u": "https://github.com/samholt/l2mac",
+  "n": "l2mac",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5c03855779e3.webp",
+  "http": 200,
+  "final": "https://github.com/samholt/l2mac",
+  "title": "GitHub - samholt/L2MAC: 🚀 The LLM Automatic Computer Framework: L2MAC · GitHub"
+ },
+ {
+  "u": "https://github.com/run-llama/llama-agents",
+  "n": "llama-agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/8b4368785d03.webp",
+  "http": 200,
+  "final": "https://github.com/run-llama/llama-agents",
+  "title": "GitHub - run-llama/llama-agents: Llama Agents + Workflows are an event-driven, async-first, step-based way to control th"
+ },
+ {
+  "u": "https://github.com/RubricLab/maige",
+  "n": "maige",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/139bdd055299.webp",
+  "http": 200,
+  "final": "https://github.com/RubricLab/maige",
+  "title": "GitHub - RubricLab/maige: Open-source infrastructure for running natural language workflows on your codebase. · GitHub"
+ },
+ {
+  "u": "https://github.com/muellerberndt/mini-agi",
+  "n": "mini-agi",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c5428945521f.webp",
+  "http": 200,
+  "final": "https://github.com/muellerberndt/mini-agi",
+  "title": "GitHub - muellerberndt/mini-agi: MiniAGI is a simple general-purpose AI agent based on the OpenAI API. · GitHub"
+ },
+ {
+  "u": "https://github.com/nodecode-ai/nodecode",
+  "n": "nodecode",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1e1e25aa6b5e.webp",
+  "http": 200,
+  "final": "https://github.com/nodecode-ai/nodecode",
+  "title": "GitHub - nodecode-ai/nodecode: A living agent organism in Lisp. · GitHub"
+ },
+ {
+  "u": "https://github.com/alibaba/open-code-review",
+  "n": "OpenCodeReview",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f7cfdfd7bcc3.webp",
+  "http": 200,
+  "final": "https://github.com/alibaba/open-code-review",
+  "title": "GitHub - alibaba/open-code-review: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code r"
+ },
+ {
+  "u": "https://github.com/Orkas-AI/Orkas",
+  "n": "Orkas",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/24ee0d11b76f.webp",
+  "http": 200,
+  "final": "https://github.com/Orkas-AI/Orkas",
+  "title": "GitHub - Orkas-AI/Orkas: Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goa"
+ },
+ {
+  "u": "https://arxiv.org/abs/2305.04091",
+  "n": "Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5a93467277e2.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2305.04091",
+  "title": "[2305.04091] Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models"
+ },
+ {
+  "u": "https://github.com/shannonbay/Quarterdeck",
+  "n": "Quarterdeck",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1b9bb27a9bdf.webp",
+  "http": 200,
+  "final": "https://github.com/shannonbay/Quarterdeck",
+  "title": "GitHub - shannonbay/Quarterdeck: Put your digital chores on autopilot: Build always-on agents from a single prompt. Give"
+ },
+ {
+  "u": "https://sagahq.canny.io/",
+  "n": "Roadmap",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/543b4e60f29d.webp",
+  "http": 200,
+  "final": "https://sagahq.canny.io/",
+  "title": "Saga Feedback"
+ },
+ {
+  "u": "https://github.com/Skyvern-AI/skyvern",
+  "n": "Skyvern",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0e0e217c5c7a.webp",
+  "http": 200,
+  "final": "https://github.com/Skyvern-AI/skyvern",
+  "title": "GitHub - Skyvern-AI/skyvern: Automate browser based workflows with AI · GitHub"
+ },
+ {
+  "u": "https://github.com/homanp/superagent",
+  "n": "superagent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/b3e1388bdea5.webp",
+  "http": 200,
+  "final": "https://github.com/superagent-ai/superagent",
+  "title": "GitHub - superagent-ai/superagent: Superagent protects your AI applications against prompt injections, data leaks, and h"
+ },
+ {
+  "u": "https://github.com/trpc-group/trpc-agent-go",
+  "n": "trpc-agent-go",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5aee7eb1bf68.webp",
+  "http": 200,
+  "final": "https://github.com/trpc-group/trpc-agent-go",
+  "title": "GitHub - trpc-group/trpc-agent-go: A Go framework for building production agent systems with graph workflows, tools, mem"
+ },
+ {
+  "u": "https://github.com/landing-ai/vision-agent",
+  "n": "Vision agent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/06af25991e39.webp",
+  "http": 200,
+  "final": "https://github.com/landing-ai/vision-agent",
+  "title": "GitHub - landing-ai/vision-agent: This tool has been deprecated. Use Agentic Document Extraction instead. · GitHub"
+ },
+ {
+  "u": "https://ability.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2701fbb21c9c.webp",
+  "http": 200,
+  "final": "https://www.ability.ai/",
+  "title": "The applied AI lab behind professional services companies"
+ },
+ {
+  "u": "https://www.codegen.com/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0506c6661b34.webp",
+  "http": 200,
+  "final": "https://codegen.com/",
+  "title": "Codegen | AI Coding Tools, Guides & Comparisons"
+ },
+ {
+  "u": "https://kusho.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/a7b5cf37dd57.webp",
+  "http": 200,
+  "final": "https://kusho.ai/",
+  "title": "KushoAI"
+ },
+ {
+  "u": "https://github.com/markeljan/web3gpt?tab=readme-ov-file",
+  "n": "web3gpt",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/fc0058cc90d4.webp",
+  "http": 200,
+  "final": "https://github.com/markeljan/web3gpt?tab=readme-ov-file",
+  "title": "GitHub - markeljan/web3gpt: Develop and deploy smart contracts using natural language. · GitHub"
+ },
+ {
+  "u": "https://github.com/stitionai/devika",
+  "n": "devika",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/3ea74cb9a647.webp",
+  "http": 200,
+  "final": "https://github.com/stitionai/devika",
+  "title": "GitHub - stitionai/devika: Devika is the first open-source implementation of an Agentic Software Engineer. Initially sta"
+ },
+ {
+  "u": "https://www.nurgo-software.com/products/brainsoup",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/d3b749d9eb74.webp",
+  "http": 200,
+  "final": "https://www.nurgo-software.com/products/brainsoup",
+  "title": "BrainSoup: build an AI team that works for you"
+ },
+ {
+  "u": "https://github.com/stepanogil/autonomous-hr-chatbot",
+  "n": "autonomous-hr-chatbot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0d4830bb0aa9.webp",
+  "http": 200,
+  "final": "https://github.com/stepanogil/autonomous-hr-chatbot",
+  "title": "GitHub - stepanogil/autonomous-hr-chatbot: An autonomous HR agent that can answer user queries using tools · GitHub"
+ },
+ {
+  "u": "https://www.github.com/frontman-ai/frontman",
+  "n": "Frontman",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f61847e02385.webp",
+  "http": 200,
+  "final": "https://github.com/frontman-ai/frontman",
+  "title": "GitHub - frontman-ai/frontman: The AI agent that lives in your framework/browser · GitHub"
+ },
+ {
+  "u": "https://github.com/PromtEngineer/localGPT",
+  "n": "localGPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f4e956aef793.webp",
+  "http": 200,
+  "final": "https://github.com/PromtEngineer/localGPT",
+  "title": "GitHub - PromtEngineer/localGPT: Chat with your documents on your local device using GPT models. No data leaves your dev"
+ },
+ {
+  "u": "https://tavily.com/",
+  "n": "tavily.com",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5fd6d4a2deae.webp",
+  "http": 200,
+  "final": "https://www.tavily.com/",
+  "title": "Tavily"
+ },
+ {
+  "u": "https://arxiv.org/abs/2304.04370",
+  "n": "2304.04370",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2a0d720d2a4a.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2304.04370",
+  "title": "[2304.04370] OpenAGI: When LLM Meets Domain Experts"
+ },
+ {
+  "u": "https://github.com/HumanSignal/Adala",
+  "n": "Adala",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/85b7fd869ec5.webp",
+  "http": 200,
+  "final": "https://github.com/HumanSignal/Adala",
+  "title": "GitHub - HumanSignal/Adala: Adala: Autonomous DAta (Labeling) Agent framework · GitHub"
+ },
+ {
+  "u": "https://github.com/AgentDock/AgentDock",
+  "n": "AgentDock",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/ae67cdfd7fe2.webp",
+  "http": 200,
+  "final": "https://github.com/AgentDock/AgentDock",
+  "title": "GitHub - AgentDock/AgentDock: Build Anything with AI Agents · GitHub"
+ },
+ {
+  "u": "https://github.com/agentset-ai/agentset",
+  "n": "Agentset",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/6e968cc20f9d.webp",
+  "http": 200,
+  "final": "https://github.com/agentset-ai/agentset",
+  "title": "GitHub - agentset-ai/agentset: The open-source RAG platform: built-in citations, deep research, 22+ file formats, partit"
+ },
+ {
+  "u": "https://ailaflow.com",
+  "n": "AilaFlow - AI Agents No-code Platform",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/8b82ca0bf095.webp",
+  "http": 200,
+  "final": "https://ailaflow.com/",
+  "title": "AilaFlow | Self-Hosted AI Workspace for Teams"
+ },
+ {
+  "u": "https://github.com/iflytek/astron-agent",
+  "n": "Astron",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/e757c074d76f.webp",
+  "http": 200,
+  "final": "https://github.com/iflytek/astron-agent",
+  "title": "GitHub - iflytek/astron-agent: Enterprise-grade, commercial-friendly agentic workflow platform for building next-generat"
+ },
+ {
+  "u": "https://blog.getwren.ai/",
+  "n": "Blog",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/127e5d6ba521.webp",
+  "http": 200,
+  "final": "https://www.getwren.ai/blog",
+  "title": "GenBI, Text-to-SQL, and Agentic Analytics | Wren AI"
+ },
+ {
+  "u": "https://julius.ai/docs/chat-start-guide",
+  "n": "chat-start-guide",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2bcb2f364425.webp",
+  "http": 200,
+  "final": "https://julius.ai/docs/get-started/quickstart",
+  "title": "Getting Started - Julius"
+ },
+ {
+  "u": "https://github.com/semanser/codel",
+  "n": "Codel",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/d6002cfd0bff.webp",
+  "http": 200,
+  "final": "https://github.com/semanser/codel",
+  "title": "GitHub - semanser/codel: ✨ Fully autonomous AI Agent that can perform complicated tasks and projects using terminal, bro"
+ },
+ {
+  "u": "https://github.com/cynative/cynative",
+  "n": "Cynative",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5e0594c10881.webp",
+  "http": 200,
+  "final": "https://github.com/cynative/cynative",
+  "title": "GitHub - cynative/cynative: Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, "
+ },
+ {
+  "u": "https://memgpt.readthedocs.io/",
+  "n": "Documentation",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to memgpt.readme.io"
+ },
+ {
+  "u": "https://github.com/polywrap/evo.ninja/",
+  "n": "evo.ninja",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/72f8e00e333b.webp",
+  "http": 200,
+  "final": "https://github.com/agentcoinorg/evo.ninja",
+  "title": "GitHub - agentcoinorg/evo.ninja: A versatile generalist agent. · GitHub"
+ },
+ {
+  "u": "https://www.getdot.ai/",
+  "n": "getdot.ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/7c90076a2f47.webp",
+  "http": 200,
+  "final": "https://www.getdot.ai/",
+  "title": "Dot · Your AI Data Analyst in Slack, Teams and Email"
+ },
+ {
+  "u": "https://github.com/nicepkg/gpt-runner",
+  "n": "gpt-runner",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/a9494e58c771.webp",
+  "http": 200,
+  "final": "https://github.com/nicepkg/gpt-runner",
+  "title": "GitHub - nicepkg/gpt-runner: Conversations with your files! Manage and run your AI presets! · GitHub"
+ },
+ {
+  "u": "https://www.ellipsis.dev/",
+  "n": "Installation",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/4ec368b6726d.webp",
+  "http": 200,
+  "final": "https://www.ellipsis.dev/",
+  "title": "Ellipsis | Managed Cloud Agents"
+ },
+ {
+  "u": "https://github.com/TheoLvs/westworldjs",
+  "n": "Javascript version (being developed)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1f45f52579fb.webp",
+  "http": 200,
+  "final": "https://github.com/TheoLvs/westworldjs",
+  "title": "GitHub - TheoLvs/westworldjs: Multi-agent simulation Javascript framework · GitHub"
+ },
+ {
+  "u": "https://github.com/InternLM/lagent",
+  "n": "Lagent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/a49e32e14ca9.webp",
+  "http": 200,
+  "final": "https://github.com/InternLM/lagent",
+  "title": "GitHub - InternLM/lagent: A lightweight framework for building LLM-based agents · GitHub"
+ },
+ {
+  "u": "https://github.com/composable-models/llm_multiagent_debate",
+  "n": "llm_multiagent_debate",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/167caaa4b480.webp",
+  "http": 200,
+  "final": "https://github.com/composable-models/llm_multiagent_debate",
+  "title": "GitHub - composable-models/llm_multiagent_debate: ICML 2024: Improving Factuality and Reasoning in Language Models throu"
+ },
+ {
+  "u": "https://github.com/mnfst/llm-gateway",
+  "n": "Manifest",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/4b47d942dc3f.webp",
+  "http": 200,
+  "final": "https://github.com/mnfst/llm-gateway",
+  "title": "GitHub - mnfst/llm-gateway: Open Source LLM Gateway 🦚 · GitHub"
+ },
+ {
+  "u": "https://github.com/MiroShark/MiroShark",
+  "n": "MiroShark",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/41669e167aec.webp",
+  "http": 200,
+  "final": "https://github.com/aeonfun/MiroShark",
+  "title": "GitHub - aeonfun/MiroShark: Simulate anything, for $1 & less than 10 min - Universal Swarm Intelligence Engine · GitHub"
+ },
+ {
+  "u": "https://github.com/muvon/octomind",
+  "n": "Octomind",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/29f02533f930.webp",
+  "http": 200,
+  "final": "https://github.com/muvon/octomind",
+  "title": "GitHub - Muvon/octomind: Open-source AI coding agent and agent runtime: one binary, any model, MCP-native. Runs in termi"
+ },
+ {
+  "u": "https://github.com/oomol-lab/open-connector",
+  "n": "OpenConnector",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/cfc435645f20.webp",
+  "http": 200,
+  "final": "https://github.com/oomol-lab/open-connector",
+  "title": "GitHub - oomol-lab/open-connector: Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CL"
+ },
+ {
+  "u": "https://github.com/razzant/ouroboros",
+  "n": "Ouroboros",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1d61bd5cd28d.webp",
+  "http": 200,
+  "final": "https://github.com/razzant/ouroboros",
+  "title": "GitHub - razzant/ouroboros: Ouroboros — self-creating AI agent. Born Feb 16, 2026. · GitHub"
+ },
+ {
+  "u": "https://www.kadoa.com/playground",
+  "n": "Playground",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Screenshot is mostly blank"
+ },
+ {
+  "u": "https://github.com/paulpierre/RasaGPT",
+  "n": "RasaGPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/93d2f3509fda.webp",
+  "http": 200,
+  "final": "https://github.com/paulpierre/RasaGPT",
+  "title": "GitHub - paulpierre/RasaGPT: 💬 RasaGPT is the first headless LLM chatbot platform built on top of Rasa and Langchain. Bu"
+ },
+ {
+  "u": "https://github.com/ZHangZHengEric/Sage",
+  "n": "Sage",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/dc52b8f4ee81.webp",
+  "http": 200,
+  "final": "https://github.com/ZHangZHengEric/Sage",
+  "title": "GitHub - ZHangZHengEric/Sage: An RSI Agent Harness for running, evaluating, and evolving agents—with tools, skills, MCP,"
+ },
+ {
+  "u": "https://github.com/socai-io/socai",
+  "n": "socai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/81567be5537c.webp",
+  "http": 200,
+  "final": "https://github.com/socai-io/socai",
+  "title": "GitHub - socai-io/socai: Agent that actually understands social platforms. Fast. Precise. Deep. · GitHub"
+ },
+ {
+  "u": "https://github.com/superagent-ai/superagent",
+  "n": "SuperAgent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/8f91ae5f939a.webp",
+  "http": 200,
+  "final": "https://github.com/superagent-ai/superagent",
+  "title": "GitHub - superagent-ai/superagent: Superagent protects your AI applications against prompt injections, data leaks, and h"
+ },
+ {
+  "u": "https://github.com/Tura-AI/tura",
+  "n": "Tura",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2c1e89676f9e.webp",
+  "http": 200,
+  "final": "https://github.com/Tura-AI/tura",
+  "title": "GitHub - Tura-AI/tura: Build agent that uses 80% less token and delivers better results. · GitHub"
+ },
+ {
+  "u": "https://github.com/saharmor/voice-lab",
+  "n": "Voice Lab",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/7a32326210da.webp",
+  "http": 200,
+  "final": "https://github.com/saharmor/voice-lab",
+  "title": "GitHub - saharmor/voice-lab: Testing and evaluation framework for voice agents · GitHub"
+ },
+ {
+  "u": "https://www.agents.inc/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5fea54c7aa8d.webp",
+  "http": 200,
+  "final": "https://www.agents.inc/",
+  "title": "AGENTS.inc — We don't build chatbots. We build a workforce."
+ },
+ {
+  "u": "https://codewp.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://magicloops.dev/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/00eb3ad488b8.webp",
+  "http": 200,
+  "final": "https://magicloops.dev/",
+  "title": "Magic Loops"
+ },
+ {
+  "u": "https://github.com/agentrhq/webcmd",
+  "n": "Webcmd",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/9369e678cb0b.webp",
+  "http": 200,
+  "final": "https://github.com/agentrhq/webcmd",
+  "title": "GitHub - agentrhq/webcmd: Self-learning agent browser · GitHub"
+ },
+ {
+  "u": "https://github.com/Pythagora-io/gpt-pilot",
+  "n": "gpt-pilot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/9d38d77cf85c.webp",
+  "http": 200,
+  "final": "https://github.com/Pythagora-io/gpt-pilot",
+  "title": "GitHub - Pythagora-io/gpt-pilot: The first real AI developer · GitHub"
+ },
+ {
+  "u": "https://www.wordware.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/3912106eeed0.webp",
+  "http": 200,
+  "final": "https://www.wordware.ai/",
+  "title": "Wordware"
+ },
+ {
+  "u": "https://github.com/browser-use/browser-use",
+  "n": "Browser Use",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/44f0426e6105.webp",
+  "http": 200,
+  "final": "https://github.com/browser-use/browser-use",
+  "title": "GitHub - browser-use/browser-use: Browser Use: open source browser agent infrastructure · GitHub"
+ },
+ {
+  "u": "https://github.com/OpenBMB/XAgent",
+  "n": "GitHub Repository",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/4d148ba5c229.webp",
+  "http": 200,
+  "final": "https://github.com/OpenBMB/XAgent",
+  "title": "GitHub - OpenBMB/XAgent: An Autonomous LLM Agent for Complex Task Solving · GitHub"
+ },
+ {
+  "u": "https://github.com/FoundationAgents/MetaGPT",
+  "n": "MetaGPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/f94e0e0acfbd.webp",
+  "http": 200,
+  "final": "https://github.com/FoundationAgents/MetaGPT",
+  "title": "GitHub - FoundationAgents/MetaGPT: 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Prog"
+ },
+ {
+  "u": "https://huggingface.co/docs/transformers/transformers_agents",
+  "n": "Transformers Agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/a23db7b2cad0.webp",
+  "http": 200,
+  "final": "https://huggingface.co/docs/transformers/v5.25.0/index",
+  "title": "Transformers · Hugging Face"
+ },
+ {
+  "u": "https://arxiv.org/abs/2304.05376",
+  "n": "2304.05376",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/ff4841cb9dfe.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2304.05376",
+  "title": "[2304.05376] ChemCrow: Augmenting large-language models with chemistry tools"
+ },
+ {
+  "u": "https://github.com/ShengranHu/ADAS",
+  "n": "ADAS",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/179357adc892.webp",
+  "http": 200,
+  "final": "https://github.com/ShengranHu/ADAS",
+  "title": "GitHub - ShengranHu/ADAS: [ICLR 2025] Automated Design of Agentic Systems · GitHub"
+ },
+ {
+  "u": "https://github.com/Agent-Field/agentfield",
+  "n": "AgentField",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c278fd115a59.webp",
+  "http": 200,
+  "final": "https://github.com/Agent-Field/agentfield",
+  "title": "GitHub - Agent-Field/agentfield: Build, run and scale AI agents like API and microservices · GitHub"
+ },
+ {
+  "u": "https://github.com/AgentsMesh/AgentsMesh",
+  "n": "AgentsMesh",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 404"
+ },
+ {
+  "u": "https://github.com/myshell-ai/AIlice",
+  "n": "AIlice",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/539bd3bc28f0.webp",
+  "http": 200,
+  "final": "https://github.com/myshell-ai/AIlice",
+  "title": "GitHub - myshell-ai/AIlice: AIlice is a fully autonomous, general-purpose AI agent. · GitHub"
+ },
+ {
+  "u": "https://github.com/AtomicBot-ai/atomic-agent",
+  "n": "Atomic Agent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0ecf0954bfd7.webp",
+  "http": 200,
+  "final": "https://github.com/AtomicBot-ai/atomic-agent",
+  "title": "GitHub - AtomicBot-ai/atomic-agent: Atomic Agent is a local-first AI agent. Runs open-weight models on your own machine "
+ },
+ {
+  "u": "https://blog.kusho.ai/",
+  "n": "Blog",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/e06271df6d79.webp",
+  "http": 200,
+  "final": "https://blog.kusho.ai/",
+  "title": "Kusho Blog"
+ },
+ {
+  "u": "https://github.com/Farama-Foundation/chatarena",
+  "n": "chatarena",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/a81ac0ca51ed.webp",
+  "http": 200,
+  "final": "https://github.com/Farama-Foundation/chatarena",
+  "title": "GitHub - Farama-Foundation/ChatArena: ChatArena (or Chat Arena) is a Multi-Agent Language Game Environments for LLMs. Th"
+ },
+ {
+  "u": "https://github.com/Team-Commonly/commonly",
+  "n": "Commonly",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/fce41299a566.webp",
+  "http": 200,
+  "final": "https://github.com/Team-Commonly/commonly",
+  "title": "GitHub - Team-Commonly/commonly: Open-source workspace where your team and your agents share one pod. Connect the Claude"
+ },
+ {
+  "u": "https://github.com/gmpetrov/databerry",
+  "n": "databerry",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/dab03b08f2e1.webp",
+  "http": 200,
+  "final": "https://github.com/gmpetrov/databerry",
+  "title": "GitHub - gmpetrov/databerry: The no-code platform for building custom LLM Agents · GitHub"
+ },
+ {
+  "u": "https://docs.superagent.sh/introduction",
+  "n": "Documentation",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/bfcc81427c1b.webp",
+  "http": 200,
+  "final": "https://www.superagent.sh/docs",
+  "title": "Overview | Superagent Docs"
+ },
+ {
+  "u": "https://github.com/ANative-Lab/EvoAgentX",
+  "n": "EvoAgentX",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/fda983178568.webp",
+  "http": 200,
+  "final": "https://github.com/ANative-Lab/EvoAgentX",
+  "title": "GitHub - ANative-Lab/EvoAgentX: 🚀 EvoAgentX: Building a Self-Evolving Ecosystem of AI Agents · GitHub"
+ },
+ {
+  "u": "https://github.com/giselles-ai/giselle",
+  "n": "Giselle",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/af1de822e723.webp",
+  "http": 200,
+  "final": "https://github.com/giselles-ai/giselle",
+  "title": "GitHub - giselles-ai/giselle: Giselle: AI App Builder. Open Source. · GitHub"
+ },
+ {
+  "u": "https://github.com/Kav-K/GPTDiscord",
+  "n": "GPTDiscord",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/6db87aff48c8.webp",
+  "http": 200,
+  "final": "https://github.com/Kav-K/GPTDiscord",
+  "title": "GitHub - Kav-K/GPTDiscord: A robust, all-in-one GPT interface for Discord. ChatGPT-style conversations, image generation"
+ },
+ {
+  "u": "https://github.com/blob42/Instrukt",
+  "n": "Instrukt",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/ce3d435e3338.webp",
+  "http": 200,
+  "final": "https://github.com/blob42/Instrukt",
+  "title": "GitHub - blob42/Instrukt: Integrated AI environment in the terminal. Build, test and instruct agents. · GitHub"
+ },
+ {
+  "u": "https://jetnew.io/",
+  "n": "Jet New",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c022d0a688d4.webp",
+  "http": 200,
+  "final": "https://jetnew.io/",
+  "title": "Jet New"
+ },
+ {
+  "u": "https://github.com/latitude-dev/latitude-llm",
+  "n": "Latitude",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/9d16a2cfaa28.webp",
+  "http": 200,
+  "final": "https://github.com/latitude-dev/latitude-llm",
+  "title": "GitHub - latitude-dev/latitude-llm: Open-source observability for AI agents. Find where your agents fail, dispatch your "
+ },
+ {
+  "u": "https://github.com/trypromptly/LLMStack",
+  "n": "LLMStack",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/87555772ee7b.webp",
+  "http": 200,
+  "final": "https://github.com/trypromptly/LLMStack",
+  "title": "GitHub - trypromptly/LLMStack: No-code multi-agent framework to build LLM Agents, workflows and applications with your d"
+ },
+ {
+  "u": "https://github.com/markus-global/markus",
+  "n": "Markus",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/96d0714f11d5.webp",
+  "http": 200,
+  "final": "https://github.com/markus-global/markus",
+  "title": "GitHub - markus-global/markus: The all-in-one AI workforce platform, to build AI agent teams. You are the boss. · GitHub"
+ },
+ {
+  "u": "https://github.com/tribgames/mixdog",
+  "n": "Mixdog",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/b56b04287f4d.webp",
+  "http": 200,
+  "final": "https://github.com/tribgames/mixdog",
+  "title": "GitHub - tribgames/mixdog: Open-source desktop coding agent where a lead model plans and cheaper models handle search, e"
+ },
+ {
+  "u": "https://github.com/dmae97/omk",
+  "n": "OMK",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/e720953f2d5a.webp",
+  "http": 200,
+  "final": "https://github.com/dmae97/omk",
+  "title": "GitHub - dmae97/omk: Open-source AI coding agent for the terminal (TypeScript, MIT). Switch models mid-session, add suba"
+ },
+ {
+  "u": "https://github.com/federicodeponte/opendraft",
+  "n": "OpenDraft",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/6c447ef65089.webp",
+  "http": 200,
+  "final": "https://github.com/federicodeponte/opendraft",
+  "title": "GitHub - federicodeponte/opendraft: The open-source agent system that writes research papers with verified citations. Ev"
+ },
+ {
+  "u": "https://arxiv.org/abs/2307.07924",
+  "n": "Paper - ChatDev: Communicative Agents for Software Development",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/7de63731583c.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2307.07924",
+  "title": "[2307.07924] ChatDev: Communicative Agents for Software Development"
+ },
+ {
+  "u": "https://github.com/preloop/preloop",
+  "n": "Preloop",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/dab8f89102d9.webp",
+  "http": 200,
+  "final": "https://github.com/preloop/preloop",
+  "title": "GitHub - preloop/preloop: The open-source AI agent control plane and software factory: govern every tool and model call."
+ },
+ {
+  "u": "https://github.com/EverMind-AI/Raven",
+  "n": "Raven",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/334cb1f894d2.webp",
+  "http": 200,
+  "final": "https://github.com/EverMind-AI/Raven",
+  "title": "GitHub - EverMind-AI/Raven: The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent eco"
+ },
+ {
+  "u": "https://github.com/sandbaseai/sandbase-harness",
+  "n": "SandBase Harness",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/10b8a8ec103d.webp",
+  "http": 200,
+  "final": "https://github.com/sandbaseai/sandbase-harness",
+  "title": "GitHub - sandbaseai/sandbase-harness: Local-first, self-hosted AI agent runtime and MCP bridge with sandboxed sessions, "
+ },
+ {
+  "u": "https://github.com/speakeasy-api/gram",
+  "n": "Speakeasy control plane",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/7ff19c4aed4c.webp",
+  "http": 200,
+  "final": "https://github.com/speakeasy-api/gram",
+  "title": "GitHub - speakeasy-api/gram: The AI control plane for every agent in your enterprise, built around an enterprise-grade M"
+ },
+ {
+  "u": "https://github.com/TransformerOptimus/SuperAGI",
+  "n": "SuperAGI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/8b40b4c8410f.webp",
+  "http": 200,
+  "final": "https://github.com/TransformerOptimus/SuperAGI",
+  "title": "GitHub - TransformerOptimus/SuperAGI: <⚡️> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling de"
+ },
+ {
+  "u": "https://github.com/TrafficGuard/typedai",
+  "n": "TypedAI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/5be89c5dd0bc.webp",
+  "http": 200,
+  "final": "https://github.com/TrafficGuard/typedai",
+  "title": "GitHub - TrafficGuard/typedai: TypeScript AI platform with AI chat, Autonomous agents, Software developer agents, chatbo"
+ },
+ {
+  "u": "https://www.agentforge.net/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/64fa66324f3d.webp",
+  "http": 200,
+  "final": "https://agentforge.net/",
+  "title": "AgentForge - Open Source AI Agent Framework"
+ },
+ {
+  "u": "https://agentscale.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c1c39aa8a033.webp",
+  "http": 200,
+  "final": "https://agentscale.ai/",
+  "title": "AgentScale AI"
+ },
+ {
+  "u": "https://contextqa.com/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/7b6475c0abec.webp",
+  "http": 200,
+  "final": "https://contextqa.com/",
+  "title": "AI QA Testing Platform for Enterprise & AI Agents | ContextQA"
+ },
+ {
+  "u": "https://manaflow.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to manaflow.com"
+ },
+ {
+  "u": "https://github.com/openwong2kim/wmux",
+  "n": "wmux",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/378a5c1506b0.webp",
+  "http": 200,
+  "final": "https://github.com/openwong2kim/wmux",
+  "title": "GitHub - openwong2kim/wmux: The ADE for AI agents. Automate everything else. Do your true work. · GitHub"
+ },
+ {
+  "u": "https://github.com/aannoo/hcom",
+  "n": "hcom",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/923ef4a6000f.webp",
+  "http": 200,
+  "final": "https://github.com/aannoo/hcom",
+  "title": "GitHub - aannoo/hcom: Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravi"
+ },
+ {
+  "u": "https://arxiv.org/abs/2304.03442",
+  "n": "\"Generative Agents: Interactive Simulacra of Human Behavior\"",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/6cdbc9a6ffb1.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2304.03442",
+  "title": "[2304.03442] Generative Agents: Interactive Simulacra of Human Behavior"
+ },
+ {
+  "u": "https://github.com/OpenBMB/ChatDev",
+  "n": "ChatDev",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1347f7889337.webp",
+  "http": 200,
+  "final": "https://github.com/OpenBMB/ChatDev",
+  "title": "GitHub - OpenBMB/ChatDev: ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration · GitHub"
+ },
+ {
+  "u": "https://github.com/AntonOsika/gpt-engineer",
+  "n": "gpt-engineer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/78b365dcd524.webp",
+  "http": 200,
+  "final": "https://github.com/AntonOsika/gpt-engineer",
+  "title": "GitHub - AntonOsika/gpt-engineer: CLI platform to experiment with codegen. Precursor to: https://lovable.dev · GitHub"
+ },
+ {
+  "u": "https://github.com/Nano-Collective/nanocoder",
+  "n": "Nanocoder",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/4a5cda4dac25.webp",
+  "http": 200,
+  "final": "https://github.com/Nano-Collective/nanocoder",
+  "title": "GitHub - Nano-Collective/nanocoder: An open coding agent for your terminal, built by a community collective rather than "
+ },
+ {
+  "u": "https://github.com/VoltAgent/voltagent",
+  "n": "VoltAgent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/9c0fc40ec60e.webp",
+  "http": 200,
+  "final": "https://github.com/VoltAgent/voltagent",
+  "title": "GitHub - VoltAgent/voltagent: AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework · GitH"
+ },
+ {
+  "u": "https://arxiv.org/abs/2305.14325",
+  "n": "2305.14325",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/09377a1f5334.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2305.14325",
+  "title": "[2305.14325] Improving Factuality and Reasoning in Language Models through Multiagent Debate"
+ },
+ {
+  "u": "https://github.com/ag2ai/ag2",
+  "n": "AG2",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/11d630bc5d84.webp",
+  "http": 200,
+  "final": "https://github.com/ag2ai/ag2",
+  "title": "GitHub - ag2ai/ag2: AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://discord.gg/sNGSwQME3x · GitHub"
+ },
+ {
+  "u": "https://github.com/DataBassGit/AgentForge",
+  "n": "AgentForge",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/8933d98d0197.webp",
+  "http": 200,
+  "final": "https://github.com/DataBassGit/AgentForge",
+  "title": "GitHub - DataBassGit/AgentForge: Extensible AGI Framework · GitHub"
+ },
+ {
+  "u": "https://github.com/openbmb/agentverse",
+  "n": "AgentVerse",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/8a199d4ce7bb.webp",
+  "http": 200,
+  "final": "https://github.com/openbmb/agentverse",
+  "title": "GitHub - OpenBMB/AgentVerse: 🤖 AgentVerse 🪐 is designed to facilitate the deployment of multiple LLM-based agents in var"
+ },
+ {
+  "u": "https://github.com/brekkylab/ailoy",
+  "n": "Ailoy",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/6b76f642bb5c.webp",
+  "http": 200,
+  "final": "https://github.com/brekkylab/ailoy",
+  "title": "GitHub - brekkylab/ailoy: The open-source agent SDK that gives every agent its own VM. Each VM is a microVM sandbox wher"
+ },
+ {
+  "u": "https://github.com/eigenwise/atomic-agents",
+  "n": "Atomic Agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/6167b2205169.webp",
+  "http": 200,
+  "final": "https://github.com/eigenwise/atomic-agents",
+  "title": "GitHub - Eigenwise/atomic-agents: Building AI agents, atomically · GitHub"
+ },
+ {
+  "u": "https://www.cognition-labs.com/introducing-devin",
+  "n": "Blog post",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to cognition.com"
+ },
+ {
+  "u": "https://github.com/Doriandarko/claude-engineer",
+  "n": "Claude Engineer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/aa6a1e482293.webp",
+  "http": 200,
+  "final": "https://github.com/Doriandarko/claude-engineer",
+  "title": "GitHub - Doriandarko/claude-engineer: Claude Engineer is an interactive command-line interface (CLI) that leverages the "
+ },
+ {
+  "u": "https://github.com/compozy/compozy",
+  "n": "CompozyOS",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c377c5383a41.webp",
+  "http": 200,
+  "final": "https://github.com/compozy/compozy",
+  "title": "GitHub - compozy/compozy: An operating system for AI agents. The autonomous control plane for your agents: see and steer"
+ },
+ {
+  "u": "https://github.com/eosphoros-ai/DB-GPT",
+  "n": "DB GPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/999ecb857eaa.webp",
+  "http": 200,
+  "final": "https://github.com/eosphoros-ai/DB-GPT",
+  "title": "GitHub - eosphoros-ai/DB-GPT: Open-Source Product for Controlled Data Agents · GitHub"
+ },
+ {
+  "u": "https://docs.github.com/en",
+  "n": "Documentation",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/73a2303526a5.webp",
+  "http": 200,
+  "final": "https://docs.github.com/en",
+  "title": "GitHub Docs"
+ },
+ {
+  "u": "https://github.com/airtai/fastagency",
+  "n": "fastagency",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/d9d4be3b8764.webp",
+  "http": 200,
+  "final": "https://github.com/ag2ai/fastagency",
+  "title": "GitHub - ag2ai/fastagency: The fastest way to bring multi-agent workflows to production. · GitHub"
+ },
+ {
+  "u": "https://github.com/getcursor/cursor",
+  "n": "GitHub (Issue Only)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0ab95698fc50.webp",
+  "http": 200,
+  "final": "https://github.com/cursor/cursor",
+  "title": "GitHub - cursor/cursor · GitHub"
+ },
+ {
+  "u": "https://github.com/metauto-ai/GPTSwarm",
+  "n": "GPTSwarm",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1e703a820dfd.webp",
+  "http": 200,
+  "final": "https://github.com/metauto-ai/GPTSwarm",
+  "title": "GitHub - metauto-ai/GPTSwarm: 🐝 The First Self-Improving agents with RL / Prompting Optimization · GitHub"
+ },
+ {
+  "u": "https://e2b.dev/blog/building-open-source-codebase-copilot-with-code-execution-layer?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "n": "Interview - founder about building Maige",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2e1f5734d607.webp",
+  "http": 200,
+  "final": "https://e2b.dev/resources/building-open-source-codebase-copilot-with-code-execution-layer?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-ai-agents",
+  "title": "Building Open-Source Codebase Copilot with Code Execution Layer | E2B"
+ },
+ {
+  "u": "https://github.com/socai-io/jev-social",
+  "n": "Jev Social",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/4474cf9d04b1.webp",
+  "http": 200,
+  "final": "https://github.com/socai-io/jev-social",
+  "title": "GitHub - socai-io/jev-social: Open-source, local-first social media research agent for Instagram, TikTok, and LinkedIn. "
+ },
+ {
+  "u": "https://hex.tech/blog/magic-private-beta/",
+  "n": "Launch post",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/d63c1d1762ef.webp",
+  "http": 200,
+  "final": "https://hex.tech/blog/magic-private-beta/",
+  "title": "Introducing: Hex Magic | Hex"
+ },
+ {
+  "u": "https://github.com/lobu-ai/lobu",
+  "n": "Lobu",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/7c7462db3291.webp",
+  "http": 200,
+  "final": "https://github.com/lobu-ai/lobu",
+  "title": "GitHub - lobu-ai/lobu: Open source. Your tools, memory and Automations live in Lobu, so ChatGPT, Claude, Slack or any mo"
+ },
+ {
+  "u": "https://github.com/mastra-ai/mastra",
+  "n": "Mastra",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/355f618a5db3.webp",
+  "http": 200,
+  "final": "https://github.com/mastra-ai/mastra",
+  "title": "GitHub - mastra-ai/mastra: Mastra is the modern TypeScript framework for AI-powered applications and agents. · GitHub"
+ },
+ {
+  "u": "https://github.com/28naem-del/mnemosyne",
+  "n": "Mnemosyne",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/c1651a8bd619.webp",
+  "http": 200,
+  "final": "https://github.com/28naem-del/mnemosyne",
+  "title": "GitHub - 28naem-del/mnemosyne: Auditable, local-first memory for AI agents in one SQLite file. MCP server for Claude Cod"
+ },
+ {
+  "u": "https://github.com/omnara-ai/omnara",
+  "n": "Omnara",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/b328ea6101eb.webp",
+  "http": 200,
+  "final": "https://github.com/omnara-ai/omnara",
+  "title": "GitHub - omnara-ai/omnara: The open-source managed agent platform. A self-hostable alternative to Claude Managed Agents "
+ },
+ {
+  "u": "https://github.com/tinyhumansai/openhuman",
+  "n": "OpenHuman",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/2cf296e29533.webp",
+  "http": 200,
+  "final": "https://github.com/tinyhumansai/openhuman",
+  "title": "GitHub - tinyhumansai/openhuman: The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agen"
+ },
+ {
+  "u": "https://arxiv.org/abs/2310.02003",
+  "n": "Paper - L2MAC: Large Language Model Automatic Computer for Extensive Code Generation",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/a79946aa4c08.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2310.02003",
+  "title": "[2310.02003] L2MAC: Large Language Model Automatic Computer for Extensive Code Generation"
+ },
+ {
+  "u": "https://github.com/PrismorSec/prismor",
+  "n": "Prismor",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/57d5d2d8989f.webp",
+  "http": 200,
+  "final": "https://github.com/PrismorSec/prismor",
+  "title": "GitHub - PrismorSec/prismor: Self-hosted runtime control plane for AI agents. Observe or HITL approve or Block rogue too"
+ },
+ {
+  "u": "https://github.com/eylonmiz/react-agent",
+  "n": "react-agent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/75e4a3824953.webp",
+  "http": 200,
+  "final": "https://github.com/eylonmiz/react-agent",
+  "title": "GitHub - eylonmiz/react-agent: The open-source React.js Autonomous LLM Agent · GitHub"
+ },
+ {
+  "u": "https://github.com/opencoredev/sandbox-sdk",
+  "n": "Sandbox SDK",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/30120545a725.webp",
+  "http": 200,
+  "final": "https://github.com/opencoredev/sandbox-sdk",
+  "title": "GitHub - opencoredev/sandbox-sdk: One TypeScript API for running code in sandboxes. Write it once, run it on E2B, Dayton"
+ },
+ {
+  "u": "https://github.com/spider-rs/spider",
+  "n": "Spider",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/db5e6f19ecc8.webp",
+  "http": 200,
+  "final": "https://github.com/spider-rs/spider",
+  "title": "GitHub - spider-rs/spider: Web crawler and scraper in Rust. The engine behind Spider Cloud. · GitHub"
+ },
+ {
+  "u": "https://github.com/CR-Gjx/Suspicion-Agent",
+  "n": "Suspicion-Agent",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/85044519c407.webp",
+  "http": 200,
+  "final": "https://github.com/CR-Gjx/Suspicion-Agent",
+  "title": "GitHub - CR-Gjx/Suspicion-Agent: The implementation of \"Suspicion-Agent: Playing Imperfect Information Games with Theory"
+ },
+ {
+  "u": "https://github.com/fetchai/uAgents",
+  "n": "uAgents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/9a271c63f4a4.webp",
+  "http": 200,
+  "final": "https://github.com/fetchai/uAgents",
+  "title": "GitHub - fetchai/uAgents: A fast and lightweight framework for creating decentralized agents with ease. · GitHub"
+ },
+ {
+  "u": "https://eidolonai.com/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/edaf6053fda9.webp",
+  "http": 200,
+  "final": "https://www.eidolonai.com/",
+  "title": "Eidolon -- AI Agent Server for the Enterprise"
+ },
+ {
+  "u": "https://apidna.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://www.cykel.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/1bda1c43402b.webp",
+  "http": 200,
+  "final": "https://www.cykel.ai/",
+  "title": "Cykel - Digital Workers for Recruitment, Sales & Research Teams"
+ },
+ {
+  "u": "https://powerdrill.ai/",
+  "n": "Web",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/46af1d4e7eba.webp",
+  "http": 200,
+  "final": "https://powerdrill.ai/",
+  "title": "Powerdrill Bloom - Your AI Workspace with Memory"
+ },
+ {
+  "u": "https://github.com/xerj-org/xerj",
+  "n": "XERJ",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-agents/0b6937fb15d2.webp",
+  "http": 200,
+  "final": "https://github.com/xerj-org/xerj",
+  "title": "GitHub - xerj-org/xerj: AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, J"
+ }
+]
