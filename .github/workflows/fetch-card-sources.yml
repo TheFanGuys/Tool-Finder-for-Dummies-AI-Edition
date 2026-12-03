@@ -1,0 +1,37 @@
+name: Collect page text for card writing
+on:
+  push:
+    branches: [card-rewrite]
+    paths:
+      - content/sources/REQUEST.txt
+      - scripts/ai/fetch_sources.py
+      - .github/workflows/fetch-card-sources.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: card-sources
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read each requested category's links
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mapfile -t CATS < <(grep -v '^\s*$' content/sources/REQUEST.txt)
+          python -u scripts/ai/fetch_sources.py "${CATS[@]}"
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/sources
+          git diff --cached --quiet && exit 0
+          git commit -m "Collect source page text for card writing"
+          git pull --rebase origin card-rewrite && git push
