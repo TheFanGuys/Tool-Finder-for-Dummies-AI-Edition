@@ -16,7 +16,7 @@ Cards are written by hand (no AI API key), one category at a time, from the real
 | Category | Links | Status |
 | --- | ---: | --- |
 | Prompts & instructions | 306 | Done: 299 rewritten (3 moved to better categories), 7 removed; 294 real screenshots |
-| AI tools & LLM apps | 1,522 | Page text collected; next |
+| AI tools & LLM apps | 1,523 | Cards 1–139 written (not yet applied); 1,222 screenshots |
 | Everything else | ~8,150 | Not started |
 
 ## Screenshots
