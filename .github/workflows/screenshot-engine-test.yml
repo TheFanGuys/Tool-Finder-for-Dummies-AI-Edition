@@ -20,6 +20,16 @@ jobs:
       - run: python -m playwright install --with-deps chromium
       - name: Test isolated public sources
         run: python scripts/test_capture_catalog.py
+      - name: Pilot real catalog
+        run: |
+          python scripts/capture_catalog.py --root . --out /tmp/tool-finder-pilot --category Learning --category Design --limit 12 --replace-svg
+          python scripts/audit_catalog.py > /tmp/tool-finder-pilot/inventory-summary.txt
+          python scripts/validate_capture_stage.py --root . --stage /tmp/tool-finder-pilot
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshot-pilot-results
+          path: /tmp/tool-finder-pilot/
       - uses: actions/upload-artifact@v4
         if: always()
         with:
