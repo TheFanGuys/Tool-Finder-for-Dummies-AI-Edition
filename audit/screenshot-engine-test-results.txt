@@ -1,0 +1,45 @@
+test_browser (test_engine.Tests.test_browser) ... /mnt/data/screenshot-engine/capture_catalog.py:11: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  p=list(im.convert('L').resize((9,8)).getdata()); return sum((p[y*9+x]>p[y*9+x+1])<< (y*8+x) for y in range(8) for x in range(8))
+{
+  "attempted": 1,
+  "records": 2,
+  "statusCounts": {
+    "preserved_verified": 1,
+    "unavailable": 1
+  }
+}
+/mnt/data/screenshot-engine/capture_catalog.py:11: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  p=list(im.convert('L').resize((9,8)).getdata()); return sum((p[y*9+x]>p[y*9+x+1])<< (y*8+x) for y in range(8) for x in range(8))
+{
+  "attempted": 4,
+  "records": 6,
+  "statusCounts": {
+    "preserved_verified": 1,
+    "unavailable": 5
+  }
+}
+FAIL
+test_destinations (test_engine.Tests.test_destinations) ... ok
+
+======================================================================
+FAIL: test_browser (test_engine.Tests.test_browser)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/screenshot-engine/test_engine.py", line 28, in test_browser
+    records={r['name']:r for r in json.loads((out/'captures.json').read_text())}; print(records); self.assertEqual({k:v['status'] for k,v in records.items()},{'preserve':'preserved_verified','one':'captured','two':'duplicate','missing':'unavailable','challenge':'unavailable','redirect':'unavailable'}); self.assertEqual((root/'index.html').read_text(),html); self.assertEqual((root/'assets/old.png').read_bytes(),old); self.assertEqual(len(list(out.glob('*.webp'))),1)
+                                                                                                  ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'pre[33 chars]e': 'unavailable', 'two': 'unavailable', 'miss[70 chars]ble'} != {'pre[33 chars]e': 'captured', 'two': 'duplicate', 'missing':[65 chars]ble'}
+  {'challenge': 'unavailable',
+   'missing': 'unavailable',
+-  'one': 'unavailable',
++  'one': 'captured',
+   'preserve': 'preserved_verified',
+   'redirect': 'unavailable',
+-  'two': 'unavailable'}
++  'two': 'duplicate'}
+
+----------------------------------------------------------------------
+Ran 2 tests in 9.670s
+
+FAILED (failures=1)
+{'preserve': {'name': 'preserve', 'url': 'http://127.0.0.1:39123/old', 'category': 'Test', 'id': '1b6044ad8b7881238e9bd73d7abd8a557aed91a9798392d0899703c973643a69', 'previousPreview': 'assets/old.png', 'editorialApproved': False, 'checkedAt': '2026-12-03T13:58:27.723466+00:00', 'status': 'preserved_verified', 'image': 'assets/old.png', 'reason': 'Existing image retained; audit match'}, 'one': {'name': 'one', 'url': 'http://127.0.0.1:39123/docs', 'category': 'Test', 'id': '767d335a13fa5c2495f0774d0f2dd51040e672c89b4194d9e342535169fa0de8', 'previousPreview': '', 'editorialApproved': False, 'checkedAt': '2026-12-03T13:58:24.672908+00:00', 'status': 'unavailable', 'reason': 'Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:39123/docs\nCall log:\n  - navigating to "http://127.0.0.1:39123/docs", waiting until "domcontentloaded"\n'}, 'two': {'name': 'two', 'url': 'http://127.0.0.1:39123/same', 'category': 'Test', 'id': 'e59bee21fdd7b577a819279f73873c910e230a7d1e9fb2c566ed8007678e48e2', 'previousPreview': '', 'editorialApproved': False, 'checkedAt': '2026-12-03T13:58:27.724848+00:00', 'status': 'unavailable', 'reason': 'Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:39123/same\nCall log:\n  - navigating to "http://127.0.0.1:39123/same", waiting until "domcontentloaded"\n'}, 'missing': {'name': 'missing', 'url': 'http://127.0.0.1:39123/missing', 'category': 'Test', 'id': 'c94a9c35b6a9dbbe94862bbc37199dd95780107b9ec17e2cfff64352436c3ef3', 'previousPreview': '', 'editorialApproved': False, 'checkedAt': '2026-12-03T13:58:28.931969+00:00', 'status': 'unavailable', 'reason': 'Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:39123/missing\nCall log:\n  - navigating to "http://127.0.0.1:39123/missing", waiting until "domcontentloaded"\n'}, 'challenge': {'name': 'challenge', 'url': 'http://127.0.0.1:39123/challenge', 'category': 'Test', 'id': 'f8bab2cdb5edd8f12d6e229cc4c8d7a476673d630d2137bcac198569b3af92da', 'previousPreview': '', 'editorialApproved': False, 'checkedAt': '2026-12-03T13:58:30.041555+00:00', 'status': 'unavailable', 'reason': 'Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:39123/challenge\nCall log:\n  - navigating to "http://127.0.0.1:39123/challenge", waiting until "domcontentloaded"\n'}, 'redirect': {'name': 'redirect', 'url': 'http://127.0.0.1:39123/redirect', 'category': 'Test', 'id': 'ecdc84fda65fc7495a7718c2b76b40b3441132ef08c494b6654966e3e6b16ed7', 'previousPreview': '', 'editorialApproved': False, 'checkedAt': '2026-12-03T13:58:31.171994+00:00', 'status': 'unavailable', 'reason': 'Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:39123/redirect\nCall log:\n  - navigating to "http://127.0.0.1:39123/redirect", waiting until "domcontentloaded"\n'}}
