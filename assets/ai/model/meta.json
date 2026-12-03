@@ -1,0 +1,16 @@
+{
+ "model": "minishlab/potion-base-8M",
+ "license": "MIT (Minish Lab)",
+ "dim": 256,
+ "vocabSize": 29528,
+ "maxTokens": 512,
+ "tokenizer": {
+  "lowercase": true,
+  "stripAccents": true,
+  "cleanText": true,
+  "chineseChars": true,
+  "prefix": "##",
+  "maxCharsPerWord": 100,
+  "unkId": 1
+ }
+}
