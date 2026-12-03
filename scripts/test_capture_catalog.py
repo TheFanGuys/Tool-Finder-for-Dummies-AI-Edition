@@ -4,6 +4,7 @@ from types import SimpleNamespace
 from capture_catalog import run, destination, load, fingerprint, digest
 from PIL import Image
 from validate_completion import validate
+from validate_capture_stage import check
 
 class Smoke(unittest.TestCase):
     def test_destination(self):
@@ -51,5 +52,11 @@ class Smoke(unittest.TestCase):
             self.assertEqual(len(records),5)
             self.assertEqual(sum(x['status']=='captured' for x in records.values()),4,records)
             self.assertEqual(sum(x['status']=='preserved_verified' for x in records.values()),1,records)
+            inventory=[dict(name=r['name'],url=r['url'],image=r.get('preview',''),first_step='',description='',main_category=r['category'],source='main',current_http_check='',example_site='') for r in rows]
+            report=check(root,out,inventory)
+            self.assertEqual(len(report['matched_proposals']),4)
+            self.assertEqual(report['unmatched_capture_count'],0)
+            self.assertTrue(all(not x['editorialApproved'] for x in report['matched_proposals']))
+            (out/'validator-proposals.json').write_text(json.dumps(report,indent=2))
 if __name__=='__main__':
     unittest.main(verbosity=2)
