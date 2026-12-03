@@ -1,4 +1,5 @@
 name: Capture real page screenshots for cards
+# Screenshots run on 6 runners in parallel; a final job merges them into deep-library.json.
 on:
   push:
     branches: [card-rewrite]

@@ -42,6 +42,14 @@ def same_site(a, b):
         ha.split(".")[-2:] == hb.split(".")[-2:]
 
 
+class _Nothing:
+    def __enter__(self):
+        return None
+
+    def __exit__(self, *a):
+        return False
+
+
 def capture(page, url):
     resp = page.goto(url, wait_until="domcontentloaded", timeout=35000)
     try:
@@ -130,9 +138,9 @@ def main():
                 todo = todo[k::n]
         print(f"{cat}: {len(todo)} to capture")
         hashes = {}
-        with sync_playwright() as pw:
-            browser = pw.chromium.launch()
-            ctx = browser.new_context(viewport={"width": 1280, "height": 800}, device_scale_factor=1,
+        with (sync_playwright() if todo else _Nothing()) as pw:
+            browser = pw.chromium.launch() if todo else None
+            ctx = browser and browser.new_context(viewport={"width": 1280, "height": 800}, device_scale_factor=1,
                                       locale="en-US", accept_downloads=False,
                                       user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                                                  "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
@@ -161,7 +169,8 @@ def main():
                 report[u] = entry
                 print(f"[{n}/{len(todo)}] {entry['status']:8} {u[:90]} {entry.get('reason', '')}")
                 time.sleep(0.5)
-            browser.close()
+            if browser:
+                browser.close()
         if shard:
             done = [report[r["u"]] for r in todo]
             (rep_dir / f"{cs}.shard-{shard.split('/')[0]}.json").write_text(json.dumps(done, indent=1, ensure_ascii=False), encoding="utf-8")
