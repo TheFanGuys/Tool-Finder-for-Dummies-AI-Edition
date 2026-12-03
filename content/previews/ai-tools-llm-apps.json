@@ -11954,5 +11954,2376 @@
   "http": 200,
   "final": "https://zzzcode.ai/",
   "title": "FREE Online AI Tools for Coding: Best AI Website for Programming"
+ },
+ {
+  "u": "https://www.chatpdf.com/",
+  "n": "ChatPDF",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/5ff3e6ee153a.webp",
+  "http": 200,
+  "final": "https://www.chatpdf.com/",
+  "title": "ChatPDF AI | Chat with any PDF | Free"
+ },
+ {
+  "u": "https://aicamp.so/",
+  "n": "AICamp",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/ed9b83181e41.webp",
+  "http": 200,
+  "final": "https://aicamp.so/",
+  "title": "The Collaborative AI Workspace for Modern Teams | AICamp"
+ },
+ {
+  "u": "https://openai.com/dall-e-2/",
+  "n": "DALL·E 2",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/6f0a5ec3d636.webp",
+  "http": 200,
+  "final": "https://openai.com/index/dall-e-2/",
+  "title": "DALL·E 2 | OpenAI"
+ },
+ {
+  "u": "https://magicstudio.com/imagine",
+  "n": "Imagine by Magic Studio",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/93cef5000356.webp",
+  "http": 200,
+  "final": "https://magicstudio.com/ai-image-generator/",
+  "title": "Free AI Image Generator: Text to Image in Seconds | Magic Studio"
+ },
+ {
+  "u": "https://openai.com/api/",
+  "n": "OpenAI API",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://www.sybill.ai/",
+  "n": "Sybill",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/28a79f444e50.webp",
+  "http": 200,
+  "final": "https://www.sybill.ai/",
+  "title": "Sybill: AI Sales Assistant for Revenue Teams"
+ },
+ {
+  "u": "https://www.techrxiv.org/articles/preprint/A_Review_of_Generative_AI_from_Historical_Perspectives/22097942",
+  "n": "A Review of Generative AI from Historical Perspectives",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://industrialdesign.ai/",
+  "n": "AI for Industrial Design",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 520"
+ },
+ {
+  "u": "https://aimlapi.com/?utm_source=github+of+altern.ai",
+  "n": "AI/ML API",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/c587826eab4b.webp",
+  "http": 200,
+  "final": "https://aimlapi.com/?utm_source=github+of+altern.ai",
+  "title": "AI/ML API — AI Models & Agent Tools in One API"
+ },
+ {
+  "u": "https://github.com/archinetai/audio-ai-timeline",
+  "n": "archinetai/audio-ai-timeline",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/062f233cfcd7.webp",
+  "http": 200,
+  "final": "https://github.com/archinetai/audio-ai-timeline",
+  "title": "GitHub - archinetai/audio-ai-timeline: A timeline of the latest AI models for audio generation, starting in 2023! · GitH"
+ },
+ {
+  "u": "https://github.com/elyase/awesome-gpt3",
+  "n": "Awesome GPT-3",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/c63c4f233462.webp",
+  "http": 200,
+  "final": "https://github.com/elyase/awesome-gpt3",
+  "title": "GitHub - elyase/awesome-gpt3 · GitHub"
+ },
+ {
+  "u": "https://bestwebbs.com/",
+  "n": "BestWebbs",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://bestwebbs.com/"
+ },
+ {
+  "u": "https://cartography-of-generative-ai.net/",
+  "n": "Cartography of generative AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/4f17a5df0823.webp",
+  "http": 200,
+  "final": "https://cartography-of-generative-ai.net/",
+  "title": "Cartography of generative AI"
+ },
+ {
+  "u": "https://code.claude.com",
+  "n": "Claude Code",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/ef5e02435973.webp",
+  "http": 200,
+  "final": "https://claude.com/product/claude-code",
+  "title": "Claude Code by Anthropic | AI coding agent and assistant"
+ },
+ {
+  "u": "https://github.com/ist-dresden/composum-AI",
+  "n": "Composum AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/62be912f3106.webp",
+  "http": 200,
+  "final": "https://github.com/ist-dresden/composum-AI",
+  "title": "GitHub - ist-dresden/composum-AI: Artificial intelligence services for the Composum Pages CMS and Adobe AEM : content cr"
+ },
+ {
+  "u": "https://github.com/daspartho/prompt-extend",
+  "n": "daspartho/prompt-extend",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/baf1457a8a8b.webp",
+  "http": 200,
+  "final": "https://github.com/daspartho/prompt-extend",
+  "title": "GitHub - daspartho/prompt-extend: extending stable diffusion prompts with suitable style cues using text generation · Gi"
+ },
+ {
+  "u": "https://towardsdatascience.com/despite-their-feats-large-language-models-still-havent-contributed-to-linguistics-657bea43a8a3",
+  "n": "Despite Their Feats, Large Language Models Still Haven't Contributed to Linguistics | Towards Data Science",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://getemil.io?ref=mahseema-awesome-ai-tools",
+  "n": "Emilio",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/99c1c11881dd.webp",
+  "http": 200,
+  "final": "https://getemil.io/?ref=mahseema-awesome-ai-tools",
+  "title": "Emilio | the AI email assistant who organizes your email inbox"
+ },
+ {
+  "u": "https://flowgpt.com/",
+  "n": "FlowGPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/a6732ad46e7c.webp",
+  "http": 200,
+  "final": "https://flowgpt.com/",
+  "title": "FlowGPT — The open platform for AI applications"
+ },
+ {
+  "u": "https://github.com/ggerganov/whisper.cpp",
+  "n": "ggerganov/whisper.cpp",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/149cb852dff1.webp",
+  "http": 200,
+  "final": "https://github.com/ggml-org/whisper.cpp",
+  "title": "GitHub - ggml-org/whisper.cpp: Port of OpenAI's Whisper model in C/C++ · GitHub"
+ },
+ {
+  "u": "https://gpt4demo.com/",
+  "n": "GPT-4 Demo",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/f03948127f25.webp",
+  "http": 200,
+  "final": "https://gpt4demo.com/",
+  "title": "GPT-4 Examples, Demos, Apps, Showcase, and Generative AI Use-cases | Discover GPT-4 use cases"
+ },
+ {
+  "u": "https://hai.stanford.edu/news/how-large-language-models-will-transform-science-society-and-ai",
+  "n": "How Large Language Models Will Transform Science, Society, and AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/205d0733d604.webp",
+  "http": 200,
+  "final": "https://hai.stanford.edu/news/how-large-language-models-will-transform-science-society-and-ai",
+  "title": "How Large Language Models Will Transform Science, Society, and AI | Stanford HAI"
+ },
+ {
+  "u": "https://huggingface.co/collections/internlm/internlm2-math-65b0ce88bf7d3327d0a5ad9f",
+  "n": "InternLM-Math-7B|20B",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/99896b9094e5.webp",
+  "http": 200,
+  "final": "https://huggingface.co/collections/internlm/internlm2-math",
+  "title": "InternLM2-Math - a internlm Collection"
+ },
+ {
+  "u": "https://getkiln.ai",
+  "n": "Kiln",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to kiln.app"
+ },
+ {
+  "u": "https://github.com/linkedin/Liger-Kernel",
+  "n": "Liger-Kernel",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/7f938e6144d4.webp",
+  "http": 200,
+  "final": "https://github.com/linkedin/Liger-Kernel",
+  "title": "GitHub - linkedin/Liger-Kernel: Efficient Triton Kernels for LLM Training · GitHub"
+ },
+ {
+  "u": "https://llmlingua.com/",
+  "n": "LLMLingua",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/9a3afd900716.webp",
+  "http": 200,
+  "final": "https://llmlingua.com/",
+  "title": "LLMLingua Series | Effectively Deliver Information to LLMs via Prompt Compression"
+ },
+ {
+  "u": "https://github.com/mnfst/manifest",
+  "n": "Manifest",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/9b6734cd9939.webp",
+  "http": 200,
+  "final": "https://github.com/mnfst/llm-gateway",
+  "title": "GitHub - mnfst/llm-gateway: Open Source LLM Gateway 🦚 · GitHub"
+ },
+ {
+  "u": "https://github.com/EricLBuehler/mistral.rs",
+  "n": "mistral.rs",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/98a79def81dd.webp",
+  "http": 200,
+  "final": "https://github.com/EricLBuehler/mistral.rs",
+  "title": "GitHub - EricLBuehler/mistral.rs: Fast, flexible LLM inference · GitHub"
+ },
+ {
+  "u": "https://github.com/huggingface/nanotron",
+  "n": "nanotron",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/4756f655dbdc.webp",
+  "http": 200,
+  "final": "https://github.com/huggingface/nanotron",
+  "title": "GitHub - huggingface/nanotron: Minimalistic large language model 3D-parallelism training · GitHub"
+ },
+ {
+  "u": "https://github.com/oobabooga/text-generation-webui",
+  "n": "oobabooga/text-generation-webui",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/8b67b015e6b8.webp",
+  "http": 200,
+  "final": "https://github.com/oobabooga/textgen",
+  "title": "GitHub - oobabooga/textgen: Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-compati"
+ },
+ {
+  "u": "https://palm-e.github.io",
+  "n": "PaLM-E: An Embodied Multimodal Language Model",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/9d147ca328e2.webp",
+  "http": 200,
+  "final": "https://palm-e.github.io/",
+  "title": "PaLM-E: An Embodied Multimodal Language Model"
+ },
+ {
+  "u": "https://pixvify.com/",
+  "n": "Pixvify AI",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 521"
+ },
+ {
+  "u": "https://promptperfect.jina.ai/prompts",
+  "n": "PromptPerfect",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/1b2cf6183905.webp",
+  "http": 200,
+  "final": "https://promptperfect.jina.ai/",
+  "title": "PromptPerfect - AI Prompt Generator and Optimizer"
+ },
+ {
+  "u": "https://www.rayyan.ai/",
+  "n": "Rayyan",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/44b3dd87091e.webp",
+  "http": 200,
+  "final": "https://www.rayyan.ai/",
+  "title": "AI-Powered Systematic Review & Literature Review Platform"
+ },
+ {
+  "u": "https://github.com/rinongal/textual_inversion",
+  "n": "rinongal/textualinversion",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/b1d6647637d9.webp",
+  "http": 200,
+  "final": "https://github.com/rinongal/textual_inversion",
+  "title": "GitHub - rinongal/textual_inversion · GitHub"
+ },
+ {
+  "u": "https://seoby.ai",
+  "n": "SEOByAI",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_CERT_DATE_INVALID at https://seoby.ai/"
+ },
+ {
+  "u": "https://github.com/Maks-s/sd-akashic",
+  "n": "Stable Diffusion Akashic Records | Maks-s/sd-akashic",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/dd4bc9846ebd.webp",
+  "http": 200,
+  "final": "https://github.com/Maks-s/sd-akashic",
+  "title": "GitHub - Maks-s/sd-akashic: A compendium of informations regarding Stable Diffusion (SD) · GitHub"
+ },
+ {
+  "u": "https://www.usetailor.com",
+  "n": "Tailor",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://arxiv.org/abs/2406.17557",
+  "n": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/5d6193ece831.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2406.17557",
+  "title": "[2406.17557] The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale"
+ },
+ {
+  "u": "https://token-verse.github.io/",
+  "n": "TokenVerse",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/2d324c4cce53.webp",
+  "http": 200,
+  "final": "https://token-verse.github.io/",
+  "title": "TokenVerse"
+ },
+ {
+  "u": "https://app.usp.ai/static/Stable%20Diffusion%202.1%20Prompt%20Book%20by%20USP.ai.pdf",
+  "n": "USP AI Prompt Book",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://app.usp.ai/static/Stable%20Diffusion%202.1%20Prompt%20Book%20by%20USP.ai.pdf"
+ },
+ {
+  "u": "https://txt.cohere.ai/what-is-semantic-search/",
+  "n": "What is Semantic Search?",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to cohere.com"
+ },
+ {
+  "u": "https://github.com/yuval-alaluf/hyperstyle",
+  "n": "yuval-alaluf/hyperstyle",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/47bf8cafc371.webp",
+  "http": 200,
+  "final": "https://github.com/yuval-alaluf/hyperstyle",
+  "title": "GitHub - yuval-alaluf/hyperstyle: Official Implementation for \"HyperStyle: StyleGAN Inversion with HyperNetworks for Rea"
+ },
+ {
+  "u": "https://imagen.research.google/",
+  "n": "Imagen",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/a04c34b24357.webp",
+  "http": 200,
+  "final": "https://imagen.research.google/",
+  "title": "Imagen: Text-to-Image Diffusion Models"
+ },
+ {
+  "u": "https://github.com/altryne/awesome-ai-art-image-synthesis",
+  "n": "altryne/awesome-ai-art-image-synthesis",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/debc4ffbe0e6.webp",
+  "http": 200,
+  "final": "https://github.com/altryne/awesome-ai-art-image-synthesis",
+  "title": "GitHub - altryne/awesome-ai-art-image-synthesis: A list of awesome tools, ideas, prompt engineering tools, colabs, model"
+ },
+ {
+  "u": "https://beta.dreamstudio.ai/",
+  "n": "DreamStudio",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to generous-milk-49.authkit.app"
+ },
+ {
+  "u": "https://github.com/moonshotai/Kimi-K2",
+  "n": "Kimi K2",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/ca3186030316.webp",
+  "http": 200,
+  "final": "https://github.com/moonshotai/Kimi-K2",
+  "title": "GitHub - MoonshotAI/Kimi-K2: Kimi K2 is the large language model series developed by Moonshot AI team · GitHub"
+ },
+ {
+  "u": "https://www.patience.ai/",
+  "n": "Patience.ai",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://thisimagedoesnotexist.com/",
+  "n": "This Image Does Not Exist",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/9ae5a68fde8f.webp",
+  "http": 200,
+  "final": "https://thisimagedoesnotexist.com/",
+  "title": "This Image Does Not Exist"
+ },
+ {
+  "u": "https://maartengrootendorst.substack.com/p/a-visual-guide-to-mamba-and-state?utm_source=multiple-personal-recommendations-email&utm_medium=email&open=false",
+  "n": "A Visual Guide to Mamba and State Space Models",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://docs.google.com/document/d/1PPHwa3KmoeRZwaoxjOS568aF2E-kUngOA2oI45G2Iaw/edit",
+  "n": "AI in Education Group Meeting Notes - Google Docs",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/c60c93315e12.webp",
+  "http": 200,
+  "final": "https://docs.google.com/document/d/1PPHwa3KmoeRZwaoxjOS568aF2E-kUngOA2oI45G2Iaw/edit?tab=t.0",
+  "title": "AI in Education Group Meeting Notes - Google Docs"
+ },
+ {
+  "u": "https://github.com/ailab-cvc/videocrafter",
+  "n": "AILab-CVC/VideoCrafter",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/1b42437cd331.webp",
+  "http": 200,
+  "final": "https://github.com/ailab-cvc/videocrafter",
+  "title": "GitHub - AILab-CVC/VideoCrafter: VideoCrafter2: Overcoming Data Limitations for High-Quality Video Diffusion Models · Gi"
+ },
+ {
+  "u": "https://apnews.com/article/chatgpt-gpt4-iowa-ai-water-consumption-microsoft-f551fde98083d17a7e8d904f8be822c4",
+  "n": "Artificial intelligence technology behind ChatGPT was built in Iowa — with a lot of water | AP News",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "http://github.com/dariubs/awesome-vibe-coding",
+  "n": "Awesome Vibe Coding",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/66e860c89de9.webp",
+  "http": 200,
+  "final": "https://github.com/awesome-vibe-coding/awesome-vibe-coding",
+  "title": "GitHub - awesome-vibe-coding/awesome-vibe-coding: A hand-picked collection of tools and resources for Vibe Coding · GitH"
+ },
+ {
+  "u": "https://github.com/microsoft/BitNet",
+  "n": "bitnet.cpp",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/aeb3c7b38ab1.webp",
+  "http": 200,
+  "final": "https://github.com/microsoft/BitNet",
+  "title": "GitHub - microsoft/BitNet: Official inference framework for 1-bit LLMs · GitHub"
+ },
+ {
+  "u": "https://docs.chainlit.io/overview",
+  "n": "Chainlit",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 404"
+ },
+ {
+  "u": "https://rom1504.github.io/clip-retrieval/?back=https%3A%2F%2Fknn5.laion.ai&index=laion5B&useMclip=false",
+  "n": "CLIP retrieval for laion5B",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page shows almost no content"
+ },
+ {
+  "u": "https://contenda.co/",
+  "n": "Contenda",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to fsh.org"
+ },
+ {
+  "u": "https://magenta.tensorflow.org/ddsp-vst-blog",
+  "n": "DDSP-VST",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/1cdfbcd84ebd.webp",
+  "http": 200,
+  "final": "https://magenta.tensorflow.org/ddsp-vst-blog",
+  "title": "DDSP-VST: Neural Audio Synthesis for All"
+ },
+ {
+  "u": "https://diffusionbee.com/",
+  "n": "DiffusionBee",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/bf0ad52965ec.webp",
+  "http": 200,
+  "final": "https://diffusionbee.com/",
+  "title": "DiffusionBee - Stable Diffusion App for AI Art"
+ },
+ {
+  "u": "https://github.com/evidentlyai/evidently",
+  "n": "Evidently",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/7de87c15015d.webp",
+  "http": 200,
+  "final": "https://github.com/evidentlyai/evidently",
+  "title": "GitHub - evidentlyai/evidently: Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and mo"
+ },
+ {
+  "u": "https://www.gov.uk/government/publications/frontier-ai-capabilities-and-risks-discussion-paper",
+  "n": "Frontier AI: capabilities and risks – discussion paper - GOV.UK",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/9f0bfc2e38dc.webp",
+  "http": 200,
+  "final": "https://www.gov.uk/government/publications/frontier-ai-capabilities-and-risks-discussion-paper",
+  "title": "Frontier AI: capabilities and risks – discussion paper - GOV.UK"
+ },
+ {
+  "u": "https://github.com/johnowhitaker/aiaiart",
+  "n": "GitHub - johnowhitaker/aiaiart",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/055ba2f6345e.webp",
+  "http": 200,
+  "final": "https://github.com/johnowhitaker/aiaiart",
+  "title": "GitHub - johnowhitaker/aiaiart: Course content and resources for the AIAIART course. · GitHub"
+ },
+ {
+  "u": "https://gptzero.me/",
+  "n": "GPTZero",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/7a94f8080588.webp",
+  "http": 200,
+  "final": "https://gptzero.me/",
+  "title": "AI Detector - Free AI Checker for ChatGPT, GPT-6 & Gemini"
+ },
+ {
+  "u": "https://zapier.com/blog/gpt-3-prompt/",
+  "n": "How to write an effective GPT-3 prompt | Zapier",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/8d198e444933.webp",
+  "http": 200,
+  "final": "https://zapier.com/blog/gpt-prompt/",
+  "title": "How to prompt ChatGPT: 10 tips for better answers | Zapier"
+ },
+ {
+  "u": "https://www.anthropic.com/news/model-context-protocol",
+  "n": "Introducing the Model Context Protocol \\ Anthropic",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/3a99f53535c9.webp",
+  "http": 200,
+  "final": "https://www.anthropic.com/news/model-context-protocol",
+  "title": "Introducing the Model Context Protocol \\ Anthropic"
+ },
+ {
+  "u": "https://app.klingai.com/global/",
+  "n": "klingai",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to kling.ai"
+ },
+ {
+  "u": "https://github.com/rogeriochaves/litechain",
+  "n": "LiteChain",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/c4694cf8617b.webp",
+  "http": 200,
+  "final": "https://github.com/rogeriochaves/langstream",
+  "title": "GitHub - rogeriochaves/langstream: Build robust LLM applications with true composability 🔗 · GitHub"
+ },
+ {
+  "u": "https://lmexam.com",
+  "n": "LMExamQA",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/a1adb5658bbf.webp",
+  "http": 200,
+  "final": "https://lmexam.com/",
+  "title": "Нейросетевая оценка жилья — модели и проверка прогнозов"
+ },
+ {
+  "u": "https://matheval.ai",
+  "n": "MathEval",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/6a3cfecd1e51.webp",
+  "http": 200,
+  "final": "https://matheval.ai/",
+  "title": "MathEval-专注于全面评估大模型数学能力的测评基准"
+ },
+ {
+  "u": "https://henrychur.github.io/MultilingualMedQA",
+  "n": "MMedBench",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/83274623be66.webp",
+  "http": 200,
+  "final": "https://henrychur.github.io/MultilingualMedQA/",
+  "title": "Medical Multilingual Benchmark"
+ },
+ {
+  "u": "https://huggingface.co/nvidia/Nemotron-4-340B-Instruct",
+  "n": "Nemotron-4-340B",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/961bc5a81093.webp",
+  "http": 200,
+  "final": "https://huggingface.co/nvidia/Nemotron-4-340B-Instruct",
+  "title": "nvidia/Nemotron-4-340B-Instruct · Hugging Face"
+ },
+ {
+  "u": "https://openai.com/blog/openai-api/",
+  "n": "OpenAI API",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://huggingface.co/collections/nvidia/parakeet-asr-659711f49d1469e51546e021",
+  "n": "Parakeet",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/11c84675b1ba.webp",
+  "http": 200,
+  "final": "https://huggingface.co/collections/nvidia/parakeet-asr",
+  "title": "Parakeet ASR - a nvidia Collection"
+ },
+ {
+  "u": "https://podify.io",
+  "n": "Podify.io",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/44ce3b1f3efd.webp",
+  "http": 200,
+  "final": "https://podify.io/",
+  "title": "Grow your audience on LinkedIn"
+ },
+ {
+  "u": "https://pulsepost.io/",
+  "n": "PulsePost",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/b29e236c6e94.webp",
+  "http": 200,
+  "final": "https://www.pulsepost.io/",
+  "title": ""
+ },
+ {
+  "u": "https://github.com/ai-collection/ai-collection/blob/main/README.ru.md",
+  "n": "README.ru.md",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/70c20252260c.webp",
+  "http": 200,
+  "final": "https://github.com/ai-collection/ai-collection/blob/main/README.ru.md",
+  "title": "ai-collection/README.ru.md at main · ai-collection/ai-collection · GitHub"
+ },
+ {
+  "u": "https://runcell.dev",
+  "n": "Runcell",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/935556c7f0a6.webp",
+  "http": 200,
+  "final": "https://www.runcell.dev/",
+  "title": "#1 Jupyter AI Agent - Runcell"
+ },
+ {
+  "u": "https://github.com/reid41/shell-pilot",
+  "n": "Shell-Pilot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/80d0fdff8042.webp",
+  "http": 200,
+  "final": "https://github.com/reid41/shell-pilot",
+  "title": "GitHub - reid41/shell-pilot: A simple, lightweight shell script to interact with OpenAI or Ollama or Mistral AI or Local"
+ },
+ {
+  "u": "https://colab.research.google.com/github/filipecalegario/awesome-generative-deep-art/blob/main/StableDiffusion_WebUI_Simplified.ipynb",
+  "n": "StableDiffusionWebUISimplified.ipynb",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/f1dc31dbbcbf.webp",
+  "http": 200,
+  "final": "https://colab.research.google.com/github/filipecalegario/awesome-generative-deep-art/blob/main/StableDiffusion_WebUI_Simplified.ipynb",
+  "title": "Google Colab"
+ },
+ {
+  "u": "https://www.taranify.com",
+  "n": "Taranify",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/00c560f6b8da.webp",
+  "http": 200,
+  "final": "https://www.taranify.com/",
+  "title": "What Should I Watch, Listen To or Eat? Free Mood Quiz"
+ },
+ {
+  "u": "https://a16z.com/2022/11/17/the-generative-ai-revolution-in-games/",
+  "n": "The Generative AI Revolution in Games | Andreessen Horowitz",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/106cc925df9d.webp",
+  "http": 200,
+  "final": "https://a16z.com/the-generative-ai-revolution-in-games/",
+  "title": "The Generative AI Revolution in Games | Andreessen Horowitz"
+ },
+ {
+  "u": "https://www.marktechpost.com/2023/02/22/top-large-language-models-llms-in-2023-from-openai-google-ai-deepmind-anthropic-baidu-huawei-meta-ai-ai21-labs-lg-ai-research-and-nvidia/",
+  "n": "Top Large Language Models (LLMs) in 2023 | MarkTechPost",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 520"
+ },
+ {
+  "u": "https://github.com/vaibkumr/prompt-optimizer",
+  "n": "vaibkumr/prompt-optimizer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/4f614d9e8435.webp",
+  "http": 200,
+  "final": "https://github.com/vaibkumr/prompt-optimizer",
+  "title": "GitHub - vaibkumr/prompt-optimizer: Minimize LLM token complexity to save API costs and model computations. · GitHub"
+ },
+ {
+  "u": "https://whisper-api.com",
+  "n": "Whisper API",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/c57a9303b570.webp",
+  "http": 200,
+  "final": "https://whisper-api.com/",
+  "title": "WhisperAPI - Fast & Accurate Video & Audio Transcription API"
+ },
+ {
+  "u": "https://github.com/memfreeme/memfree",
+  "n": "MemFree",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/9ff08e5a06be.webp",
+  "http": 200,
+  "final": "https://github.com/memfreeme/memfree",
+  "title": "GitHub - memfreeme/memfree: MemFree - Hybrid AI Search Engine & AI Page Generator · GitHub"
+ },
+ {
+  "u": "https://github.com/f/awesome-chatgpt-prompts",
+  "n": "Awesome ChatGPT Prompts",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/2a8e47c5fc6b.webp",
+  "http": 200,
+  "final": "https://github.com/f/prompts.chat",
+  "title": "GitHub - f/prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free a"
+ },
+ {
+  "u": "https://github.com/facebookresearch/faiss",
+  "n": "facebookresearch/faiss",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/78241b72404d.webp",
+  "http": 200,
+  "final": "https://github.com/facebookresearch/faiss",
+  "title": "GitHub - facebookresearch/faiss: A library for efficient similarity search and clustering of dense vectors. · GitHub"
+ },
+ {
+  "u": "https://lemmy.co/?ref=mahseema-awesome-ai-tools",
+  "n": "Lemmy",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: Timeout 35000ms exceeded."
+ },
+ {
+  "u": "https://prompthero.com/",
+  "n": "PromptHero",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/d9f60e6d593d.webp",
+  "http": 200,
+  "final": "https://prompthero.com/",
+  "title": "Create AI Images & Videos and Explore Prompts | PromptHero"
+ },
+ {
+  "u": "https://github.com/unclecode/crawl4ai",
+  "n": "unclecode/crawl4ai:  Crawl4AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/83d31714ccc8.webp",
+  "http": 200,
+  "final": "https://github.com/unclecode/crawl4ai",
+  "title": "GitHub - unclecode/crawl4ai: Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. F"
+ },
+ {
+  "u": "https://github.com/SylphAI-Inc/AdalFlow",
+  "n": "AdalFlow",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/1ef39844e471.webp",
+  "http": 200,
+  "final": "https://github.com/SylphAI-Inc/AdalFlow",
+  "title": "GitHub - SylphAI-Inc/AdalFlow: AdalFlow: The library to build & auto-optimize LLM applications. · GitHub"
+ },
+ {
+  "u": "https://www.aiprofilepictures.com/",
+  "n": "AI Profile Pictures",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.aiprofilepictures.com/"
+ },
+ {
+  "u": "https://rush-nlp.com/projects/",
+  "n": "Alexander Rush Series",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/369128894f8f.webp",
+  "http": 200,
+  "final": "https://rush-nlp.com/projects/",
+  "title": "Projects · Rush NLP"
+ },
+ {
+  "u": "https://www.astria.ai/",
+  "n": "Astria",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/18ae49da78af.webp",
+  "http": 200,
+  "final": "https://www.astria.ai/",
+  "title": "Ecommerce photoshoots & lookbooks | Astria"
+ },
+ {
+  "u": "https://github.com/EdinburghNLP/awesome-hallucination-detection",
+  "n": "awesome-hallucination-detection",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/b01d590fc829.webp",
+  "http": 200,
+  "final": "https://github.com/EdinburghNLP/awesome-hallucination-detection",
+  "title": "GitHub - EdinburghNLP/awesome-hallucination-detection: List of papers on hallucination detection in LLMs. · GitHub"
+ },
+ {
+  "u": "https://udlbook.github.io/udlbook/",
+  "n": "Book: Understanding Deep Learning",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/89f1dc0f03a7.webp",
+  "http": 200,
+  "final": "https://udlbook.github.io/udlbook/",
+  "title": "Understanding Deep Learning"
+ },
+ {
+  "u": "https://charisma.ai/",
+  "n": "Charisma",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to charismatic.studio"
+ },
+ {
+  "u": "https://cocreator.ai/",
+  "n": "Cocreator AI",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 404"
+ },
+ {
+  "u": "https://meetcosmos.com/",
+  "n": "Cosmos",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/43f1a15208d6.webp",
+  "http": 200,
+  "final": "https://meetcosmos.com/",
+  "title": "Cosmos | Make a video essay about anything"
+ },
+ {
+  "u": "https://dejangrba.github.io/deep-else/",
+  "n": "Deep Else",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/9d649d3786ac.webp",
+  "http": 200,
+  "final": "https://dejangrba.github.io/deep-else/",
+  "title": "Deep Else | A Critical Framework for AI Art"
+ },
+ {
+  "u": "https://www.aisnakeoil.com/p/does-chatgpt-have-a-liberal-bias",
+  "n": "Does ChatGPT have a liberal bias?",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to normaltech.ai"
+ },
+ {
+  "u": "https://github.com/turboderp/exllama",
+  "n": "exllama",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/48deb3c20894.webp",
+  "http": 200,
+  "final": "https://github.com/turboderp/exllama",
+  "title": "GitHub - turboderp/exllama: A more memory-efficient rewrite of the HF transformers implementation of Llama for use with "
+ },
+ {
+  "u": "https://geminibyexample.com",
+  "n": "Gemini by Example",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/5b7ab2de1c2b.webp",
+  "http": 200,
+  "final": "https://geminibyexample.com/",
+  "title": "Gemini by Example"
+ },
+ {
+  "u": "https://huggingface.co/THUDM",
+  "n": "GLM-2|6|10|13|70B",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/1606affc72cc.webp",
+  "http": 200,
+  "final": "https://huggingface.co/THUDM",
+  "title": "THUDM (THUDM)"
+ },
+ {
+  "u": "https://colab.research.google.com/drive/1dlgggNa5Mz8sEAGU0wFCHhGLFooW_pf1?usp=sharing",
+  "n": "Grokking Stable Diffusion.ipynb - Colaboratory - Part 1",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/36d2822883d1.webp",
+  "http": 200,
+  "final": "https://colab.research.google.com/drive/1dlgggNa5Mz8sEAGU0wFCHhGLFooW_pf1?usp=sharing",
+  "title": "Grokking Stable Diffusion.ipynb - Colab"
+ },
+ {
+  "u": "https://github.com/hwaseem04/Research-digest",
+  "n": "hwaseem04/Research-digest",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/33e45f51b67f.webp",
+  "http": 200,
+  "final": "https://github.com/hwaseem04/Research-digest",
+  "title": "GitHub - hwaseem04/Research-digest: Research paper summariser application for our hackathon and much more. · GitHub"
+ },
+ {
+  "u": "https://www.mabuse.art.br/post/uma-intelig%C3%AAncia-artificial-socialmente-justa-%C3%A9-poss%C3%ADvel",
+  "n": "Is a socially fair Artificial Intelligence possible? | Uma Inteligência Artificial socialmente justa é possível?",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Screenshot is mostly blank"
+ },
+ {
+  "u": "https://laion-aesthetic.datasette.io/laion-aesthetic-6pls/images",
+  "n": "laion-aesthetic-6pls",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 410"
+ },
+ {
+  "u": "https://ai.meta.com/llama/",
+  "n": "Llama 2",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to dev.meta.ai"
+ },
+ {
+  "u": "https://www.loudly.com",
+  "n": "Loudly",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/57e107cf616b.webp",
+  "http": 200,
+  "final": "https://www.loudly.com/",
+  "title": "AI Music Generator & AI Song Generator | Loudly"
+ },
+ {
+  "u": "https://get.meetgeek.ai/zmrnb5xlyfs9",
+  "n": "MeetGeek",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/5bf9e1d9d91a.webp",
+  "http": 200,
+  "final": "https://meetgeek.ai/?utm_campaign=partnerstack&utm_medium=partner&utm_source=sanazkakavand4775&pscd=get.meetgeek.ai&ps_partner_key=c2FuYXprYWthdmFuZDQ3NzU&ps_xid=ZjNsf5HO3UmCB5&gsxid=ZjNsf5HO3UmCB5&gspk=c2FuYXprYWthdmFuZDQ3NzU",
+  "title": "MeetGeek | AI Meeting Notetaker & Automation Platform"
+ },
+ {
+  "u": "https://github.com/zjunlp/ModelEditingPapers",
+  "n": "ModelEditingPapers",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/34b0198af14f.webp",
+  "http": 200,
+  "final": "https://github.com/zjunlp/KnowledgeEditingPapers",
+  "title": "GitHub - zjunlp/KnowledgeEditingPapers: Must-read Papers on Knowledge Editing for Large Language Models. · GitHub"
+ },
+ {
+  "u": "https://mynexusai.com/",
+  "n": "Nexus AI",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 402"
+ },
+ {
+  "u": "https://openclaw.ai",
+  "n": "OpenClaw",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/a9348ca8d7c2.webp",
+  "http": 200,
+  "final": "https://openclaw.ai/",
+  "title": "OpenClaw — Open-Source AI Assistant"
+ },
+ {
+  "u": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+  "n": "Pause Giant AI Experiments: An Open Letter - Future of Life Institute",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/d015f83b0501.webp",
+  "http": 200,
+  "final": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+  "title": "Pause Giant AI Experiments: An Open Letter - Future of Life Institute"
+ },
+ {
+  "u": "https://github.com/SJTU-IPADS/PowerInfer",
+  "n": "PowerInfer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/0eea714efee9.webp",
+  "http": 200,
+  "final": "https://github.com/Tiiny-AI/PowerInfer",
+  "title": "GitHub - Tiiny-AI/PowerInfer: High-speed Large Language Model Serving for Local Deployment · GitHub"
+ },
+ {
+  "u": "https://pyttipanna.xyz/",
+  "n": "Pyttipanna",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://pyttipanna.xyz/"
+ },
+ {
+  "u": "https://github.com/google-deepmind/recurrentgemma",
+  "n": "RecurrentGemma-2B",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/711a86054827.webp",
+  "http": 200,
+  "final": "https://github.com/google-deepmind/recurrentgemma",
+  "title": "GitHub - google-deepmind/recurrentgemma: Open weights language model from Google DeepMind, based on Griffin. · GitHub"
+ },
+ {
+  "u": "https://www.rysa.ai",
+  "n": "Rysa AI",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 404"
+ },
+ {
+  "u": "https://github.com/skypilot-org/skypilot",
+  "n": "SkyPilot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/e4d16836364f.webp",
+  "http": 200,
+  "final": "https://github.com/skypilot-org/skypilot",
+  "title": "GitHub - skypilot-org/skypilot: The AI Compute Platform for frontier teams. SkyPilot turns fragmented AI compute into on"
+ },
+ {
+  "u": "https://www.starryai.com/",
+  "n": "starryai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/f30a6c06e44a.webp",
+  "http": 200,
+  "final": "https://starryai.com/",
+  "title": "Free AI Image Generator - Create Images & Video | starryai"
+ },
+ {
+  "u": "https://telborg.com/",
+  "n": "Telborg",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/1725ed012823.webp",
+  "http": 200,
+  "final": "https://telborg.com/",
+  "title": "Telborg: Commercial Intelligence on Data Centers"
+ },
+ {
+  "u": "https://ramsrigoutham.medium.com/the-landscape-of-generative-ai-landscape-reports-615a417b15d",
+  "n": "The landscape of generative AI landscape reports | by Ramsri Goutham | Jan, 2023 | Medium",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://github.com/toxtli/awesome-machine-learning-jupyter-notebooks-for-colab",
+  "n": "toxtli/awesome-machine-learning-jupyter-notebooks-for-colab",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/4c9a8bd16f9e.webp",
+  "http": 200,
+  "final": "https://github.com/toxtli/awesome-machine-learning-jupyter-notebooks-for-colab",
+  "title": "GitHub - toxtli/awesome-machine-learning-jupyter-notebooks-for-colab: A curated list of Machine Learning and Deep Learni"
+ },
+ {
+  "u": "https://github.com/volcengine/verl",
+  "n": "veRL",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/cfd772b55a20.webp",
+  "http": 200,
+  "final": "https://github.com/verl-project/verl",
+  "title": "GitHub - verl-project/verl: verl/HybridFlow: A Flexible and Efficient RL Post-Training Framework · GitHub"
+ },
+ {
+  "u": "https://whoops-benchmark.github.io",
+  "n": "WHOOPS!",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/041370fe4a23.webp",
+  "http": 200,
+  "final": "https://whoops-benchmark.github.io/",
+  "title": "WHOOPS! Benchmark"
+ },
+ {
+  "u": "https://github.com/comet-ml/opik",
+  "n": "Opik",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/8713a2fa12a1.webp",
+  "http": 200,
+  "final": "https://github.com/comet-ml/opik",
+  "title": "GitHub - comet-ml/opik: Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comp"
+ },
+ {
+  "u": "https://brandmark.io/",
+  "n": "Brandmark",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/01fe1537d1c9.webp",
+  "http": 200,
+  "final": "https://brandmark.io/",
+  "title": "Brandmark Logo Maker - the most advanced AI logo design tool"
+ },
+ {
+  "u": "https://www.galichat.com/",
+  "n": "Gali Chat",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/d25ee51b0d82.webp",
+  "http": 200,
+  "final": "https://www.galichat.com/",
+  "title": "GaliChat – AI Agents that Grow Your Business"
+ },
+ {
+  "u": "https://github.com/pathwaycom/llm-app",
+  "n": "LLM App",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/5772838d06d8.webp",
+  "http": 200,
+  "final": "https://github.com/pathwaycom/serviette",
+  "title": "GitHub - pathwaycom/serviette: A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector "
+ },
+ {
+  "u": "https://www.resemble.ai/",
+  "n": "Resemble AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/84389b76a2ab.webp",
+  "http": 200,
+  "final": "https://www.resemble.ai/",
+  "title": "Multimodal Deepfake Detection and Watermarking for Enterprise | Resemble AI"
+ },
+ {
+  "u": "https://www.yomu.ai",
+  "n": "Yomu",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/4492766ea210.webp",
+  "http": 200,
+  "final": "https://www.yomu.ai/",
+  "title": "Yomu AI — Yomu AI academic writing assistant"
+ },
+ {
+  "u": "https://github.com/AgaMiko/pixel_character_generator",
+  "n": "AgaMiko/pixelcharactergenerator",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/d4162dc4a829.webp",
+  "http": 200,
+  "final": "https://github.com/AgaMiko/pixel_character_generator",
+  "title": "GitHub - AgaMiko/pixel_character_generator: Generating 64×64 retro pixel game characters with DCGAN, conditional DCGAN a"
+ },
+ {
+  "u": "https://ai-search.io",
+  "n": "AI Search",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 429"
+ },
+ {
+  "u": "https://aman.ai/papers/",
+  "n": "Aman's AI Journal • Papers List",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/24a7e2a45020.webp",
+  "http": 200,
+  "final": "https://aman.ai/papers/",
+  "title": "Aman's AI Journal • Papers List"
+ },
+ {
+  "u": "https://arxiv.org/abs/2304.12995",
+  "n": "AudioGPT | arxiv",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/81b29a6fcaf1.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2304.12995",
+  "title": "[2304.12995] AudioGPT: Understanding and Generating Speech, Music, Sound, and Talking Head"
+ },
+ {
+  "u": "https://github.com/mingze-yuan/Awesome-LLM-Healthcare",
+  "n": "Awesome-LLM-Healthcare",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/ac1c6f8f73d6.webp",
+  "http": 200,
+  "final": "https://github.com/mingze-yuan/Awesome-LLM-Healthcare",
+  "title": "GitHub - mingze-yuan/Awesome-LLM-Healthcare: The paper list of the review on LLMs in medicine - \"Large Language Models I"
+ },
+ {
+  "u": "https://github.com/brexhq/prompt-engineering",
+  "n": "brexhq/prompt-engineering",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/7d50b5f57817.webp",
+  "http": 200,
+  "final": "https://github.com/brexhq/prompt-engineering",
+  "title": "GitHub - brexhq/prompt-engineering: Tips and tricks for working with Large Language Models like OpenAI's GPT-4. · GitHub"
+ },
+ {
+  "u": "https://openai.com/blog/chatgpt/",
+  "n": "ChatGPT",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/88e41a945607.webp",
+  "http": 200,
+  "final": "https://openai.com/index/chatgpt/",
+  "title": "Introducing ChatGPT | OpenAI"
+ },
+ {
+  "u": "https://www.ea.com/seed/news/cog2021-adversarial-rl-content-generation",
+  "n": "CoG 21",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.ea.com/seed/news/cog2021-adversarial-rl-content-generation"
+ },
+ {
+  "u": "https://prompthero.com/academy",
+  "n": "Crash course in AI art generation by PromptHero",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/349b0ca7bada.webp",
+  "http": 200,
+  "final": "https://prompthero.com/academy",
+  "title": "PromptHero Academy - Learn generative AI"
+ },
+ {
+  "u": "https://www.technologyreview.com/2021/12/08/1041557/deepmind-language-model-beat-others-25-times-size-gpt-3-megatron/",
+  "n": "DeepMind says its new language model can beat others 25 times its size | MIT Technology Review",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/bdfa44b660e5.webp",
+  "http": 200,
+  "final": "https://www.technologyreview.com/2021/12/08/1041557/deepmind-language-model-beat-others-25-times-size-gpt-3-megatron/",
+  "title": "DeepMind says its new language model can beat others 25 times its size | MIT Technology Review"
+ },
+ {
+  "u": "https://stability.ai/dreamstudio",
+  "n": "DreamStudio",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 404"
+ },
+ {
+  "u": "https://github.com/facebookresearch/seamless_communication",
+  "n": "facebookresearch/seamlesscommunication",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/5c4c5216c705.webp",
+  "http": 200,
+  "final": "https://github.com/facebookresearch/seamless_communication",
+  "title": "GitHub - facebookresearch/seamless_communication: Foundational Models for State-of-the-Art Speech and Text Translation ·"
+ },
+ {
+  "u": "https://arxiv.org/abs/2411.10109",
+  "n": "Generative Agent Simulations of 1,000 People | arxiv",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/fb5f5b4c25f7.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2411.10109",
+  "title": "[2411.10109] AI Simulations Grounded in Rich Self-Reports Increase Accuracy and Reduce Distortion"
+ },
+ {
+  "u": "https://www.cloudskillsboost.google/course_templates/536",
+  "n": "Google Cloud Skills Boost - Introduction to Generative AI",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to skills.google"
+ },
+ {
+  "u": "https://www.llm-book.com/",
+  "n": "Hands-On Large Language Models: Language Understanding and Generation",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/3ad34c718485.webp",
+  "http": 200,
+  "final": "https://www.llm-book.com/",
+  "title": "Hands-On Large Language Models"
+ },
+ {
+  "u": "https://github.com/IBM/data-prep-kit",
+  "n": "IBM data-prep-kit",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/c56ee13bf038.webp",
+  "http": 200,
+  "final": "https://github.com/data-prep-kit/data-prep-kit",
+  "title": "GitHub - data-prep-kit/data-prep-kit: Open source project for data preparation for GenAI applications · GitHub"
+ },
+ {
+  "u": "https://github.com/jerryjliu/gpt_index",
+  "n": "jerryjliu/gptindex: GPT Index (LlamaIndex)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/ba636dc630d7.webp",
+  "http": 200,
+  "final": "https://github.com/run-llama/llama_index",
+  "title": "GitHub - run-llama/llama_index: LlamaIndex is the document processing platform for AI · GitHub"
+ },
+ {
+  "u": "https://github.com/langfuse/langfuse",
+  "n": "Langfuse",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/9ff119dc67f8.webp",
+  "http": 200,
+  "final": "https://github.com/langfuse/langfuse",
+  "title": "GitHub - langfuse/langfuse: 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/sk"
+ },
+ {
+  "u": "https://www.llamaindex.ai/blog/launching-the-first-genai-native-document-parsing-platform",
+  "n": "LlamaParse",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/779b594a8c13.webp",
+  "http": 200,
+  "final": "https://www.llamaindex.ai/blog/launching-the-first-genai-native-document-parsing-platform",
+  "title": "GenAI-Native Document Parsing Platform Guide | LlamaIndex"
+ },
+ {
+  "u": "https://lunary.ai",
+  "n": "Lunary",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/c4c603a32bb3.webp",
+  "http": 200,
+  "final": "https://lunary.ai/",
+  "title": "Lunary"
+ },
+ {
+  "u": "https://github.com/tensorflow/mesh",
+  "n": "Mesh Tensorflow",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/6b54f28d62ff.webp",
+  "http": 200,
+  "final": "https://github.com/tensorflow/mesh",
+  "title": "GitHub - tensorflow/mesh: Mesh TensorFlow: Model Parallelism Made Easier · GitHub"
+ },
+ {
+  "u": "https://www.moltbook.com",
+  "n": "moltbook",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/162a326d785d.webp",
+  "http": 200,
+  "final": "https://www.moltbook.com/",
+  "title": "moltbook - the front page of the agent internet"
+ },
+ {
+  "u": "https://arxiv.org/abs/2302.12173",
+  "n": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/f83ccfc84633.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2302.12173",
+  "title": "[2302.12173] Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Inj"
+ },
+ {
+  "u": "https://github.com/akshayaggarwal99/jarvis-ai-assistant",
+  "n": "OpenSource Voice Dictation Agent (Wispr Flow clone)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/88ba8b48b757.webp",
+  "http": 200,
+  "final": "https://github.com/akshayaggarwal99/jarvis-ai-assistant",
+  "title": "GitHub - akshayaggarwal99/jarvis-ai-assistant: Jarvis AI Assistant - Voice-powered AI assistant for Mac · GitHub"
+ },
+ {
+  "u": "https://github.com/pgosar/ChatGDB",
+  "n": "pgosar/ChatGDB",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/9e1e9041464e.webp",
+  "http": 200,
+  "final": "https://github.com/pgosar/ChatGDB",
+  "title": "GitHub - pgosar/ChatGDB: Harness the power of ChatGPT inside the GDB or LLDB debugger! · GitHub"
+ },
+ {
+  "u": "https://github.com/Lizonghang/prima.cpp",
+  "n": "prima.cpp",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 404"
+ },
+ {
+  "u": "https://github.com/StanGirard/quivr",
+  "n": "quivr",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/a301cdfa0832.webp",
+  "http": 200,
+  "final": "https://github.com/The-Vibe-Company/quivr",
+  "title": "GitHub - The-Vibe-Company/quivr: An open-source engine that turns continuous content streams into search and monitoring."
+ },
+ {
+  "u": "https://www.rember.com/",
+  "n": "Rember",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/6a0ff3bceffd.webp",
+  "http": 200,
+  "final": "https://www.rember.com/",
+  "title": "Rember — AI canvas for flashcards you will remember"
+ },
+ {
+  "u": "https://arxiv.org/abs/2311.17035",
+  "n": "Scalable Extraction of Training Data from (Production) Language Models",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/e9acf9fdfab9.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2311.17035",
+  "title": "[2311.17035] Scalable Extraction of Training Data from (Production) Language Models"
+ },
+ {
+  "u": "https://github.com/CloudOrc/SolidUI",
+  "n": "SolidUI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/742360c5ec41.webp",
+  "http": 200,
+  "final": "https://github.com/CloudOrc/SolidUI",
+  "title": "GitHub - CloudOrc/SolidUI: one sentence generates any graph · GitHub"
+ },
+ {
+  "u": "https://storm.genie.stanford.edu/",
+  "n": "STORM",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/b45f77717607.webp",
+  "http": 200,
+  "final": "https://storm.genie.stanford.edu/",
+  "title": "STORM"
+ },
+ {
+  "u": "https://github.com/huggingface/text-embeddings-inference",
+  "n": "Text-Embeddings-Inference",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/a3320d1f6aab.webp",
+  "http": 200,
+  "final": "https://github.com/huggingface/text-embeddings-inference",
+  "title": "GitHub - huggingface/text-embeddings-inference: A blazing fast inference solution for text embeddings models · GitHub"
+ },
+ {
+  "u": "https://informationisbeautiful.net/visualizations/the-rise-of-generative-ai-large-language-models-llms-like-chatgpt/",
+  "n": "The Rise of Generative AI Large Language Models (LLMs)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/abd80ee88be1.webp",
+  "http": 200,
+  "final": "https://informationisbeautiful.net/visualizations/the-rise-of-generative-ai-large-language-models-llms-like-chatgpt/",
+  "title": "The Rise of Generative AI Large Language Models (LLMs) like ChatGPT — Information is Beautiful"
+ },
+ {
+  "u": "https://transgate.ai/",
+  "n": "Transgate",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/2a59c30270b2.webp",
+  "http": 200,
+  "final": "https://transgate.ai/",
+  "title": "Transgate | AI Transcription & Translation | Pay-as-You-Go"
+ },
+ {
+  "u": "https://jykoh.com/vwa",
+  "n": "VisualWebArena",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/0475edfdcc30.webp",
+  "http": 200,
+  "final": "https://jykoh.com/vwa",
+  "title": "VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks"
+ },
+ {
+  "u": "https://trywilco.com/sierra",
+  "n": "Wilco Sierra",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 404"
+ },
+ {
+  "u": "https://github.com/steven2358/awesome-generative-ai",
+  "n": "steven2358/awesome-generative-ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/87831152da86.webp",
+  "http": 200,
+  "final": "https://github.com/steven2358/awesome-generative-ai",
+  "title": "GitHub - steven2358/awesome-generative-ai: A curated list of modern Generative Artificial Intelligence projects and serv"
+ },
+ {
+  "u": "https://writesonic.com/chat",
+  "n": "ChatSonic",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/31f213814a65.webp",
+  "http": 200,
+  "final": "https://writesonic.com/chat",
+  "title": "Chatsonic: Your AI Agent for AI Search Visibility"
+ },
+ {
+  "u": "https://bettersheets.co/google-sheets-formula-generator?ref=mahseema-awesome-ai-tools",
+  "n": "Google Sheets Formula Generator",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://marblism.com",
+  "n": "Marblism",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/bedc791b2eee.webp",
+  "http": 200,
+  "final": "https://www.marblism.com/",
+  "title": "Hire AI Employees - AI Workers That Run Your Business 24/7"
+ },
+ {
+  "u": "https://www.scenario.com/",
+  "n": "Scenario",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 429"
+ },
+ {
+  "u": "https://huggingface.co/spaces/reach-vb/2024-ai-timeline",
+  "n": "2024 AI Timeline",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/7daa157580ea.webp",
+  "http": 200,
+  "final": "https://huggingface.co/spaces/reach-vb/2024-ai-timeline",
+  "title": "2024 AI Timeline - a Hugging Face Space by reach-vb"
+ },
+ {
+  "u": "https://www.jonstokes.com/p/ai-agent-basics-lets-think-step-by",
+  "n": "AI Agent Basics: Let’s Think Step By Step - by Jon Stokes",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/e1a62551a5ac.webp",
+  "http": 200,
+  "final": "https://www.jonstokes.com/p/ai-agent-basics-lets-think-step-by",
+  "title": "AI Agent Basics: Let’s Think Step By Step - by Jon Stokes"
+ },
+ {
+  "u": "https://www.fabianmosele.com/ai-timeline",
+  "n": "AI Timeline",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/92be03a49124.webp",
+  "http": 200,
+  "final": "https://www.fabianmosele.com/ai-timeline",
+  "title": "AI Timeline - A history of image and video generative models — Fabian Mosele"
+ },
+ {
+  "u": "https://blog.youtube/inside-youtube/ai-and-music-experiment/",
+  "n": "An early look our AI Music experiment - YouTube Blog",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/bb996f2ca91e.webp",
+  "http": 200,
+  "final": "https://blog.youtube/inside-youtube/ai-and-music-experiment/",
+  "title": "An early look our AI Music experiment - YouTube Blog"
+ },
+ {
+  "u": "https://www.nber.org/papers/w32381",
+  "n": "Automated Social Science: Language Models as Scientist and Subjects | NBER",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/b4796772c468.webp",
+  "http": 200,
+  "final": "https://www.nber.org/papers/w32381",
+  "title": "Automated Social Science: Language Models as Scientist and Subjects | NBER"
+ },
+ {
+  "u": "https://base10.vc/research/generative-ai",
+  "n": "Base11 Research - generative-ai",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/303bd604ae61.webp",
+  "http": 200,
+  "final": "https://base10.vc/",
+  "title": "Home - Base10"
+ },
+ {
+  "u": "https://www.amazon.com/dp/9152799727?ref_=cm_sw_r_cp_ud_dp_W3ZHCD6QWM3DPPC0ARTT_1",
+  "n": "BUILD GPT: HOW AI WORKS",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/247275fde245.webp",
+  "http": 200,
+  "final": "https://www.amazon.com/dp/9152799727?lv=shuf&channelId=751&ref_=cm_sw_r_cp_ud_dp_W3ZHCD6QWM3DPPC0ARTT_1&plpRedirect=mhFallback",
+  "title": "BUILD GPT: HOW AI WORKS: Lidman Hillbom, Erik: 9789152799727: Amazon.com: Books"
+ },
+ {
+  "u": "https://www.vice.com/en/article/akex34/chatgpt-is-a-bullshit-generator-waging-class-war",
+  "n": "ChatGPT Is a Bullshit Generator Waging Class War",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/ca2c9777ab11.webp",
+  "http": 200,
+  "final": "https://www.vice.com/en/article/chatgpt-is-a-bullshit-generator-waging-class-war/",
+  "title": "ChatGPT Is a Bullshit Generator Waging Class War"
+ },
+ {
+  "u": "https://www.colossyan.com/",
+  "n": "Colossyan",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/88cbdc8802e5.webp",
+  "http": 200,
+  "final": "https://www.colossyan.com/",
+  "title": "Colossyan: Turn Any Source Into Training Videos & Courses"
+ },
+ {
+  "u": "https://ai-cultures.github.io/",
+  "n": "Cultures in AI/AI in Culture",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/a7d3fcc527f2.webp",
+  "http": 200,
+  "final": "https://ai-cultures.github.io/",
+  "title": "Cultures in AI/AI in Culture | A NeurIPS 2022 Workshop"
+ },
+ {
+  "u": "https://huggingface.co/deepseek-ai/DeepSeek-V2.5",
+  "n": "DeepSeek-V2.5",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/52ba80fc0505.webp",
+  "http": 200,
+  "final": "https://huggingface.co/deepseek-ai/DeepSeek-V2.5",
+  "title": "deepseek-ai/DeepSeek-V2.5 · Hugging Face"
+ },
+ {
+  "u": "https://blog.eladgil.com/p/early-days-of-ai",
+  "n": "Early days of AI - by Elad Gil",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/3dd318be1908.webp",
+  "http": 200,
+  "final": "https://blog.eladgil.com/p/early-days-of-ai",
+  "title": "Early days of AI (and AI Hype Cycle) - by Elad Gil"
+ },
+ {
+  "u": "https://www.featuredgpts.com/",
+  "n": "Featured GPTs",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/e3ae0c6ec868.webp",
+  "http": 200,
+  "final": "https://featuredgpts.com/",
+  "title": "Featured GPTs | List of Top 1% Best Useful Custom GPTs in GPT store"
+ },
+ {
+  "u": "https://microsoft.github.io/generative-ai-for-beginners/",
+  "n": "Generative AI for Beginners",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/799ab22c1d8a.webp",
+  "http": 200,
+  "final": "https://microsoft.github.io/generative-ai-for-beginners/#/",
+  "title": "Generative AI for Beginners"
+ },
+ {
+  "u": "https://gosh.app",
+  "n": "GOSH",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://gosh.app/"
+ },
+ {
+  "u": "https://helicone.ai/",
+  "n": "Helicone AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/61d3a75c99ad.webp",
+  "http": 200,
+  "final": "https://www.helicone.ai/",
+  "title": "Helicone / AI Gateway & LLM Observability"
+ },
+ {
+  "u": "https://www.deepmind.com/publications/improving-language-models-by-retrieving-from-trillions-of-tokens",
+  "n": "Improving language models by retrieving from trillions of tokens",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to deepmind.google"
+ },
+ {
+  "u": "https://github.com/joonspk-research/generative_agents",
+  "n": "joonspk-research/generativeagents - Generative Agents",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/807eb8da1c51.webp",
+  "http": 200,
+  "final": "https://github.com/joonspk-research/generative_agents",
+  "title": "GitHub - joonspk-research/generative_agents: Generative Agents: Interactive Simulacra of Human Behavior · GitHub"
+ },
+ {
+  "u": "https://txt.cohere.ai/llm-use-cases/",
+  "n": "Large Language Models and Where to Use Them: Part 1",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to cohere.com"
+ },
+ {
+  "u": "https://arize.com/blog-course/llm-evaluation-the-definitive-guide/",
+  "n": "LLM Evaluation: Everything You Need To Run, Benchmark Evals",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/4415974416e1.webp",
+  "http": 200,
+  "final": "https://arize.com/resources/llm-evaluation/",
+  "title": "LLM Evaluation: Methods, Metrics & Tools Compared | Arize"
+ },
+ {
+  "u": "https://darioamodei.com/machines-of-loving-grace",
+  "n": "Machines of Loving Grace - How AI Could Transform the World for the Better by Dario Amodei",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/caf0dd8ec12b.webp",
+  "http": 200,
+  "final": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "title": "Dario Amodei — Machines of Loving Grace"
+ },
+ {
+  "u": "https://github.com/microsoft/LMOps",
+  "n": "microsoft/LMOps",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/d783b0bd9dd3.webp",
+  "http": 200,
+  "final": "https://github.com/microsoft/LMOps",
+  "title": "GitHub - microsoft/LMOps: General technology for enabling AI capabilities w/ LLMs and MLLMs · GitHub"
+ },
+ {
+  "u": "https://thinkwee.top/multiagent_ebook/index.html",
+  "n": "Multi-Agent Research Outline",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/23bff58219dc.webp",
+  "http": 200,
+  "final": "https://thinkwee.top/multiagent_ebook/index.html",
+  "title": "Multi-Agent Research Outline"
+ },
+ {
+  "u": "https://docs.omniverse.nvidia.com/extensions/latest/ext_animal-explorer.html",
+  "n": "NVIDIA Omniverse AI Animal Explorer Extension",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "http://osmosis.studio/",
+  "n": "Osmosis.Studio",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Login, bot check or error page"
+ },
+ {
+  "u": "https://photoaistudio.com/",
+  "n": "PhotoAIStudio",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/7862060dd8bc.webp",
+  "http": 200,
+  "final": "https://www.photoaistudio.com/",
+  "title": "AI Photo Studio — Free AI Photoshoot & Video Generator | Photo AI Studio™"
+ },
+ {
+  "u": "https://www.promptbox.ai/",
+  "n": "Prompt Box",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/4f672ec24e68.webp",
+  "http": 200,
+  "final": "https://www.promptbox.ai/",
+  "title": "PromptBox"
+ },
+ {
+  "u": "https://huggingface.co/Qwen/Qwen-VL",
+  "n": "Qwen-VL-7B",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/5691bbeba404.webp",
+  "http": 200,
+  "final": "https://huggingface.co/Qwen/Qwen-VL",
+  "title": "Qwen/Qwen-VL · Hugging Face"
+ },
+ {
+  "u": "https://www.pinecone.io/learn/series/rag/rerankers/",
+  "n": "Rerankers and Two-Stage Retrieval | Pinecone",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/d623ba285af5.webp",
+  "http": 200,
+  "final": "https://www.pinecone.io/learn/series/rag/rerankers/",
+  "title": "Rerankers and Two-Stage Retrieval | Pinecone"
+ },
+ {
+  "u": "https://github.com/screenpipe/screenpipe",
+  "n": "Screenpipe",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/39550f8038b1.webp",
+  "http": 200,
+  "final": "https://github.com/screenpipe/screenpipe",
+  "title": "GitHub - screenpipe/screenpipe: YC (S26) | Screenpipe finds the work worth automating | Continuously record computer wor"
+ },
+ {
+  "u": "https://speech.microsoft.com/portal",
+  "n": "Speech Studio - Microsoft Azure",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/4ccdac50bcbf.webp",
+  "http": 200,
+  "final": "https://speech.microsoft.com/portal",
+  "title": "Speech Studio"
+ },
+ {
+  "u": "https://summara.io/",
+  "n": "Summara",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to veteranstalent.io"
+ },
+ {
+  "u": "https://piszek.com/2023/08/28/aikea-effect/",
+  "n": "The AIKEA Effect",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 403"
+ },
+ {
+  "u": "https://www.turingpost.com/p/llmshistory3",
+  "n": "There Would Have Been No LLMs Without This (episode#3 in the History series)",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/c73dfb662266.webp",
+  "http": 200,
+  "final": "https://www.turingpost.com/p/llmshistory3",
+  "title": "There Would Have Been No LLMs Without This (History of LLMs #3)"
+ },
+ {
+  "u": "https://studio.tune.app/",
+  "n": "Tune Studio",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://studio.tune.app/"
+ },
+ {
+  "u": "https://we-math.github.io/",
+  "n": "We-Math",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/7da09288b18b.webp",
+  "http": 200,
+  "final": "https://we-math.github.io/",
+  "title": "We-Math"
+ },
+ {
+  "u": "https://www.bustbright.com/product/words-are-images-7-week-online-class-starting-october-24th-2022-/331",
+  "n": "Words are Images | BustBright - Machine Learning Art",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/1b46166c06bc.webp",
+  "http": 200,
+  "final": "https://www.bustbright.com/product/words-are-images-7-week-online-class-starting-october-24th-2022-/331",
+  "title": "Words are Images (7-week Online class starting October 24th, 2022) | BustBright - Machine Learning Art"
+ },
+ {
+  "u": "https://aidungeon.io/",
+  "n": "AI Dungeon",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to aidungeon.com"
+ },
+ {
+  "u": "https://www.cogram.com/",
+  "n": "Cogram",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/f7a2bf330424.webp",
+  "http": 200,
+  "final": "https://cogram.com/",
+  "title": "Cogram | AI agents for architects and engineers"
+ },
+ {
+  "u": "https://groq.com/",
+  "n": "Groq",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/e97a3251bcd3.webp",
+  "http": 200,
+  "final": "https://groq.com/",
+  "title": "Groq | Fast, Secure, Reliable AI Infrastructure"
+ },
+ {
+  "u": "https://www.gomoonbeam.com/",
+  "n": "Moonbeam",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/fc287543b9f0.webp",
+  "http": 200,
+  "final": "https://www.gomoonbeam.com/",
+  "title": "Moonbeam - Never write from scratch again."
+ },
+ {
+  "u": "https://socialsonic.com",
+  "n": "Socialsonic",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/d8502194d19f.webp",
+  "http": 200,
+  "final": "https://socialsonic.com/",
+  "title": "Socialsonic: AI LinkedIn Growth Platform"
+ },
+ {
+  "u": "https://notes.aimodels.fyi/a-dive-into-line-detection-image-transformation-and-much-more-with/",
+  "n": "A Beginner's Guide to Line Detection and Image Transformation with ControlNet",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/60a474f3bcca.webp",
+  "http": 200,
+  "final": "https://notes.aimodels.fyi/a-dive-into-line-detection-image-transformation-and-much-more-with/",
+  "title": "A Beginner's Guide to Line Detection and Image Transformation with ControlNet"
+ },
+ {
+  "u": "https://petergabriel.com/news/ai-competition-statement/",
+  "n": "AI competition statement",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/bdc6466a0140.webp",
+  "http": 200,
+  "final": "https://petergabriel.com/news/ai-competition-statement/",
+  "title": "AI competition statement - PeterGabriel.com"
+ },
+ {
+  "u": "https://www.aivoicegenerator.org",
+  "n": "AI Voice Generator",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/02d6e9af0c86.webp",
+  "http": 200,
+  "final": "https://www.aivoicegenerator.org/",
+  "title": "AI Voice Generator: Free text-to-speech AI voice over generator"
+ },
+ {
+  "u": "https://anki-decks.com",
+  "n": "AnkiDecks AI",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/203e891a5df3.webp",
+  "http": 200,
+  "final": "https://anki-decks.com/",
+  "title": "AI Anki Flashcard Generator – Free & Online | AnkiDecks"
+ },
+ {
+  "u": "https://github.com/joylarkin/Awesome-AI-Market-Maps",
+  "n": "Awesome AI Market Maps",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/afbc74e8d13e.webp",
+  "http": 200,
+  "final": "https://github.com/joylarkin/Awesome-AI-Market-Maps",
+  "title": "GitHub - joylarkin/Awesome-AI-Market-Maps: An Awesome List of 500+ AI Market Maps from 2026 and 2025. · GitHub"
+ },
+ {
+  "u": "https://www.washingtonpost.com/world/2023/08/28/scale-ai-remotasks-philippines-artificial-intelligence/",
+  "n": "Behind the AI boom, an army of overseas workers in ‘digital sweatshops’ | The Washington Post",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.washingtonpost.com/world/2023/08/28/scale-ai-remotasks-philippines-artificial-intelligence/"
+ },
+ {
+  "u": "https://github.com/camenduru/stable-diffusion-webui-colab",
+  "n": "camenduru/stable-diffusion-webui-colab",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/16ff2ca89600.webp",
+  "http": 200,
+  "final": "https://github.com/camenduru/stable-diffusion-webui-colab",
+  "title": "GitHub - camenduru/stable-diffusion-webui-colab: stable diffusion webui colab · GitHub"
+ },
+ {
+  "u": "https://github.com/mmabrouk/chatgpt-wrapper",
+  "n": "chatgpt-wrapper",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/9701de767005.webp",
+  "http": 200,
+  "final": "https://github.com/llm-workflow-engine/llm-workflow-engine",
+  "title": "GitHub - llm-workflow-engine/llm-workflow-engine: Power CLI and Workflow manager for LLMs (core package) · GitHub"
+ },
+ {
+  "u": "https://rank.opencompass.org.cn",
+  "n": "CompassRank",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/ef8a7050fb12.webp",
+  "http": 200,
+  "final": "https://rank.opencompass.org.cn/leaderboard/llm",
+  "title": "OpenCompass司南 - 评测榜单"
+ },
+ {
+  "u": "https://openai.com/blog/dall-e-2/",
+  "n": "DALL·E 2",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/9780fadcad79.webp",
+  "http": 200,
+  "final": "https://openai.com/index/dall-e-2/",
+  "title": "DALL·E 2 | OpenAI"
+ },
+ {
+  "u": "https://www.deepstory.ai/",
+  "n": "DeepStory",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "HTTP 429"
+ },
+ {
+  "u": "https://ai.meta.com/blog/ego-exo4d-video-learning-perception/",
+  "n": "Ego-Exo4D",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/7fc84b8528a5.webp",
+  "http": 200,
+  "final": "https://ai.meta.com/blog/ego-exo4d-video-learning-perception/",
+  "title": "Introducing Ego-Exo4D: A foundational dataset for research on video learning and multimodal perception"
+ },
+ {
+  "u": "https://www.firmos.ai/",
+  "n": "FirmOS",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/46086df51b89.webp",
+  "http": 200,
+  "final": "https://www.firmos.ai/",
+  "title": "FirmOS – The Smartest Way to Scale Your Accounting Firm"
+ },
+ {
+  "u": "https://amzn.to/3GUlRng",
+  "n": "Generative AI with LangChain: Build large language model (LLM) apps with Python, ChatGPT, and other LLMs",
+  "checked": "2026-12-03",
+  "status": "failed",
+  "reason": "Redirected off-site to amazon.com"
+ },
+ {
+  "u": "https://github.com/mshumer/gpt-prompt-engineer",
+  "n": "GPT Prompt Engineer",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/9d127d91e444.webp",
+  "http": 200,
+  "final": "https://github.com/mshumer/gpt-prompt-engineer",
+  "title": "GitHub - mshumer/gpt-prompt-engineer · GitHub"
+ },
+ {
+  "u": "https://newleftreview.org/issues/ii140/articles/hito-steyerl-mean-images",
+  "n": "Hito Steyerl, Mean Images, NLR 140/141, March–June 2023",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/805077deec5e.webp",
+  "http": 200,
+  "final": "https://newleftreview.org/issues/ii140/articles/hito-steyerl-mean-images",
+  "title": "Hito Steyerl, Mean Images, NLR 140/141, March–June 2023"
+ },
+ {
+  "u": "https://www.theverge.com/features/23764584/ai-artificial-intelligence-data-notation-labor-scale-surge-remotasks-openai-chatbots?s=08",
+  "n": "Inside the AI Factory: the humans that make tech seem human - The Verge",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/ec2ac13ebc40.webp",
+  "http": 200,
+  "final": "https://www.theverge.com/features/23764584/ai-artificial-intelligence-data-notation-labor-scale-surge-remotasks-openai-chatbots?s=08",
+  "title": "Inside the AI Factory: the humans that make tech seem human | The Verge"
+ },
+ {
+  "u": "https://github.com/longevity-genie/just-chat",
+  "n": "Just-Chat",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/9eab61d2433c.webp",
+  "http": 200,
+  "final": "https://github.com/longevity-genie/just-chat",
+  "title": "GitHub - longevity-genie/just-chat: Make your LLM agent and chat with it simple and fast! · GitHub"
+ },
+ {
+  "u": "https://www.pinecone.io/learn/",
+  "n": "Learning Center | Pinecone",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/8aeb2a90b395.webp",
+  "http": 200,
+  "final": "https://www.pinecone.io/learn/",
+  "title": "Learn | Pinecone"
+ },
+ {
+  "u": "https://bbycroft.net/llm",
+  "n": "LLM Visualization",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/b1cb0ed597a4.webp",
+  "http": 200,
+  "final": "https://bbycroft.net/llm",
+  "title": "LLM Visualization"
+ },
+ {
+  "u": "https://www.magicpatterns.com/",
+  "n": "Magic Patterns",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/9bf28b731eb5.webp",
+  "http": 200,
+  "final": "https://www.magicpatterns.com/",
+  "title": "The Design Layer of Your Software Factory | Magic Patterns"
+ },
+ {
+  "u": "https://arxiv.org/abs/2305.17066",
+  "n": "Mindstorms in Natural Language-Based Societies of Mind",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/e6f26a35d3a6.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2305.17066",
+  "title": "[2305.17066] Mindstorms in Natural Language-Based Societies of Mind"
+ },
+ {
+  "u": "https://huggingface.co/spaces/facebook/MusicGen",
+  "n": "MusicGen",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/fa3d2d16368d.webp",
+  "http": 200,
+  "final": "https://huggingface.co/spaces/facebook/MusicGen",
+  "title": "MusicGen - a Hugging Face Space by facebook"
+ },
+ {
+  "u": "https://arxiv.org/abs/2402.00838",
+  "n": "OLMo: Accelerating the Science of Language Models",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/da722e1df4cb.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2402.00838",
+  "title": "[2402.00838] OLMo: Accelerating the Science of Language Models"
+ },
+ {
+  "u": "https://www.owlbot.ai/",
+  "n": "Owlbot",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/1c88a08dd294.webp",
+  "http": 200,
+  "final": "https://www.owlbot.ai/",
+  "title": "Owlbot.ai | One of the most advanced AI Chatbot platforms in the world"
+ },
+ {
+  "u": "https://pictory.ai/",
+  "n": "Pictory",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/65d0eee2e670.webp",
+  "http": 200,
+  "final": "https://pictory.ai/",
+  "title": "Pictory: Your AI Video Agent and AI Video Generator"
+ },
+ {
+  "u": "https://arxiv.org/abs/2303.09522",
+  "n": "Prompt+",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/073400ea3c38.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2303.09522",
+  "title": "[2303.09522] P+: Extended Textual Conditioning in Text-to-Image Generation"
+ },
+ {
+  "u": "https://github.com/explodinggradients/ragas",
+  "n": "Ragas",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/55bdc77bee05.webp",
+  "http": 200,
+  "final": "https://github.com/vibrantlabsai/ragas",
+  "title": "GitHub - vibrantlabsai/ragas: Supercharge Your LLM Application Evaluations 🚀 · GitHub"
+ },
+ {
+  "u": "https://arxiv.org/abs/2312.10997",
+  "n": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/bfdd1c0c0606.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/2312.10997",
+  "title": "[2312.10997] Retrieval-Augmented Generation for Large Language Models: A Survey"
+ },
+ {
+  "u": "https://labs.scale.com/leaderboard",
+  "n": "SEAL LLM Leaderboard",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/950159e7437c.webp",
+  "http": 200,
+  "final": "https://labs.scale.com/leaderboard",
+  "title": "AI Model Leaderboards & Benchmarks | Scale Labs"
+ },
+ {
+  "u": "https://stability.ai/blog/stable-animation-sdk",
+  "n": "Stable Animation SDK",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/89409d9001ea.webp",
+  "http": 200,
+  "final": "https://stability.ai/news-updates/stable-animation-sdk",
+  "title": "Stability AI releases Stable Animation SDK, a powerful text-to-animation tool for developers. — Stability AI"
+ },
+ {
+  "u": "https://svgstud.io/",
+  "n": "SVGStud.io",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/7231dd95620a.webp",
+  "http": 200,
+  "final": "https://svgstud.io/main.html",
+  "title": "AI-powered SVG Generator, SVG Editor, and SVG Bundles | SVGStud.io"
+ },
+ {
+  "u": "http://aibox.ruc.edu.cn/zws/index.htm",
+  "n": "The Chinese Book for Large Language Models",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/c7d57fee0688.webp",
+  "http": 200,
+  "final": "http://aibox.ruc.edu.cn/zws/index.htm",
+  "title": "AI Box | 大语言模型"
+ },
+ {
+  "u": "https://lifearchitect.ai/timeline/",
+  "n": "Timeline of AI and language models",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/23a9901bf982.webp",
+  "http": 200,
+  "final": "https://lifearchitect.ai/timeline/",
+  "title": "Timeline of AI and language models – Dr Alan D. Thompson – LifeArchitect.ai"
+ },
+ {
+  "u": "https://arxiv.org/abs/1802.03426",
+  "n": "UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/f5bf207b9eab.webp",
+  "http": 200,
+  "final": "https://arxiv.org/abs/1802.03426",
+  "title": "[1802.03426] UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction"
+ },
+ {
+  "u": "https://wandb.ai/site/solutions/llmops",
+  "n": "Weights & Biases",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/870e07ffb2c8.webp",
+  "http": 200,
+  "final": "https://wandb.ai/site/weave/",
+  "title": "W&B Weave: Observability for production agents​"
+ },
+ {
+  "u": "https://huggingface.co/collections/01-ai/yi-15-2024-05-663f3ecab5f815a3eaca7ca8",
+  "n": "Yi1.5-6|9|34B",
+  "checked": "2026-12-03",
+  "status": "captured",
+  "image": "assets/previews/ai-tools-llm-apps/7edc2a185567.webp",
+  "http": 200,
+  "final": "https://huggingface.co/collections/01-ai/yi-15-2024-05",
+  "title": "Yi-1.5 (2024/05) - a 01-ai Collection"
  }
 ]
