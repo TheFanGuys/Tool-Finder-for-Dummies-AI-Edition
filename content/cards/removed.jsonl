@@ -5,3 +5,25 @@
 {"u": "https://prompts.chat/prompts/new", "n": "prompts.chat/prompts/new", "c": "Prompts & instructions", "why": "prompts.chat 'create a prompt' form page; the prompts.chat library card covers the site.", "file": "prompts-guides.json"}
 {"u": "https://www.promptingguide.ai/services", "n": "services", "c": "Prompts & instructions", "why": "Sales page for DAIR.AI training services; not a learning resource itself.", "file": "prompts-guides.json"}
 {"u": "https://code.visualstudio.com/docs/getstarted/settings", "n": "VS Code Settings", "c": "Prompts & instructions", "why": "General VS Code settings documentation; not AI-specific.", "file": "prompts-guides.json"}
+{"u": "https://sharegpt.com/", "n": "ShareGPT", "c": "AI tools & LLM apps", "why": "ShareGPT is shut down; the site says to use OpenAI's built-in sharing instead.", "file": "ai-tools-01.json"}
+{"u": "https://rentry.org/sdmodels", "n": "Stable Diffusion Models", "c": "AI tools & LLM apps", "why": "Page no longer exists (404).", "file": "ai-tools-01.json"}
+{"u": "https://aispect.io/?ref=mahseema-awesome-ai-tools", "n": "Aispect", "c": "AI tools & LLM apps", "why": "Domain now shows an auction 'domain for sale' page; the tool is gone.", "file": "ai-tools-01.json"}
+{"u": "https://www.getalpaca.io/", "n": "Alpaca", "c": "AI tools & LLM apps", "why": "Domain now hosts an unrelated online-casino site; the original AI tool is gone.", "file": "ai-tools-01.json"}
+{"u": "https://github.com/f/awesome-chatgpt-prompts", "n": "Awesome ChatGPT Prompts", "c": "AI tools & LLM apps", "why": "Duplicate: this old address redirects to the same prompts.chat GitHub project already listed.", "file": "ai-tools-01.json"}
+{"u": "https://www.chatbotui.com/", "n": "Chatbot UI", "c": "AI tools & LLM apps", "why": "Site returns 404; the project's hosted app is gone.", "file": "ai-tools-01.json"}
+{"u": "https://github.com/TiesdeKok/chat-gpt-jupyter-extension", "n": "ChatGPT for Jupyter", "c": "AI tools & LLM apps", "why": "Archived since 2023; the author recommends using a different extension.", "file": "ai-tools-01.json"}
+{"u": "https://www.clickable.so/", "n": "Clickable", "c": "AI tools & LLM apps", "why": "Site returns a Cloudflare 526 error (broken secure connection).", "file": "ai-tools-01.json"}
+{"u": "https://dittto.ai", "n": "Dittto.ai", "c": "AI tools & LLM apps", "why": "Site returns 404; the tool is gone.", "file": "ai-tools-02.json"}
+{"u": "https://beta.dreamstudio.ai/", "n": "DreamStudio", "c": "AI tools & LLM apps", "why": "Link no longer opens DreamStudio; it now goes to an unrelated 'Brand Studio' page.", "file": "ai-tools-02.json"}
+{"u": "https://fairytailai.com/", "n": "FairyTailAI", "c": "AI tools & LLM apps", "why": "Domain now hosts an unrelated online gambling site; the original tool is gone.", "file": "ai-tools-02.json"}
+{"u": "https://www.genshare.io/", "n": "GenShare", "c": "AI tools & LLM apps", "why": "Domain now hosts an unrelated online gambling site; the original tool is gone.", "file": "ai-tools-02.json"}
+{"u": "https://gummysearch.com/?ref=mahseema-awesome-ai-tools", "n": "GummySearch", "c": "AI tools & LLM apps", "why": "Product isn't currently available; the site only shows a 'coming soon' signup for version 2.0.", "file": "ai-tools-02.json"}
+{"u": "https://lemmy.co/?ref=mahseema-awesome-ai-tools", "n": "Lemmy", "c": "AI tools & LLM apps", "why": "Site doesn't respond; the tool appears to be gone.", "file": "ai-tools-02.json"}
+{"u": "https://lex.page/", "n": "Lex", "c": "AI tools & LLM apps", "why": "Lex is no longer accepting new customers, so new visitors can't use it.", "file": "ai-tools-02.json"}
+{"u": "https://www.loopinhq.com/", "n": "Loopin AI", "c": "AI tools & LLM apps", "why": "Site only shows a 'launching soon' placeholder; there's no product to use.", "file": "ai-tools-02.json"}
+{"u": "https://animalai.co/", "n": "AnimalAI", "c": "AI tools & LLM apps", "why": "Domain is for sale; the tool is gone.", "file": "hijacked-removals.json"}
+{"u": "https://orbic.ai/", "n": "OrbicAI", "c": "AI tools & LLM apps", "why": "Domain is for sale; the tool is gone.", "file": "hijacked-removals.json"}
+{"u": "https://roomreinvented.com", "n": "Room Reinvented", "c": "AI tools & LLM apps", "why": "Site only shows a \"Coming Soon\" placeholder.", "file": "hijacked-removals.json"}
+{"u": "https://www.usejackai.com", "n": "Jack AI", "c": "AI tools & LLM apps", "why": "Domain is parked at a registrar; the tool is gone.", "file": "hijacked-removals.json"}
+{"u": "https://dreamlike.art/", "n": "dreamlike.art", "c": "AI tools & LLM apps", "why": "Domain now hosts an unrelated online gambling site.", "file": "hijacked-removals.json"}
+{"u": "https://summara.io/", "n": "Summara", "c": "AI tools & LLM apps", "why": "Domain now hosts an unrelated gambling-prediction site.", "file": "hijacked-removals.json"}
