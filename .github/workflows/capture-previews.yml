@@ -67,11 +67,12 @@ jobs:
           done
           mapfile -t CATS < <(grep -v '^\s*$' content/previews/REQUEST.txt)
           python -u scripts/ai/capture_previews.py "${CATS[@]}" --merge
+          python scripts/ai/bump_data_version.py
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/previews content/previews deep-library.json
+          git add assets/previews content/previews deep-library.json index.html deep-library.html
           git diff --cached --quiet && exit 0
           git commit -m "Add real page screenshots to cards"
           git pull --rebase origin card-rewrite && git push

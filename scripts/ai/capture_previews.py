@@ -28,6 +28,9 @@ CHALLENGE = re.compile(r"just a moment|attention required|access denied|verify y
                        r"sign in to continue|log in to continue|enable javascript and cookies", re.I)
 
 
+TEMPORARY = re.compile(r"Timeout|HTTP 429|HTTP 5\d\d|mostly blank|almost no content|closed|ERR_CONNECTION|ERR_TIMED_OUT", re.I)
+
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
@@ -132,21 +135,45 @@ def main():
             todo = None
         if todo is None:
             todo = [r for r in rows if r["c"] == cat and not r.get("i")
-                    and (retry or report.get(r["u"], {}).get("status") != "failed")][:limit]
+                    and (report.get(r["u"], {}).get("status") != "failed"
+                         or (retry and TEMPORARY.search(report[r["u"]].get("reason", ""))))][:limit]
             if shard:
                 k, n = map(int, shard.split("/"))
                 todo = todo[k::n]
         print(f"{cat}: {len(todo)} to capture")
         hashes = {}
         with (sync_playwright() if todo else _Nothing()) as pw:
-            browser = pw.chromium.launch() if todo else None
-            ctx = browser and browser.new_context(viewport={"width": 1280, "height": 800}, device_scale_factor=1,
-                                      locale="en-US", accept_downloads=False,
-                                      user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-                                                 "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
+            browser = ctx = None
+
+            def fresh():
+                # (Re)start the browser; a heavy page can crash it, so recover instead of stopping.
+                nonlocal_state["n"] = 0
+                for x in (nonlocal_state.get("ctx"), nonlocal_state.get("browser")):
+                    try:
+                        x and x.close()
+                    except Exception:
+                        pass
+                b = pw.chromium.launch(args=["--disable-dev-shm-usage"])
+                c = b.new_context(viewport={"width": 1280, "height": 800}, device_scale_factor=1,
+                                  locale="en-US", accept_downloads=False,
+                                  user_agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                                             "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
+                nonlocal_state.update(browser=b, ctx=c)
+                return b, c
+
+            nonlocal_state = {}
+            if todo:
+                browser, ctx = fresh()
             for n, r in enumerate(todo, 1):
                 u = r["u"]
-                page = ctx.new_page()
+                nonlocal_state["n"] = nonlocal_state.get("n", 0) + 1
+                if nonlocal_state["n"] > 40:  # fresh browser every 40 pages keeps memory in check
+                    browser, ctx = fresh()
+                try:
+                    page = ctx.new_page()
+                except Exception:
+                    browser, ctx = fresh()
+                    page = ctx.new_page()
                 entry = {"u": u, "n": r["n"], "checked": time.strftime("%Y-%m-%d")}
                 try:
                     im, status, final, title = capture(page, u)
@@ -165,12 +192,18 @@ def main():
                 except Exception as e:
                     entry.update(status="failed", reason=str(e).splitlines()[0][:200])
                 finally:
-                    page.close()
+                    try:
+                        page.close()
+                    except Exception:
+                        browser, ctx = fresh()
                 report[u] = entry
                 print(f"[{n}/{len(todo)}] {entry['status']:8} {u[:90]} {entry.get('reason', '')}")
                 time.sleep(0.5)
-            if browser:
-                browser.close()
+            if nonlocal_state.get("browser"):
+                try:
+                    nonlocal_state["browser"].close()
+                except Exception:
+                    pass
         if shard:
             done = [report[r["u"]] for r in todo]
             (rep_dir / f"{cs}.shard-{shard.split('/')[0]}.json").write_text(json.dumps(done, indent=1, ensure_ascii=False), encoding="utf-8")
