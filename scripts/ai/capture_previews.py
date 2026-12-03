@@ -28,6 +28,24 @@ CHALLENGE = re.compile(r"just a moment|attention required|access denied|verify y
                        r"sign in to continue|log in to continue|enable javascript and cookies", re.I)
 
 
+# Signs that a domain expired and now shows something unrelated: gambling, adult, parked or for-sale pages.
+STRONG = re.compile(r"\bcasino|slot online|\bjudi\b|togel|\bgacor\b|bocoran|paito|prediksi|game b[aà]i|"
+                    r"domain (is )?for sale|buy this domain|this domain (may be|is) for sale|domain name like this|"
+                    r"registered at namecheap|for sale \| spaceship|hugedomains|parked free|sportsbook|\bporn|\bxxx\b", re.I)
+WEAK = re.compile(r"^(coming soon|launching soon|under construction|website coming soon)\b|\bslots?\b|\bbetting\b", re.I)
+
+
+def looks_hijacked(url, title, body):
+    title, body = (title or "").strip(), (body or "").strip()
+    if STRONG.search(title) or STRONG.search(body[:1500]):
+        return True
+    if WEAK.search(title):
+        return True
+    t = title.lower().removeprefix("www.")
+    # Title is just the bare domain and the page says almost nothing: typical parked or placeholder page.
+    return bool(t) and t == host(url) and 0 < len(body) < 300
+
+
 TEMPORARY = re.compile(r"Timeout|HTTP 429|HTTP 5\d\d|mostly blank|almost no content|closed|ERR_CONNECTION|ERR_TIMED_OUT", re.I)
 
 
@@ -73,6 +91,8 @@ def capture(page, url):
         raise ValueError(f"Redirected off-site to {host(final)}")
     if CHALLENGE.search(title) or CHALLENGE.search(body[:400]):
         raise ValueError("Login, bot check or error page")
+    if looks_hijacked(url, title, body):
+        raise ValueError("Domain looks parked, for sale, unfinished or taken over by an unrelated site")
     if len(body.strip()) < 60:
         raise ValueError("Page shows almost no content")
     # GitHub: close cookie/sign-in banners so the file or README is visible.

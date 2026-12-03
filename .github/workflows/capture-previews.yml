@@ -67,6 +67,7 @@ jobs:
           done
           mapfile -t CATS < <(grep -v '^\s*$' content/previews/REQUEST.txt)
           python -u scripts/ai/capture_previews.py "${CATS[@]}" --merge
+          python scripts/ai/flag_hijacked.py
           python scripts/ai/bump_data_version.py
       - name: Commit
         run: |
