@@ -24,7 +24,18 @@ def destination(source, final, status, title, body):
     if re.search(r'just a moment|access denied|page not found|verify you are human|sign in|log in|captcha',title,re.I) or re.search(r'^(verify you are human|checking your browser|access denied)',body.strip(),re.I): raise ValueError('Challenge, login or error page')
     if len(body.strip())<40: raise ValueError('Insufficient visible content')
 def load(root):
-    html=(root/'index.html').read_text(); m=re.search(r'<script\b[^>]*\bid=[\"\']resource-data[\"\'][^>]*>(.*?)</script>',html,re.S); return json.loads(m.group(1))
+    html=(root/'index.html').read_text(); m=re.search(r'<script\b[^>]*\bid=[\"\']resource-data[\"\'][^>]*>(.*?)</script>',html,re.S); rows=json.loads(m.group(1))
+    def read(name, default):
+        p=root/name
+        return json.loads(p.read_text()) if p.exists() else default
+    broken=read('audit/broken-links.json',{})
+    audit=read('link-audit.json',{})
+    images=read('imported-preview-map.json',{})
+    rows=[r for r in rows if not broken.get(r['url'])]
+    for r in read('deep-library.json',[]):
+        if broken.get(r['u']) or audit.get(r['u'],{}).get('status')=='broken': continue
+        rows.append(dict(name=r['n'],url=r['u'],category=r['c'],origin='imported',preview=r.get('i') or (images.get(r['u']) if r['c']=='Maps & GeoJSON' else None),imagePending=bool(r.get('x'))))
+    return rows
 def local(root,p):
     if not isinstance(p,str) or not p.startswith('assets/'): return None
     f=(root/p).resolve(); return f if f.is_relative_to(root.resolve()) and f.is_file() else None
@@ -61,7 +72,9 @@ def run(args):
             k=identity(row); old=records.get(k,{}); p=local(root,row.get('preview')); base={**{x:row.get(x) for x in ('name','url','category')},'id':k,'previousPreview':row.get('preview'),'editorialApproved':False,'checkedAt':datetime.now(timezone.utc).isoformat()}
             if p:
                 ev=evidence.get((row['name'],row['url'],row.get('preview')))
-                save(k,{**base,'status':'preserved_verified' if ev else 'preserved_unverified','image':row['preview'],'reason':'Existing image retained; audit match' if ev else 'Existing image retained; provenance needs review'}); continue
+                # Only explicitly selected, non-evidenced SVG placeholders may be replaced.
+                if ev or not getattr(args,'replace_svg',False) or p.suffix.lower()!='.svg' or row.get('previewKind')=='source' or 'actual source' in row.get('accessNote','').lower():
+                    save(k,{**base,'status':'preserved_verified' if ev else 'preserved_unverified','image':row['preview'],'reason':'Existing image retained; audit match' if ev else 'Existing image retained; provenance needs review'}); continue
             if old.get('status')=='captured' and (out/(k+'.webp')).is_file() and digest((out/(k+'.webp')).read_bytes())==old.get('sha256'): continue
             if old.get('status') in ('unavailable','duplicate') and not args.retry: continue
             if count>=args.limit: break
@@ -90,6 +103,6 @@ def run(args):
         browser.close()
     print(json.dumps({'attempted':count,'records':len(records),'statusCounts':{s:sum(v['status']==s for v in records.values()) for s in sorted({v['status'] for v in records.values()})}},indent=2))
 if __name__=='__main__':
-    p=argparse.ArgumentParser(); p.add_argument('--root',required=True); p.add_argument('--out',required=True); p.add_argument('--category',action='append'); p.add_argument('--limit',type=int,default=25); p.add_argument('--delay',type=float,default=3); p.add_argument('--distance',type=int,default=4); p.add_argument('--retry',action='store_true'); p.add_argument('--chrome'); a=p.parse_args();
+    p=argparse.ArgumentParser(); p.add_argument('--root',required=True); p.add_argument('--out',required=True); p.add_argument('--category',action='append'); p.add_argument('--limit',type=int,default=25); p.add_argument('--delay',type=float,default=3); p.add_argument('--distance',type=int,default=4); p.add_argument('--retry',action='store_true'); p.add_argument('--replace-svg',action='store_true'); p.add_argument('--chrome'); a=p.parse_args();
     if a.limit<1 or a.delay<1 or not 0<=a.distance<=64: p.error('Invalid limit, delay or distance')
     run(a)
