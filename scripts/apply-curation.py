@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent
-page = root / 'index.html'
+page = root / 'classic.html'
 source = page.read_text()
 match = re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)', source, re.S)
 if not match:

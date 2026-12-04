@@ -20,7 +20,7 @@ jobs:
           from pathlib import Path
           import json,re
           raw=Path('assets/voice-projects/elevenlabs-night-sky.webp').read_bytes(); assert raw[:4]==b'RIFF' and raw[8:12]==b'WEBP' and len(raw)>100000
-          s=Path('index.html').read_text();m=re.search(r'<script id="resource-data" type="application/json">(.*?)</script>',s,re.S)
+          s=Path('classic.html').read_text();m=re.search(r'<script id="resource-data" type="application/json">(.*?)</script>',s,re.S)
           a=[x for x in json.loads(m.group(1)) if x['name']=='ElevenLabs'];assert len(a)==1
           assert a[0]['preview']=='assets/voice-projects/elevenlabs-night-sky.webp'
           rows=json.load(open('deep-library.json'));assert len(rows)==10216
@@ -31,7 +31,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git rm -r scripts/elevenlabs-image-b64
-          git add index.html deep-library.json CONTINUATION-PLAN.md assets/voice-projects/elevenlabs-night-sky.webp
+          git add classic.html deep-library.json CONTINUATION-PLAN.md assets/voice-projects/elevenlabs-night-sky.webp
           git diff --cached --check
           git commit -m 'Replace generic ElevenLabs preview with narrated project'
           git push

@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
-index = root / 'index.html'
+index = root / 'classic.html'
 source = index.read_text()
 match = re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)', source, re.S)
 rows = json.loads(match.group(2))

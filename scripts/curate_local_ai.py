@@ -1,7 +1,7 @@
 """Curate Local AI tools for an offline-first newcomer."""
 import json,re
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[1];PAGE=ROOT/'index.html'
+ROOT=Path(__file__).resolve().parents[1];PAGE=ROOT/'classic.html'
 # kind, description, first project, steps, requirements, illustration title
 ROWS={
 'Ollama':('desktop','A desktop app and local service for downloading and running AI models on your computer. It also offers optional cloud models.','A private chat to outline a weekend trip.','Install Ollama on a supported computer. Choose a small model marked for local use, download it on Wi-Fi, run it in the app or terminal, then disconnect and ask the same question to confirm it works offline.','Computer required. Model files can take several gigabytes; choose local, not cloud, for offline use.','Offline trip planner'),

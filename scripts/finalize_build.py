@@ -1,7 +1,7 @@
 """Install fallback-reader captures and remove retired coding services."""
 import json,re
 from pathlib import Path
-root=Path(__file__).resolve().parents[1];p=root/'index.html';h=p.read_text()
+root=Path(__file__).resolve().parents[1];p=root/'classic.html';h=p.read_text()
 m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',h,re.S)
 rows=json.loads(m.group(2)); audit_path=root/'audit/build-captures.json';audit=json.loads(audit_path.read_text())
 screens={'Lovable':('lovable','https://lovable.dev/'),'Replit':('replit','https://replit.com/'),'Codex by OpenAI':('codex','https://openai.com/codex/')}

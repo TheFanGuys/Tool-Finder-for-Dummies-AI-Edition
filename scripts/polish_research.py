@@ -1,7 +1,7 @@
 """Remove duplicate Research copy and show verified source status."""
 import json,re
 from pathlib import Path
-p=Path(__file__).resolve().parents[1]/'index.html';h=p.read_text();m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',h,re.S);rows=json.loads(m.group(2))
+p=Path(__file__).resolve().parents[1]/'classic.html';h=p.read_text();m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',h,re.S);rows=json.loads(m.group(2))
 items=[x for x in rows if x['category']=='Research'];assert len(items)==36
 for x in items:
  x['linkStatus']='unavailable' if x['name']=='Project Gutenberg' else 'reviewed'

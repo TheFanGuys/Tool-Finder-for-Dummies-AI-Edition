@@ -19,7 +19,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add deep-library.json index.html audit/map-image-manifest.json audit/map-card-review.md audit/maps-live.json audit/javascript-category.md link-audit.json
+          git add deep-library.json classic.html audit/map-image-manifest.json audit/map-card-review.md audit/maps-live.json audit/javascript-category.md link-audit.json
           if ! git diff --cached --quiet; then
             git commit -m "Publish complete Maps category"
             git push origin HEAD:main

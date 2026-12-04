@@ -3,7 +3,7 @@ from pathlib import Path
 import json,re
 
 root=Path(__file__).resolve().parents[1]
-page=root/'index.html'
+page=root/'classic.html'
 s=page.read_text()
 m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',s,re.S)
 assert m

@@ -2,7 +2,7 @@
 import io,json,re,urllib.request
 from pathlib import Path
 from PIL import Image
-root=Path(__file__).resolve().parents[1];p=root/'index.html';h=p.read_text();m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',h,re.S);rows=json.loads(m.group(2))
+root=Path(__file__).resolve().parents[1];p=root/'classic.html';h=p.read_text();m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',h,re.S);rows=json.loads(m.group(2))
 with urllib.request.urlopen(urllib.request.Request("https://storage.googleapis.com/firecrawl-scrape-media/screenshot-c06d4144-b8e2-469c-a9dd-460a6d01ab11.png?GoogleAccessId=fire-engine%40firecrawl.iam.gserviceaccount.com&Expires=1796791126&Signature=WHu22LKMyw5ZEGoEbE2uBa8BEgLlfCLdaQTbkF5YNFLjRumk8Pc5wi4F3XqEr0IL6wnhIgFA9PwYIXtnDuzk6MvwAu43Ry9%2BraY7DrtasjYd2X%2BCEUgxwmnlG%2FMyFw0c%2F7%2FNjxluZpehX9NiAqN%2BGlY7JsE81sVTFnIZCYP%2BCTp6KrEnn5iTw0eN2Aajg8NR3HhYJ%2FUSHtCOKG3EA09y2fiPjHTazcKgBCEbNzEg8tiDWw57yEev%2FxSMzPsdZPuv%2FixmbpGPCnY2AErJuvDNCILVWkURQtH5OPKRuHqD0jC%2FZL%2Bg%2BL76BjBGVzzaigDZxBHGPFHT%2FK%2FqAJ4zK7IIHA%3D%3D",headers={'User-Agent':'Mozilla/5.0'}),timeout=45) as response:data=response.read()
 im=Image.open(io.BytesIO(data)).convert('RGB');assert im.width>=400 and im.height>=200;im.thumbnail((960,690))
 turbo=next(x for x in rows if x['category']=='Video & audio' and x['name']=='Turboscribe');im.save(root/turbo['preview'],'WEBP',quality=82,method=6);turbo.pop('imagePending',None);turbo['linkStatus']='reviewed';turbo['accessNote']='Actual TurboScribe landing-page screenshot; check the original for current details.'

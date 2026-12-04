@@ -25,14 +25,14 @@ jobs:
           x=json.loads(Path('deep-library.json').read_text())
           m=[r for r in x if r['c']=='MCP servers']
           assert len(m)==5432 and all(r.get('h','').startswith('1. Open ') for r in m)
-          s=Path('index.html').read_text()
+          s=Path('classic.html').read_text()
           assert 'ILLUSTRATIVE EXAMPLE' in s and "r.c==='Maps & GeoJSON'?images[r.u]:null" in s
           assert 'use:importExample(r),firstStep:r.h||importStep(r)' in s
           assert 'beginnerUse:importExample(r)' in s
           PY
           node - <<'JS'
           const fs=require('fs');
-          const html=fs.readFileSync('index.html','utf8');
+          const html=fs.readFileSync('classic.html','utf8');
           const source=html.slice(html.indexOf('function entryIllustration(r){'),html.indexOf('\nfunction preview(r)'));
           const illustrate=Function(source+';return entryIllustration')();
           for(const r of JSON.parse(fs.readFileSync('deep-library.json','utf8'))){
@@ -44,6 +44,6 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add deep-library.json index.html
+          git add deep-library.json classic.html
           git diff --cached --quiet || git commit -m 'Add MCP how-to steps and unique example workflows'
           git push

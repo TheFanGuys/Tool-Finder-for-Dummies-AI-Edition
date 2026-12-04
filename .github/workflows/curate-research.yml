@@ -28,6 +28,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html assets/research-pages audit/research-category.md audit/research-captures.json
+          git add classic.html assets/research-pages audit/research-category.md audit/research-captures.json
           git commit -m "Publish reviewed Research category with real source pages"
           git push origin HEAD:main

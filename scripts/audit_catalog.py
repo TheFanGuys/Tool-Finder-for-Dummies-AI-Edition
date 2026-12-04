@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CATS = ['Discover','Research','Design','Video & audio','Build','Motion','Data','Present','Local AI','Agent skills','Claude Code (agents, commands, hooks)','MCP servers','Prompts & instructions','AI agents','AI tools & LLM apps','Self-hosted apps','JavaScript','Python','Dev tools, APIs & lists','No-code / low-code','Design resources','IoT','Maps & GeoJSON','Productivity','Learning']
 EXPANDED = {'Back-End Development':'Build','Big Data':'Data','Books':'Learning','Business':'Productivity','Computer Science':'Learning','Content Management Systems':'Build','Databases':'Data','Decentralized Systems':'Dev tools, APIs & lists','Development Environment':'Dev tools, APIs & lists','Editors':'Dev tools, APIs & lists','Entertainment':'Discover','Events':'Discover','Front-End Development':'Build','Gaming':'Design resources','Hardware':'IoT','Health and Social Science':'Research','Learn':'Learning','Maps & GeoJSON':'Maps & GeoJSON','Media':'Video & audio','Miscellaneous':'Discover','Networking':'Dev tools, APIs & lists','Platforms':'Dev tools, APIs & lists','Programming Languages':'Dev tools, APIs & lists','Security':'Dev tools, APIs & lists','Testing':'Dev tools, APIs & lists','Theory':'Learning','Work':'Productivity'}
 
-html = (ROOT/'index.html').read_text()
+html = (ROOT/'classic.html').read_text()
 core = json.loads(re.search(r'<script id="resource-data" type="application/json">(.*?)</script>',html,re.S).group(1))
 step_frequency=collections.Counter((r.get('firstStep') or r.get('use') or '').strip() for r in core)
 deep = json.loads((ROOT/'deep-library.json').read_text())

@@ -1,7 +1,7 @@
 """Remove unrelated UI frameworks and preserve reviewed source labels."""
 import json,re
 from pathlib import Path
-root=Path(__file__).resolve().parents[1];p=root/'index.html';html=p.read_text()
+root=Path(__file__).resolve().parents[1];p=root/'classic.html';html=p.read_text()
 m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',html,re.S);rows=json.loads(m.group(2))
 remove={'shadcn/ui','Tailwind CSS','Radix UI primitives'}
 removed=[r for r in rows if r['category']=='Design' and r['name'] in remove]

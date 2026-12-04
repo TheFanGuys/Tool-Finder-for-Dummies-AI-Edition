@@ -54,7 +54,7 @@ history_manifest[0]['image'] = 'assets/map-projects/070-historical-reviewed.webp
 history_manifest[0]['note'] = 'Illustrative historical-map research scene with uncertainty, not a factual border map.'
 items = [item for item in items if item.get('url') != 'https://transit.shivrajsinh.in']
 manifest.write_text(json.dumps(items, ensure_ascii=False, indent=2) + '\n')
-page = root / 'index.html'
+page = root / 'classic.html'
 s = page.read_text()
 s = s.replace('deep-library.json?v=mcp-starters-3', 'deep-library.json?v=map-zg3d-reviewed')
 s = s.replace('deep-library.json?v=map-zg3d-reviewed', 'deep-library.json?v=map-review-transit-removed')

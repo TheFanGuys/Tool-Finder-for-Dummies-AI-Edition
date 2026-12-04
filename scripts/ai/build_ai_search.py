@@ -33,7 +33,7 @@ ENGINE_VERSION = "1"
 
 
 def catalog_entries():
-    page = (ROOT / "index.html").read_text(encoding="utf-8")
+    page = (ROOT / "classic.html").read_text(encoding="utf-8")
     m = re.search(r'<script[^>]*id="resource-data"[^>]*>(.*?)</script>', page, re.S)
     core = json.loads(m.group(1))
     rows = json.loads((ROOT / "deep-library.json").read_text(encoding="utf-8"))

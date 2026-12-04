@@ -32,6 +32,6 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add index.html link-audit.json scripts/finish_iot_navigation.py
+          git add classic.html link-audit.json scripts/finish_iot_navigation.py
           git diff --cached --quiet || git commit -m 'Complete IoT category paths and checked links'
           git push

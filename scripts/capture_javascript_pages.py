@@ -38,7 +38,7 @@ by_name={r['n']:r for r in rows}
 for r in all_rows:
  if r.get('c')=='JavaScript':r['p']=by_name[r['n']]['p']
 (root/'deep-library.json').write_text(json.dumps(all_rows,ensure_ascii=False,separators=(',',':'))+'\n')
-index=root/'index.html';html=index.read_text()
+index=root/'classic.html';html=index.read_text()
 html=html.replace('deep-library.json?v=javascript-16-reviewed','deep-library.json?v=javascript-real-pages')
 html=html.replace("visual.append(image);return visual}const img=el('img','exampleImage')", "visual.append(image);return visual}if(r.category==='JavaScript')visual.classList.add('realCapture');const img=el('img','exampleImage')")
 html=html.replace("'Simulated project example for ')+r.name", "(r.category==='JavaScript'?'Actual project page for ':'Simulated project example for '))+r.name")

@@ -28,6 +28,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html assets/video-pages audit/video-category.md audit/video-captures.json
+          git add classic.html assets/video-pages audit/video-category.md audit/video-captures.json
           git commit -m "Publish Video and audio cards with real source pages"
           git push origin HEAD:main

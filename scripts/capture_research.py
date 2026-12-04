@@ -3,7 +3,7 @@ import json,re,os
 from pathlib import Path
 from PIL import Image
 from playwright.sync_api import sync_playwright
-root=Path(__file__).resolve().parents[1];p=root/'index.html';html=p.read_text()
+root=Path(__file__).resolve().parents[1];p=root/'classic.html';html=p.read_text()
 m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',html,re.S);rows=json.loads(m.group(2))
 items=[r for r in rows if r['category']=='Research'];assert len(items)==36
 captured=[];unavailable=[]

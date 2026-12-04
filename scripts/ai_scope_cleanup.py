@@ -52,7 +52,7 @@ def main():
         kept.append(row)
     DATA.write_text(json.dumps(kept, ensure_ascii=False, separators=(',', ':')) + '\n')
 
-    page = ROOT / 'index.html'
+    page = ROOT / 'classic.html'
     html = page.read_text()
     start = html.index('<section class="expandedShelf"')
     end = html.index('</section>', start) + len('</section>')

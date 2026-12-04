@@ -210,7 +210,7 @@ assert len(rows)-len(out)==2
 assert len({r['u'].rstrip('/').lower() for r in out})==len(out)
 DATA.write_text(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n')
 
-page=ROOT/'index.html'
+page=ROOT/'classic.html'
 s=page.read_text()
 s=s.replace('use:importExample(r),firstStep:r.h||importStep(r),beginnerUse:importExample(r)',
             'use:r.e||importExample(r),firstStep:r.h||importStep(r),beginnerUse:r.e||importExample(r)')

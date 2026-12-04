@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/javascript-projects deep-library.json index.html
+          git add assets/javascript-projects deep-library.json classic.html
           if ! git diff --cached --quiet; then
             git commit -m "Replace JavaScript illustrations with actual page captures"
             git push origin HEAD:main

@@ -3,7 +3,7 @@ on:
   push:
     branches: [main, smart-search]
     paths:
-      - index.html
+      - classic.html
       - deep-library.json
       - assets/ai/engine.js
       - scripts/ai/**

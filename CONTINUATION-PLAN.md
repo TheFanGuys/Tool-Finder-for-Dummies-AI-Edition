@@ -2,6 +2,9 @@
 
 Updated December 3, 2026 (Arizona). Repository: TheFanGuys/Tool-Finder-for-Dummies-AI-Edition. Live: https://thefanguys.github.io/Tool-Finder-for-Dummies-AI-Edition/
 
+## December 4, 2026 — new home page is live
+The goal-first site (Kyoto dusk) replaced the home page. The old catalog page is now `classic.html`; every script and workflow that edited `index.html` now edits `classic.html`. `/v2/` only redirects. Goals and lessons live in `data.js`. Image file names are in `img/README.md`.
+
 ## Start here in a new chat
 
 Read the current branch, this file, and the category audits. Continue in the site's category order. The user's standing instruction is to finish **every link in each category**, publish it, and check the live result before moving on. Do not mark a category complete because a script ran or because images merely exist.

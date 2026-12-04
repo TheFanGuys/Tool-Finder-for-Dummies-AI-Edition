@@ -27,6 +27,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html audit/featured-agent-skills-captures.json assets/featured-agent-skills
+          git add classic.html audit/featured-agent-skills-captures.json assets/featured-agent-skills
           git commit -m "Replace featured Agent skills art with real pages"
           git push origin HEAD:main

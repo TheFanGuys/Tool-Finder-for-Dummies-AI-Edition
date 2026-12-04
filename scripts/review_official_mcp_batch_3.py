@@ -114,7 +114,7 @@ DATA.write_text(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n')
 checked=json.loads(CHECKED.read_text())
 for u,*_ in REVIEW.values():checked[u]={'status':'reviewed','checked_at':'2026-12-01','method':'Official provider page or repository reviewed'}
 CHECKED.write_text(json.dumps(checked,ensure_ascii=False,indent=2)+'\n')
-page=ROOT/'index.html';html=page.read_text()
+page=ROOT/'classic.html';html=page.read_text()
 old="fetch('./audit/mcp-official-checked.json?v=official-batch-2')"
 assert html.count(old)==1
 page.write_text(html.replace(old,"fetch('./audit/mcp-official-checked.json?v=official-batch-3')"))

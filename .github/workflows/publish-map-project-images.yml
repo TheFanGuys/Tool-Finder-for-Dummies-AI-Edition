@@ -52,6 +52,6 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add deep-library.json index.html assets/map-projects audit/map-image-manifest.json audit/map-image-review.md scripts/replace_map_project_images.py
+          git add deep-library.json classic.html assets/map-projects audit/map-image-manifest.json audit/map-image-review.md scripts/replace_map_project_images.py
           git diff --cached --quiet || git commit -m 'Replace 119 generic map screens with tool-specific examples'
           git push
