@@ -1,0 +1,66 @@
+/* Tool Finder v2 — Kyoto dusk
+   VOICE: friendly guide for beginners, plain words
+   IDEA: an evening sky over a workshop; each goal is a lit window
+   COLOUR: navy #0A1633 ground, blue #1E3D6E panels, slate #8294A8, peach #EBAE7E highlights, orange #E66C27 sharp accent, warm paper #FBF3EA
+   TYPE: Space Grotesk headings, Inter body */
+:root{--navy:#0A1633;--blue:#1E3D6E;--blue2:#2B4C80;--slate:#8294A8;--peach:#EBAE7E;--orange:#E66C27;--paper:#FBF3EA;--paper2:#F1E4D6;--line:#E6D8C8;--mute:#C9D3E0;--mute2:#4A5A70;--dusk:linear-gradient(160deg,#0A1633,#1E3D6E 30%,#8294A8 55%,#EBAE7E 80%,#E66C27)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--navy);color:var(--paper);font:16px/1.55 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+a{color:var(--peach)}
+a:hover{color:var(--paper)}
+button,input,select,textarea{font:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(40px,6vw,72px)}
+.light{background:var(--paper);color:var(--navy)}
+.light a{color:var(--blue)}
+.light .btn{color:var(--navy)}.light .btn.dark{color:var(--paper)}.light .pick,.light .pick:hover{color:var(--paper)}
+.mid{background:var(--blue)}
+.eyebrow{margin:0 0 8px;color:var(--peach);font-weight:600}
+.light .eyebrow{color:var(--mute2)}
+.lead{font-size:18px;color:var(--mute);max-width:620px}
+.light .lead{color:var(--mute2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border:0;border-radius:12px;background:var(--peach);color:var(--navy);font-weight:700;text-decoration:none;cursor:pointer}
+.btn:hover{color:var(--navy);filter:brightness(1.05)}
+.btn.hot{background:var(--orange)}
+.btn.dark{background:var(--navy);color:var(--paper)}
+.btn.ghost{background:transparent;color:var(--paper);border:1px solid var(--slate)}
+.light .btn.ghost{color:var(--navy)}
+.pill{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--peach);color:var(--navy)}
+.stripe{height:4px;background:linear-gradient(90deg,var(--blue),var(--slate),var(--peach),var(--orange))}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.top{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding-block:14px}
+.logo{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--paper);font:700 20px "Space Grotesk",sans-serif}
+.light .logo,.light .logo:hover{color:var(--paper)}
+.panel .eyebrow,.path .eyebrow{color:var(--peach)}.path .btn.ghost{color:var(--paper)}
+.nav{display:flex;flex-wrap:wrap;gap:4px}
+.nav a{padding:10px 12px;text-decoration:none;color:var(--paper);border-radius:10px}
+.nav a[aria-current]{background:var(--blue)}
+
+/* picture boxes with image or gradient fallback */
+.pic{position:relative;border-radius:18px;overflow:hidden;background:var(--dusk);aspect-ratio:4/3}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .cap{position:absolute;left:12px;bottom:12px;right:12px;font-size:13px;color:var(--paper);background:rgba(10,22,51,.78);padding:4px 10px;border-radius:999px;width:fit-content}
+
+/* cards */
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.card{background:var(--blue);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.light .card{background:#fff;border:1px solid var(--line)}
+.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:21px}
+.card p{margin:0}
+.muted{color:var(--mute)}
+.light .muted{color:var(--mute2)}
+
+/* footer */
+.foot{padding-block:32px;color:var(--mute);font-size:14px;border-top:1px solid var(--blue)}
+.foot a{color:var(--mute)}
+
+.light .dk .card{background:var(--blue);border:0;color:var(--paper)}.light .dk a{color:var(--paper)}.light .dk .muted{color:var(--mute)}
+.card .pic{aspect-ratio:16/10;border-radius:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
