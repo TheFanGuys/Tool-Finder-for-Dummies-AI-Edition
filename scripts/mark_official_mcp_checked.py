@@ -1,6 +1,6 @@
 """Show the reviewed status for official MCP provider pages."""
 from pathlib import Path
-p=Path('index.html')
+p=Path('classic.html')
 s=p.read_text()
 replacements={
  "fetch('./audit/maps-live.json').then(x=>x.ok?x.json():{}).catch(()=>({}))]).then(([rows,images,audit,originalAudit,brokenLinks,mapsAudit])": "fetch('./audit/maps-live.json').then(x=>x.ok?x.json():{}).catch(()=>({})),fetch('./audit/mcp-official-checked.json').then(x=>x.ok?x.json():{}).catch(()=>({}))]).then(([rows,images,audit,originalAudit,brokenLinks,mapsAudit,officialChecked])",

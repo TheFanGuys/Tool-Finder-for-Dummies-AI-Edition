@@ -21,6 +21,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html audit/video-captures.json audit/video-category.md assets/video-pages/turboscribe.webp
+          git add classic.html audit/video-captures.json audit/video-category.md assets/video-pages/turboscribe.webp
           git commit -m "Remove discontinued Sora and finish TurboScribe source preview"
           git push origin HEAD:main

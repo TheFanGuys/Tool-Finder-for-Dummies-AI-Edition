@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGE = ROOT / 'index.html'
+PAGE = ROOT / 'classic.html'
 
 # kind, description, first project, steps, context, example-title, visual label
 ROWS = {

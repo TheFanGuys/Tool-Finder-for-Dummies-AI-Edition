@@ -21,6 +21,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html audit/design-captures.json assets/design-pages
+          git add classic.html audit/design-captures.json assets/design-pages
           git commit -m "Complete Design cards with 44 original source-page screenshots"
           git push origin HEAD:main

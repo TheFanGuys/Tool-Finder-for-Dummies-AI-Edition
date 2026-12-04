@@ -16,7 +16,7 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
-          p=Path('index.html');s=p.read_text()
+          p=Path('classic.html');s=p.read_text()
           old="plain:r.p||(r.d?'This summary came from the source collection; check the linked page for current details.': 'The collection did not include a description. Its exact features still need review.')"
           new="plain:r.p||(r.e&&r.h?'':r.d?'This summary came from the source collection; check the linked page for current details.': 'The collection did not include a description. Its exact features still need review.')"
           assert s.count(old)==1
@@ -32,6 +32,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html
+          git add classic.html
           git commit -m "Display edited Agent skills without stock disclaimer"
           git push origin HEAD:main

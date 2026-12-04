@@ -32,7 +32,7 @@ jobs:
             if [ "$start" -eq 1400 ]; then batch='audit/agent-skills-batch-1400-1403.json'; fi
             if [ -f "$batch" ]; then continue; fi
             SKILL_BATCH_START="$start" python scripts/review_agent_skills_batch.py
-            git add index.html deep-library.json audit/agent-skills-batch-*.json assets/agent-skill-sources
+            git add classic.html deep-library.json audit/agent-skills-batch-*.json assets/agent-skill-sources
             git commit -m "Review imported Agent skills source pages starting at $start"
             git push origin HEAD:main
           done

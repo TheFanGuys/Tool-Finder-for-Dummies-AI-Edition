@@ -7,7 +7,7 @@ url="https://storage.googleapis.com/firecrawl-scrape-media/screenshot-86f53484-b
 with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'}),timeout=45) as response:data=response.read()
 im=Image.open(io.BytesIO(data)).convert('RGB');assert im.width>=400 and im.height>=200
 im.thumbnail((960,690));im.save(root/'assets/research-pages/google-books.webp','WEBP',quality=82,method=6)
-p=root/'index.html';html=p.read_text();m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',html,re.S);rows=json.loads(m.group(2))
+p=root/'classic.html';html=p.read_text();m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',html,re.S);rows=json.loads(m.group(2))
 row=next(x for x in rows if x['category']=='Research' and x['name']=='Google Books');row['url']='https://books.google.com/books';row['accessNote']='Actual Google Books source-page screenshot; check the original source for current details.'
 p.write_text(html[:m.start(2)]+json.dumps(rows,ensure_ascii=False,separators=(',',':'))+html[m.end(2):])
 a=root/'audit/research-captures.json';audit=json.loads(a.read_text().rstrip().removesuffix('\\n'))

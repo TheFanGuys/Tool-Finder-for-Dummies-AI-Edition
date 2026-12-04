@@ -1,7 +1,7 @@
 """Curate Video & audio cards for direct source pages and concrete starter tasks."""
 import json,re
 from pathlib import Path
-root=Path(__file__).resolve().parents[1];p=root/'index.html';h=p.read_text()
+root=Path(__file__).resolve().parents[1];p=root/'classic.html';h=p.read_text()
 m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',h,re.S);rows=json.loads(m.group(2))
 items=[r for r in rows if r['category']=='Video & audio'];assert len(items)==67
 steps={

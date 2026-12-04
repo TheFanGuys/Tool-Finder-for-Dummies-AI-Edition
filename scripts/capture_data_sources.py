@@ -8,7 +8,7 @@ from PIL import Image, ImageStat
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
-INDEX = ROOT / 'index.html'
+INDEX = ROOT / 'classic.html'
 html = INDEX.read_text()
 match = re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)', html, re.S)
 rows = json.loads(match.group(2))

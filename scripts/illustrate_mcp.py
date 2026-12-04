@@ -25,7 +25,7 @@ for row in rows:
     changed += 1
 data.write_text(json.dumps(rows, ensure_ascii=False, separators=(',', ':')) + '\n')
 
-page = ROOT / 'index.html'
+page = ROOT / 'classic.html'
 html = page.read_text()
 start = html.index('function entryIllustration(r){')
 end = html.index('\nfunction preview(r)', start)

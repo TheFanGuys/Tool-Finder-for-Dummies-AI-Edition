@@ -17,6 +17,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html
+          git add classic.html
           git commit -m "Remove repeated Research text and mark source checks"
           git push origin HEAD:main

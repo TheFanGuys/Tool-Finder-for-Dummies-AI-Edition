@@ -21,6 +21,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html audit/design-captures.json assets/design-pages/leonardo-ai.webp
+          git add classic.html audit/design-captures.json assets/design-pages/leonardo-ai.webp
           git commit -m "Replace empty Leonardo preview with app screenshot"
           git push origin HEAD:main

@@ -123,7 +123,7 @@ checked=json.loads(CHECKED.read_text())
 for name,details in REVIEW.items():
     checked[details[0]]={'status':'reviewed','checked_at':'2026-12-01','method':'Official provider documentation or repository reviewed'}
 CHECKED.write_text(json.dumps(checked,ensure_ascii=False,indent=2)+'\n')
-page=ROOT/'index.html'
+page=ROOT/'classic.html'
 html=page.read_text()
 old="fetch('./audit/mcp-official-checked.json')"
 new="fetch('./audit/mcp-official-checked.json?v=official-batch-2')"

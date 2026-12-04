@@ -63,7 +63,7 @@ for old, new in canonical.items():
 live.pop('https://transit.shivrajsinh.in', None)
 assert len(live) == 118 and all(r['u'] in live for r in maps)
 live_path.write_text(json.dumps(live, ensure_ascii=False, indent=2) + '\n')
-page = root / 'index.html'; html = page.read_text()
+page = root / 'classic.html'; html = page.read_text()
 import re
 html, count = re.subn(r'deep-library\.json\?v=map-history-reviewed', 'deep-library.json?v=maps-118-source-review', html)
 assert count == 1 or 'deep-library.json?v=' in html

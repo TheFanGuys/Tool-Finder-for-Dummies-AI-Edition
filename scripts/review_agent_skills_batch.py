@@ -53,7 +53,7 @@ async def run():
 
 audit=asyncio.run(run())
 catalog.write_text(json.dumps(records,ensure_ascii=False,separators=(',',':'))+'\n')
-index=root/'index.html';markup=index.read_text()
+index=root/'classic.html';markup=index.read_text()
 markup=markup.replace("r.category==='Local AI')){visual.classList.add('imagePending')", "r.category==='Local AI'||r.category==='Agent skills')){visual.classList.add('imagePending')")
 markup=markup.replace("r.category==='JavaScript'||((r.category", "(r.origin==='imported'&&r.preview?.startsWith('assets/agent-skill-sources/'))||r.category==='JavaScript'||((r.category")
 markup=markup.replace("imagePending:false}));categoryCounts=", "imagePending:!!r.x}));categoryCounts=")

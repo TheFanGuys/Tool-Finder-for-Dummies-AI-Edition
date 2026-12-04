@@ -34,7 +34,8 @@ Found a broken link, unclear explanation, wrong category, or missing tool? [Open
 
 The site is plain HTML, JavaScript, JSON, and local images hosted on GitHub Pages. There is no build step for local browsing. Run `python -m http.server 8000` in the repository root and open `http://localhost:8000/` so browser requests for JSON work normally.
 
-- `index.html` contains the home page and featured entries.
+- `index.html` is the new goal-first home page (Dec 2026). `goal.html`, `learn.html`, `app.css`, `data.js` (goals and lessons), `ai.js` (on-device AI demos), `sw.js` and `manifest.webmanifest` go with it.
+- `classic.html` is the full catalog page with the featured entries (formerly `index.html`).
 - `deep-library.json` contains the AI-focused imported catalog. The unrelated expanded spreadsheet export was removed from the published site.
 - `assets/` contains local visual assets.
 - `curated-additions.json` and `scripts/apply-curation.py` record reviewed additions.

@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 root = Path(__file__).resolve().parents[1]
-page = (root / 'index.html').read_text()
+page = (root / 'classic.html').read_text()
 featured = json.loads(re.search(r'<script id="resource-data" type="application/json">(.*?)</script>', page, re.S).group(1))
 
 def identity(url):

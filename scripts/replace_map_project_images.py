@@ -44,7 +44,7 @@ assert all((ROOT / r['image']).stat().st_size > 3000 for r in manifest)
 rows_path.write_text(json.dumps(rows, ensure_ascii=False, separators=(',', ':')))
 (ROOT / 'audit/map-image-manifest.json').write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + '\n')
 
-page = ROOT / 'index.html'
+page = ROOT / 'classic.html'
 source = page.read_text()
 old = "fetch('./deep-library.json').then(x=>x.json())"
 assert source.count(old) == 1

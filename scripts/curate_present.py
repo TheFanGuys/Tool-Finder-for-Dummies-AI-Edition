@@ -2,7 +2,7 @@
 import json,re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-PAGE=ROOT/'index.html'
+PAGE=ROOT/'classic.html'
 # name: kind, description, sample project, first action, access note, image headline
 ROWS={
 'PortfolioTab':('portfolio','A hosted portfolio site for showing real projects, case studies, and professional skills.','A three-project portfolio for an installer or designer.','Create an account, add a short bio and one completed project with a photo, your role, the problem, and the result; preview the public page before sharing.','Hosted service; account required.','Projects that prove your work'),

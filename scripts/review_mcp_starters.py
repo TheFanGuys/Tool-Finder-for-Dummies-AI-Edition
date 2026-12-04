@@ -26,7 +26,7 @@ review = {
   '1. Read its README and install the Python-based server in a compatible MCP app. 2. Give it the literal path to a disposable local Git repository. 3. Ask for git status and the unstaged diff; compare the result with Git before trying write actions.',
   'Inspect a sample website’s changed files and summarize the diff before committing.',
   'Requires a local Git repository, Python setup and an MCP app. The server is in early development; some tools can commit or change branches.',
-  'git-changes.svg', ['Project: sample-site', 'Working tree', 'M index.html', 'M styles.css', 'Diff preview', '+ Improved mobile navigation']),
+  'git-changes.svg', ['Project: sample-site', 'Working tree', 'M classic.html', 'M styles.css', 'Diff preview', '+ Improved mobile navigation']),
 }
 
 def svg(labels, filename):
@@ -54,7 +54,7 @@ for row in rows:
 checked.write_text(json.dumps(statuses,indent=2)+'\n')
 print('Reviewed',len(seen),'MCP resources')
 
-page=root/'index.html'
+page=root/'classic.html'
 html=page.read_text()
 html=html.replace("deep-library.json?v=map-projects-119", "deep-library.json?v=mcp-starters-3")
 html=html.replace("mcp-official-checked.json?v=official-batch-3", "mcp-official-checked.json?v=official-batch-4")

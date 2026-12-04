@@ -1,7 +1,7 @@
 """Put research sources in Research and give each a useful first action."""
 import json,re
 from pathlib import Path
-root=Path(__file__).resolve().parents[1];p=root/'index.html';html=p.read_text()
+root=Path(__file__).resolve().parents[1];p=root/'classic.html';html=p.read_text()
 m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',html,re.S);rows=json.loads(m.group(2))
 original=[r for r in rows if r['category']=='Research'];assert len(original)==74
 move={}

@@ -14,13 +14,13 @@ jobs:
       - name: Apply reviewed labels
         run: |
           python scripts/mark_official_mcp_checked.py
-          node --check <(sed -n '/<script>$/,/^<\/script>$/p' index.html | sed '1d;$d') || true
+          node --check <(sed -n '/<script>$/,/^<\/script>$/p' classic.html | sed '1d;$d') || true
         shell: bash
       - name: Commit site
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add index.html
+          git add classic.html
           git diff --cached --check
           git commit -m 'Show reviewed official MCP pages on cards'
           git push

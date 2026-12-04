@@ -18,7 +18,7 @@ parser.add_argument('--shard-index',type=int,default=0)
 parser.add_argument('--shard-count',type=int,default=1)
 args=parser.parse_args()
 if not 0<=args.shard_index<args.shard_count: parser.error('shard index must be within shard count')
-page=(ROOT/'index.html').read_text()
+page=(ROOT/'classic.html').read_text()
 main=json.loads(re.search(r'<script id="resource-data" type="application/json">(.*?)</script>',page,re.S).group(1))
 urls=[r['url'] for r in main]
 if not args.main_only:

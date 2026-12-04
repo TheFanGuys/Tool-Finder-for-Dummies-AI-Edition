@@ -1,7 +1,7 @@
 """Curate the first category: AI discovery directories and resource lists."""
 import json,re
 from pathlib import Path
-root=Path(__file__).resolve().parents[1];p=root/'index.html';html=p.read_text()
+root=Path(__file__).resolve().parents[1];p=root/'classic.html';html=p.read_text()
 m=re.search(r'(<script id="resource-data" type="application/json">)(.*?)(</script>)',html,re.S);assert m
 rows=json.loads(m.group(2));original=[r for r in rows if r['category']=='Discover'];assert len(original) in (56,20)
 move={
